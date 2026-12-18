@@ -4,7 +4,9 @@
 
 ## Virtual brain organoid
 
-The [virtual organoid pilot](experiments/virtual_organoid/) connects a lineage model with a spatial spiking network. The protocol tests later organoid size and compares spike-dependent wiring with timing and distance controls. Culture days and embryonic stages use separate clocks.
+The [virtual organoid pilot](experiments/virtual_organoid/) connects a lineage model with a spatial spiking network. Across 12 paired simulations, spike timing changed which connections survived. A simple linear forecast predicted growth better, and model activity differed from recordings. Culture days and embryonic stages use separate clocks.
+
+[Read the organoid results](experiments/virtual_organoid/RESULTS.md) · [Download the interactive replay](https://raw.githubusercontent.com/CharithL/VIRTUAL_EMBRYO/main/experiments/virtual_organoid/results/organoid.html)
 
 ## Interactive prototype
 

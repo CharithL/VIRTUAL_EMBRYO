@@ -1,6 +1,10 @@
 # CHARITH · Virtual brain organoid v0.1
 
-This computational pilot asks whether a cell-lineage model fitted to early organoid growth predicts later tissue size, and whether the relative timing of spikes changes which simulated connections survive. This document specifies the tests before the first run.
+This computational pilot asks whether a cell-lineage model fitted to early organoid growth predicts later tissue size, and whether the relative timing of spikes changes which simulated connections survive. The [first protocol](https://github.com/CharithL/VIRTUAL_EMBRYO/commit/de65e96bbdfa76753cb1c31fa39d3ffbc9fdaf3d) was published before the simulations.
+
+**[Read the results](RESULTS.md)** · [Download the offline replay](https://raw.githubusercontent.com/CharithL/VIRTUAL_EMBRYO/main/experiments/virtual_organoid/results/organoid.html)
+
+![Growth, differences in connectivity and count-matched electrical signals](results/comparison.png)
 
 **Scope.** Culture days describe time in vitro. There is no mapping to the age of an embryo. The virtual organoid combines different studies. The model represents a population of cell families and a small sample of persistent circuit units. The 3D coordinates, contact rules and excitability are hypotheses. No cell or synapse has been individually reconstructed from a patient.
 
@@ -49,7 +53,7 @@ Tests cover the fit boundary, a reset and repeat of stochastic growth, conservat
 
 ## Published run and exploratory checks
 
-[Download the standalone replay](https://raw.githubusercontent.com/CharithL/VIRTUAL_EMBRYO/main/experiments/virtual_organoid/results/organoid.html) and open it in a browser. [Primary scores](results/summary.json) and [per-day errors](results/radii.csv) come from the [original protocol](https://github.com/CharithL/VIRTUAL_EMBRYO/commit/de65e96bbdfa76753cb1c31fa39d3ffbc9fdaf3d). The later viewer edits change text and layout only.
+[Download the standalone replay](https://raw.githubusercontent.com/CharithL/VIRTUAL_EMBRYO/main/experiments/virtual_organoid/results/organoid.html) and open it in a browser. [Primary scores](results/summary.json) and [per-day predictions](results/radii.csv) come from the [original protocol](https://github.com/CharithL/VIRTUAL_EMBRYO/commit/de65e96bbdfa76753cb1c31fa39d3ffbc9fdaf3d). The later viewer edits change text and layout only.
 
 The primary run underestimated radius on all seven held-out dates. Its day-84 activity was much more continuous than the reference. After seeing these results we specified two exploratory checks. They do not change the original model or its decision criteria.
 
