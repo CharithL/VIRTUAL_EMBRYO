@@ -12,6 +12,8 @@ The [576-run comparison](prototype/analysis/summary.csv) found that live and rep
 
 The [day 39 research collection](research/day39/) brings together five feasibility assessments and the [HOSTA analysis](research/day39/CHARITH-HOSTA-Review.pdf). It includes the source tables, an [executable check](research/day39/hosta/check_hosta.py) and its [numerical results](research/day39/hosta/results.json).
 
+The [organoid and gastruloid pilot](experiments/organoid/) tests whether these extra data improve a human-plus-mouse estimate for a withheld CS13 embryo. The protocol specifies the comparison and checks before scoring.
+
 ## Recent tadpole studies
 
 The [research update](research/Tadpole-Update.md) follows the 2021 swimming model through the 2025 escape study and 2026 work on neural development. It separates evidence about physical movement, sensory feedback and changes to the wiring itself. The [study index](research/Tadpole-Studies.csv) links papers and selected implementations.

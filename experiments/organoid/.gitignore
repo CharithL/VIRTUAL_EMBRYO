@@ -1,0 +1,4 @@
+inputs/
+__pycache__/
+*.pyc
+local-results.json
