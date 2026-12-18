@@ -2,6 +2,10 @@
 
 **Can the sensory consequences of movement change which neural connections form and survive?** CHARITH investigates how virtual progenitors differentiate, how axons select targets, and how spontaneous activity and sensory experience shape a developing circuit.
 
+## Virtual brain organoid
+
+The [virtual organoid pilot](experiments/virtual_organoid/) connects a lineage model with a spatial spiking network. The protocol tests later organoid size and compares spike-dependent wiring with timing and distance controls. Culture days and embryonic stages use separate clocks.
+
 ## Interactive prototype
 
 [Open the model instructions and results](prototype/README.md). Download the repository, extract it and open `prototype/dist/index.html` in a browser. The human view covers all 23 Carnegie stages. The coupled movement experiment starts at CS15 with an artificial controller. Early anatomy remains schematic.
