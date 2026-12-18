@@ -1,0 +1,111 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "target": "CS13_emb2",
+  "independent_target_embryos": 1,
+  "gene_count": 784,
+  "aggregate_group_sizes": {
+    "M": [
+      12,
+      15,
+      11
+    ],
+    "O": [
+      4,
+      5,
+      10
+    ],
+    "G": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "prediction_digest_8dp": "3188f9a281c109a521d0a130fbb13a50ef5a3c7b3eaa51b54a8abe5e0350cd4f",
+  "metrics": {
+    "H": {
+      "mae": 0.5553826226486199,
+      "rmse": 0.7663054502231569,
+      "pearson": 0.9643764277044443
+    },
+    "H_mean": {
+      "mae": 0.7390983000988071,
+      "rmse": 0.9302219709101166,
+      "pearson": 0.9643764277044446
+    },
+    "HM": {
+      "mae": 0.662190720694962,
+      "rmse": 0.8552486873467221,
+      "pearson": 0.9620088687034081
+    },
+    "HMO": {
+      "mae": 0.6531153196390777,
+      "rmse": 0.8434440844288695,
+      "pearson": 0.960447966339265
+    },
+    "HMG": {
+      "mae": 0.5836753214957545,
+      "rmse": 0.7875814775737685,
+      "pearson": 0.9630888655374434
+    },
+    "HMOG": {
+      "mae": 0.5838725359216526,
+      "rmse": 0.7872464522881661,
+      "pearson": 0.9631052944213496
+    }
+  },
+  "primary": {
+    "mae_reduction": 0.07831818477330943,
+    "relative_reduction_pct": 11.827134136086254
+  },
+  "genes_lower_error": 453,
+  "genes_higher_error": 331,
+  "shuffled_added_sources": {
+    "draws": 500,
+    "seed": 20261218,
+    "median_reduction": -0.0005665586463468042,
+    "reduction_q025_q975": [
+      -0.00244431447182214,
+      0.001718255032111814
+    ],
+    "as_good_or_better": 0
+  },
+  "sensitivities": {
+    "t=0.2500,mix=0.20": {
+      "mae_reduction": 0.07747050355798968,
+      "relative_reduction_pct": 11.569679088254446
+    },
+    "t=0.3333,mix=0.20": {
+      "mae_reduction": 0.08008815020307158,
+      "relative_reduction_pct": 12.24138972066192
+    },
+    "t=0.5000,mix=0.20": {
+      "mae_reduction": 0.08906176855816594,
+      "relative_reduction_pct": 13.886834153475831
+    },
+    "t=0.2857,mix=0.10": {
+      "mae_reduction": 0.027512108306330108,
+      "relative_reduction_pct": 4.679227480415531
+    },
+    "t=0.2857,mix=0.40": {
+      "mae_reduction": 0.2102044262400764,
+      "relative_reduction_pct": 23.33056318315131
+    },
+    "omit_late_1": {
+      "mae_reduction": 0.07975641547303725,
+      "relative_reduction_pct": 12.089809464257995
+    },
+    "omit_late_2": {
+      "mae_reduction": 0.08452363851661204,
+      "relative_reduction_pct": 13.065199537677152
+    },
+    "omit_late_3": {
+      "mae_reduction": 0.07652833801888848,
+      "relative_reduction_pct": 10.764868886535687
+    }
+  }
+}
