@@ -4,6 +4,14 @@
 
 ## Virtual brain organoid
 
+### Version 0.3
+
+[Prediction tests](experiments/virtual_organoid/v03/) compare four human organoid datasets separately. Early size and cell line helped predict growth within known lines. Age alone predicted later firing more accurately than age with tissue area and NTRK2 expression in a preliminary comparison of three study averages. The measurements could not be matched across all modalities for individual organoids.
+
+[Version 0.3 results](experiments/virtual_organoid/v03/RESULTS.md) · [Comparison chart](experiments/virtual_organoid/v03/results/comparison.png)
+
+### Version 0.2
+
 [Version 0.2](experiments/virtual_organoid/v02/) extends simultaneous tissue growth, electrical activity and changing connectivity to culture day 105. All 12 runs sustained growth and activity. The model overestimated late size and electrical activity. For predicting early size, applying the typical change seen in other clones outperformed the two machine learning ensembles.
 
 [Version 0.2 results](experiments/virtual_organoid/v02/RESULTS.md) · [Download the day-105 replay](https://raw.githubusercontent.com/CharithL/VIRTUAL_EMBRYO/main/experiments/virtual_organoid/v02/results/organoid-v02.html)

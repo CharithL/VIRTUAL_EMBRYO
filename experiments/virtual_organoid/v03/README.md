@@ -2,6 +2,8 @@
 
 This version tests whether additional biological measurements improve forecasts. The support for matching measurements differs across four sources. We keep the four clocks and outcomes separate. The data do not support training a single digital twin of a particular human brain organoid across all four modalities.
 
+[Read the results and see the comparisons](RESULTS.md)
+
 ## Reproduce
 
 Run from this directory in the existing repository with Python 3.10 or newer. The parent code supplies pinned downloads and the electrode processing used in v0.2.
@@ -11,9 +13,10 @@ python3 -m pip install -r ../v02/requirements.txt
 python3 run_v03.py --fetch --inputs-only
 python3 -m unittest -v
 python3 run_v03.py
+python3 followup.py
 ```
 
-Without --fetch, all six checksum-verified source files must be in the parent inputs directory. Use --out scratch/repeat to avoid overwriting published files. Figures can be generated separately. Do not treat the synthetic windows as independent biological replicates.
+Without --fetch, all six checksum-verified source files must be in the parent inputs directory. Use --out scratch/repeat to avoid overwriting published files. To regenerate the comparison chart, install matplotlib 3.8 or later and run `python3 plot_v03.py` after both analyses. Do not treat the synthetic windows as independent biological replicates.
 
 ## Protocol specified before scoring
 

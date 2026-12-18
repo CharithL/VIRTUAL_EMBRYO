@@ -1,0 +1,23 @@
+{
+  "gene_mae": {
+    "log_age": 31.492240206224114,
+    "updated_gene": 28.022308797433258,
+    "earlier_gene": 56.39390720989625
+  },
+  "gene_beats_log_age_with_perturbation": {
+    "updated_gene": 0.585,
+    "earlier_gene": 0.002
+  },
+  "slow_windows": {
+    "events_s": 34.650000000000006,
+    "active": 0.505,
+    "high": 0.015,
+    "variation": 1.7961374403835695,
+    "correlation": 0.15154013928603705,
+    "events_p90": 712.2600000000003
+  },
+  "onset_brier": {
+    "baseline": 0.007256133218952103,
+    "markov": 0.006674122958794762
+  }
+}

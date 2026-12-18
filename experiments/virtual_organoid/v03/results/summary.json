@@ -1,0 +1,117 @@
+{
+  "stage_mae": {
+    "last": 83.33333333333333,
+    "linear_age": 47.138029238003725,
+    "log_age": 31.492240206224114,
+    "area": 65.52461300844485,
+    "gene": 28.022308797433258,
+    "combined": 52.294097579628676,
+    "previous_only": 69.44685918537832,
+    "cell_scenario": 45.96692192973149
+  },
+  "perturbation": {
+    "combined": {
+      "mae_p10_p90": [
+        35.77507997362553,
+        70.90678470458505
+      ],
+      "beats_linear_and_log": 0.066
+    },
+    "cell_scenario": {
+      "mae_p10_p90": [
+        30.914800609265523,
+        64.86404157390479
+      ],
+      "beats_linear_and_log": 0.167
+    },
+    "previous_only": {
+      "mae_p10_p90": [
+        55.43824448356521,
+        84.8279149283633
+      ],
+      "beats_linear_and_log": 0.0
+    }
+  },
+  "radius_mae": {
+    "known": {
+      "shared": 59.63254672831317,
+      "line_median": 34.45305087728079,
+      "radii": 42.17340301148759,
+      "radii_line": 33.50590480612392
+    },
+    "unseen": {
+      "shared": 70.28766622371145,
+      "line_median": 70.28766622371145,
+      "radii": 99.71292474882978
+    }
+  },
+  "calcium": {
+    "mae": {
+      "persist": 0.20411296239756394,
+      "own": 0.19891510485020095,
+      "population": 0.24051402006745712,
+      "spatial": 0.2467432915027525
+    },
+    "median_shuffled": 0.24688163321456544,
+    "shuffled_as_good_or_better": 98,
+    "permutations": 199
+  },
+  "activity": {
+    "windows": {
+      "recorded": {
+        "events_s": 13.45,
+        "active": 0.46,
+        "high": 0.0,
+        "variation": 1.4705716019841244,
+        "correlation": 0.007001765759373902,
+        "windows": 120,
+        "valid_corr": 120,
+        "events_p90": 853.2800000000004,
+        "mean_active": 0.5566249999999999,
+        "mean_high": 0.09783333333333331
+      },
+      "poisson": {
+        "events_s": 238.5,
+        "active": 1.0,
+        "high": 0.02,
+        "variation": 0.29079904225243963,
+        "correlation": -5.692483962068402e-06,
+        "windows": 1440,
+        "valid_corr": 1440,
+        "events_p90": 328.5,
+        "mean_active": 0.9999375,
+        "mean_high": 0.0659201388888889
+      },
+      "independent": {
+        "events_s": 227.7,
+        "active": 0.545,
+        "high": 0.105,
+        "variation": 3.3314962658520777,
+        "correlation": 0.47559360905593895,
+        "windows": 1440,
+        "valid_corr": 1440,
+        "events_p90": 352.32000000000005,
+        "mean_active": 0.5466805555555556,
+        "mean_high": 0.10405208333333334
+      },
+      "markov": {
+        "events_s": 141.95,
+        "active": 0.54,
+        "high": 0.06,
+        "variation": 2.5943390295837263,
+        "correlation": 0.378990319736941,
+        "windows": 1440,
+        "valid_corr": 1440,
+        "events_p90": 583.3000000000002,
+        "mean_active": 0.5445208333333332,
+        "mean_high": 0.09738541666666668
+      }
+    },
+    "brier": {
+      "independent_active": 0.2459202986111111,
+      "independent_high": 0.08820315972222223,
+      "markov_active": 0.20349974800568307,
+      "markov_high": 0.012154919460568377
+    }
+  }
+}
