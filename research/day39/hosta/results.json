@@ -1,0 +1,89 @@
+{
+  "sha256": {
+    "41556_2026_2128_MOESM3_ESM.xlsx": "c5506a608c6b2a31820d49e2bc3fffda1550e2b0f8f2fb1b9584a77faced5183",
+    "41556_2026_2128_MOESM4_ESM.xlsx": "946bd5c7263b719d6134e008b6313388385c54f8829eef9e01831aa5fc66e52e"
+  },
+  "stage_counts": {
+    "CS7": {
+      "sc_embryos": 1,
+      "filtered_cells": 10104
+    },
+    "CS8": {
+      "sc_embryos": 1,
+      "filtered_cells": 9838
+    },
+    "CS9": {
+      "sc_embryos": 1,
+      "filtered_cells": 9171,
+      "spatial_embryos": 1,
+      "sections": 10
+    },
+    "CS10": {
+      "sc_embryos": 2,
+      "filtered_cells": 17093,
+      "spatial_embryos": 1,
+      "sections": 8
+    },
+    "CS11": {
+      "sc_embryos": 3,
+      "filtered_cells": 26822,
+      "spatial_embryos": 1,
+      "sections": 30
+    },
+    "CS12": {
+      "sc_embryos": 2,
+      "filtered_cells": 16538,
+      "spatial_embryos": 1,
+      "sections": 8
+    },
+    "CS13": {
+      "sc_embryos": 1,
+      "filtered_cells": 8205,
+      "spatial_embryos": 1,
+      "sections": 8
+    }
+  },
+  "heatmap": {
+    "bins": [
+      "CS7-8",
+      "CS9-10",
+      "CS11-13"
+    ],
+    "all_group_count": 36,
+    "shared_group_ids": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "13",
+      "33",
+      "62",
+      "63",
+      "64"
+    ],
+    "unique_gene_labels": 155,
+    "identical_rows_removed": [
+      "RHOA",
+      "ROCK1",
+      "ROCK2"
+    ],
+    "comparisons": 1395,
+    "tolerance_in_sheet_units": 1e-06,
+    "above_both": 468,
+    "below_both": 179,
+    "outside": 647,
+    "percent_outside": 46.38,
+    "outside_by_more_than_0.1": 402,
+    "mean_absolute_error_in_sheet_units": {
+      "copy_early": 0.3744228137532374,
+      "average_endpoints": 0.26894537419874887,
+      "copy_late": 0.2658634125088806
+    },
+    "example_NOG_group_4_I51_to_K51": [
+      -0.305733167991474,
+      1.03618073047471,
+      -0.130465203882881
+    ],
+    "scope": "Selected grouped figure data. No independent validation or cross-species test."
+  }
+}

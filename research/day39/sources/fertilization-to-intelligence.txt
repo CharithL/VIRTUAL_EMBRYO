@@ -1,0 +1,291 @@
+# From Fertilization to Intelligence: A Developmental Systems Investigation for CHARITH
+
+This report executes the investigation specified in the attached CHARITH research brief, including its five interacting developmental mechanisms, post-fertilization chronology, proposed feedback loop, intervention evidence, cross-species analysis, developmental continuity question, computational transfer review, ten requested deliverables, research standards, and final “minimum necessary mechanisms” question. fileciteturn0file0
+
+## Scientific synthesis and evidence framework
+
+The central conclusion is that biological intelligence is not produced by any single mechanism that can reasonably be called “the learning algorithm.” Development instead appears to be a **nested developmental control system** in which inherited molecular programs construct cells, tissues, sensory organs, motor systems, broad connectivity and plasticity machinery; internally generated neural and muscular activity then probes and stabilizes those structures; embodied action produces structured sensory statistics; synaptic, intrinsic, structural and homeostatic plasticity modify the system; and later learning operates on a nervous system whose own learning rules, inhibition, neuromodulation, body model and representations have already changed substantially through prior development. Human single-cell atlases now directly show exceptionally rich molecular and cellular patterning from roughly 4–6 post-fertilization weeks and approximately 600 distinct early brain cell states between 5 and 14 post-conceptional weeks, making a purely blank-slate account biologically untenable. citeturn694919search0turn694919search3turn787595search9
+
+The converse claim—that intelligence is essentially prewired—is equally inconsistent with the evidence. Prenatal and postnatal activity changes connectivity, synaptic strength, homeostatic state, sensory maps and later behavior; fetal auditory exposure can leave stimulus-specific traces; infant spontaneous movement structures proprioceptive information; social contingency affects communicative development; and experimental deprivation alters some developing circuits. citeturn106633search4turn291761search0turn843412search10turn291761search5 The most defensible framework is therefore **developmental interactionism**: evolution supplies rules, constraints and initial conditions, while the realized phenotype depends on activity, body physics and experience.
+
+A crucial qualification is that the evidence is asymmetric. Human developmental anatomy, transcriptomics, fetal imaging and infant behavior provide strong **descriptive and longitudinal** evidence, but ethically permit little direct perturbation. Strong causal evidence about spontaneous activity, motor feedback, synaptic plasticity and sensitive periods therefore comes disproportionately from mouse, chick, zebrafish, Xenopus and Drosophila. Species translation must be based on homologous developmental processes, not equivalent chronological ages. Even closely related mechanisms can differ: retinal-wave-dependent refinement is prominent in mammals, while Xenopus can establish correlated retinal activity primarily through vision rather than mammalian-style retinal waves. citeturn851631search0turn649789search5
+
+Throughout this report, **causal strength** is classified as: **A**, direct controlled intervention affecting the proposed mechanism and outcome; **B**, strong intervention evidence in a model organism plus convergent human evidence; **C**, prospective/longitudinal human or comparative evidence without selective intervention; **D**, cross-sectional association or mechanistic plausibility; and **H**, hypothesis or computational demonstration not yet biologically established.
+
+One particularly important negative result changes the interpretation of the entire problem. In larval zebrafish, prolonged pharmacological suppression of action potentials during development did **not** prevent a fairly accurate optomotor response after drug washout; brain-wide imaging indicated that much of the relevant sensory-motor circuitry could emerge functionally tuned without prior spiking activity. citeturn649789search2 This does not show that developmental activity is generally unnecessary—the opposite has been demonstrated in many circuits—but it establishes that the necessity of activity is **circuit-specific rather than universal**. A CHARITH design should therefore not encode the dogma that every useful circuit must self-organize from neural activity.
+
+Likewise, anatomy does not uniquely determine later function, but neither does developmental experience freely overwrite inherited structure. Newborn macaques already possess large-scale somatomotor topography resembling that of older animals, and even major alterations in early visual experience did not reorganize those maps wholesale; finer digit differentiation nevertheless continued to develop after birth. citeturn311651search4 The emerging picture is of genetically constrained scaffolds that are subsequently calibrated and elaborated.
+
+## Chronological development from fertilization through age three
+
+The table uses **post-fertilization age (PFA)** as requested. Standard obstetric gestational age (GA) is approximately PFA + 2 weeks. Human timing varies biologically and by measurement method; “first detectable” should therefore be treated as an interval, not a switch. Human neurulation illustrates the required precision: neural folds appear around post-fertilization day 18, fusion begins around day 22, the rostral neuropore closes near day 24 and the caudal neuropore around day 26–28. citeturn100920search5turn100920search6
+
+| PFA and obstetric equivalent | Anatomy and function | Activity, sensory access and learning | Developmental dependency / interpretation |
+|---|---|---|---|
+| **Fertilization–day 14**; GA 2–4 wk | Cleavage, blastocyst formation, implantation and lineage specification precede nervous-system formation. Cell identity is controlled through inherited genome plus dynamically regulated gene-expression, signaling and epigenetic states rather than neural learning. | No neurons or synaptic learning. Cell–cell chemical/mechanical signaling constitutes adaptive developmental regulation but should not be labeled cognition. | The relevant computational analogue is developmental state transition and morphogen signaling, not Hebbian learning. |
+| **Days 14–28**; GA 4–6 wk | Gastrulation establishes germ layers and body axes; neural induction and neurulation produce the neural plate and tube. Neural folds appear near day 18 and neural-tube closure completes around days 26–28. citeturn100920search5turn100920search6 | Function is primarily morphogenetic: proliferation, migration, polarity, adhesion and mechanical deformation. Classical neural learning is not established. | Failure of early patterning has downstream consequences that later learning cannot repair simply by changing synaptic weights. |
+| **Days 28–42**; GA 6–8 wk | Major organ systems and early neural compartments become distinguishable; modern atlases reveal extensive progenitor diversity and region-specific transcriptional programs during approximately 4–6 PFA weeks. citeturn694919search0turn787595search9 | Neurons differentiate, extend processes and acquire electrophysiological machinery. Connectivity is predominantly guided by molecular and cellular developmental rules. | This is a strong example of substantial useful neural structure arising before meaningful external training. |
+| **Days 42–56**; GA 8–10 wk | Motor circuitry becomes behaviorally detectable. Ultrasound studies find earliest simple human embryonic bending at roughly 5–7 conceptional weeks, while traditional obstetric studies detect body movements around GA 7–8 wk. citeturn100920search1turn100920search2 | Early movement is predominantly spontaneous, with spinal/brainstem generators implicated before sophisticated supraspinal control. citeturn100920search2 | Motor output begins before mature sensory control, creating the first substantial body-generated sensory stream. |
+| **Days 57–77**; GA ≈10–13 wk | Movement repertoires diversify into general movements, isolated limb/head movements, hiccup-like and breathing patterns. citeturn100920search0turn100920search9 | Reafferent touch, proprioception and vestibular consequences become increasingly structured by bodily geometry. | Physical movement now closes an important neural–body–environment feedback loop, although evidence for human Hebbian learning at this exact stage is indirect. |
+| **PFA 10–14 wk**; GA 12–16 wk | Human first-trimester brain atlases show hundreds of differentiating cell states and distinct forebrain/midbrain trajectories; hippocampal and cortical synaptophysin immunoreactivity begins to appear regionally during this broad period. citeturn694919search3turn694919search6 | Functional synapses emerge progressively and heterogeneously; sensory-motor activity increasingly reaches developing central networks. | “Synapse present” must not be equated with adult-like plasticity or memory. |
+| **PFA 15–20 wk**; GA 17–22 wk | Rapid neurogenesis, migration, axonal growth and early cortical circuitry continue. Human fetal cortical transcriptomes show strong regional and temporal lineage differences. citeturn694919search4 | Somatosensory, vestibular and increasingly auditory pathways become capable of transmitting structured input; spontaneous central activity remains dominant in several circuits. | Inputs begin interacting with circuits that were initially assembled largely by intrinsic developmental programs. |
+| **PFA 21–26 wk**; GA 23–28 wk | Thalamic, subplate and cortical networks become progressively integrated; synaptogenesis accelerates. citeturn694919search6turn787595search4 | Behavioral fetal habituation studies report responses from the late second trimester onward, although habituation paradigms cannot always cleanly distinguish neural learning from fatigue, sensory adaptation or state changes. citeturn291761search6 | Evidence for fetal learning becomes plausible but remains less mechanistically precise than cellular plasticity experiments in animals. |
+| **PFA 27–36 wk**; GA 29–38 wk | Functional thalamocortical connectivity strengthens markedly; one fetal-fMRI study observed a connectivity increase around GA 29–31 wk. citeturn787595search4 Synaptic density and organization continue rising. | Human studies show retained responses to repeated vibroacoustic or speech exposure from roughly GA 30–34 wk onward; familiar prenatal speech can influence later fetal or newborn responses. citeturn291761search0turn291761search7 | This is the strongest human prenatal period for evidence of genuine experience-dependent memory, though effect sizes, measures and replication vary. A 2026 systematic review stresses small samples and heterogeneous paradigms. citeturn843412search7 |
+| **Birth–3 mo** | Birth radically changes sensory statistics, gravity, breathing, vision, temperature, touch and caregiver interaction. Primary sensory cortex undergoes intense synaptogenesis; large-scale brain dynamics become increasingly integrated. citeturn694919search7turn843412search1 | Spontaneous whole-body movement produces age-changing proprioceptive information structures; infant movement is not merely noise. citeturn843412search10 | Prenatal state is not erased at birth. The system carries synaptic, molecular, structural and sensorimotor history forward. |
+| **3–12 mo** | Long-range cortical organization and motor control mature rapidly. Reaching, posture, locomotor precursors and active vision substantially broaden available training data. | Statistical speech segmentation is demonstrable by 8 months; infants also acquire object persistence expectations and use prediction errors to direct exploration by late infancy. citeturn291761search8turn291761search3turn291761search4 A 2026 study found 5-month-olds compensate for altered auditory feedback to their own vocalizations, consistent with early vocal sensorimotor calibration. citeturn181301search16 | Active sampling increasingly replaces passive stimulation. Learning becomes organized around actions, agents, objects and recurrent environmental structure. |
+| **1–3 yr** | Association cortex, language networks and executive control remain immature but rapidly reorganize. Vocabulary, locomotion and social interaction enormously increase experienced state-space. | Word mapping is demonstrable in the second year; causal inference is experimentally measurable by approximately age two; mirror self-recognition commonly appears during the second year but is neither a complete nor unique assay of self-awareness. citeturn181301search13turn181301search28turn181301search2 | High-level cognition builds on earlier sensorimotor and social history, but there is no evidence that a specific fetal representation directly becomes a later concept or linguistic symbol. |
+
+### Timeline of the ability to learn
+
+The earliest developmental “learning” should be divided into qualitatively different mechanisms rather than assigned one onset date.
+
+| Mechanism | Earliest defensible stage | Evidence and interpretation |
+|---|---|---|
+| Molecular/cellular adaptation | Before nervous system | Gene-regulatory, signaling and mechanical feedback change developmental trajectories, but this is developmental regulation rather than neural learning. |
+| Activity-dependent circuit modification | Embryonic/fetal in model organisms | Endogenous correlated activity can directly stabilize or eliminate individual axon branches in neonatal mouse visual pathways; disrupting synchrony or NMDA signaling alters refinement. This is unusually strong **A-level causal evidence for Hebbian-like developmental wiring**. citeturn106633search4 |
+| Homeostatic plasticity | Embryonic spinal networks in chick | Activity perturbations induce synaptic scaling in embryonic motoneurons, showing that regulatory learning rules coexist with early circuit construction. citeturn106633search7 |
+| LTP/LTD/STDP | Early postnatal mammalian circuits, with embryonic analogues in other vertebrates | Plasticity rules themselves change with maturation; juvenile visual cortex expresses STDP before the classical ocular-dominance critical period, and the pre- versus postsynaptic NMDA contribution to timing-dependent LTD changes with age. citeturn106633search0turn106633search1 |
+| Metaplasticity | Developing Xenopus visual system | Prior activity changes the sign/magnitude of later plasticity; natural visual stimulation can shift neurons toward potentiation or depression in an NMDA-dependent manner. citeturn106633search3 |
+| Habituation-like fetal learning | Human late second/third trimester | Repeated-stimulation responses decline and can be retained, but autonomic state, sensory adaptation and fatigue are confounds. Strongest evidence is in later gestation rather than early embryonic life. citeturn291761search6turn291761search7 |
+| Stimulus-specific prenatal memory | Human third trimester | Repeated speech exposure produces later stimulus-selective heart-rate/neural responses; systematic reviews support prenatal auditory learning while emphasizing methodological weakness and limited replication. citeturn291761search0turn843412search7 |
+| Statistical learning | Human infancy | Eight-month-olds segment continuous speech using transition statistics after brief exposure. citeturn291761search8 |
+| Prediction-guided exploration | Late infancy | Eleven-month-olds preferentially explore objects that violate prior expectations and perform violation-specific tests. citeturn291761search4 |
+| Explicit causal induction | Toddler period | Two- and three-year-olds infer novel causal relations from intervention/covariation patterns in “blicket detector” paradigms. citeturn181301search28 |
+| Explicit self-recognition | Commonly 18–24 mo | Mirror-mark performance typically emerges in this interval, but 2024 causal evidence indicates bodily self-touch experience can advance success, supporting a sensorimotor component rather than a purely maturational module. citeturn181301search8turn181301search2 |
+
+The answer to the prompt’s pivotal question—**does Hebbian plasticity operate during embryonic development?**—is therefore **yes in some developing animal circuits, and probably not as a single universal rule**. The clearest modern demonstration is direct longitudinal imaging in neonatal mouse retinocollicular axons: local activity correlation predicted branch addition, stabilization and elimination, while experimentally desynchronizing axons or blocking NMDA receptors altered morphology. citeturn106633search4 Embryonic Xenopus circuits additionally show NMDA-dependent metaplasticity. citeturn106633search3 Equivalent subcellular causal experiments cannot currently be performed in living human embryos, so extending the claim directly to all early human circuits would go beyond the evidence.
+
+## Causal dependency map, proposed feedback loop, and intervention database
+
+The proposed CHARITH loop is broadly plausible, but its arrows have very unequal evidential status. Several should also be split because apparently unitary processes are mechanistically heterogeneous.
+
+### Evaluation of every proposed arrow
+
+| Proposed arrow | Mechanism | Evidence strength | Assessment |
+|---|---|---:|---|
+| **Inherited information → cell differentiation** | Transcription factors, chromatin state, morphogen gradients, cell–cell signaling and lineage history regulate fate. Human single-cell/spatial atlases directly map these trajectories. citeturn694919search0turn787595search1 | **A/B** across model systems; **C/D** human mechanistically | Strongly established. |
+| **Cell differentiation → anatomical growth** | Proliferation, migration, adhesion, cytoskeletal mechanics and extracellular matrix generate tissue morphology. | **A/B** | Established; not a neural-learning process. |
+| **Cell differentiation → neural development** | Neural progenitor identity constrains neuronal/glial type, regional fate and molecular wiring programs. Early human brain already contains extensive region-specific progenitor heterogeneity. citeturn694919search3turn787595search9 | **B/C** | Established. |
+| **Anatomical growth → functional maturation** | Cell morphology, ion-channel expression, receptor localization, synaptogenesis, muscle differentiation and organ geometry permit physiological function. | **B/C** | Strong but not one-way. |
+| **Neural development → spontaneous neural activity** | Developing excitability and recurrent connectivity produce internally generated network events. Early primate hippocampus shows fetal spontaneous synchronized oscillations after synapses appear. citeturn311651search2 | **B/C** | Established in many systems. |
+| **Spontaneous neural activity → muscle activation** | Embryonic spinal generators recruit motoneurons; in chick, patterned motoneuron bursting occurs before target contact and can be driven by cholinergic/GABAergic circuits. citeturn851631search4 | **A/B** | Strong. |
+| **Functional maturation → muscle activation** | Neuromuscular junction, excitable muscle and motor neurons must mature sufficiently for effective contraction. | **B** | Strong. |
+| **Muscle activation → movement** | Contractile force acts through skeletal mechanics and environmental load. | **A** | Trivial mechanically, but movement pattern depends strongly on morphology/environment. |
+| **Environment → movement** | Uterine constraint, gravity, fluid resistance and physical contact alter trajectories. Computational fetal models reproduce substantial effects of environmental geometry on movement-generated sensory statistics. citeturn208608search6 | **B/H** | Mechanical component certain; detailed developmental consequences less certain. |
+| **Movement → sensory feedback** | Proprioception, touch, vestibular stimulation, vision and auditory reafference encode action consequences. | **A/B** | Strong. |
+| **Sensory feedback → neural plasticity** | Correlated activity, NMDAR-dependent Hebbian mechanisms, neuromodulation and homeostatic processes alter synapses and intrinsic state. citeturn106633search4turn106633search9 | **A/B** | Strong but circuit- and age-dependent. |
+| **Neural plasticity → neural development** | Activity changes branch stabilization, receptive maps, synaptic composition and network structure. citeturn851631search0turn106633search4 | **A/B** | Strong. |
+| **Neural plasticity → developing learning capacity** | Plasticity modifies excitability, inhibition, receptor composition and subsequent plasticity thresholds. Metaplasticity is direct evidence that learning history changes future learning rules. citeturn106633search3turn106633search5 | **A/B** | Strong conceptually; human timing poorly constrained. |
+| **Developing learning capacity → neural plasticity** | Maturation of inhibition, NMDA subunits, astrocytic signaling and neuromodulatory systems changes inducible LTP/LTD/STDP. citeturn106633search0turn106633search2 | **A/B** | Strong. |
+| **Movement → anatomical growth** | Mechanical loading shapes musculoskeletal structures; reduced/absent muscle activity alters embryonic joint morphology. citeturn851631search7 | **A/B** | Strong outside brain; neural analogues exist but are less universal. |
+| **Neural development → internal representations** | Distributed circuits come to encode body, sensory regularities, objects and action contingencies. | **C/H** | “Representation” is useful computational language, but not a single measurable biological variable. |
+| **Internal representations → cognition** | Structured neural states support prediction, object knowledge, language and planning. | **C/H** | Too coarse to count as one demonstrated causal arrow. Must be decomposed by capability and task. |
+
+Several missing arrows are necessary. **Genes ↔ activity** must be bidirectional because activity-dependent transcription alters developing circuits; **physiology → plasticity rules** is needed because receptor composition and inhibition determine what activity can modify; **body morphology → sensory statistics** is separate from movement itself; **caregiver/social environment → neuromodulation/attention/action selection** becomes essential postnatally; **homeostasis → excitability and plasticity** stabilizes learning; and **developmental history → current learning rule** represents metaplasticity. The original graph also lacks selection and apoptosis, glial maturation, endocrine influences, sleep/state organization, energy/metabolic constraints and neuroimmune processes.
+
+### Causal intervention database
+
+| Intervention | Organism / stage | Result | Causal inference |
+|---|---|---|---|
+| Retina-specific disruption of β2 nicotinic receptors and retinal-wave structure | Mouse visual development | Eye-specific segregation impaired; retinotopy depended on remaining local propagation structure. citeturn851631search0 | Patterned spontaneous activity can instruct map refinement, not merely raise overall firing. **A** |
+| Whole-animal β2 nicotinic receptor deletion | Mouse | Abnormal eye-specific segregation and poorer cortical visual acuity. citeturn851631search1 | Early retinal activity contributes causally to later anatomy and function. **A**, with receptor pleiotropy caveat |
+| Pharmacological network blockade | Chick embryonic spinal cord | Spontaneous activity initially disappeared but often recovered under receptor blockade through alternative circuit mechanisms. citeturn851631search3turn851631search4 | Developing networks actively compensate; removing one transmitter does not equal removing developmental activity. **A** |
+| Neuromuscular activity blockade | Chick embryo | Motoneuron survival and synaptogenesis changed; blockade rescued motoneurons from normal developmental death. citeturn851631search2 | Motor activity participates in developmental selection, not just movement execution. **A** |
+| Reduced or absent skeletal muscle | Mouse embryo | Joint shapes developed abnormally; effects were nonlinear and sometimes stronger with reduced than absent muscle. citeturn851631search7 | Mechanical function feeds back on anatomy. **A** |
+| Enucleation / removal of retinal input | Zebrafish | Spatial structure of tectal spontaneous activity still emerged, though temporal development was altered. citeturn649789search0 | Some central organization is intrinsically generated and does not require peripheral input. **A** |
+| Dark rearing | Zebrafish | Tectal activity statistics changed and later prey capture was impaired. citeturn649789search1 | Visual experience calibrates some developing behavior. **A** |
+| Prolonged action-potential suppression with tricaine | Zebrafish | After washout, optomotor circuitry and behavior emerged surprisingly accurately. citeturn649789search2 | Strong negative evidence against universal necessity of activity-dependent construction. **A** |
+| Altered natural visual experience | Xenopus embryo/tadpole | Visual experience changes network potentiation/depression and BDNF-dependent plasticity. citeturn106633search3turn649789search6 | Sensory history modifies both current circuit state and future plasticity. **A** |
+| Temporary mechanosensory inhibition during patterned spontaneous activity | Drosophila embryo | Subsequent larval foraging organization was impaired. citeturn649789search8 | Self-generated mechanical feedback can shape developing motor circuits. **A** |
+| DREADD suppression of cortical activity | Mouse visual cortex | Homeostatic scaling and intrinsic compensation differed between critical-period and adult cortex. citeturn106633search9 | Homeostatic learning rules themselves are developmentally regulated. **A** |
+| Extra neonatal handling | Rhesus macaque | Randomly assigned handling altered later exploration, working memory and responses to novelty/social partners. citeturn311651search5 | Early tactile/social experience can causally affect later behavior. **A** |
+| Caregiver communication intervention | Human infants | Randomized intervention increased caregiver contingent responses and infant prelinguistic communicative acts at 12 months. citeturn291761search5 | Social interaction is a genuine developmental input, not merely a correlate. **A** |
+| Multisensory contingent caregiver intervention in preterm infants | Human RCT | 2026 MIND trial reported effects on neural speech differentiation and later language measures, with EEG mediation analyses. citeturn787595search6turn787595search7 | Strong emerging human causal evidence, though replication and generalization to typical fetal development remain needed. **A** |
+| Body-localization/self-touch training | Human infants | Infants receiving tactile-localization experience attained mirror self-recognition earlier than controls. citeturn181301search8 | Some apparently “cognitive” milestones can be shifted through sensorimotor experience. **A** |
+
+The intervention literature therefore rejects two simplistic extremes. **Normal-looking anatomy can conceal functional deficits**, as visual-map perturbations can degrade visual performance despite broadly present structures. citeturn851631search1 But **missing developmental activity does not always prevent functional circuit formation**, as the zebrafish optomotor experiment demonstrates. citeturn649789search2 The engineering implication is that CHARITH should experimentally classify subsystems as **programmed, activity-calibrated, activity-constructed, or mixed**, rather than imposing one developmental rule everywhere.
+
+## Inherited, emergent and experience-dependent organization across species
+
+### Inherited-versus-emergent capability matrix
+
+| Capability | Strongly inherited scaffold | Self-organized/activity-dependent component | Experience-dependent component | Confidence |
+|---|---|---|---|---|
+| Cell identities / regional brain plan | Very high; transcriptional and spatial programs precede behavioral experience. citeturn694919search3turn787595search1 | Moderate | Low early | High |
+| Axon targeting | Molecular cues establish coarse projections | Spontaneous correlation refines some projections. citeturn106633search4 | Sensory experience later modifies subsets | High |
+| Spinal rhythmic activity | High circuit predisposition | High recurrent self-organization | Sensory feedback calibrates patterns | High |
+| Basic body-map scaffold | High in primates; newborn macaque maps already organized. citeturn311651search4 | Moderate | Stronger for fine calibration | Moderate–high |
+| Retinotopy / ocular segregation | Molecular coarse map | Strong spontaneous activity contribution in mammals. citeturn851631search0 | Vision contributes species-dependently | High |
+| Learning rules | Molecular machinery is inherited | Rules change through activity/homeostasis | Experience/metaplasticity alters thresholds | High |
+| Sensorimotor prediction | Initial circuits constrain it | Emerges from action–feedback regularities | High | Moderate |
+| Object knowledge | No evidence for detailed innate object models | Possible representational priors | Strong postnatal experience | Moderate |
+| Language | Strong biological predispositions and neural constraints | Statistical/self-organizing components | Linguistic and social exposure essential | High at broad level; mechanism disputed |
+| Explicit causal concepts | General learning machinery inherited | Internal model formation | Strong exploration/social input | Moderate |
+| Self-recognition | No evidence for a complete innate mirror-self module | Body-model development | Causally influenced by self-touch. citeturn181301search8 | Moderate |
+| Human-like general intelligence | Genetic architecture clearly necessary | Almost certainly substantial | Extensive cumulative physical/social experience necessary | Mechanistic decomposition unresolved |
+
+### Cross-species developmental comparison
+
+**Human.** The strongest distinctive evidence is the long overlap between fetal structural maturation, spontaneous activity, prenatal experience and prolonged postnatal dependency. Human fetal imaging reveals progressively organized functional networks before birth, and infant cognition develops while synaptogenesis, myelination and inhibition remain immature. citeturn787595search4turn843412search1 Human evidence provides the target phenotype but comparatively weak mechanistic perturbation.
+
+**Nonhuman primates.** Macaque fetal hippocampus shows a developmental sequence in which GABAergic synaptic currents precede glutamatergic ones and spontaneous synchronized network activity appears prenatally; this resembles rodent developmental motifs shifted earlier relative to birth. citeturn311651search2 Prenatal ocular-dominance segregation also begins before visual experience, demonstrating that substantial cortical organization cannot be attributed to postnatal vision. citeturn311651search1 Primate evidence is therefore particularly important for avoiding rodent-to-human timing errors.
+
+**Mouse and rat.** Rodents provide the strongest genetic and synaptic-causal evidence. Retinal-wave manipulations establish activity-dependent visual refinement; developmental STDP/LTP/LTD experiments show that learning rules change with inhibition, receptor localization and age; DREADD studies establish developmental regulation of homeostatic compensation. citeturn851631search0turn106633search0turn106633search9 These are excellent mechanism models but poor literal clocks for human prenatal maturation.
+
+**Chick.** The embryo is especially valuable for motor development because spinal circuits can be manipulated while the animal remains developing in ovo. Patterned activity exists before motor axons reach muscles; activity blockade alters motoneuron survival and synaptogenesis; and spinal networks can recover rhythmic activity through transmitter substitution. citeturn851631search4turn851631search2turn851631search3 The conserved engineering lesson is robustness through redundant developmental dynamics.
+
+**Xenopus.** The transparent, externally developing tadpole permits direct imaging of experience-dependent circuit refinement. Natural visual experience drives NMDA-dependent metaplasticity, yet its retinal development differs sharply from mammalian retinal-wave organization. citeturn106633search3turn649789search5 It is therefore powerful for learning-rule discovery but also a warning against assuming one vertebrate solution is universal.
+
+**Zebrafish.** Whole-brain imaging reveals a mixture of self-generated and experience-dependent organization. Spontaneous tectal activity reorganizes during development and is altered by dark rearing, yet spatial organization can arise without retinal input and accurate optomotor behavior can develop despite prolonged action-potential blockade. citeturn649789search0turn649789search1turn649789search2 This is among the clearest demonstrations that inherited wiring programs can sometimes construct sophisticated functional circuitry with surprisingly little activity-dependent learning.
+
+**Drosophila.** Patterned stimulus-independent activity occurs throughout the developing visual system, with future synaptic partners exhibiting correlated activity; transiently altering mechanosensory input during embryonic spontaneous activity produces later locomotor consequences. citeturn649789search7turn649789search8 Thus spontaneous developmental activity is not a vertebrate peculiarity.
+
+**C. elegans.** The small nervous system is substantially lineage-constrained yet not developmentally rigid. A 2024 dauer connectome reconstruction found environment-associated structural rewiring while preserving broad nervous-system architecture; more recent work shows larval social density can alter adult thermotaxis through a gap-junction network. citeturn649789search9turn649789search10 The lesson is that even an unusually stereotyped connectome supports developmental state- and experience-dependent reconfiguration.
+
+**Cephalopods.** Octopus intelligence evolved independently of vertebrate centralized cortical architecture. One-day-old *Octopus vulgaris* already possesses the major adult brain lobes in miniature, with a roughly 200,000-cell paralarval brain and at least dozens of molecular cell classes; the system uses gene-family expansions and organizational solutions distinct from vertebrates. citeturn311651search8turn311651search9 The existence of sophisticated cephalopod cognition is strong comparative evidence that human-like cortical microanatomy is not a universal prerequisite for high behavioral complexity, although it does not show that human-like cognition can be reached without a human-like developmental program.
+
+The conserved principle is consequently **not** a particular neural architecture. Across phyla, evolution repeatedly supplies developmental rules that establish structured circuits before extensive individual learning, while spontaneous activity, body/environment coupling and experience subsequently modify those circuits. The relative weight of each source varies dramatically by system.
+
+## Emergence of cognition and developmental continuity
+
+Human cognitive milestones should not be projected backward into fetal activity. Spontaneous fetal movement demonstrates functioning motor circuitry, not intention or consciousness. Prenatal auditory discrimination demonstrates learning or memory under some paradigms, not semantic language understanding. Retinal waves demonstrate developmental coordination, not visual experience. That distinction is essential to avoid turning “precursor of cognition” into “cognition already present.”
+
+The earliest empirically secure sequence is approximately: **sensorimotor regularity → discrimination/habituation → retained stimulus-specific memory → cross-modal calibration → statistical prediction → active exploration → object/agent representation → social communication and word learning → causal inference → increasingly explicit self-models**. The stages overlap and are not a single ladder. Human infants can show brief object-location expectations at 3–5 months, statistical speech learning by 8 months, expectation-guided hypothesis testing at 11 months, sophisticated communicative use of others’ knowledge around the end of the first year, rapid word learning in the second year, and experimentally measurable causal induction during the toddler years. citeturn291761search3turn291761search8turn291761search4turn181301search27turn181301search13turn181301search28
+
+Some proposed abilities are particularly easy to overstate. Mirror self-recognition around 18–24 months is one operational milestone, not proof that self-awareness suddenly begins then. At five months, infants can already modify vocal output in response to altered auditory feedback, suggesting a modality-specific sensorimotor self-model well before mirror recognition; conversely, longitudinal work has found no simple one-to-one relationship between first-year visual contingency detection and later mirror self-recognition. citeturn181301search16turn181301search9 “Self” is therefore probably a family of developmental computations rather than a unitary module.
+
+### The developmental-continuity question
+
+**Could an organism with correct mature anatomy but no preceding functional developmental history acquire the same cognition?**
+
+There is no decisive experiment capable of answering that question for a human brain. However, current evidence makes the answer **“not reliably, unless the missing history is somehow encoded in the initialized functional state.”** Anatomy alone omits at least synaptic efficacies, intrinsic excitability, receptor and channel distributions, dendritic and axonal microstructure, homeostatic set points, inhibitory maturation, neuromodulatory calibration, gene-expression state, plasticity thresholds, sensorimotor mappings and learned representations. Developmental LTP/STDP studies directly show that identical patterns of spikes can have different plastic consequences at different maturational stages, meaning that “same connectivity graph” does not imply “same learning system.” citeturn106633search0turn106633search5
+
+There is also emerging evidence for **cellular developmental memory** that is not reducible to current anatomy. Five-year human brain organoids reported in 2026 continued to show age-dependent transcriptional and epigenomic progression, and older neural progenitors retained an age-associated tendency to generate later neuronal fates even when mixed into younger organoids. citeturn787595search3 Organoids are not brains and cannot establish psychological developmental continuity, but they demonstrate that biological neural tissue can retain developmental history in molecular state.
+
+On the other hand, the zebrafish activity-suppression result proves that some apparently history-dependent functions can be generated largely by developmental specification. citeturn649789search2 Therefore CHARITH should not assume that replaying every biological experience is necessary. The engineering question is more precise: **what sufficient state variables must be present at each developmental transition?** If a simulation can initialize those state variables directly, it may legitimately bypass the biological process that generated them.
+
+This leads to a useful distinction:
+
+**Irreplaceable-by-current-knowledge processes** are those for which we do not yet know a sufficient summary state—especially embodied calibration, multimodal correspondence, social contingency and the maturation of learning rules.
+
+**Potentially compressible processes** include early morphogenesis that matters only through its resulting geometry, large portions of stereotyped cell specification, genetically determined projection scaffolds and any developmental trajectory whose downstream influence can be represented by a finite measurable state.
+
+The unresolved scientific task is to discover the **minimal sufficient developmental state**, not to reproduce every molecule from fertilization onward.
+
+## Computationally transferable mechanisms and unified CHARITH architecture
+
+The computational literature provides components of the desired system, but no existing platform demonstrates development from fertilization to human-like intelligence.
+
+| Mechanism / platform | Transferable idea | Mathematical form | Code / license status | Limitation |
+|---|---|---|---|---|
+| **BioDynaMo** | Agent-based tissue growth, cell behavior and interaction | Discrete agents with state-transition and force/interaction rules | Public; Apache-2.0. citeturn208608search2turn208608search8 | Good for morphogenesis, not cognitive-scale neural learning. |
+| **NeuroDevSim** | Growth cones, neuronal migration, axon/dendrite branching, environmental guidance | Discrete 3-D growth fronts responding to local cues and collision constraints | Public; GPL-3.0. citeturn522830view0 | Phenomenological growth rules; scaling detailed morphology toward billions of neurons is computationally prohibitive. |
+| **FetalFoldSim** | Mechanical cortical growth and folding | Multiplicative growth mechanics \(F=F^eF^g\), Neo-Hookean material model and finite-element force balance | Public repository; license file provided, type should be verified before reuse. citeturn522830view3 | Captures biomechanics, not functional neural development. |
+| **Yamada et al. embodied fetal brain model** | Whole-body fetal mechanics + proprioception + tactile sensors + spinal activity + cortical STDP | Rigid-body/muscle mechanics plus spiking network and STDP | Model resources exist through the authors’ fetal-model site; reuse/licensing requires verification. citeturn208608search1turn208608search6 | Major biological abstractions; cortical learning result is a model demonstration, not validation that fetuses use the same implementation. |
+| **EMFANT** | Modern fetal/infant embodiment using MuJoCo, soft uterine mechanics, proprioceptors and spontaneous spinal oscillators | Rigid-body dynamics + muscle/tendon mechanics + oscillator circuits; optional LIF/STDP cortex | As of the current project page, source and assets are still being prepared for public release. citeturn208608search0 | Promising but not yet a mature reproducible open research dependency. |
+| **MIMo infant motion-retargeting pipeline** | Replay real infant motion through an embodied multimodal digital infant | Kinematic optimization / motion retargeting plus physics simulation | Public; MIT. citeturn522830view1 | Replays observed experience; does not explain how motor policy develops. |
+| **Infants’ spontaneous-movement analysis** | Quantify whether spontaneous action efficiently excites body dynamics | Simplified dynamic identification and trajectory analysis | Public; MIT with reproducibility data. citeturn522830view2 | Analysis model, not developmental controller. |
+| **Human cerebral organoid network models** | Self-organizing electrical networks without full sensory environment | Recurrent neuronal dynamics measured on high-density arrays | Experimental rather than turnkey simulation; organoids show spontaneous connectivity and plasticity. citeturn787595search8turn787595search2 | Missing natural body, vasculature, complete sensory organs and normal developmental context. |
+
+A computational abstraction need not reproduce molecular biology at full resolution. The essential mathematical classes are enough:
+
+\[
+\dot{x}_{cell}=f(x_{cell},g,m,e)
+\]
+
+for developmental cell state \(x_{cell}\), genetic/regulatory state \(g\), mechanical signals \(m\), and environment \(e\);
+
+\[
+M(q)\ddot q+C(q,\dot q)\dot q+G(q)=\tau_{muscle}+\tau_{environment}
+\]
+
+for embodied mechanics;
+
+\[
+\tau_m \dot V_i=-(V_i-E_L)+R I_i(t)
+\]
+
+for neuronal membrane dynamics at a chosen level of abstraction;
+
+\[
+\Delta w_{ij}=F(\Delta t,\;x_i,\;x_j,\;r,\;a,\;\theta)
+\]
+
+for plasticity, where the rule depends not only on spike timing but developmental state \(a\), neuromodulatory context \(r\) and metaplastic threshold \(\theta\);
+
+and
+
+\[
+\dot{\theta}=H(\bar a-a^*,\,\text{history})
+\]
+
+for homeostatic/metaplastic adaptation of the learning rule itself.
+
+The key point is that **\(\theta\) must develop**. A conventional artificial network holds the optimizer and update rule fixed while parameters learn. Biology changes the parameters, network structure, excitability, inhibitory balance, receptor composition and permissible plasticity simultaneously. citeturn106633search0turn106633search5turn106633search9 This is the computational feature most directly aligned with CHARITH’s hypothesis that “the ability to learn itself” develops.
+
+### Recommended unified CHARITH architecture
+
+CHARITH should be organized as a **multi-timescale developmental system**, not a monolithic neural network.
+
+1. **Developmental-rule layer.** Encode region identity, cell classes, gross body morphology, sensory/motor layouts, connectivity priors, developmental schedules and plasticity-rule parameters. These are evolutionary priors rather than memories learned by the individual. Human atlas data justify substantial innate specification. citeturn694919search3turn787595search1
+
+2. **Growing embodied plant.** Maintain a body whose geometry, joint limits, muscle-like actuators and sensors change over developmental time. Growth should alter both action possibilities and the statistics of sensory feedback. Mechanical fidelity should be increased only where it generates measurably different learning signals.
+
+3. **Intrinsic activity generators.** Use structured spontaneous generators for early spinal/sensory/cortical systems. They should be independently switchable because the biological evidence predicts that some circuits will require them and others will not. citeturn851631search4turn649789search2
+
+4. **Reafferent sensorimotor loop.** Couple movement continuously to proprioceptive, tactile, vestibular, auditory and later visual consequences. Avoid feeding the model temporally shuffled datasets because embodiment’s proposed value lies partly in cross-modal contingency and action-conditioned structure. Human infant and fetal-model results support this emphasis. citeturn843412search10turn208608search6
+
+5. **Multiple plasticity systems.** Combine local associative plasticity, homeostatic regulation, intrinsic-excitability changes, structural pruning/growth and neuromodulated learning. No single STDP rule currently captures the biology.
+
+6. **Developmental metaplastic controller.** Allow learning rate, temporal windows, excitation/inhibition balance and plasticity thresholds to mature as functions of age, activity history and physiological state. This layer operationalizes “learning how to learn” in the biologically relevant sense. citeturn106633search3turn106633search5
+
+7. **Hierarchical predictive/world-model system.** Only after lower-level sensorimotor representations stabilize should the system increasingly learn latent causes, persistent objects, agents, action outcomes and compositional sequences. The architecture need not assume that an embryonic cortical representation is already conceptual.
+
+8. **Social-development layer.** Introduce responsive caregivers, joint attention, imitation, language and social reward as structured causal inputs rather than merely larger datasets. Randomized infant interventions show that contingency itself changes development. citeturn291761search5turn787595search7
+
+9. **Persistent developmental state.** Never reset optimizer-like states, homeostatic variables, representational weights, excitability or body calibration between developmental phases unless the biological hypothesis specifically predicts resetting. The entire point of the model is continuity.
+
+10. **Ablation-first validation.** Every component should exist because removing or altering it produces a falsifiable developmental difference, not because it is biologically fashionable.
+
+The model should **not** initially simulate every cell from fertilization. There is no evidence that microscopic replication of cleavage, gastrulation or cortical folding is necessary for artificial intelligence per se. Those processes belong in CHARITH only when they create state variables that cannot be reproduced by a cheaper developmental abstraction. The appropriate optimization target is causal sufficiency, not biological detail.
+
+## Falsifiable roadmap and minimum necessary mechanisms
+
+The decisive CHARITH program should be a sequence of controlled developmental ablations rather than an attempt to build a maximal digital fetus in one pass.
+
+| Priority experiment | Competing hypotheses | Manipulation | Falsifiable outcome |
+|---|---|---|---|
+| **Spontaneous activity necessity** | Intrinsic activity constructs useful representations vs merely supplies generic excitation | Develop matched embodied agents with structured spontaneous activity, rate-matched random activity and no activity before external sensing | If structure matters, only patterned activity should improve later body maps/generalization; if all conditions converge, early spontaneous activity is unnecessary for that subsystem. |
+| **Embodiment versus replay** | Closed-loop self-action matters vs equivalent sensory statistics suffice | Compare self-generated sensorimotor experience with yoked replay containing identical marginal sensory distributions | A closed-loop advantage after controlling exposure supports causal value of agency/reafference. |
+| **Body-growth curriculum** | Changing morphology scaffolds learning vs static final morphology is sufficient | Grow body gradually versus instantiate final body at the start | Persistent differences in calibration/sample efficiency support developmental morphology as computationally useful. |
+| **Metaplastic development** | Learning-rule maturation matters vs fixed plasticity is sufficient | Compare evolving STDP/homeostatic parameters with fixed best-tuned rules | Evolving rules must outperform fixed rules on later continual-learning transfer without merely increasing parameter count. |
+| **Developmental continuity** | Historical trajectory matters vs endpoint state alone matters | “Clone” an agent at a developmental milestone using increasingly complete state summaries | The smallest state that permits the clone to match the original identifies the minimal sufficient developmental memory. |
+| **Critical-period irreversibility** | Some experiences must occur in specific windows vs delayed training fully compensates | Withhold proprioceptive/visual/social channels during controlled intervals, then restore them | Permanent or only partially recoverable deficits demonstrate a sensitive period; full recovery rejects necessity for that window. |
+| **Programmed versus activity-constructed circuitry** | Useful circuits require learning vs developmental rules can specify them | Instantiate selected sensorimotor pathways through developmental growth with activity suppressed | Intact function after restoration of activity supports genetically/programmatically specifiable circuitry, analogous to the zebrafish result. citeturn649789search2 |
+| **Caregiver contingency** | Social timing matters vs exposure quantity alone matters | Match words, faces and rewards but scramble contingency in one condition | Superior communication/generalization in contingent agents would parallel human intervention evidence. citeturn291761search5 |
+| **Representation hierarchy** | Abstract cognition requires body-grounded precursor learning vs can be trained directly | Compare agents receiving identical later cognitive training with or without earlier sensorimotor development | A durable advantage in novel causal/object tasks would support developmental grounding. |
+| **Morphogenesis relevance** | Explicit simulated embryogenesis contributes to cognition vs endpoint initialization is sufficient | Compare dynamically grown neural substrate to an exactly matched final network initialized at the onset of activity | No later difference would justify removing detailed morphogenesis from the intelligence model. |
+
+The experiments should report **negative outcomes as primary results**. A developmental mechanism that proves unnecessary is scientifically valuable because it reduces CHARITH’s design space. The zebrafish optomotor finding demonstrates why this matters: assumptions that sound biologically obvious can fail direct intervention. citeturn649789search2
+
+### Minimum combination needed for a credible artificial developing organism
+
+The current evidence supports a **minimum working hypothesis**, not a demonstrated recipe for human-like intelligence.
+
+**What probably must be supplied by design:** a developmental program that defines sensory and motor modalities, broad neural region/cell-function distinctions, coarse connectivity priors, mechanisms for excitability and synaptic transmission, several forms of plasticity and homeostasis, developmental schedules, an embodied action space, persistent memory/state and mechanisms for neuromodulated action selection. Biology supplies extensive structure before individual experience, and this should be treated as an engineering prior rather than something CHARITH must rediscover from scratch. citeturn694919search3turn311651search4turn649789search2
+
+**What should be allowed to emerge:** detailed sensorimotor maps, calibration of the body, fine synaptic connectivity, action-conditioned sensory predictions, multimodal correspondence, object persistence models, affordances, individual motor strategies, statistical environmental regularities and progressively higher latent representations. Direct evidence that correlated activity can sculpt wiring, that spontaneous movement structures sensorimotor information and that exploration is prediction-sensitive supports emergence at these levels. citeturn106633search4turn843412search10turn291761search4
+
+**What should itself develop:** learning rates, plasticity windows, excitation/inhibition balance, structural plasticity, homeostatic set points, neuromodulatory weighting and which representations are eligible for modification. This is the strongest scientifically grounded interpretation of “development of the ability to learn.” Plasticity is present surprisingly early, but its induction rules and regulatory environment change with age and history. citeturn106633search0turn106633search3turn106633search5turn106633search9
+
+**What requires genuine temporally contingent experience unless future experiments show otherwise:** body calibration, self-generated versus externally generated sensory discrimination, many multisensory correspondences, caregiver contingency, language exposure and high-level causal/social knowledge. Human randomized interventions make it difficult to dismiss contingent interaction as merely incidental. citeturn291761search5turn787595search7turn181301search8
+
+**What remains unresolved:** whether prolonged prenatal-like development is necessary for human-level artificial cognition; how much embryonic history can be replaced by initialization; which neural representations genuinely require embodiment; whether biological local learning rules can scale to human-like abstraction without strong engineered objectives; what developmental process yields compositional concepts and language; whether spontaneous activity offers computational advantages beyond regularization/exploration; and how far a digital developmental trajectory must reproduce biological physiology rather than simply preserve its causal information.
+
+The strongest current answer to the CHARITH question is therefore:
+
+> **A plausible minimum is not “genome + blank neural network,” and it is not a full molecular simulation of human embryogenesis. It is an inherited developmental scaffold that constructs and progressively reconfigures an embodied, spontaneously active, homeostatically regulated learning system; that system must experience temporally coherent consequences of its own actions, preserve its developmental history, alter its own plasticity rules with maturation, and eventually learn through increasingly rich physical and social interaction.**
+
+No existing experiment establishes that this combination is sufficient for human-like intelligence. No existing evidence establishes that fertilization-to-birth biological fidelity is necessary either. The scientifically defensible CHARITH strategy is consequently to treat **developmental continuity, embodiment and learning-rule maturation as hypotheses to be causally ablated**, while treating detailed biological realism as optional until it earns its computational cost.
+
+That conclusion directly supports the research brief’s emphasis on the development of learning capacity itself, but with an important refinement: the missing connection is unlikely to be one new learning algorithm. It is more plausibly a **developmental meta-system in which the learner, its body, its inputs, its connectivity and the rules governing its future learning all change together through time**. citeturn106633search3turn106633search5turn208608search6
