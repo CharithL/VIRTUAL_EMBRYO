@@ -13,7 +13,7 @@ h1{font-size:clamp(25px,3vw,39px);letter-spacing:-.04em;margin:5px 0 0;font-weig
 p{color:var(--pale);font-size:14px;margin:7px 0}button,select{border:1px solid #3a5667;border-radius:7px;padding:10px 15px;font:inherit;background:#112533;color:var(--fg);cursor:pointer}
 button:hover,button:focus-visible,select:hover{border-color:var(--teal)}#play{background:var(--teal);color:var(--bg);font-weight:650;min-width:90px}
 .layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(315px,1fr);gap:28px}
-.specimen{border-radius:14px;border:1px solid var(--line);overflow:hidden;position:relative;background:radial-gradient(ellipse at 50% 45%,#122e3b,#081520 72%)}
+.layout>div{min-width:0}.specimen{border-radius:14px;border:1px solid var(--line);overflow:hidden;position:relative;background:radial-gradient(ellipse at 50% 45%,#122e3b,#081520 72%)}
 #orb{display:block;width:100%;height:clamp(355px,42vw,508px);touch-action:none;cursor:grab}#orb:active{cursor:grabbing}
 .hud{position:absolute;left:20px;top:16px;pointer-events:none}.day{font-size:31px;font-weight:550;letter-spacing:-.03em}
 small{font-size:12px;color:var(--pale)}.legend{display:flex;gap:13px;flex-wrap:wrap;font-size:12px;padding:12px 15px;color:var(--pale)}
@@ -44,7 +44,7 @@ a{color:var(--teal)}.sun{color:var(--sun)}.key{color:var(--teal)}.muted{color:#9
 <div class="row"><div class="tag">Simulated state</div><small>Matched seed 101</small></div>
 <div class="stats"><div><small>Cell count</small><b id="count"></b></div><div><small>Radius · µm</small><b id="radius"></b></div>
 <div><small>Neural proxies</small><b id="cells"></b></div><div><small>Directed contacts</small><b id="links"></b></div></div>
-<h2>Growth through day 42</h2><small><span class="key">— Model mean</span> &nbsp; <span class="sun">● Human measurements</span></small>
+<h2>Growth through day 42 · radius in µm</h2><small><span class="key">— Model forecast</span> &nbsp; <span class="sun">● Human measurements</span></small>
 <canvas class="plot" id="growth" aria-label="Radius in micrometres, training through day 25 and later prediction"></canvas>
 <small id="mae"></small>
 <h2>Simulated spikes · 1 second</h2><canvas id="raster" class="plot" aria-label="Each row represents a neural proxy. Each dot marks a spike bin."></canvas>
@@ -52,7 +52,7 @@ a{color:var(--teal)}.sun{color:var(--sun)}.key{color:var(--teal)}.muted{color:#9
 </aside></div>
 <section class="foot"><div><div class="tag">Reading the model</div>
 <p>The sphere approximates tissue size. Sampled neural proxies occupy synthetic positions, with an assumed mix of electrical roles. The growth model stops at day 42. Later frames hold tissue size and cell counts fixed while the circuit matures.</p>
-<p>The flashes replay simulated events in slow motion. The recordings used for comparison came from different, connected organoids. A change in wiring here does not establish learning in human tissue.</p></div>
+<p>The flashes replay simulated events in slow motion. The model fires more continuously than the recordings from four connected organoids. A change in wiring here does not establish learning in human tissue.</p></div>
 <a href="https://github.com/CharithL/VIRTUAL_EMBRYO/tree/main/experiments/virtual_organoid">Protocol and code ↗</a></section>
 </main>
 <script>
@@ -99,10 +99,10 @@ for(let o of c)dot(g,x(o.day),y(o.observed_um),3,sun);
 stroke(g,x(Math.min(day,42)),9,x(Math.min(day,42)),h-22,'#dff6ed75')}
 function update(){
 day=frames[+seek.value];h=D.history[Math.min(day,42)];f=D.frames[$('mode').value].find(o=>o.day===day)||{edges:[],n:0,rate:0,events:Array.from({length:50},()=>[])};
-$('day').textContent=day;$('phase').textContent=day>42?'Circuit only':day<11?'Founder expansion':day<14?'Differentiation':'Growth + activity';
+$('day').textContent=day;$('phase').textContent=day>42?'Circuit only':day<=3?'Initial cell loss':day<11?'Founder expansion':day<14?'Differentiation':'Growth + activity';
 $('count').textContent=h.total.toLocaleString('en-US');$('radius').textContent=Math.round(h.radius_um);$('links').textContent=f.edges.length.toLocaleString('en-US');$('cells').textContent=f.n;
 $('caption').textContent=f.n?f.rate.toFixed(2)+' spikes per second per proxy · 20 ms bins':'No circuit sampled yet.';
-$('mae').textContent='Later radius error · '+D.result.forecast.simulated_um.mae_um.toFixed(1)+' µm mean absolute error';
+$('mae').textContent='Held-out dates · '+D.result.forecast.simulated_um.mae_um.toFixed(1)+' µm mean absolute error';
 $('context').textContent=(day>42?'Tissue frozen at day 42. ':'')+h.S.toLocaleString('en-US')+' stem-like cells · '+h.A.toLocaleString('en-US')+' committed progenitors · '+h.N.toLocaleString('en-US')+' non-dividing cells.';
 chart();render()}
 function setPlay(v){playing=v;$('play').textContent=v?'Pause':'Play';step=0}

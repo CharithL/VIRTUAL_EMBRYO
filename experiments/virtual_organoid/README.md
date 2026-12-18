@@ -46,3 +46,19 @@ Report average pairwise Pearson correlation across nonconstant channels and popu
 The output tables record per-seed lineage counts (growth.csv), age and condition probes (probes.csv), matched differences (pairs.csv) and measured versus projected radii (radii.csv). summary.json includes the fitted parameters, active parameter bounds, external comparisons, and decision checks. Viewer snapshots are for seed 101 only.
 
 Tests cover the fit boundary, a reset and repeat of stochastic growth, conservation of cells, viable positions, lack of self-contacts, maturation, recurrent blockade, timing order, reference layout, and forecast scoring. Always assess results against controls even when software tests pass.
+
+## Published run and exploratory checks
+
+[Download the standalone replay](https://raw.githubusercontent.com/CharithL/VIRTUAL_EMBRYO/main/experiments/virtual_organoid/results/organoid.html) and open it in a browser. [Primary scores](results/summary.json) and [per-day errors](results/radii.csv) come from the [original protocol](https://github.com/CharithL/VIRTUAL_EMBRYO/commit/de65e96bbdfa76753cb1c31fa39d3ffbc9fdaf3d). The later viewer edits change text and layout only.
+
+The primary run underestimated radius on all seven held-out dates. Its day-84 activity was much more continuous than the reference. After seeing these results we specified two exploratory checks. They do not change the original model or its decision criteria.
+
+1. Fit a straight line to the day 17–25 radius measurements used for the exponential baseline. Compare it with the same seven held-out dates.
+2. Reproduce each of the 12 original day-84 coupled probes. For each of the 240 reference windows, randomly select exactly the observed number of events without replacement from that model probe. Preserve the selected grid coordinates and bins. Summarize medians over 60 windows per quadrant, then over seeds. This tests how sensitive the comparison is to the number of detected events. The thinning fraction is set by the recording. This cannot independently validate an electrode model. Multiple draws from one probe remain dependent.
+
+After the main run, use the following commands in this directory. The viewer script requires Node.js 18 or later. Its drawing stubs test JavaScript interaction logic without checking browser layout or pixels.
+
+```sh
+python3 diagnostics.py --workers 3
+node test_viewer.cjs
+```
