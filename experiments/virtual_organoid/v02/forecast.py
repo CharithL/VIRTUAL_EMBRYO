@@ -34,7 +34,9 @@ def load_tracks(folder,fetch=False):
             records.setdefault(key,{}).setdefault(d,[]).append(float(row['org_size_mikrometer2']))
     result={}
     for key,r in records.items():
-        if sorted(r)!=AGES or any(len(v)!=2 for v in r.values()):
+        # Organoid 50 has only Lab B's post-embedding image at day 12.
+        if sorted(r)!=AGES or any(len(v)!=(1 if key==('B2A-2',50) and d==12 else 2)
+                                  for d,v in r.items()):
             raise ValueError(f'Incomplete trajectory {key}')
         result[key]={d:float(np.sqrt(np.mean(v)/np.pi)) for d,v in r.items()}
     if len(result)!=64:
