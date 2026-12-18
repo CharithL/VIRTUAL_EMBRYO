@@ -2,6 +2,10 @@
 
 Can the same model continue tissue growth, electrical maturation and changing connectivity past culture day 42? Can earlier measurements predict later human organoid size? This is a computational pilot with a separate forecasting benchmark. Days refer to time in culture, with no conversion to embryonic age. The main arm has no day-42 switch.
 
+[Read the results](RESULTS.md) · [Download the offline replay](https://raw.githubusercontent.com/CharithL/VIRTUAL_EMBRYO/main/experiments/virtual_organoid/v02/results/organoid-v02.html)
+
+![Comparing continued tissue growth to holding anatomy fixed after day 42](results/development.png)
+
 ## Reproduce
 
 Run inside this directory using Python 3.10+ and Node.js 18+ for the replay checks.
@@ -9,6 +13,8 @@ Run inside this directory using Python 3.10+ and Node.js 18+ for the replay chec
 ```sh
 python3 -m pip install -r requirements.txt
 python3 run_v02.py --fetch --workers 3
+python3 four_future.py
+python3 controls.py
 python3 -m unittest -v
 node test_viewer.cjs
 ```

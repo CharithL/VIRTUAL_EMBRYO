@@ -4,7 +4,11 @@
 
 ## Virtual brain organoid
 
-[Version 0.2](experiments/virtual_organoid/v02/) extends simultaneous tissue growth, electrical activity and changing connectivity to culture day 105. It also tests radius forecasts on human organoid data.
+[Version 0.2](experiments/virtual_organoid/v02/) extends simultaneous tissue growth, electrical activity and changing connectivity to culture day 105. All 12 runs sustained growth and activity. The model overestimated late size and electrical activity. For predicting early size, applying the typical change seen in other clones outperformed the two machine learning ensembles.
+
+[Version 0.2 results](experiments/virtual_organoid/v02/RESULTS.md) · [Download the day-105 replay](https://raw.githubusercontent.com/CharithL/VIRTUAL_EMBRYO/main/experiments/virtual_organoid/v02/results/organoid-v02.html)
+
+### Version 0.1
 
 The [virtual organoid pilot](experiments/virtual_organoid/) connects a lineage model with a spatial spiking network. Across 12 paired simulations, spike timing changed which connections survived. A simple linear forecast predicted growth better, and model activity differed from recordings. Culture days and embryonic stages use separate clocks.
 
