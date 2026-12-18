@@ -1,0 +1,16 @@
+# CHARITH · Virtual Embryo
+
+**Can the sensory consequences of movement change which neural connections form and survive?** CHARITH investigates how virtual progenitors differentiate, how axons select targets, and how spontaneous activity and sensory experience shape a developing circuit.
+
+## Start here
+
+Read the [primary architectural review](research/sources/CHARITH-Review.md) and the [project assessment and proposed experiment](research/CHARITH-Assessment.md). The project is at the research and design stage. No numerical feedback comparison is reported here.
+
+| Source | What it contains |
+| --- | --- |
+| [Evidence table](research/sources/CHARITH-Evidence.csv) | 26 entries covering computed mechanisms, supplied assumptions, code leads and audit depth |
+| [Search record](research/sources/CHARITH-Search.md) | 96 original queries |
+| [Ferrario et al., 2021](research/sources/journal.pcbi.1009654.pdf) | Tadpole neural and biomechanical models, [PLOS Computational Biology 17, e1009654](https://doi.org/10.1371/journal.pcbi.1009654). © 2021 Ferrario et al., Creative Commons Attribution, unchanged PDF |
+| [Supplementary review with figures](research/sources/supplement/charith-from-one-cell-to-neural-circuits.md) | Longer report, also preserved in its [original ZIP](research/sources/From%20One%20Cell%20to%20Neural%20Circuits%20%E2%80%94%20CHARITH%20Research%20Report.zip) |
+
+The five original uploads are in [research/sources](research/sources/). The supplementary directory contains the three files from the ZIP. From that source directory, run `sha256sum -c SHA256SUMS` to check the original files and extracted copies. Keep corrections and subsequent research separate so the original record stays verifiable. References to external software do not establish permission to redistribute it.

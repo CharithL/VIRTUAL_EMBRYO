@@ -1,0 +1,100 @@
+# Search record · 17 December 2026
+
+Queries recovered from web search metadata. Index discovery only. Direct paper and source links are in the review and evidence table. Search strings may be normalized by the index. A hit is not an endorsement or an included study.
+
+- `whole embryo simulation from zygote C elegans gastrulation single cell 2026 model embryogenesis`
+- `mouse zygote blastocyst Cang simulation single cell model 2026`
+- `human embryo from zygote simulation blastocyst computational model 3D mechanics human`
+- `Xenopus developmental growth axons swimming connectome simulation tadpole code github`
+- `embryonic zebrafish spinal elife 67453 github code`
+- `Yamada Kanazawa fetal simulation womb tactile plasticity code EMFANT`
+- `Berkhout neural tube compucell3d code supplement closure model`
+- `MGSharp simulation single zygote embryo zebrafish SimuCell3D mouse`
+- `sEMTor gastrulation simulation model symmetry breaking hormoz gastruloids`
+- `C elegans embryo simulation from zygote 350 cells mechanical model division timing code`
+- `human developing spinal cord spontaneous activity first electrical recordings PCW human movements onset ultrasound`
+- `MIMo github tactile muscle sensor mujoco`
+- `human spinal cord spontaneous action potentials 10 weeks electrophysiology motoneurons human fetal synapses`
+- `human embryo carnegie stages days neurulation neural tube HDBR atlas somites`
+- `human HOSTA HESTA VirtualEmbryo predictor spatial atlas PCW10`
+- `Simucell3d blastocyst mouse license code runser`
+- `"An Embodied Brain Model" womb air STDP cortical maps weeks Yamada supplementary`
+- `"Whole animal modelling" tadpole simulation sensory biomechanics feedback Ferrario github swim`
+- `"Modeling spinal locomotor circuits" silencing muscle coils V2a supplementary zebrafish`
+- `"HOSTA" human spatial organogenesis atlas "HESTA" weeks`
+- `human embryo neuromuscular junction motor endplates muscle spindle sensory innervation weeks human embryonic`
+- `site:github.com zebrafish spinal locomotor Single_coiling Bui python`
+- `"gastruloids" symmetry breaking hormoz simulation Wnt github`
+- `human embryonic neurulation simulation neural tube model Berkhout prediction cell apical constriction results`
+- `"embryogenesis" "zygote" simulation model c elegans cell positions 200 cells WormGUIDES agent-based division planes`
+- `"zygote" "simulation" ascidian embryogenesis cell division plant 4D embryo MorphoNet computational model`
+- `human organogenesis spatial transcriptomic atlas s41556-026-02128-y`
+- `HESTA human embryonic spatiotemporal atlas CNGB embryo`
+- `"uterine" "extrauterine" Yamada tactile cortical model premature fetus Kanazawa simulation STDP weeks`
+- `closed loop C elegans proprioceptive feedback locomotion simulation github Boyle python model stretch`
+- `neural development simulation activity dependent axon growth synapse structural plasticity github NETMORPH NeuroDevSim`
+- `human neural tube patterning simulation SHH gene regulatory network Zagorski code neural progenitor mouse`
+- `human placental oxygen transfer 3D model computational code fetal capillary early oxygen implantation`
+- `site:journals.plos.org 1008571 fgf inhibition Epi simulation supporting information`
+- `site:pmc.ncbi.nlm.nih.gov Berkhout closure model "code" BMP4 SHH data availability neural tube`
+- `"symmetry breaking" "gastruloids" Hormoz adhesion sorting paper`
+- `site:elifesciences.org spinal zebrafish 67453 V2a knockout muscle reduced beat frequency`
+- `site:pmc.ncbi.nlm.nih.gov Yamada fetus "air" simulation duration 32 tactile cortex correlation 27893`
+- `site:hdbratlas.org stages carnegie days 23 56 12`
+- `mouse spontaneous activity axon pathfinding chick spinal cord frequency Hanson Landmesser rescue`
+- `human neuromuscular organoids spontaneous contractions functional synapses human trunk model 3D assembloids`
+- `"Berkhout" "closure" neural tube A computational dynamic systems model data availability code repository CompuCell3D perturbations mutants`
+- `"Cang" blastocyst main Fgf Gata6 nanog exogenous increase simulation dosage`
+- `"Kanazawa" "Mori" fetus simulation musculoskeletal womb learning sensorimotor neural feedback`
+- `"gastruloids" "Hormoz" symmetry breaking Wnt cell sorting signal 2025 github tracking`
+- `"SimuCell3D" performance cells benchmark simulation computational time polarization`
+- `"mechanical" chick neurulation 3D simulation model neural tube closure code vertex neural plate 2025`
+- `site:github.com C elegans closed loop proprioception locomotion elegans code neuromechanical Wen simulation github CEW`
+- `human spinal cord sensory afferent dorsal horn weeks postconception human fetus fibers reach motoneurons histology`
+- `"from a single cell" "neurons" artificial embryogenesis simulation developmental neural network robot animat single cell genome`
+- `"single cell" embryogenesis simulation C elegans whole embryo 558 cell positions division model ABM 2026 digital twin`
+- `neuronal development closed loop simulation synapse formation spontaneous activity muscle feedback spinal cord self organization fetal twitches model Petersson robotic`
+- `"neural tube" Berkhout "source code" model CompuCell3D simulations dose response SHH BMP4 inhibitor closure percentage`
+- `human fetal sensorimotor cortex preterm movement twitch EEG somatotopic age spontaneous movements Milh`
+- `"model" "fetal" Mori Kuniyoshi 2010 tactile distribution learning womb movements plasticity sensors`
+- `site:zenodo.org neural tube closure simulation vertex github model 3d neurulation`
+- `site:pubmed.ncbi.nlm.nih.gov human spinal cord atlas single cell PCW4 7 Rayón motor neuron`
+- `"simulation" "350-cell" C elegans embryo model mechanical divisions 3D agent based cells gastrulation computational positions`
+- `"human" single cell spinal cord atlas Rayon CS12 CS19 dataset human neural tube development`
+- `"Computational dynamic systems model" Berkhout neural tube closure dose response Shh predictions site:pubmed.ncbi.nlm.nih.gov`
+- `"Kanazawa" simulation preterm infant movement model motor development general movements fetus paper`
+- `site:github.com CNS-OIST NeuroDevSim license axon growth synapse examples simulation github`
+- `site:github.com "Zebrafish spinal locomotor circuit" Bui-lab single coiling python repository Single_coiling_model.py`
+- `site:nature.com/articles/srep27893 "extrauterine" "air" simulation somatosensory mutual information 1000 sensory cortex`
+- `site:journals.plos.org 1008571 "S1 Text" methods model details s001 supplementary`
+- `"neural tube" "Berkhout" "github.com" NTD virtual embryo code CompuCell3D zenodo Gitlab`
+- `"C. elegans" "zygote" phase field simulation embryo 8-cell 2025 2026 mechanical model 30 cells`
+- `human embryology carnegie stages table postfertilization closure caudal neuropore 12 13 10 neural folds days`
+- `"embryo" metabolic model flux balance mouse blastocyst embryo oxygen glucose in silico metabolism human model`
+- `site:biostudies.org OR site:ebi.ac.uk biostudies human neural tube spinal cord embryo Rayon E-MTAB`
+- `computational model spontaneous activity axon growth target selection stretch wiring developmental spinal neural circuits activity synaptogenesis retinotopic map github code retinal waves`
+- `site:github.com retinotopic map retinal waves model Koulakov github MATLAB activity chemical gradients`
+- `"Berkhout" "closure" neural CompuCell3D "Data availability" NTD link supplementary "code" 100210`
+- `embryonic spontaneous activity zebrafish development spinal circuit formation optogenetic gap junction Wan 2019 functional imaging`
+- `human in vivo embryo neural induction gastrulation CS7 Tyser single cell dataset E-MTAB human neural ectoderm`
+- `"human blastocyst" computational simulation preimplantation human mouse blastocyst agent based model 2026 3D zygote fate compartments mechanics`
+- `site:github.com OR site:gitlab.com "SimuCell3D" license github Runser`
+- `"early human" sensorimotor spontaneous general movements 7 8 weeks de vries ultrasound onset gestation`
+- `"Tissue mechanics shapes and times" model simulations species human pressure`
+- `"Four simple rules" blastocyst zygote source morpheus model simulation 3D`
+- `"3-step" map alignment model eLife mouse chemical retinal activity simulation`
+- `"Berkhout" "Computational" neural tube "NTDs" Shh BMP DLHP results cyclopamine folic dose response simulation NTD incidence`
+- `"spinal" "Wen" proprioceptive coupling C elegans B motor neurons bending evidence`
+- `"artificial" development single cell robot neurons morphogenesis cellular automata growing Najarro sensorimotor body control`
+- `site:pubmed.ncbi.nlm.nih.gov "Proprioceptive coupling within motor neurons"`
+- `site:pubmed.ncbi.nlm.nih.gov human muscle spindles earliest development weeks gestation intrafusal human fetus muscle sensory endings`
+- `site:pubmed.ncbi.nlm.nih.gov human embryonic skeletal muscle neuromuscular junction formation weeks embryos acetylcholine receptors early myotubes`
+- `site:pubmed.ncbi.nlm.nih.gov "emergence of fetal behaviour" onset 7.5 de Vries`
+- `site:pubmed.ncbi.nlm.nih.gov "human" spinal cord fetal age 10 weeks gestation electrical maturation ventral age estimates foot length`
+- `human spinal organoid neural induction microfluidic gradient WNT dorsal ventral BMP4 SHH human stem cell model patterned 3D in vitro`
+- `site:pubmed.ncbi.nlm.nih.gov "human" placenta first trimester histiotrophic nutrition uterine glands oxygen intervillous flow`
+- `"foetal" "cortex" "spinal" Yamada 2016 "cortical" unidirectional no descending connection model cortical maps tactile proprioception extrauterine environment`
+- `"Modeling spinal locomotor circuits" python Izhikevich body muscles equations damped pendulum`
+- `"Computable early" elegans github phase field code github data availability doi`
+- `"An Embodied Brain Model" 1000 simulation supercomputer time CPU K computer cortical hours model fetus`
+- `"Cang" 1008571 "cavity" external force blastocoel repulsive force stage`
