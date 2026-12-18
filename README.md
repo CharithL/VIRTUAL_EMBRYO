@@ -4,6 +4,8 @@
 
 ## Virtual brain organoid
 
+[Version 0.2](experiments/virtual_organoid/v02/) extends simultaneous tissue growth, electrical activity and changing connectivity to culture day 105. It also tests radius forecasts on human organoid data.
+
 The [virtual organoid pilot](experiments/virtual_organoid/) connects a lineage model with a spatial spiking network. Across 12 paired simulations, spike timing changed which connections survived. A simple linear forecast predicted growth better, and model activity differed from recordings. Culture days and embryonic stages use separate clocks.
 
 [Read the organoid results](experiments/virtual_organoid/RESULTS.md) · [Download the interactive replay](https://raw.githubusercontent.com/CharithL/VIRTUAL_EMBRYO/main/experiments/virtual_organoid/results/organoid.html)

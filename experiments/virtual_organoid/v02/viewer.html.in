@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHARITH · Virtual brain organoid</title>
+<style>
+:root{color-scheme:dark;--fg:#ecf2ee;--pale:#b7c7cf;--teal:#76e0c7;--sun:#ffd38f;--rose:#fe9084;--line:#263f4e;--bg:#08131e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}main{max-width:1250px;margin:auto;padding:24px 36px}
+header,.row,.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:22px}
+.tag{letter-spacing:.14em;text-transform:uppercase;font:600 11px/1.5 monospace;color:var(--teal)}
+h1{font-size:clamp(25px,3vw,39px);letter-spacing:-.04em;margin:5px 0 0;font-weight:570}
+p{color:var(--pale);font-size:14px;margin:7px 0}button,select{border:1px solid #3a5667;border-radius:7px;padding:10px 15px;font:inherit;background:#112533;color:var(--fg);cursor:pointer}
+button:hover,button:focus-visible,select:hover{border-color:var(--teal)}#play{background:var(--teal);color:var(--bg);font-weight:650;min-width:90px}
+.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(315px,1fr);gap:28px}
+.layout>div{min-width:0}.specimen{border-radius:14px;border:1px solid var(--line);overflow:hidden;position:relative;background:radial-gradient(ellipse at 50% 45%,#122e3b,#081520 72%)}
+#orb{display:block;width:100%;height:clamp(355px,42vw,508px);touch-action:none;cursor:grab}#orb:active{cursor:grabbing}
+.hud{position:absolute;left:20px;top:16px;pointer-events:none}.day{font-size:31px;font-weight:550;letter-spacing:-.03em}
+small{font-size:12px;color:var(--pale)}.legend{display:flex;gap:13px;flex-wrap:wrap;font-size:12px;padding:12px 15px;color:var(--pale)}
+.legend span:before{content:'';display:inline-block;width:8px;height:8px;border-radius:9px;background:var(--dot);margin-right:5px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:15px 10px;border-block:1px solid var(--line);padding:15px 0;margin-top:12px}
+.stats b{font-weight:520;font-size:25px;letter-spacing:-.03em;font-variant-numeric:tabular-nums;display:block}
+h2{font-size:17px;font-weight:600;margin:19px 0 4px}canvas.plot{width:100%;height:145px;display:block}
+#raster{height:87px}.controls{padding:13px 2px 0}.controls .row{flex-wrap:nowrap;gap:12px}input{flex:1;min-width:50px;accent-color:var(--teal)}.scale{padding:4px 0}
+aside{min-width:0}.foot{padding:16px 0;border-top:1px solid var(--line);margin-top:20px;align-items:flex-start}.foot div{max-width:740px}
+a{color:var(--teal)}.sun{color:var(--sun)}.key{color:var(--teal)}.muted{color:#9cb0bb}strong{font-weight:600}#context{min-height:44px}#caption{display:block}
+@media(max-width:850px){main{padding:19px 16px}.layout{grid-template-columns:1fr;gap:14px}#orb{height:395px}header{gap:12px}select{width:100%}.hud{top:10px;left:13px}}
+</style>
+<main>
+<header><div><div class="tag">CHARITH &nbsp; / &nbsp; Developmental simulation &nbsp; 0.2</div><h1>Virtual brain organoid</h1></div>
+<div><label for="mode" class="tag">Experiment</label><br>
+<select id="mode"><option value="joint">Growth + activity</option><option value="shifted">Growth + shifted timing</option><option value="frozen">Freeze tissue at day 42</option></select></div></header>
+<div class="layout"><div>
+<section class="specimen">
+<div class="hud"><div class="tag">Culture day</div><div id="day" class="day"></div><small id="phase"></small></div>
+<canvas id="orb" aria-label="Drag to rotate a schematic 3D network. The points are simulated."></canvas>
+<div class="legend"><span style="--dot:#76e0c7">Excitatory</span><span style="--dot:#fe9084">Inhibitory</span><span style="--dot:#fff4ce">Fired in 20 ms</span><span style="--dot:#567484">Tissue illustration</span></div>
+</section>
+<section class="controls"><div class="row"><button id="play">Play</button><input type="range" aria-label="Development frame" id="seek" min="0" step="1"><button id="reset">Reset view</button></div>
+<div class="row scale"><small>Day 0</small><small>Drag to rotate · Uneven day intervals</small><small>Day 105</small></div>
+<p id="context"></p><p class="key" id="chem"></p></section>
+</div>
+<aside>
+<div class="row"><div class="tag">Simulated state</div><small>Matched seed 101</small></div>
+<div class="stats"><div><small>Cell count</small><b id="count"></b></div><div><small>Radius · µm</small><b id="radius"></b></div>
+<div><small>Neural proxies</small><b id="cells"></b></div><div><small>Directed contacts</small><b id="links"></b></div></div>
+<h2>Tissue radius · µm</h2><small><span class="key">— This run</span> &nbsp; <span class="sun">● H9 fit &nbsp; <span style="color:#ebacfa">● Dorsal study</span></span></small>
+<canvas class="plot" id="growth" aria-label="Radius in micrometres, training through day 42 and later prediction"></canvas>
+<small id="mae"></small>
+<h2>Simulated spikes · 1 second</h2><canvas id="raster" class="plot" aria-label="Each row represents a neural proxy. Each dot marks a spike bin."></canvas>
+<small id="caption"></small>
+</aside></div>
+<section class="foot"><div><div class="tag">Reading the model</div>
+<p>The sphere approximates tissue size. Sampled neural proxies occupy synthetic positions, with an assumed mix of electrical roles. In the main run, growth and circuit activity continue through day 105. The frozen control stops adding cells and moving groups at day 42.</p>
+<p>The flashes replay simulated events in slow motion. Each culture day from day 14 has a one-second simulation. The release pool approximates transmitter depletion and recovery. A change in wiring here does not establish learning in human tissue.</p></div>
+<a href="https://github.com/CharithL/VIRTUAL_EMBRYO/tree/main/experiments/virtual_organoid/v02">Protocol and code ↗</a></section>
+</main>
+<script>
+"use strict";
+const D=/*SIM_DATA*/;
+const $=id=>document.getElementById(id);
+const frames=D.frames.joint.map(o=>o.day),P=D.proxies,seek=$('seek');
+seek.max=frames.length-1;seek.value=frames.indexOf(84);
+let day,h,f,angle=.4,tilt=.35,playing=false,phase=0,step=0,drag=null,stamp=performance.now();
+const teal='#76e0c7',rose='#fe9084',sun='#ffd38f',line='#274451';
+let s=9721;function rand(){s=(s*16807)%2147483647;return s/2147483647}
+const tissue=Array.from({length:4100},()=>{let a=rand()*Math.PI*2,z=2*rand()-1,r=Math.cbrt(rand()),b=Math.sqrt(1-z*z);return [r*b*Math.cos(a),r*b*Math.sin(a),r*z]});
+function ctx(id){let c=$(id),d=Math.min(2,window.devicePixelRatio||1),w=c.clientWidth,b=c.clientHeight;
+if(c.width!==Math.round(w*d)||c.height!==Math.round(b*d)){c.width=Math.round(w*d);c.height=Math.round(b*d)}
+let g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,b);return [g,w,b]}
+function stroke(g,x,y,a,b,color,width=1){g.strokeStyle=color;g.lineWidth=width;g.beginPath();g.moveTo(x,y);g.lineTo(a,b);g.stroke()}
+function dot(g,x,y,r,c){g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,2*Math.PI);g.fill()}
+function render(){
+let [g,w,b]=ctx('orb'),r=Math.min(w,b)*.427*h.radius_um/D.histories.joint[105].radius_um;
+const ca=Math.cos(angle),sa=Math.sin(angle),ct=Math.cos(tilt),st=Math.sin(tilt);
+function project(p){let x=ca*p[0]+sa*p[2],z=ca*p[2]-sa*p[0],y=ct*p[1]-st*z;
+z=ct*z+st*p[1];return [w*.5+r*x,b*.526+r*y,z]}
+const glow=g.createRadialGradient(w*.48,b*.48,r*.06,w*.5,b*.526,r);
+glow.addColorStop(0,'#29465c50');glow.addColorStop(.86,'#37697f30');glow.addColorStop(1,'#7fb1bc18');
+dot(g,w*.5,b*.526,r,glow);
+for(let i=0;i<Math.min(4100,Math.round(4100*Math.pow(h.total/D.histories.joint[105].total,.75)));i++){
+let [x,y,z]=project(tissue[i]);dot(g,x,y,.92+z*.53,z>0?'#8cb8cd59':'#5a85985c')}
+let i=Math.floor(phase)%50,active=new Set(f.events[i]),ps=f.pos.map(project);
+for(let [u,v] of f.edges){let [x,y,z]=ps[u],q=ps[v],a=active.has(u);stroke(g,x,y,q[0],q[1],a?'#ffd9997a':z>0?'#8bd5d22a':'#7fc6d119',a?1.25:.7)}
+ps.map((p,j)=>[p,j]).sort((a,b)=>a[0][2]-b[0][2]).forEach(([[x,y,z],j])=>{
+let activeNow=active.has(j),color=activeNow?'#fff5d0':P.inhibitory[j]?rose:teal;
+if(activeNow)dot(g,x,y,9,'#ffdb7740');dot(g,x,y,(activeNow?3.6:2.25)+z*.92,color)});
+let u=100*r/h.radius_um;stroke(g,20,b-25,20+u,b-25,'#b9cdd3',2);g.fillStyle='#b9cdd3';g.font='11px system-ui';g.fillText('100 µm',20,b-33);
+let [a,x,y]=ctx('raster');a.fillStyle='#0c1d2a';a.fillRect(0,0,x,y);
+f.events.forEach((list,k)=>list.forEach(j=>{a.fillStyle=P.inhibitory[j]?rose:teal;a.fillRect(x*k/50,y*j/f.n,2,1.5)}));stroke(a,x*i/50,0,x*i/50,y,'#ffd38f99')}
+function chart(){let [g,w,h]=ctx('growth'),mx=Math.max(1500,...D.histories.joint.map(r=>r.radius_um))*1.2;
+let x=d=>40+(w-61)*d/105,y=v=>h-23-(h-36)*v/mx;
+g.fillStyle='#35536747';g.fillRect(x(42),8,x(105)-x(42),h-30);
+g.font='11px system-ui';g.fillStyle='#b7c7cf';g.textAlign='right';
+for(let v=0;v<mx;v+=Math.ceil(mx/300)*100){stroke(g,40,y(v),w-17,y(v),line);g.fillText(v,34,y(v)+3)}
+g.textAlign='center';for(let d of [0,21,42,63,84,105])g.fillText(d,x(d),h-5);g.fillText('After day 42',x(73.5),19);
+let c=D.histories[$('mode').value];for(let i=1;i<c.length;i++)stroke(g,x(c[i-1].day),y(c[i-1].radius_um),x(c[i].day),y(c[i].radius_um),teal,2);
+for(let o of D.curves)if(o.observed_um!==null)dot(g,x(o.day),y(o.observed_um),3,sun);
+for(let o of D.external)dot(g,x(o.day),y(o.observed),4,'#ebacfa');
+stroke(g,x(day),9,x(day),h-22,'#dff6ed75')}
+function update(){
+day=frames[+seek.value];let mode=$('mode').value,frozen=mode==='frozen'&&day>42;
+h=D.histories[mode][day];f=D.frames[mode][+seek.value];
+$('chem').textContent=day>=14?'Mean release pool available '+(100*h.mean_available).toFixed(1)+'% · New contacts '+h.added+' · Lost '+h.removed:'';
+$('day').textContent=day;$('phase').textContent=frozen?'Circuit only':day<=3?'Initial cell loss':day<11?'Founder expansion':day<14?'Differentiation':'Growth + activity';
+$('count').textContent=h.total.toLocaleString('en-US');$('radius').textContent=Math.round(h.radius_um);$('links').textContent=f.edges.length.toLocaleString('en-US');$('cells').textContent=f.n;
+$('caption').textContent=day>=14?f.rate.toFixed(2)+' spikes per second per proxy · 20 ms bins':'Electrical sampling starts on day 14.';
+$('mae').textContent=day<=42?'H9 data calibrate growth through day 42.':'From day 42 · '+(h.total-D.histories.joint[42].total).toLocaleString('en-US')+' additional simulated cells';
+$('context').textContent=(frozen?'Tissue frozen at day 42. ':'')+h.S.toLocaleString('en-US')+' stem-like cells · '+h.A.toLocaleString('en-US')+' committed progenitors · '+h.N.toLocaleString('en-US')+' non-dividing cells.';
+chart();render()}
+function setPlay(v){playing=v;$('play').textContent=v?'Pause':'Play';step=0}
+$('play').onclick=()=>{if(!playing&&+seek.value===frames.length-1)seek.value=0;setPlay(!playing);update()};
+seek.oninput=()=>{setPlay(false);phase=0;update()};$('mode').onchange=update;
+$('reset').onclick=()=>{angle=.4;tilt=.35;phase=0;render()};
+$('orb').onpointerdown=e=>{drag=[e.clientX,e.clientY];$('orb').setPointerCapture(e.pointerId)};
+$('orb').onpointermove=e=>{if(drag){angle+=(e.clientX-drag[0])*.01;tilt+=(e.clientY-drag[1])*.01;drag=[e.clientX,e.clientY];render()}};
+$('orb').onlostpointercapture=()=>drag=null;window.onresize=update;
+function tick(t){if(t-stamp>43){let dt=Math.min(t-stamp,150);stamp=t;
+if(playing){step+=dt;if(step>=1400){step=0;if(+seek.value===frames.length-1)setPlay(false);else{seek.value=+seek.value+1;phase=0;update()}}}
+if(playing||!matchMedia('(prefers-reduced-motion: reduce)').matches){phase+=dt/96;render()}}
+requestAnimationFrame(tick)}
+update();requestAnimationFrame(tick);
+</script></html>
