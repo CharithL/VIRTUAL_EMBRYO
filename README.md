@@ -2,13 +2,19 @@
 
 **Can the sensory consequences of movement change which neural connections form and survive?** CHARITH investigates how virtual progenitors differentiate, how axons select targets, and how spontaneous activity and sensory experience shape a developing circuit.
 
+## Interactive prototype
+
+[Open the model instructions and results](prototype/README.md). Download the repository, extract it and open `prototype/dist/index.html` in a browser. The human view covers all 23 Carnegie stages. The coupled movement experiment starts at CS15 with an artificial controller. Early anatomy remains schematic.
+
+The [576-run comparison](prototype/analysis/summary.csv) found that live and replayed feedback changed which targets were reached and which connections survived under the model rules. The live condition did not improve post-training stabilization. Run `node experiment.js` inside `prototype` to reproduce the data and checks.
+
 ## Recent tadpole studies
 
 The [research update](research/Tadpole-Update.md) follows the 2021 swimming model through the 2025 escape study and 2026 work on neural development. It separates evidence about physical movement, sensory feedback and changes to the wiring itself. The [study index](research/Tadpole-Studies.csv) links papers and selected implementations.
 
 ## Start here
 
-Read the [primary architectural review](research/sources/CHARITH-Review.md) and the [project assessment and proposed experiment](research/CHARITH-Assessment.md). The project is at the research and design stage. No numerical feedback comparison is reported here.
+Read the [primary architectural review](research/sources/CHARITH-Review.md) and the [project assessment and proposed experiment](research/CHARITH-Assessment.md). These documents predate the prototype and its numerical comparison.
 
 | Source | What it contains |
 | --- | --- |

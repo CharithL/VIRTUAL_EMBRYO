@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080e16">
+<title>CHARITH · Development Lab</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="wrap nav">
+ <div class="brand"><svg width="39" height="39" viewBox="0 0 40 40" fill="none" stroke="#76e3cc" stroke-width="1.5"><path d="M25 4Q8 0 4 18T25 36" stroke-linecap="round"/><circle cx="17" cy="16" r="6"/><circle cx="28" cy="12" r="4"/><circle cx="26" cy="25" r="7"/><circle cx="13" cy="27" r="3" fill="#76e3cc"/></svg>CHARITH</div>
+ <nav aria-label="Models"><button id="human" class="active">Human embryo</button><button id="cells">Cell lab</button><button id="results">Experiment</button></nav>
+ <div class="links"><button id="methods"><i data-ico="book"></i>Methods</button><button class="framed" id="export"><i data-ico="save"></i><span>Export CSV</span></button></div>
+</div></header>
+<main class="wrap">
+<section id="workspace">
+ <div class="stack">
+  <div class="viewer card">
+   <canvas id="scene" aria-label="Interactive model. Drag to rotate or use arrow keys. Select a cell to inspect its lineage." tabindex="0"></canvas>
+   <div class="overlay top"><span class="caption"><span class="dot"></span><span id="sceneName">Human schematic</span></span>
+   <div class="icons"><button id="labels" class="framed on" title="Toggle annotations" aria-label="Toggle annotations"><i data-ico="tag"></i></button><button id="home" class="framed" title="Reset camera" aria-label="Reset camera"><i data-ico="home"></i></button></div></div>
+   <div id="legend" hidden><span>Sensory</span><span>Interneuron</span><span>Motor</span><span>Muscle</span></div><div class="overlay bottom"><span id="hint"><i data-ico="orbit"></i>Drag to rotate</span>
+   <div class="icons"><button id="minus" aria-label="Zoom out">−</button><span id="zoom">100%</span><button id="plus" aria-label="Zoom in">+</button></div></div>
+  </div>
+  <div class="card timeline">
+   <div class="row"><div class="group"><button class="play" id="play" title="Play timeline"></button><div><strong id="timeTitle">Carnegie stages</strong><div id="clock"></div></div></div>
+   <div class="group" id="moves"><button id="back" title="Previous" aria-label="Previous"><i data-ico="left"></i></button><button class="framed" id="first">From one cell</button><button id="next" aria-label="Next" title="Next"><i data-ico="right"></i></button></div></div>
+   <input aria-label="Developmental timeline" id="time" type="range" min="1" max="23" value="23">
+   <div id="ticks"></div>
+  </div>
+ </div>
+ <aside class="card">
+  <section class="intro">
+   <div class="row"><div id="badge"></div><div id="days"></div></div>
+   <h1 id="heading"></h1><p id="description"></p><div class="row" id="measure"></div><div id="atlases"></div>
+  </section>
+  <section id="early">
+    <h3>What changes here?</h3><p id="earlyNote"></p>
+    <button class="action" id="jump"></button>
+  </section>
+  <section id="foldControls" hidden>
+   <h3>Sheet mechanics</h3>
+   <label>Folding drive <output id="bendingVal"></output><input type="range" id="bending" min=".4" max="1.4" step=".05" value="1"></label>
+   <label>Tissue resistance <output id="resistVal"></output><input type="range" id="resist" min=".4" max="1.8" step=".05" value="1"></label>
+   <div class="row stat"><span>Gap / flat width</span><strong id="gap"></strong></div>
+   <button id="refold" class="action">Replay folding</button>
+   <p class="note">A single idealized section. The gap is a model output, not a measured human neuropore length.</p>
+  </section>
+  <section id="controls">
+   <div class="row"><h3>Sensory feedback</h3><button class="info" id="help" aria-label="Explain feedback modes">?</button></div>
+   <div id="modes"><button data-mode="live" class="active">Live</button><button data-mode="replay">Replay</button><button data-mode="off">Off</button></div>
+   <label>Fluid drag <output id="dragVal"></output><input type="range" id="drag" min=".4" max="2" step=".1" value="1"></label>
+   <label>External motion <output id="rockVal"></output><input type="range" id="rock" min="0" max="1.5" step=".1" value=".5"></label>
+   <div class="row check"><label for="plastic">Form and prune connections</label><input id="plastic" type="checkbox" checked></div>
+   <div class="row check" id="growRow"><label for="growth">Activity guides branch growth</label><input id="growth" type="checkbox" checked></div>
+  </section>
+  <section id="metrics">
+    <div class="row"><h3 id="metricTitle">Circuit activity</h3><button id="motion" class="framed"></button></div>
+    <div class="row stats"><div><strong id="count"></strong><small>Connections</small></div><div><strong id="signal"></strong><small>Neural rate</small></div><div><strong id="bend"></strong><small>Body bend</small></div></div>
+    <canvas id="chart" aria-label="Simulated neural rate and bend over time"></canvas>
+    <div class="row chartKey"><span><b></b>Neural rate</span><span><b></b>Bend</span><span id="step"></span></div>
+    <div class="row seed"><label for="seed">Random seed</label><div class="group"><input type="number" min="1" max="99999" id="seed" value="42"><button id="reroll" title="New seed" aria-label="New seed"><i data-ico="shuffle"></i></button></div></div>
+  </section>
+ </aside>
+</section>
+<section id="compare" class="card" hidden></section>
+<footer><span><i data-ico="info"></i><span id="disclaimer"></span></span><a href="https://virtualembryo.ai/stages?species=human" target="_blank" rel="noopener">Human stage reference ↗</a></footer>
+</main>
+<dialog id="guide"><div class="row"><h2>Model &amp; methods</h2><button id="close" aria-label="Close">×</button></div>
+<h3>What is human here?</h3>
+<p>The 23 Carnegie stages, size ranges and milestones describe human development. All ages are approximate days after fertilization. Motion replays the 40 simulated steps of the selected stage on a loop. Anatomy determines staging. The HOSTA (CS7–13) and HESTA (CS12–23) links identify human spatial gene-expression studies that cover the stage range. No gene-expression data are loaded. The diagrams are original geometric sketches, with a different magnification for each view.</p>
+<p>Stages 1–7 illustrate landmarks. At stages 8–13 a row of hinged segments bends toward a chosen curvature. The relative gap comes from their positions. This does not simulate fusion along the body axis. At stage 14 the body view begins.</p>
+<h3>Two clocks</h3>
+<p>Human stage and cell step are separate. The cell experiment assigns seven rounds of division, then uses crowding, a local signal and position to assign four artificial roles. These 128 agents are a circuit model. They do not represent the human cell population at any stage.</p>
+<p>From step 240 to 599 the same network drives a three-axis body as its size and control gains change. Each group of 40 steps uses one stage from CS15 to CS23. The length interpolates between reference midpoints. Muscle pairs bend the head, trunk and limb system. Elastic resistance, drag, external motion and a soft angular limit oppose or perturb bending. The sensory signal depends on stretch, speed and contact. Limb drawings share a reduced joint drive. The membrane is illustrative.</p>
+<h3>What the controls change</h3>
+<p><strong>Live</strong> feeds each body its own signals. <strong>Replay</strong> swaps sensory histories between two runs with different motor noise. <strong>Off</strong> removes that input. Each comparison preserves the same starting cells and noise per run. The viewer follows run A. Changing an input recomputes the history.</p>
+<p>Initial axons have a finite travel time and a fixed list of nearby eligible targets. With growth enabled, extra branches lengthen faster when their source cell is active. A gold tip marks a branch that is still growing. With growth disabled, extra targets are in reach immediately when training begins. Activity can change weights and the probability of forming or removing a connection. Turn off formation and pruning to keep all paths fixed and change weights alone. At step 600 the graph and weights freeze. All conditions start from rest with live sensing and receive the same two test pulses. A larger bend is not necessarily better.</p>
+<h3>Evidence &amp; limitations</h3>
+<p>There is no continuous lineage from the diagrams to this controller. The model does not implement a human genome, implanted tissues, circulation, a placenta or clinical predictions. The stage schedule, neural rules, angular limits and gains are assumptions. This is a test of a mechanism, not validation of prenatal learning.</p>
+<p class="sources"><a href="https://virtualembryo.ai/stages?species=human">Virtual Embryo · Human index ↗</a><a href="https://embryology.med.unsw.edu.au/embryology/index.php?title=Carnegie_stage_table">UNSW · Stage lengths and somites ↗</a><a href="https://elifesciences.org/articles/88584">Human spinal closure study ↗</a><a href="https://pubmed.ncbi.nlm.nih.gov/18091359/">Ultrasound observations of movement ↗</a><a href="https://doi.org/10.1371/journal.pcbi.1009654">Ferrario et al. · Tadpole model ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4908381/">Yamada et al. · Embodied development ↗</a></p>
+</dialog>
+<script src="stages.js"></script><script src="engine.js"></script><script src="render.js"></script><script src="app.js"></script>
+</body></html>
