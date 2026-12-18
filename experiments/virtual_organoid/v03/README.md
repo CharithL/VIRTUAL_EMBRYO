@@ -48,3 +48,11 @@ Use the [12-week connected preparation](https://github.com/utokyoIkeuchilab/loop
 * Separately simulate 12 five-minute draws per quadrant without feeding in any test observation. Compare independent channel Poisson draws, resampled simultaneous 16-channel vectors, and a Markov chain sampling from the training vectors of each state. Resampling preserves within-bin dependence. Report 10-second activity profiles, including median and upper-decile event rate and the fraction of active bins. These are statistical observation models, not an explanation of spike generation by developing tissue. No raw participant files are published.
 
 The project has no dataset here combining repeated measurements of all four modalities from the same individual. In particular [this other forebrain study](https://doi.org/10.1038/s42003-026-11439-7) describes staining and RNA measurements in separate organoids made with the same protocol. A common protocol or age is insufficient for joining records.
+
+## Exploratory checks after the first scores
+
+Run `python3 followup.py` after the primary analysis. The following checks were designed after seeing the primary results and use the same test data. Their scores cannot be taken as independent replication.
+
+1. Recalculate the age plus NTRK2 estimate after withholding every gene measurement later than the preceding electrical observation. Compare both variants with log age using the same 1,000 perturbations.
+2. Restrict the electrical high-state prediction to bins whose preceding state was below 20 events, excluding persistence within the high state. Compare the five-state probabilities with the training frequency conditional on the preceding state being below 20. Count each transition across this threshold, with no claim that it is a verified biological burst.
+3. The 50 ms model missed long quiet windows. Learn a separate three-state chain on one-second counts (0–49, 50–499, 500 or more), using the same training duration and smoothing. For each generated second draw 20 individual 50 ms channel vectors from training seconds in that state. Start at the last training state. Compare medians and the 90th percentile of 10-second event rates to the primary scores, with no further parameter adjustment. This is an empirical resampling model.
