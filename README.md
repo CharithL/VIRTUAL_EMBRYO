@@ -2,9 +2,9 @@
 
 **Can the sensory consequences of movement change which neural connections form and survive?** CHARITH investigates how virtual progenitors differentiate, how axons select targets, and how spontaneous activity and sensory experience shape a developing circuit.
 
-## Proposed research workflow
+## Research workflow
 
-The [CHARITH–HIMARI proposal](research/proposals/charith-himari/) describes how published mechanisms could enter the simulator and how to decide whether they improve developmental predictions. The [GitHub handoff guide](research/proposals/charith-himari/github-handoff.md) includes a sample research request and review process for ChatGPT and Claude Code. Automation is not enabled by these documents.
+The [CHARITH–HIMARI proposal](research/proposals/charith-himari/) describes how published mechanisms could enter the simulator and how to decide whether they improve developmental predictions. The [GitHub handoff guide](research/proposals/charith-himari/github-handoff.md) includes a sample research request and review process for ChatGPT and Claude Code. See [GitHub communication setup](research/communication/) for the cloud trigger, request and result names, and researcher instructions.
 
 ## Virtual brain organoid
 
