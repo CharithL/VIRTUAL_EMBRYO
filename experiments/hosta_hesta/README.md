@@ -1,5 +1,7 @@
 # CHARITH | HOSTA and HESTA at CS12–13
 
+[Results and limitations](RESULTS.md) · [Reproduction instructions](REPRODUCE.md) · [Additional section analysis](SENSITIVITY.md)
+
 ## Protocol fixed before scoring
 
 Can markers of the human neural tube in HOSTA be detected preferentially in spinal tissue in HESTA? This exploratory, cross-sectional check uses the public data products. It does not test a CS12 → CS13 transition, estimate a single-cell trajectory, or validate simulated function. The two HESTA specimens both have the label CS12–13. Their week labels do not assign them to separate Carnegie stages. We inspected file metadata, the published figure layout and the available genes of the HESTA 3D reconstruction before this protocol. We have not scored any contrasts. No model training.

@@ -15,3 +15,11 @@ python score.py "$DATA" --out "$DATA/results"
 ```
 
 The code verifies four SHA-256 hashes, reads AnnData HDF5 files directly, and uses the HESTA counts layer for both primary specimens. Nonzero calls require a strictly positive entry. The 3D file uses its dense X values. A gene with no detection is distinct from an absent gene column. The image rectangles are recorded in original JPEG coordinates. Fractions in the output with suffix pct are on a 0–100 scale, and pp means percentage points. The 112 rectangles are views of selected fields, not replicate embryos.
+
+Check the percentages independently by reading the positive entries one spatial bin at a time. Run this after generating the primary outputs.
+
+```sh
+python audit.py "$DATA" --out "$DATA/results"
+```
+
+See [the follow-up plan](SENSITIVITY.md) for the additional sections. The [manifest](results/section_sources.csv) records the expected file hashes for that follow-up. All code used Python 3.12.16 in the original run.
