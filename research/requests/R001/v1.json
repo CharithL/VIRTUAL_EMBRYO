@@ -1,0 +1,41 @@
+{
+  "id": "R001",
+  "revision": 1,
+  "mode": "evidence_review_only",
+  "question": "Which human spinal cord datasets have independently labeled later Carnegie stages suitable for forecasting progenitor composition from earlier stages?",
+  "unit": "embryo or donor",
+  "clock": "Carnegie stage as reported by the original study",
+  "starting_sources": [
+    "HOSTA https://doi.org/10.1038/s41556-026-02128-y",
+    "HESTA https://doi.org/10.1038/s41586-026-10545-0",
+    "Rayon et al. 2021 Fig. 1 https://pmc.ncbi.nlm.nih.gov/articles/PMC8353162/",
+    "Human Cell Atlas catalogue https://explore.data.humancellatlas.org/projects/6621c827-b57a-4268-bc80-df4049140193"
+  ],
+  "search_budget": {
+    "papers": 12,
+    "result_prs": 1
+  },
+  "allowed": [
+    "read public literature and study metadata",
+    "propose evidence files in a single result PR"
+  ],
+  "excluded": [
+    "experiments",
+    "tests",
+    "model training",
+    "restricted downloads",
+    "paid compute",
+    "auto-merge"
+  ],
+  "criteria": [
+    "Separate pooled CS12–13 from individual stages and distinguish section depth from elapsed time.",
+    "Distinguish independent donors, repeated sections and overlaps across datasets. Record unknowns explicitly.",
+    "Report the most defensible prediction target, horizon and baseline, or explain the precise gap. No scores."
+  ],
+  "deliverables": [
+    "sources.jsonl",
+    "coverage.csv",
+    "search-log.tsv",
+    "decision.md"
+  ]
+}
