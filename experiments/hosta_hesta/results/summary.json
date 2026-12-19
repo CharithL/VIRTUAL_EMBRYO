@@ -1,0 +1,98 @@
+{
+  "seed": 5613,
+  "draws": 5000,
+  "sha256": {
+    "HOSTA": "7c7f852afbcde146d6d5664e370484e943f54131a47466d2475157c1b6b644cf",
+    "E1": "800665cf6f1c145b7c3f3ed06dea9829801c5d6cee41c8d41ac29dcc2311e579",
+    "E2": "30aa637d8e1dbb9554defa1d1eaa1c024b84c82858ed5e7321f03dd73de36051",
+    "3D": "1df31411539f835667f22ab4d59dfaac1c477a94fb9e3381cf25283de64b7913"
+  },
+  "common_genes": [
+    "PAX3",
+    "PAX6",
+    "SHH",
+    "WNT3A",
+    "DBX1",
+    "PAX7",
+    "FOXA2",
+    "NKX2-2",
+    "NKX6-1",
+    "OLIG2",
+    "IGFBP5",
+    "PTN",
+    "NEUROG1",
+    "NOTCH1",
+    "OTP",
+    "SFRP2",
+    "SFRP1",
+    "STMN2",
+    "ISL2",
+    "ISL1",
+    "NEUROD4",
+    "PTPRZ1",
+    "LHX5",
+    "PHOX2A",
+    "PTCH1",
+    "ZIC1",
+    "MNX1",
+    "ZIC2"
+  ],
+  "sections": {
+    "E1": {
+      "shape": [
+        6824,
+        36612
+      ],
+      "labels": {
+        "Spinal Cord": 1174,
+        "Primitive Gut": 1055,
+        "Mesenchyme": 480,
+        "Somite": 987,
+        "Erythroblasts": 852,
+        "Heart": 520,
+        "Mesonephron": 208,
+        "Branchial Arch": 304,
+        "Cavity": 493,
+        "Pharyngeal": 203,
+        "Ganglion": 419,
+        "Inner Ear": 129
+      },
+      "missing": [],
+      "source": "layers/counts"
+    },
+    "E2": {
+      "shape": [
+        13257,
+        42266
+      ],
+      "labels": {
+        "Surface Ectoderm": 1622,
+        "Somite": 1804,
+        "Erythroblasts": 419,
+        "Spinal Cord": 2180,
+        "Primitive Gut": 904,
+        "Pancreas Bud": 278,
+        "Pharyngeal": 329,
+        "Brain": 843,
+        "Lung Primordium": 313,
+        "Branchial Arch": 306,
+        "Meninges": 1055,
+        "Inner Ear": 109,
+        "Limb Ectoderm": 688,
+        "Hepatic Diverticulum": 164,
+        "Notochord": 378,
+        "Neural Crest": 435,
+        "Heart": 941,
+        "Mesonephron": 281,
+        "Cloaca": 208
+      },
+      "missing": [],
+      "source": "layers/counts"
+    }
+  },
+  "joint_criterion": false,
+  "between_embryos": {
+    "primary": 0.7646414887794198,
+    "all_others": 0.7279693486590039
+  }
+}
