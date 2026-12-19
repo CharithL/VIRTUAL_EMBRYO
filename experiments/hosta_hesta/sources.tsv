@@ -1,0 +1,5 @@
+id	file	url
+HOSTA	fig14.jpg	https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41556-026-02128-y/MediaObjects/41556_2026_2128_Fig14_ESM.jpg
+E1	CS12-13_E1S3_HESTA.h5ad	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9629nnn/GSM9629292/suppl/GSM9629292_CS12-13_E1S3_HESTA.h5ad
+E2	CS12-13_E2S3_HESTA.h5ad	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9629nnn/GSM9629296/suppl/GSM9629296_CS12-13_E2S3_HESTA.h5ad
+3D	CS12-13_E2_3D_HESTA.h5ad	https://dbftp.genomics.cn/pub/SciRAID/stomics/STDS0000394/stomics/CS12-13_E2_3D_HESTA.h5ad
