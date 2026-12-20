@@ -1,0 +1,15 @@
+test_bootstrap_and_transfer (test_validation.Validation.test_bootstrap_and_transfer) ... ok
+test_constant (test_validation.Validation.test_constant) ... ok
+test_grid (test_validation.Validation.test_grid) ... ok
+test_grouping (test_validation.Validation.test_grouping) ... ok
+test_late_leak_and_invalid_inputs (test_validation.Validation.test_late_leak_and_invalid_inputs) ... ok
+test_linear (test_validation.Validation.test_linear) ... ok
+test_lock_tampering_and_plot (test_validation.Validation.test_lock_tampering_and_plot) ... ok
+test_missing_and_dense (test_validation.Validation.test_missing_and_dense) ... ok
+test_private_split_and_blocking (test_validation.Validation.test_private_split_and_blocking) ... ok
+test_slowing (test_validation.Validation.test_slowing) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.068s
+
+OK

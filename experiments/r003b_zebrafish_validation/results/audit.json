@@ -1,0 +1,64 @@
+{
+  "decisions": [],
+  "eligible": [],
+  "reference": {
+    "archived_split_sha256": {
+      "early": "e36489356d4bce2bc2ea3681beee0405c8c3050cfbc3b2635b5857ba6a377228",
+      "late": "c6e614a5c14f7a894ad0224bd29f3410e9769015b3a4d85a3a135695ce793f8d"
+    },
+    "clocks": [
+      {
+        "columns_1based": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "complete_integer_rows": 16,
+        "header_row": 3,
+        "matched_old": 16,
+        "sheet": "Figure 1b"
+      }
+    ],
+    "distinct_old_series": 16,
+    "excluded_arbors": 16,
+    "excluded_larvae": 15,
+    "sha256": "ee27135a56985bb9600e6653e10a895c1ff35b4cf09fbfecb725534a3441dd5f",
+    "sheets": [
+      "Figure 1b",
+      "Figure 1c,d",
+      "Figure 1e,f",
+      "Figure 1g",
+      "Figure 2c",
+      "Figure 2d,e",
+      "Figure 2f",
+      "Figure 3f",
+      "Figure 3g",
+      "Figure 3h",
+      "Figure 3j",
+      "Figure 4b-d",
+      "Figure 4e-g",
+      "Figure 4h",
+      "Figure S1c",
+      "Figure S2",
+      "Figure S3",
+      "Figure S4b",
+      "Figure S5",
+      "Figure S8a",
+      "Figure S8b",
+      "Figure S8c",
+      "Figure S9e",
+      "Figure S10b-d",
+      "Figure S10e-g",
+      "Figure S11b",
+      "Figure S11c",
+      "Figure S11d-f"
+    ]
+  },
+  "status": "independent validation not performed"
+}
