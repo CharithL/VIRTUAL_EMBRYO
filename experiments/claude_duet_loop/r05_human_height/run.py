@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
-import pyreadr
+import rdata
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from common import RULES, paired_boot, save, sha  # noqa: E402
@@ -24,10 +24,9 @@ def fc(t, y, to, rule):
     return max(0.0, float(a + b * xo))
 
 
-r = pyreadr.read_r(str(RDA))
-age = np.asarray(r["age"]).ravel() if "age" in r else None
-if age is None:
-    raise ValueError("components: " + ",".join(r.keys()))
+g = rdata.read_rda(str(RDA))["growth"]
+r = {k: np.asarray(g[k]) for k in ("hgtm", "hgtf", "age")}
+age = np.asarray(r["age"], float).ravel()
 kids = {}
 for key, sex in (("hgtm", "boy"), ("hgtf", "girl")):
     m = np.asarray(r[key], float)
