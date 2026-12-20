@@ -1,0 +1,11 @@
+# Claude Duet forecast loop | every round, in order
+
+Started 20 December 2026, 03:22 UTC, on branch `claude-duet-experiment` (from main f2f4f2a). Stop at a pass, 09:30 UTC (4:30 AM Toronto), or Charith's word.
+
+**Pass standard (from R003C):** at least 12 complete units and a strictly negative upper 95% endpoint for M2 MAE minus M0 MAE and for M2 MAE minus M1 MAE. Every round is logged here, pass or fail, so any pass can be read against the number of tries. Each round freezes its protocol and pushes its forecast lock before any held-out value is read.
+
+Network note: this run's shell can reach GitHub and PyPI only (figshare, Zenodo, DANDI, OSF, NCBI, EBI and NeuroMorpho are refused), so rounds use data published in public GitHub repositories.
+
+| Round | Question | Data | Rule | Units | Result |
+|---|---|---|---|---:|---|
+| R01 | Adult per-neuron chemical synapse output from three larval stages | Witvliet 2021 C. elegans connectomes, 16/23/27 h → 50 h | R003C M2 vs M0, M1 | 155 | pending |

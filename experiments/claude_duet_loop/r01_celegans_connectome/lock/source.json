@@ -1,0 +1,17 @@
+{
+ "commit": "0646af9d25896ae660f97d462eab2d67282f5625",
+ "file": "tables/synapse_count_matrices.xlsx",
+ "inputs": {
+  "Dataset4": 16,
+  "Dataset5": 23,
+  "Dataset6": 27
+ },
+ "n_post": 224,
+ "n_pre": 180,
+ "repo": "https://github.com/dwitvliet/nature2021",
+ "sha256": "bd725d1f6121abeb8ec08d0b80edad94d9e0fea954a8704ee07c7f4be7cebfe6",
+ "targets": {
+  "Dataset7": 50,
+  "Dataset8": 50
+ }
+}
