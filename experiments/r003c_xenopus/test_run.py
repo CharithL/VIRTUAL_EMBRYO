@@ -25,8 +25,8 @@ class Checks(unittest.TestCase):
         self.assertEqual(norm("Z_1.swc "),norm("Z_1coorUm.swc"))
 
     def test_days(self):
-        self.assertEqual(hours("daily"),([0,24,48],[72]))
-        self.assertEqual(hours("fast"),([0,.5,1,1.5,2],[2.5,3,3.5,4]))
+        self.assertEqual(hours("daily"),[[0,24,48],[72]])
+        self.assertEqual(hours("fast"),[[0,.5,1,1.5,2],[2.5,3,3.5,4]])
         self.assertAlmostEqual(predict([2,4,6],"daily")["M1"][0],8)
         self.assertAlmostEqual(predict([2,6,8],"daily")["M2"][0],9)
         self.assertEqual(predict([15,7,0],"daily")["M1"][0],0)
