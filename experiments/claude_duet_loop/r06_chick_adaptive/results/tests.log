@@ -1,0 +1,10 @@
+source {'url': 'https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/ChickWeight.csv', 'sha256': 'db0256706f76174732c06a29547ba3247debbbaacef488ccc255ba54fac2d703', 'rows': 578, 'chicks_scored': 49}
+primary_M6 {'units': 49, 'mae': {'M0': 17.084, 'M1': 6.701, 'M2': 20.584, 'M6': 10.857}, 'M6_minus_M0': {'diff': -6.226, 'lo': -7.327, 'hi': -5.118}, 'M6_minus_M1': {'diff': 4.157, 'lo': 3.262, 'hi': 5.143}, 'M6_minus_M2': {'diff': -9.727, 'lo': -11.295, 'hi': -8.154}, 'pass': False}
+secondary_M2 {'units': 49, 'mae': {'M0': 17.084, 'M1': 6.701, 'M2': 20.584, 'M6': 10.857}, 'M2_minus_M0': {'diff': 3.501, 'lo': 2.981, 'hi': 4.002}, 'M2_minus_M1': {'diff': 13.883, 'lo': 11.617, 'hi': 16.127}}
+diet_1 {'n': 19, 'M0': 12.519, 'M1': 5.339, 'M2': 15.059, 'M6': 8.097}
+diet_2 {'n': 10, 'M0': 17.589, 'M1': 7.171, 'M2': 21.13, 'M6': 11.254}
+diet_3 {'n': 10, 'M0': 23.589, 'M1': 8.216, 'M2': 28.444, 'M6': 14.291}
+diet_4 {'n': 10, 'M0': 18.746, 'M1': 7.302, 'M2': 22.677, 'M6': 12.271}
+band_day<=8 {'windows': 98, 'M0': 15.806, 'M1': 6.007, 'M2': 18.589, 'M6': 7.853}
+band_day10-14 {'windows': 146, 'M0': 17.247, 'M1': 6.126, 'M2': 21.2, 'M6': 10.476}
+band_day16-21 {'windows': 185, 'M0': 18.384, 'M1': 7.707, 'M2': 22.108, 'M6': 13.124}
