@@ -1,0 +1,25 @@
+{
+ "code": "41beffe69b521f1216388f09f51f5f3849a8669f",
+ "cutoff_h": 48,
+ "draws": 20000,
+ "files": {
+  "early.csv": "8f5b4ce642000e5ce010b0aacf734a37e26d35eb732c1ee2dfb1bf4c3fb58bee",
+  "folds.csv": "6d797cf11090e9e3bf75088b6d9bd4a8e03d0006770c159340471125fed3fd3b",
+  "predictions.csv": "1ff986d29231ead09f8531b471d56cc07aa39781d757f5c4b1215ec62e426c8a",
+  "sources.csv": "0702d4913facbdb27f1263aff0615398cac23d01147eb9b635706ea64cb3ab18"
+ },
+ "historical_predictions": "5a2df5c12c52bf11ec7ef34079e4e53fb36c95e68c6c2bd815c5cad0224b1d05",
+ "horizon_h": 24,
+ "label_access": "other folds only",
+ "scripts": {
+  "PROTOCOL.md": "9d049b08f3c1d0bdaaca2f0c32fcd364aea10bbe8ba6f83573addac6510a316d",
+  "d.py": "791130e619bd6332e7742327661362ce345f70add01d0d10b2759c791d170b2f",
+  "evaluate.py": "951c62476b6a57bcb643000907e46a5013589d8c1bc251ab4f0db8d135aa2e8b",
+  "requirements.txt": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197",
+  "test_d.py": "13bd708e3b621835b98ee21b63dc305a6db1eb9ba64559d91f24135e6bb8543d"
+ },
+ "seed": 20261220,
+ "source": "db6db940aaedc6472ca599863153c378151cd1e58ea3c8be5cee2ef6586310f7",
+ "target": "day 4 cable length um",
+ "trajectory_count": 37
+}

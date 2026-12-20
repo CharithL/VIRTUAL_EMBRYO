@@ -1,0 +1,20 @@
+{
+  "code_commit": "41beffe69b521f1216388f09f51f5f3849a8669f",
+  "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12217950.1/41467_2025_60825_MOESM4_ESM.xlsx",
+  "source_sha256": "0604afdb0c35f48794191a9b544a458e5793e1b0c3b07641b9561d4a8b25336d",
+  "code": {
+    "E.py": "341a6dd9c033077a146eb63f929789f86bbab2c02dc6995e66bec8440f92c79a",
+    "test_E.py": "d2665a2cb30c88cc6073bcb12a3c888606ec9df12c5214e6d2b1e573996d510d",
+    "README.md": "4c7e5bf7db4470f62014eead186a849f32c0453e4005227dcc775994c0e493eb",
+    "sources.csv": "d3106a85cd44db81c5a4d930018b4f7598b9adbd85a198379b51b001f4841fd6",
+    "requirements.txt": "8340c0d34806461019ba3a4e2d48c0a1b38c714f210bd1670bfccdd0db9bc3b8"
+  },
+  "mice": 8,
+  "cells": 14,
+  "transitions": 28,
+  "seed": 30305,
+  "files": {
+    "eligibility.csv": "08fc87b7824164259742ef299d1eb686e54bfa2662b6a5d57353c7d13117a753",
+    "predictions.csv": "f49976c69870427ef1470e7c2c282d8226f28546badbec59bb59626374264e63"
+  }
+}
