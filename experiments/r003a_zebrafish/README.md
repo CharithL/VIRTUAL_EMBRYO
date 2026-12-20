@@ -1,5 +1,7 @@
 # R003A · Forecasting presynaptic puncta in zebrafish
 
+[**Observed results**](results/README.md) · [Frozen predictions](results/LOCK.md) · [Illustrated report](results/CHARITH-R003A-results.pdf)
+
 **Question.** Can a 24-hour timing term improve a straight-line forecast of a retinal ganglion cell's punctum count 12 hours ahead? This is an exploratory retrospective time split. The publication already describes a daily pattern. The primary analysis forecasts the future of observed arbors. It does not estimate accuracy in a new cohort.
 
 ## Evidence and split fixed before execution
