@@ -1,0 +1,17 @@
+{
+ "paper": "https://doi.org/10.1038/s41598-023-39951-4",
+ "pmcid": "PMC10435543",
+ "sha256": "9cd19febeaba6fd543c7ba68e9e6b6971d5dffa592493a7d5b27e9c197ef1ec1",
+ "sheets": {
+  "length": [
+   "Fig 1C immature",
+   "Fig 1C mature"
+  ],
+  "tips": [
+   "Fig 1D immature",
+   "Fig 1D mature"
+  ]
+ },
+ "units": 23,
+ "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10435543.1/41598_2023_39951_MOESM1_ESM.xlsx"
+}
