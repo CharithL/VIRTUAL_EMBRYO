@@ -1,0 +1,34 @@
+{
+  "origin": "curated",
+  "query": "CH12-001 | manual retrieval of methods excerpts from known reports for parser checks",
+  "retrieved": "2026-12-20",
+  "records": [
+    {
+      "source": "PLOS Biology",
+      "id": "journal.pbio.3002070",
+      "doi": "10.1371/journal.pbio.3002070",
+      "title": "BDNF signaling in correlation-dependent structural plasticity in the developing visual system",
+      "locator": "Results, paragraph referencing Fig 3A–3C",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002070",
+      "text": "daily imaging over 4 days of contralaterally projecting RGC axons co-electroporated with EGFP and p75-MO or TrkB-MO"
+    },
+    {
+      "source": "PMC",
+      "id": "PMC10238477",
+      "doi": "10.1038/s41467-023-38973-w",
+      "title": "Circadian regulation of developmental synaptogenesis via the hypocretinergic system",
+      "locator": "Figure 1a caption, imaging schedule",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238477/",
+      "text": "imaged every 6 hrs for 2 days from light onset (ZT0) at 4 dpf"
+    },
+    {
+      "source": "PMC",
+      "id": "PMC12756532",
+      "doi": "10.1002/dneu.70007",
+      "title": "Parallel Morphological and Functional Development in the Xenopus Retinotectal System",
+      "locator": "Results, imaging sessions referencing Figure 1a,c",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12756532/",
+      "text": "two-photon calcium imaging on tadpoles at Stages 45–46, then again at Stage 48 to compare developmental differences in the same animals"
+    }
+  ]
+}

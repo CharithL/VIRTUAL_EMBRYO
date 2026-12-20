@@ -2,7 +2,7 @@
 
 **Phase 1 discovers reports. Phase 2 extracts evidence that a reviewer can trace to a source.** The first question is whether early molecular condition, anatomy and activity can be linked to later development in the same animal. The long-term goal remains a human day-56 simulator. A result from a developing animal circuit is a lead for that goal, never an automatic human parameter.
 
-[Source review with pinned code](REPOSITORIES.md) · [Architecture and decision rules](DESIGN.md) · [Earlier project proposal](../proposals/charith-himari/README.md)
+[Run the intake tool](INTAKE.md) · [Source review with pinned code](REPOSITORIES.md) · [Architecture and decision rules](DESIGN.md) · [Earlier project proposal](../proposals/charith-himari/README.md)
 
 ## The decision that drives the design
 

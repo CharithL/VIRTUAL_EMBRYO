@@ -1,0 +1,28 @@
+{
+  "id": "CH12-001",
+  "version": 1,
+  "question": "Which reports link anatomy, activity or treatment to a repeated observation in an identified developing visual circuit?",
+  "unit": "animal, with cells nested inside",
+  "scope": [
+    "Xenopus",
+    "zebrafish"
+  ],
+  "endpoints": [
+    "retinal axon structure",
+    "tectal dendrite structure",
+    "presynaptic puncta",
+    "visually evoked activity"
+  ],
+  "exposure": "Development only. The seed study findings are known. No forecast eligibility granted.",
+  "provider": "Europe PMC",
+  "query": "(Xenopus OR zebrafish) AND (retinotectal OR \"optic tectum\") AND (development OR growth) AND (imaging OR synaptogenesis)",
+  "page_size": 25,
+  "max_pages": 2,
+  "exclusions": [
+    "unresolvable source identity",
+    "no documented permission to export source material",
+    "no verified independent specimen link for a forecast"
+  ],
+  "stop": "Stop at the page budget or the last cursor. Retain inaccessible and empty runs separately.",
+  "review": "Every match needs source verification. No automatic clinical, causal, parameter or specimen eligibility."
+}
