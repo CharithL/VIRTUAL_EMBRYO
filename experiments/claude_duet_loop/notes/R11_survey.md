@@ -1,4 +1,4 @@
-# After R11: what to test next (survey, 20 Dec 2026 04:55–05:25 UTC)
+# After R11: what to test next (survey, 20 Dec 2026 04:30–04:37 UTC)
 
 **What R11 showed.** In zebrafish oligodendrocytes imaged every 5 minutes, sheath number rises for a few hours, peaks, then levels off or falls. Holding the last value won easily; the slowing rule beat only the straight line. Its fixed 24-hour half-life is far slower than a process that peaks within hours, so on that time scale it behaves almost like a line.
 

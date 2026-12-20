@@ -1,0 +1,10 @@
+{
+ "adult_growth.csv": {
+  "sha256": "005ca0f3503827afac7715b16184c459d3298a3a4ac6002a9dc7b6f9fd7e7cb9",
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/fishdata/adult_growth.csv"
+ },
+ "adults.csv": {
+  "sha256": "2b10da58091de7db5a534ff2d444c65a4c7b349e413d4fbc544741f54d85f677",
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/fishdata/adults.csv"
+ }
+}

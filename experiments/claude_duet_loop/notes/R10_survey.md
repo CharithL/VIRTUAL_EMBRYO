@@ -1,4 +1,4 @@
-# After R10: what to test next (survey, 20 Dec 2026 04:28–04:40 UTC)
+# After R10: what to test next (survey, 20 Dec 2026 04:20–04:28 UTC)
 
 **What R10 showed.** Per-cell neurite volume in the C. elegans connectomes passed against both comparators, as the synapse totals did in R01. Both are large totals that are still growing but slowing by the adult stage. All three C. elegans passes or near-passes (R01, R02, R10) come from the same eight animals, so they are not independent replications.
 
