@@ -1,0 +1,23 @@
+{
+  "study": "Du et al. (2023). Circadian regulation of developmental synaptogenesis via the hypocretinergic system. Nature Communications 14, 3195.",
+  "paper": "https://doi.org/10.1038/s41467-023-38973-w",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10238477.1/41467_2023_38973_MOESM3_ESM.xlsx",
+  "sha256": "ee27135a56985bb9600e6653e10a895c1ff35b4cf09fbfecb725534a3441dd5f",
+  "sheet": "Figure 1b",
+  "block": "Number under LDLD",
+  "row_range": [4,19],
+  "labels": "B4:B19",
+  "train": "C4:G19",
+  "test": "H4:K19",
+  "hours_from_light_onset_at_4_dpf": [0,6,12,18,24,30,36,42,48],
+  "target": "Sypb-EGFP punctum count per retinal ganglion cell axon arbor",
+  "n_arbors": 16,
+  "n_larvae": 15,
+  "grouping": "Unknown doubled larva. Evaluate every possible shared pair of arbors, never assume 16 independent fish.",
+  "primary_hour": 36,
+  "primary_contrast": "M3 minus M1 absolute error, negative favors M3",
+  "rate_half_life_hours": 24,
+  "phase_period_hours": 24,
+  "bootstrap": {"draws": 5000, "seed": 20261219}
+}
