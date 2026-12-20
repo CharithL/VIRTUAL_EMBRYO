@@ -56,5 +56,9 @@
   "minimum_clusters": 12,
   "draws": 10000,
   "seed": 20261219,
-  "approved_cohorts": []
+  "approved_cohorts": [],
+  "archived_split_sha256": {
+    "early": "e36489356d4bce2bc2ea3681beee0405c8c3050cfbc3b2635b5857ba6a377228",
+    "late": "c6e614a5c14f7a894ad0224bd29f3410e9769015b3a4d85a3a135695ce793f8d"
+  }
 }

@@ -14,7 +14,7 @@ python -m unittest -v
 python audit.py private/du.xlsx private/audit.json
 ```
 
-The audit prints no measurements. Compare the report with the committed audit using cmp. Hash and eligibility failures must be resolved before proceeding. Never export working data or subject identifiers. The workbook belongs to Du et al., [2023](https://doi.org/10.1038/s41467-023-38973-w), CC BY 4.0.
+The audit prints no measurements. It reproduces the two CSV hashes using [R003A serialization](https://github.com/CharithL/VIRTUAL_EMBRYO/blob/0a8194a55f387f8797b18d7953fe2801b9f68d5e/experiments/r003a_zebrafish/data.py) and checks against [LOCK.md](https://github.com/CharithL/VIRTUAL_EMBRYO/blob/0a8194a55f387f8797b18d7953fe2801b9f68d5e/experiments/r003a_zebrafish/results/LOCK.md) and [scores.json](https://github.com/CharithL/VIRTUAL_EMBRYO/blob/0a8194a55f387f8797b18d7953fe2801b9f68d5e/experiments/r003a_zebrafish/results/scores.json). Compare the report with the committed audit using cmp. Hash and eligibility failures must be resolved before proceeding. Never export working data or subject identifiers. The workbook belongs to Du et al., [2023](https://doi.org/10.1038/s41467-023-38973-w), CC BY 4.0.
 
 ## If a new cohort becomes available
 

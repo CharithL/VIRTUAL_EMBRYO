@@ -1,6 +1,8 @@
 """Private custodian step. Emit metadata only, never display measurements."""
 import argparse
 import csv
+from hashlib import sha256
+from io import StringIO
 from collections import Counter, defaultdict
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
@@ -35,6 +37,20 @@ def clock(row):
             prev = t
 
 
+def archive_check(raw):
+    """Recreate the exact R003A CSV serialization in memory without printing counts."""
+    hashes = {}
+    for part, times, cols in [("early", EARLY, slice(1,6)), ("late", LATE, slice(6,10))]:
+        buf = StringIO(newline="")
+        writer = csv.writer(buf, lineterminator="\n")
+        writer.writerow(["sheet_row", "cell", *times])
+        for idx, row in enumerate(raw, start=4):
+            writer.writerow([idx, str(row[0]).strip(), *row[cols]])
+        hashes[part] = sha256(buf.getvalue().encode("utf-8")).hexdigest()
+    require(hashes == SPEC["archived_split_sha256"], "Mismatch with frozen R003A split")
+    return hashes
+
+
 def workbook(path):
     ref = SPEC["excluded"]
     require(digest(path) == ref["sha256"], "Du workbook hash mismatch")
@@ -67,6 +83,7 @@ def workbook(path):
                     and r["columns_1based"] == list(range(3,12))
                     and r["matched_old"] == 16 for r in blocks), "Reference grid mismatch")
         return old, dict(sha256=ref["sha256"], sheets=sheets, clocks=blocks,
+                         archived_split_sha256=archive_check(raw),
                          excluded_arbors=len(raw), excluded_larvae=ref["n_larvae"],
                          distinct_old_series=len(old))
     finally:
