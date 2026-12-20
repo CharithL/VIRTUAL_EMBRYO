@@ -1,0 +1,12 @@
+test_bad_geometry (test_run.Checks.test_bad_geometry) ... ok
+test_bootstrap (test_run.Checks.test_bootstrap) ... ok
+test_days (test_run.Checks.test_days) ... ok
+test_horizon_aggregation (test_run.Checks.test_horizon_aggregation) ... ok
+test_id (test_run.Checks.test_id) ... ok
+test_no_future_input (test_run.Checks.test_no_future_input) ... ok
+test_tree (test_run.Checks.test_tree) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.026s
+
+OK
