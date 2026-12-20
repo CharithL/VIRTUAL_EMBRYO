@@ -1,0 +1,15 @@
+{
+ "commit": "0646af9d25896ae660f97d462eab2d67282f5625",
+ "repo": "https://github.com/dwitvliet/nature2021",
+ "sha256": {
+  "data/physical_contact/Dataset4_adjacency.csv": "e1ea0f9450d2e48b5e692fa0e04e89cbb33f93b15edbc0e753f16fca7fa18184",
+  "data/physical_contact/Dataset4_volumes.csv": "fd2055ebb113bb966e99e03dc4c003debf40be93c7f3c5a195c56a96a3055435",
+  "data/physical_contact/Dataset5_adjacency.csv": "a220fc9197d57c13fe652b7a5f36f49c78b654c968e5627989f4579e2abd4bcd",
+  "data/physical_contact/Dataset5_volumes.csv": "175c9e1ce1d03b62b49ecb99372cc621957984cdd2de3b6a9cd3664c2d64e1b7",
+  "data/physical_contact/Dataset6_adjacency.csv": "f211c2671b0bbb2d61f71694de28b8395b66b00bb8ccdfcfe0c89ff583d827f4",
+  "data/physical_contact/Dataset6_volumes.csv": "ce18320180988a94404b4854f96cf92a140da1726d3d85116de8113ff01c0fa1",
+  "data/physical_contact/Dataset8_adjacency.csv": "0980d0cc9ff7585cfb332a5bc10fb7cab537ded8fcca3e5d174554da827c2848",
+  "data/physical_contact/Dataset8_volumes.csv": "dcabba158bce35b220ef94033f068d83f0b86002eb2ddc118b368783c79df85a"
+ },
+ "units": 205
+}
