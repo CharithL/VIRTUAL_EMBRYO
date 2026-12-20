@@ -1,5 +1,7 @@
 # R002 · Forecasting fly circuit anatomy
 
+[**Results and decision**](results/README.md) · [Predictions saved before scoring](results/LOCK.md)
+
 A retrospective check of [the CHARITH protocol](../../research/proposals/r002/continuous-forecast.md) using [Dombrovski et al., Nature, Fig. 3e](https://doi.org/10.1038/s41586-025-09037-4). The [input manifest](manifest.json) pins the article source ZIP, workbooks, animal counts, split and checksums. No chart tracing. The two workbook copies contain the same experiment and are compared rather than stacked.
 
 The outcome is mean overlap volume in µm³ between LPLC2 axons and giant fiber dendrites. This is cross-sectional. The same row number in different columns does not identify the same fly. Per the caption, each value represents one side per animal. Batch and side labels are absent. We retain every observation, including any zeros.
