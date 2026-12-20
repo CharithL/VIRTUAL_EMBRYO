@@ -1,0 +1,153 @@
+{
+  "summary": {
+    "runs": 1,
+    "failed_pages": 0,
+    "hits": 50,
+    "distinct_work_keys": 50,
+    "located_texts": 49,
+    "distinct_mentions": 10
+  },
+  "candidates": [
+    {
+      "id": "a20d52675e72615b4eba65f8eee1a3751401b9a3aef6c50e52b63a2422fb871e",
+      "work": "doi:10.1002/dneu.70007",
+      "locator": "abstract",
+      "digest": "2c43b661d1d3674e06676c5b2087c0ecaad7e5e6e0b6fceed483eda94dcdb4a6",
+      "field": "assay",
+      "start": 707,
+      "stop": 722,
+      "literal": "calcium imaging",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Check the direct measurement and whether it is a proxy for the target."
+    },
+    {
+      "id": "85a603b1bcfb11f4955c49a9ee066a1413a266e27c9e9c95be4bbb41c016460f",
+      "work": "doi:10.1038/s41592-026-03179-7",
+      "locator": "abstract",
+      "digest": "dd93f514b0289cd1e19910f56ba3b30dbbc3b93c9f94d5139ff73152046d310e",
+      "field": "assay",
+      "start": 108,
+      "stop": 123,
+      "literal": "calcium imaging",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Check the direct measurement and whether it is a proxy for the target."
+    },
+    {
+      "id": "19896fa118a6b653a17417e6d114007d2c8ee4e525db92f46d1f144cf32e8f4d",
+      "work": "doi:10.1101/2025.05.14.654067",
+      "locator": "abstract",
+      "digest": "c3840b2bd9065fe2e506404ba24b720811c81e73858f2dcea94cab395c902294",
+      "field": "assay",
+      "start": 708,
+      "stop": 723,
+      "literal": "calcium imaging",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Check the direct measurement and whether it is a proxy for the target."
+    },
+    {
+      "id": "a1f939005ccf73651a5c315868c542e518ae86a8ba23c60c85f0fbaad74a823f",
+      "work": "doi:10.1117/1.nph.10.4.044408",
+      "locator": "abstract",
+      "digest": "c98faf059b3b491cccf0d248f366b3ea38b47b459a4a5773070b48cb86bc21ce",
+      "field": "assay",
+      "start": 35,
+      "stop": 50,
+      "literal": "calcium imaging",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Check the direct measurement and whether it is a proxy for the target."
+    },
+    {
+      "id": "e1d19a83b70e1e006b71f8ccf0f7c3d288a2e9d3e9dba94fc4b904e6e989d51e",
+      "work": "doi:10.1186/s40662-025-00447-z",
+      "locator": "abstract",
+      "digest": "b1021ed84a64755fc38eec19c80b1a6f2833e4afb1ed7ba25ec22a77ac49af09",
+      "field": "assay",
+      "start": 2527,
+      "stop": 2542,
+      "literal": "calcium imaging",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Check the direct measurement and whether it is a proxy for the target."
+    },
+    {
+      "id": "fbe610c23b23892432fc315e9933356ec84cc0140343872c639c9569f260fbf2",
+      "work": "doi:10.1210/jendso/bvag067",
+      "locator": "abstract",
+      "digest": "2d203f6d11a54c15ad0430cce048ee02b5eb144fdd23e1d6e9358cf4d29e4997",
+      "field": "age_after_fertilization",
+      "start": 1541,
+      "stop": 1546,
+      "literal": "5 dpf",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Verify scope, units and clock in the source."
+    },
+    {
+      "id": "c1589d0be8b326cb1910927600e1861ca83c2303370f74e6a5c054ebada33c32",
+      "work": "doi:10.1371/journal.pgen.1012171",
+      "locator": "abstract",
+      "digest": "ab1ec5f24c2e00654a2ffaa403a844c605ee0288c35807826119375ca1910e00",
+      "field": "assay",
+      "start": 1040,
+      "stop": 1055,
+      "literal": "calcium imaging",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Check the direct measurement and whether it is a proxy for the target."
+    },
+    {
+      "id": "eea978040947dee8a2289c6e1c4ea799030c5c7b890faaac069845deb69cda50",
+      "work": "doi:10.3389/fnmol.2026.1849805",
+      "locator": "abstract",
+      "digest": "f0ba084ba620bd0fd29d9b0fc056a551645af037d6616ed62d0b2fcb94f699b1",
+      "field": "age_after_fertilization",
+      "start": 1092,
+      "stop": 1103,
+      "literal": "3 and 5 dpf",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Verify scope, units and clock in the source."
+    },
+    {
+      "id": "66a45ba195fca539959fff0b8762fad7e98bf32d59d115b4bf45a4ae992d314e",
+      "work": "doi:10.3390/biomedicines14040897",
+      "locator": "abstract",
+      "digest": "bbae339fd0aefefd9053189c797d002d778f7c236d8c10e29ebde8641626bfb7",
+      "field": "age_after_fertilization",
+      "start": 956,
+      "stop": 961,
+      "literal": "7 dpf",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Verify scope, units and clock in the source."
+    },
+    {
+      "id": "9f36c4d3e5a2c170f76421a0989559574dd008430ecde82603a1c9ddff26b8c9",
+      "work": "doi:10.7554/elife.100880",
+      "locator": "abstract",
+      "digest": "ece8ff0df8dad490bc018ab34e124cdce6b402c282193eae955791ba8a6fca71",
+      "field": "assay",
+      "start": 685,
+      "stop": 700,
+      "literal": "calcium imaging",
+      "granularity": "abstract",
+      "review": "pending",
+      "follow_up": "Check the direct measurement and whether it is a proxy for the target."
+    }
+  ],
+  "overlap_review": [
+    {
+      "work_keys": [
+        "doi:10.1002/dneu.70007",
+        "doi:10.1101/2025.05.14.654067"
+      ],
+      "reason": "same normalized title",
+      "next": "Verify publication versions, shared accession and specimen overlap."
+    }
+  ],
+  "eligible_for_forecasting": false
+}

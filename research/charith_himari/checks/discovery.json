@@ -1,0 +1,529 @@
+{
+  "purpose": "Discovery plumbing check. Paper IDs are not specimens or endorsements.",
+  "pages": [
+    {
+      "status": "ok",
+      "page": {
+        "cursor": "*",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "next_cursor": "AoIIQNhzzCg1NTkyMjExMA==",
+        "origin": "Europe PMC",
+        "page": 1,
+        "query": "(Xenopus OR zebrafish) AND (retinotectal OR \"optic tectum\") AND (development OR growth) AND (imaging OR synaptogenesis)",
+        "retrieved": "2026-12-20T10:14:55+00:00",
+        "stop": null,
+        "total": 2191
+      },
+      "code_sha256": "b51dce3ac9b7eb7f454f098fa059dfda0c7135050ae16092a16bb8559e2332fe",
+      "register_canonical_sha256": "4fc5d287ee2e341e3a3803e0cdd296dcd1bd525ac5693607770944a88fbb1242",
+      "digest": "b35df362f58e8604bb570bca90e019bfa152f081487d4f857f0a9a6760f66f37",
+      "digest_scope": "provider response"
+    },
+    {
+      "status": "error",
+      "page": {
+        "cursor": "AoIIQNhzzCg1NTkyMjExMA==",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "error": "HTTPError",
+        "origin": "Europe PMC",
+        "page": 2,
+        "query": "(Xenopus OR zebrafish) AND (retinotectal OR \"optic tectum\") AND (development OR growth) AND (imaging OR synaptogenesis)",
+        "retrieved": "2026-12-20T10:15:04+00:00",
+        "stop": "retrieval_or_parse_error"
+      },
+      "code_sha256": "b51dce3ac9b7eb7f454f098fa059dfda0c7135050ae16092a16bb8559e2332fe",
+      "register_canonical_sha256": "4fc5d287ee2e341e3a3803e0cdd296dcd1bd525ac5693607770944a88fbb1242",
+      "digest": "5183a94de060c82d007d77a0ad8239d546eb3dca15a7c2b1ee806845d983b116",
+      "digest_scope": "error envelope"
+    },
+    {
+      "status": "ok",
+      "page": {
+        "cursor": "AoIIQNhzzCg1NTkyMjExMA==",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "next_cursor": "AoIIQLj2Jig1NTQzMjg0NA==",
+        "origin": "Europe PMC",
+        "page": 2,
+        "query": "(Xenopus OR zebrafish) AND (retinotectal OR \"optic tectum\") AND (development OR growth) AND (imaging OR synaptogenesis)",
+        "retrieved": "2026-12-20T10:16:45+00:00",
+        "stop": "page_budget",
+        "total": 2191
+      },
+      "code_sha256": "9d46b0259c57f981e896a8751782bd3ee8a2131f930c8b6189da194ae8e8edfe",
+      "register_canonical_sha256": "4fc5d287ee2e341e3a3803e0cdd296dcd1bd525ac5693607770944a88fbb1242",
+      "digest": "b86b5279b6e976cab110c0df4018d5f01bafba4e6e3619630642d71c0a7e44fc",
+      "digest_scope": "provider response"
+    }
+  ],
+  "separate_unsuccessful_restart": [
+    {
+      "status": "error",
+      "page": {
+        "cursor": "*",
+        "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "error": "HTTPError",
+        "origin": "Europe PMC",
+        "page": 1,
+        "query": "(Xenopus OR zebrafish) AND (retinotectal OR \"optic tectum\") AND (development OR growth) AND (imaging OR synaptogenesis)",
+        "retrieved": "2026-12-20T10:15:25+00:00",
+        "stop": "retrieval_or_parse_error"
+      },
+      "code_sha256": "b51dce3ac9b7eb7f454f098fa059dfda0c7135050ae16092a16bb8559e2332fe",
+      "register_canonical_sha256": "4fc5d287ee2e341e3a3803e0cdd296dcd1bd525ac5693607770944a88fbb1242",
+      "digest": "a45308ee5b5d2112d4805d48a628ea1a2a933009a1d15f162308431d691138b5",
+      "digest_scope": "error envelope"
+    }
+  ],
+  "hits": [
+    {
+      "run": 1,
+      "position": 1,
+      "source": "MED",
+      "provider_id": "42898804",
+      "work": "doi:10.1080/19768354.2026.2742604",
+      "url": "https://europepmc.org/article/MED/42898804",
+      "abstract_sha256": "d281a564fdcb762eb5d66cab78602c797209174e5953f9299d9a9fd7df4aa224"
+    },
+    {
+      "run": 1,
+      "position": 2,
+      "source": "MED",
+      "provider_id": "42961999",
+      "work": "doi:10.1371/journal.pone.0345903",
+      "url": "https://europepmc.org/article/MED/42961999",
+      "abstract_sha256": "93792c1272250ad7ecbaceba5d28c118a7562f1cecb1322336822ce5a4b8200b"
+    },
+    {
+      "run": 1,
+      "position": 3,
+      "source": "PPR",
+      "provider_id": "PPR1312676",
+      "work": "doi:10.64898/2026.08.28.747855",
+      "url": "https://europepmc.org/article/PPR/PPR1312676",
+      "abstract_sha256": "9b24320fdf913ecbb07b3abf8135f6ed108b94ff519f03c1c3e443805a3dbb6b"
+    },
+    {
+      "run": 1,
+      "position": 4,
+      "source": "MED",
+      "provider_id": "42394964",
+      "work": "doi:10.3389/fnbeh.2026.1806003",
+      "url": "https://europepmc.org/article/MED/42394964",
+      "abstract_sha256": "2498abfc52367afd03592ed327e787b3332e6ad436c74715ff2ae8435228d8be"
+    },
+    {
+      "run": 1,
+      "position": 5,
+      "source": "MED",
+      "provider_id": "41476317",
+      "work": "doi:10.1002/dneu.70007",
+      "url": "https://europepmc.org/article/MED/41476317",
+      "abstract_sha256": "2c43b661d1d3674e06676c5b2087c0ecaad7e5e6e0b6fceed483eda94dcdb4a6"
+    },
+    {
+      "run": 1,
+      "position": 6,
+      "source": "MED",
+      "provider_id": "42643095",
+      "work": "doi:10.1242/jcs.264788",
+      "url": "https://europepmc.org/article/MED/42643095",
+      "abstract_sha256": "2b97519e05cc69d21a24a79fc1739242ff158879d77bfc97d5f47d0587fec267"
+    },
+    {
+      "run": 1,
+      "position": 7,
+      "source": "PPR",
+      "provider_id": "PPR1020211",
+      "work": "doi:10.1101/2025.05.14.654067",
+      "url": "https://europepmc.org/article/PPR/PPR1020211",
+      "abstract_sha256": "c3840b2bd9065fe2e506404ba24b720811c81e73858f2dcea94cab395c902294"
+    },
+    {
+      "run": 1,
+      "position": 8,
+      "source": "MED",
+      "provider_id": "42898176",
+      "work": "doi:10.1016/j.isci.2026.117826",
+      "url": "https://europepmc.org/article/MED/42898176",
+      "abstract_sha256": "5e2742a83e80f7a07ef320555ed082a82d508a6c6990b200f0b91d5a0d41e62b"
+    },
+    {
+      "run": 1,
+      "position": 9,
+      "source": "MED",
+      "provider_id": "42866001",
+      "work": "doi:10.1016/j.nbas.2026.100170",
+      "url": "https://europepmc.org/article/MED/42866001",
+      "abstract_sha256": "25131f4b094aacfda1055aeea80366778734a473a791d1f0bf6b7b3839f8de23"
+    },
+    {
+      "run": 1,
+      "position": 10,
+      "source": "PPR",
+      "provider_id": "PPR1256236",
+      "work": "doi:10.64898/2026.06.17.732896",
+      "url": "https://europepmc.org/article/PPR/PPR1256236",
+      "abstract_sha256": "a8ba6611753cf7c0aa6da2217c5927e1e59b77c65d6d5608ba9a665b9fe77633"
+    },
+    {
+      "run": 1,
+      "position": 11,
+      "source": "MED",
+      "provider_id": "42466317",
+      "work": "doi:10.3389/fnmol.2026.1849805",
+      "url": "https://europepmc.org/article/MED/42466317",
+      "abstract_sha256": "f0ba084ba620bd0fd29d9b0fc056a551645af037d6616ed62d0b2fcb94f699b1"
+    },
+    {
+      "run": 1,
+      "position": 12,
+      "source": "MED",
+      "provider_id": "42584195",
+      "work": "doi:10.1167/iovs.67.10.31",
+      "url": "https://europepmc.org/article/MED/42584195",
+      "abstract_sha256": "3c2fc5b417995d79fe027d8b9e7e612cba49d66ff52b8a43ec2fb174e1ee45bb"
+    },
+    {
+      "run": 1,
+      "position": 13,
+      "source": "MED",
+      "provider_id": "42224358",
+      "work": "doi:10.1371/journal.pgen.1012171",
+      "url": "https://europepmc.org/article/MED/42224358",
+      "abstract_sha256": "ab1ec5f24c2e00654a2ffaa403a844c605ee0288c35807826119375ca1910e00"
+    },
+    {
+      "run": 1,
+      "position": 14,
+      "source": "MED",
+      "provider_id": "42997635",
+      "work": "doi:10.1016/j.isci.2026.117994",
+      "url": "https://europepmc.org/article/MED/42997635",
+      "abstract_sha256": "19f0e20663474f97e2c5bdf8990319b1d6225269cc3f97db9e3eb22c6d61803d"
+    },
+    {
+      "run": 1,
+      "position": 15,
+      "source": "MED",
+      "provider_id": "42633153",
+      "work": "doi:10.1016/j.isci.2026.117212",
+      "url": "https://europepmc.org/article/MED/42633153",
+      "abstract_sha256": "30ec60970690d0464d90435e175bac8a9ef911e265846323263f8865ef48cd6f"
+    },
+    {
+      "run": 1,
+      "position": 16,
+      "source": "MED",
+      "provider_id": "43027350",
+      "work": "doi:10.3390/cells15211993",
+      "url": "https://europepmc.org/article/MED/43027350",
+      "abstract_sha256": "918af3cc82a6b6dabbb4c07bdfdc491226cc3db9748198f4102f5529a4d2cecb"
+    },
+    {
+      "run": 1,
+      "position": 17,
+      "source": "MED",
+      "provider_id": "41582706",
+      "work": "doi:10.1242/dev.205048",
+      "url": "https://europepmc.org/article/MED/41582706",
+      "abstract_sha256": "d5824694996b645a3d7c6c88dcccae088618c2f36264f8bb11ef30d14071bc80"
+    },
+    {
+      "run": 1,
+      "position": 18,
+      "source": "MED",
+      "provider_id": "42847156",
+      "work": "doi:10.1093/gbe/evag237",
+      "url": "https://europepmc.org/article/MED/42847156",
+      "abstract_sha256": "34fe75c384cd05a703a513a2fccee207c7917f982530d5510ec3a97147ec72c0"
+    },
+    {
+      "run": 1,
+      "position": 19,
+      "source": "PPR",
+      "provider_id": "PPR1219478",
+      "work": "doi:10.64898/2026.03.15.711785",
+      "url": "https://europepmc.org/article/PPR/PPR1219478",
+      "abstract_sha256": "03395d1f73adb62b0c75802fe7b722049a6178b6e71c074a4d023229c9729ccb"
+    },
+    {
+      "run": 1,
+      "position": 20,
+      "source": "MED",
+      "provider_id": "42852488",
+      "work": "doi:10.1242/jeb.252665",
+      "url": "https://europepmc.org/article/MED/42852488",
+      "abstract_sha256": "d7e75b4b9b25120345777b3a2fabe994f367de779e008303a512640667f6acc6"
+    },
+    {
+      "run": 1,
+      "position": 21,
+      "source": "MED",
+      "provider_id": "41810938",
+      "work": "doi:10.1093/brain/awag092",
+      "url": "https://europepmc.org/article/MED/41810938",
+      "abstract_sha256": "e26e8a4aa13670d5924036f01d7997bb659e38ee70601f4f92430663909ea96a"
+    },
+    {
+      "run": 1,
+      "position": 22,
+      "source": "MED",
+      "provider_id": "42910024",
+      "work": "doi:10.3389/fncel.2026.1936860",
+      "url": "https://europepmc.org/article/MED/42910024",
+      "abstract_sha256": "629eac417c457bf26f069345907e268288400ecdc33c36703d8a246a10cf4ba7"
+    },
+    {
+      "run": 1,
+      "position": 23,
+      "source": "MED",
+      "provider_id": "42272634",
+      "work": "doi:10.3389/fcell.2026.1753548",
+      "url": "https://europepmc.org/article/MED/42272634",
+      "abstract_sha256": "4c114ff5473dca7392716f37dae0cbb4411a5611e5b4de0cca094696fb8fc5b5"
+    },
+    {
+      "run": 1,
+      "position": 24,
+      "source": "MED",
+      "provider_id": "42426269",
+      "work": "doi:10.1038/s42003-026-10657-3",
+      "url": "https://europepmc.org/article/MED/42426269",
+      "abstract_sha256": "67ef84389d1fbfa2b4e7d25d20d4d81b197c40c24e79cc90fd76fa5054dad17e"
+    },
+    {
+      "run": 1,
+      "position": 25,
+      "source": "MED",
+      "provider_id": "42410656",
+      "work": "doi:10.1186/s12974-026-03948-3",
+      "url": "https://europepmc.org/article/MED/42410656",
+      "abstract_sha256": "cf095c38de524106ccb1a83c78ba51d2e1a8ad1dabe75b3c42624fcc400692de"
+    },
+    {
+      "run": 3,
+      "position": 1,
+      "source": "PPR",
+      "provider_id": "PPR1224043",
+      "work": "doi:10.64898/2026.02.11.705324",
+      "url": "https://europepmc.org/article/PPR/PPR1224043",
+      "abstract_sha256": "f2332bbed4c0cd29d424b62e9ea6f193cda0a86b35cb142591890a9e79867248"
+    },
+    {
+      "run": 3,
+      "position": 2,
+      "source": "MED",
+      "provider_id": "41365899",
+      "work": "doi:10.1038/s41467-025-66543-9",
+      "url": "https://europepmc.org/article/MED/41365899",
+      "abstract_sha256": "f78d4994e89dbc5f472656dd57108f9cf898971984f0005eb2262e8ce680682e"
+    },
+    {
+      "run": 3,
+      "position": 3,
+      "source": "MED",
+      "provider_id": "41978499",
+      "work": "doi:10.1021/acschemneuro.5c00881",
+      "url": "https://europepmc.org/article/MED/41978499",
+      "abstract_sha256": "defc00b003de737a8bb407e002294b78f46a9da3202e2db37c47aea0b3218cf9"
+    },
+    {
+      "run": 3,
+      "position": 4,
+      "source": "MED",
+      "provider_id": "42199118",
+      "work": "doi:10.4103/nrr.nrr-d-25-00948",
+      "url": "https://europepmc.org/article/MED/42199118",
+      "abstract_sha256": null
+    },
+    {
+      "run": 3,
+      "position": 5,
+      "source": "MED",
+      "provider_id": "43116155",
+      "work": "doi:10.1016/j.isci.2026.117967",
+      "url": "https://europepmc.org/article/MED/43116155",
+      "abstract_sha256": "7db253a66179a4c2551fe7b5b483df593c590042454271dadcf400bcdaa057a9"
+    },
+    {
+      "run": 3,
+      "position": 6,
+      "source": "MED",
+      "provider_id": "42601458",
+      "work": "doi:10.1038/s41592-026-03179-7",
+      "url": "https://europepmc.org/article/MED/42601458",
+      "abstract_sha256": "dd93f514b0289cd1e19910f56ba3b30dbbc3b93c9f94d5139ff73152046d310e"
+    },
+    {
+      "run": 3,
+      "position": 7,
+      "source": "MED",
+      "provider_id": "42072438",
+      "work": "doi:10.3390/biomedicines14040897",
+      "url": "https://europepmc.org/article/MED/42072438",
+      "abstract_sha256": "bbae339fd0aefefd9053189c797d002d778f7c236d8c10e29ebde8641626bfb7"
+    },
+    {
+      "run": 3,
+      "position": 8,
+      "source": "PPR",
+      "provider_id": "PPR1273515",
+      "work": "doi:10.21203/rs.3.rs-4356120/v2",
+      "url": "https://europepmc.org/article/PPR/PPR1273515",
+      "abstract_sha256": "f420a245cf7338819018719d4da79c9de168a9ed121cf3b9d5fe56bb91df9834"
+    },
+    {
+      "run": 3,
+      "position": 9,
+      "source": "MED",
+      "provider_id": "37766925",
+      "work": "doi:10.1117/1.nph.10.4.044408",
+      "url": "https://europepmc.org/article/MED/37766925",
+      "abstract_sha256": "c98faf059b3b491cccf0d248f366b3ea38b47b459a4a5773070b48cb86bc21ce"
+    },
+    {
+      "run": 3,
+      "position": 10,
+      "source": "MED",
+      "provider_id": "41462986",
+      "work": "doi:10.3390/biomedicines13122974",
+      "url": "https://europepmc.org/article/MED/41462986",
+      "abstract_sha256": "3e31d183f8b0663c8cdd3335391c7e8f59dc2285b6b2de9eacd830f326073264"
+    },
+    {
+      "run": 3,
+      "position": 11,
+      "source": "MED",
+      "provider_id": "42654274",
+      "work": "doi:10.3390/nu18162694",
+      "url": "https://europepmc.org/article/MED/42654274",
+      "abstract_sha256": "9f64e45bb4c8b3e1bb6df8d6d7b8ccdf291667f9a5424a5af83e37c9852648d3"
+    },
+    {
+      "run": 3,
+      "position": 12,
+      "source": "MED",
+      "provider_id": "41660041",
+      "work": "doi:10.1016/j.ese.2026.100661",
+      "url": "https://europepmc.org/article/MED/41660041",
+      "abstract_sha256": "9ec26206fa1036c27baa4c8960c924590d8c7ed6c719c84c73830e3c7fde4242"
+    },
+    {
+      "run": 3,
+      "position": 13,
+      "source": "MED",
+      "provider_id": "40855517",
+      "work": "doi:10.1186/s40662-025-00447-z",
+      "url": "https://europepmc.org/article/MED/40855517",
+      "abstract_sha256": "b1021ed84a64755fc38eec19c80b1a6f2833e4afb1ed7ba25ec22a77ac49af09"
+    },
+    {
+      "run": 3,
+      "position": 14,
+      "source": "PPR",
+      "provider_id": "PPR1210461",
+      "work": "doi:10.64898/2026.05.12.723532",
+      "url": "https://europepmc.org/article/PPR/PPR1210461",
+      "abstract_sha256": "b91e23c055c6349d3ce838cfdb9d40d87553da93a8ed908a84fb30d10a85f47e"
+    },
+    {
+      "run": 3,
+      "position": 15,
+      "source": "MED",
+      "provider_id": "41957412",
+      "work": "doi:10.1038/s42003-026-09948-6",
+      "url": "https://europepmc.org/article/MED/41957412",
+      "abstract_sha256": "bffbeb5a2d1521ad04a2f24d4c8a756ade91dc3aceb8b9f9a9f1cdf1ec2285aa"
+    },
+    {
+      "run": 3,
+      "position": 16,
+      "source": "PPR",
+      "provider_id": "PPR1226022",
+      "work": "doi:10.64898/2026.02.03.701391",
+      "url": "https://europepmc.org/article/PPR/PPR1226022",
+      "abstract_sha256": "0ad91e6dff0dd410929fe692d9937ef63dde37050e7363c359838379728601a0"
+    },
+    {
+      "run": 3,
+      "position": 17,
+      "source": "MED",
+      "provider_id": "40906103",
+      "work": "doi:10.3390/biology14080934",
+      "url": "https://europepmc.org/article/MED/40906103",
+      "abstract_sha256": "d03a4ae0eb382ba04ff3860d2a81a72d7e40ae745756b2ff14f611055a957178"
+    },
+    {
+      "run": 3,
+      "position": 18,
+      "source": "MED",
+      "provider_id": "42758538",
+      "work": "doi:10.7554/elife.100880",
+      "url": "https://europepmc.org/article/MED/42758538",
+      "abstract_sha256": "ece8ff0df8dad490bc018ab34e124cdce6b402c282193eae955791ba8a6fca71"
+    },
+    {
+      "run": 3,
+      "position": 19,
+      "source": "MED",
+      "provider_id": "42576047",
+      "work": "doi:10.1007/s00359-026-01838-w",
+      "url": "https://europepmc.org/article/MED/42576047",
+      "abstract_sha256": "576f3c7ff6c57ca7d4138ef4405b06e53e446f19172ba61748a2852878af6833"
+    },
+    {
+      "run": 3,
+      "position": 20,
+      "source": "MED",
+      "provider_id": "42131436",
+      "work": "doi:10.1021/acsanm.6c00239",
+      "url": "https://europepmc.org/article/MED/42131436",
+      "abstract_sha256": "4e681830e05eb3e5267f95b98d17e932499b2cff9f53ffc06218d83e8452db97"
+    },
+    {
+      "run": 3,
+      "position": 21,
+      "source": "MED",
+      "provider_id": "41826292",
+      "work": "doi:10.1038/s41467-026-70350-1",
+      "url": "https://europepmc.org/article/MED/41826292",
+      "abstract_sha256": "0f346070e334bb860da536ea8c0340455b93119afb79bb6e869aad56d286912a"
+    },
+    {
+      "run": 3,
+      "position": 22,
+      "source": "MED",
+      "provider_id": "41126894",
+      "work": "doi:10.1016/j.isci.2025.113631",
+      "url": "https://europepmc.org/article/MED/41126894",
+      "abstract_sha256": "f349cccf3918e811569b77af81d87720512477f119b4d5bb9fd62018603aa093"
+    },
+    {
+      "run": 3,
+      "position": 23,
+      "source": "MED",
+      "provider_id": "41819840",
+      "work": "doi:10.1523/jneurosci.1438-24.2025",
+      "url": "https://europepmc.org/article/MED/41819840",
+      "abstract_sha256": "3547ba777e9fe9809550bb283a7c1c73f220c01f22f51c44ffee3a86bfe12566"
+    },
+    {
+      "run": 3,
+      "position": 24,
+      "source": "MED",
+      "provider_id": "42736328",
+      "work": "doi:10.1038/s41598-026-67650-3",
+      "url": "https://europepmc.org/article/MED/42736328",
+      "abstract_sha256": "6ce5b20a24aecff4a1ef371e18285562cef8e133da5045decd29cea123e8cd04"
+    },
+    {
+      "run": 3,
+      "position": 25,
+      "source": "MED",
+      "provider_id": "42051365",
+      "work": "doi:10.1210/jendso/bvag067",
+      "url": "https://europepmc.org/article/MED/42051365",
+      "abstract_sha256": "2d203f6d11a54c15ad0430cce048ee02b5eb144fdd23e1d6e9358cf4d29e4997"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+test_distinct_sections_same_doi (test_intake.IntakeTests.test_distinct_sections_same_doi) ... ok
+test_error_page_is_not_empty_search (test_intake.IntakeTests.test_error_page_is_not_empty_search) ... ok
+test_keep_clocks_separate (test_intake.IntakeTests.test_keep_clocks_separate) ... ok
+test_missing_doi_and_same_title (test_intake.IntakeTests.test_missing_doi_and_same_title) ... ok
+test_missing_location_aborts_page (test_intake.IntakeTests.test_missing_location_aborts_page) ... ok
+test_normalized_title_queues_review_without_merging (test_intake.IntakeTests.test_normalized_title_queues_review_without_merging) ... ok
+test_pagination_budget_and_metadata_only (test_intake.IntakeTests.test_pagination_budget_and_metadata_only) ... ok
+test_repeated_cursor_and_abstract (test_intake.IntakeTests.test_repeated_cursor_and_abstract) ... ok
+test_replay_preserves_hits (test_intake.IntakeTests.test_replay_preserves_hits) ... ok
+test_resume_error_from_failed_page_only (test_intake.IntakeTests.test_resume_error_from_failed_page_only) ... ok
+test_review_is_not_forecast_permission (test_intake.IntakeTests.test_review_is_not_forecast_permission) ... ok
+test_shared_age_units (test_intake.IntakeTests.test_shared_age_units) ... ok
+test_span_and_offsets (test_intake.IntakeTests.test_span_and_offsets) ... ok
+test_unknown_mention (test_intake.IntakeTests.test_unknown_mention) ... ok
+test_unknowns_stay_unknown (test_intake.IntakeTests.test_unknowns_stay_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.015s
+
+OK

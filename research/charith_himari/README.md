@@ -4,6 +4,10 @@
 
 [Run the intake tool](INTAKE.md) · [Source review with pinned code](REPOSITORIES.md) · [Architecture and decision rules](DESIGN.md) · [Earlier project proposal](../proposals/charith-himari/README.md)
 
+## First run
+
+[View the audit and review queue](checks/README.md). The bounded live Europe PMC search retrieved **50 reports**, including 49 abstracts. The parser flagged 10 mentions and a potential preprint/journal pair. The separate three-excerpt check yielded 12 mentions. All are provisional. All 15 software checks passed.
+
 ## The decision that drives the design
 
 Use C1 to describe **what we can observe**, C2 to propose **what could explain it** and DESCARTES to test **what a model actually learned**. HIMARI records each attempted comparison. The research agent can ask for evidence that would change a decision. It cannot award itself a better score by choosing an easier endpoint.
