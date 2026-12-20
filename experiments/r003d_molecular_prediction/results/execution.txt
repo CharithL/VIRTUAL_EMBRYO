@@ -1,0 +1,19 @@
+test_baselines (test_d.Tests.test_baselines) ... ok
+test_geometry (test_d.Tests.test_geometry) ... ok
+test_held_targets_invisible (test_d.Tests.test_held_targets_invisible) ... ok
+test_masks_and_constant_columns (test_d.Tests.test_masks_and_constant_columns) ... ok
+test_modified_lock (test_d.Tests.test_modified_lock) ... ok
+test_resampling (test_d.Tests.test_resampling) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.020s
+
+OK
+Locked 74 rows. Verify remotely before scoring. 8557eab68da96ec26ecd7c61be3af125f1494e3854686095654c9556b88fa60c
+M3 LB -0.758 -20.208 34.337 0.63
+M4 LB 7.095 -6.798 26.893 -5.891
+M5 LB 7.007 -11.407 36.364 -5.818
+M5 M4 -0.088 -19.536 38.577 0.069
+M5 M3 7.765 -3.758 24.44 -6.489
+R003D OK. Both splits, predictions, folds, overall scores and five planned contrasts.
+R003E OK. Both targets, all windows, predictions, mouse-weighted scores and paired contrasts.

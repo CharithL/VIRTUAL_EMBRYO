@@ -1,0 +1,12 @@
+test_constant_column (test_E.Tests.test_constant_column) ... ok
+test_holdout (test_E.Tests.test_holdout) ... ok
+test_identity_and_missingness (test_E.Tests.test_identity_and_missingness) ... ok
+test_weight_and_bias (test_E.Tests.test_weight_and_bias) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.025s
+
+OK
+Locked 8 mice, 14 cells, 28 transitions. STOP for remote verification.
+{'target': 'spines_per_um', 'window': 'pooled', 'mice': 8, 'pairs': 28, 'model': 'F5', 'baseline': 'F4', 'MAE_diff': np.float64(0.00601985050953463), 'MAE_gain_pct': np.float64(-4.594117059033431), 'RMSE_diff': np.float64(0.012154304195029941), 'RMSE_gain_pct': np.float64(-7.048538830419049), 'bias_diff': np.float64(0.004252312248163442), 'lo95': np.float64(-0.0005418552133530305), 'hi95': np.float64(0.018117613490498907), 'lo97_5': np.float64(-0.0006932139942391058), 'hi97_5': np.float64(0.022859711206152773), 'mice_lower_MAE': 3, 'decision': 'inconclusive'}
+{'target': 'ISI_Hz', 'window': 'pooled', 'mice': 8, 'pairs': 28, 'model': 'F5', 'baseline': 'F3_age', 'MAE_diff': np.float64(0.00038687022782953745), 'MAE_gain_pct': np.float64(-5.186315704973499), 'RMSE_diff': np.float64(0.00034764535037740997), 'RMSE_gain_pct': np.float64(-2.4348678307639204), 'bias_diff': np.float64(-1.2032874594008688e-06), 'lo95': np.float64(-0.0002772733738077232), 'hi95': np.float64(0.001163325214803332), 'lo97_5': np.float64(-0.0003301765860332243), 'hi97_5': np.float64(0.0012965999704379104), 'mice_lower_MAE': 4, 'decision': 'inconclusive'}

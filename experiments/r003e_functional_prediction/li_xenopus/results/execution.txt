@@ -1,0 +1,12 @@
+test_holdout (test_li.Test.test_holdout) ... ok
+test_key (test_li.Test.test_key) ... ok
+test_matched (test_li.Test.test_matched) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.027s
+
+OK
+Freeze 19 separate paired records. No shared structural and functional key.
+e28e3575a458fab0168874767602873cbf87aa2b6286b40b44d773e0bce1ed15
+Scored both separate cohorts
+Replay OK
