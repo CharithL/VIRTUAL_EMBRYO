@@ -93,6 +93,34 @@ class IntakeTests(unittest.TestCase):
         self.hit["text"] = "A month later, another group of fish was observed."
         self.assertEqual(self.load()["candidates"], [])
 
+    def test_normalized_title_queues_review_without_merging(self):
+        self.hit["title"] = "Neural architecture and function in developing animals."
+        self.pkt["records"].append(dict(self.hit, id="new", doi="10.1000/different",
+                                         title="Neural architecture and function in developing ANIMALS"))
+        report = self.load()
+        self.assertEqual(len(report["overlap_review"]), 1)
+        self.assertEqual(report["summary"]["distinct_work_keys"], 2)
+
+    def test_shared_age_units(self):
+        self.assertEqual(list(m.candidates("3 and 5 dpf"))[0][3], "3 and 5 dpf")
+
+    def test_resume_error_from_failed_page_only(self):
+        cursors = []
+        def source(params):
+            cursors.append(params["cursorMark"])
+            if len(cursors) == 2:
+                raise TimeoutError()
+            return b'{"nextCursorMark":"2","resultList":{"result":[{"id":"11","source":"MED"}]}}'
+        with self.assertRaises(TimeoutError):
+            m.discover(self.db, self.reg, source)
+        with self.assertRaises(ValueError):
+            m.discover(self.db, dict(self.reg, query="changed"), source, resume=True)
+        m.discover(self.db, self.reg, source, resume=True)
+        self.assertEqual(cursors, ["*", "2", "2"])
+        self.assertEqual(m.report(self.db)["summary"]["failed_pages"], 1)
+        with self.assertRaises(ValueError):
+            m.discover(self.db, self.reg, source, resume=True)
+
     def test_keep_clocks_separate(self):
         fields = [x[0] for x in m.candidates("every 6 hrs from light onset (ZT0) at 4 dpf")]
         self.assertEqual(fields, ["sampling_interval", "clock_origin", "age_after_fertilization"])

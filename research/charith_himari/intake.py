@@ -1,6 +1,8 @@
 """Read-only literature discovery and append-only evidence intake. Python 3.11+."""
 import argparse
+from collections import defaultdict
 import hashlib
+from html import unescape
 import json
 from pathlib import Path
 import re
@@ -10,7 +12,7 @@ from datetime import datetime, timezone
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-VERSION = "ch12.1"
+VERSION = "ch12.2"
 BASE = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
 HERE = Path(__file__).resolve().parent
 REGISTER = HERE / "register.json"
@@ -48,7 +50,7 @@ RULES = {
     "sampling_interval": r"\b(?:every\s+\d+(?:\.\d+)?\s*(?:h|hr|hrs|hours?|min|minutes?|days?)|daily)(?!\w)",
     "observation_duration": r"\b(?:over|for)\s+\d+\s+(?:days?|hours?|hrs?)(?!\w)",
     "clock_origin": r"\blight onset(?:\s*\(ZT0\))?",
-    "age_after_fertilization": r"\b\d+(?:\s*[-–]\s*\d+)?\s*dpf\b",
+    "age_after_fertilization": r"\b\d+(?:\s*(?:[-–,]|(?:and|or)\b)\s*\d+)*\s*dpf\b",
     "developmental_stage": r"\bstages?\s+\d+(?:\s*[-–]\s*\d+)?\b",
     "treatment_label": r"\b(?:p75|TrkB|CTRL)[-‐]MO\b",
     "assay": r"\b(?:calcium imaging|Sypb[-‐]EGFP)\b",
@@ -151,11 +153,21 @@ def fetch_page(params):
     return raw
 
 
-def discover(db, reg, fetch=fetch_page):
-    cursor, seen = "*", set()
+def discover(db, reg, fetch=fetch_page, resume=False):
+    cursor, seen, start = "*", set(), 1
     if not (1 <= reg["max_pages"] <= 20 and 1 <= reg["page_size"] <= 100):
         raise ValueError("review page budget")
-    for page in range(1, reg["max_pages"] + 1):
+    if resume:
+        last = db.execute("SELECT * FROM runs WHERE origin='Europe PMC' ORDER BY id DESC LIMIT 1").fetchone()
+        if not last or last["status"] != "error" or last["registry_hash"] != sha(pack(reg)):
+            raise ValueError("resume requires a failed search with unchanged register")
+        previous = json.loads(last["meta"])
+        cursor, start = previous["cursor"], previous["page"]
+        if not isinstance(cursor, str) or not 1 <= start <= reg["max_pages"]:
+            raise ValueError("invalid cursor or page")
+        if start > 1:
+            seen.add("*")
+    for page in range(start, reg["max_pages"] + 1):
         seen.add(cursor)
         params = dict(query=reg["query"], format="json", resultType="core",
                       pageSize=reg["page_size"], cursorMark=cursor)
@@ -172,7 +184,8 @@ def discover(db, reg, fetch=fetch_page):
             pkt.update(records=rows, total=obj.get("hitCount"), next_cursor=nxt, stop=stop)
             ingest(db, reg, pkt, sha(raw))
         except (OSError, ValueError, TypeError, AttributeError, KeyError) as exc:
-            pkt.update(records=[], error=type(exc).__name__, stop="retrieval_or_parse_error")
+            pkt.update(records=[], error=type(exc).__name__, http_status=getattr(exc, "code", None),
+                       stop="retrieval_or_parse_error")
             ingest(db, reg, pkt, sha(raw) if raw is not None else None)
             raise
         if stop:
@@ -186,6 +199,19 @@ def review(db, mid, disposition, reviewer, rationale):
     with db:
         db.execute("INSERT INTO decisions VALUES(NULL,?,?,?,?,?)",
                    (mid, disposition, reviewer, rationale, now()))
+
+
+def overlap_queue(db):
+    """Suggest review across identifiers. Never assert cohort equality from title alone."""
+    groups = defaultdict(set)
+    for work, title in db.execute("SELECT DISTINCT work,title FROM hits WHERE title IS NOT NULL"):
+        plain = re.sub(r"<[^>]*>", " ", unescape(title)).casefold()
+        words = re.findall(r"\w+", plain)
+        if len(words) >= 5:
+            groups[" ".join(words)].add(work)
+    return [{"work_keys": sorted(keys), "reason": "same normalized title",
+             "next": "Verify publication versions, shared accession and specimen overlap."}
+            for _, keys in sorted(groups.items()) if len(keys) > 1]
 
 
 def report(db):
@@ -205,7 +231,8 @@ def report(db):
         row = dict(x)
         row["follow_up"] = PROMPTS.get(row["field"], "Verify scope, units and clock in the source.")
         rows.append(row)
-    return dict(summary=summary, candidates=rows, eligible_for_forecasting=False)
+    return dict(summary=summary, candidates=rows, overlap_review=overlap_queue(db),
+                eligible_for_forecasting=False)
 
 
 def main():
@@ -213,7 +240,7 @@ def main():
     p.add_argument("--db", type=Path, required=True)
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("import").add_argument("file", type=Path)
-    sub.add_parser("discover")
+    sub.add_parser("discover").add_argument("--resume", action="store_true")
     sub.add_parser("report")
     reviewer = sub.add_parser("review")
     for name in ("id", "disposition", "reviewer", "rationale"):
@@ -226,7 +253,7 @@ def main():
             raw = args.file.read_bytes()
             ingest(db, reg, json.loads(raw), sha(raw))
         elif args.cmd == "discover":
-            discover(db, reg)
+            discover(db, reg, resume=args.resume)
         elif args.cmd == "review":
             review(db, args.id, args.disposition, args.reviewer, args.rationale)
         print(json.dumps(report(db), ensure_ascii=False, indent=2))

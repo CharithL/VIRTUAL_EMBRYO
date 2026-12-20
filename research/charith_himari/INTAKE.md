@@ -21,6 +21,8 @@ If the provider is unreachable the command exits with an error and the local run
 
 ## Review
 
+After a failed live page use `python intake.py --db live.sqlite discover --resume` with the original question register. The retry starts from the most recent failed cursor and retains the initial page limit. The failed page stays in the ledger. A historical error count is not a count of outstanding gaps. Start a fresh database when evaluating revised rules over all records, since a resume does not re-parse earlier pages. Separate DOI keys with identical normalized titles of at least five words generate an overlap review task. A reviewer still has to determine whether they share data.
+
 A report lists candidate IDs, literal matches and character offsets in the captured text (zero-based, end exclusive). Inspect the original source and its scope independently. With the full ID assigned to the shell variable MENTION_ID, add a decision.
 
 ```sh
