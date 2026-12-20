@@ -8,4 +8,6 @@ Network note: this run's shell can reach GitHub and PyPI only (figshare, Zenodo,
 
 | Round | Question | Data | Rule | Units | Result |
 |---|---|---|---|---:|---|
-| R01 | Adult per-neuron chemical synapse output from three larval stages | Witvliet 2021 C. elegans connectomes, 16/23/27 h → 50 h | R003C M2 vs M0, M1 | 155 | pending |
+| R01 | Adult per-neuron chemical synapse output from three larval stages | Witvliet 2021 C. elegans connectomes, 16/23/27 h → 50 h | R003C M2 vs M0, M1 | 155 | **Pass.** MAE M0 21.99, M1 15.84, M2 13.52; M2−M0 [−10.65, −6.41], M2−M1 [−4.06, −0.60]. Connection-level secondary favoured persistence. [Results](r01_celegans_connectome/results/README.md) |
+
+The loop stopped after R01 because it met the pass standard on the first round (0 earlier rounds).

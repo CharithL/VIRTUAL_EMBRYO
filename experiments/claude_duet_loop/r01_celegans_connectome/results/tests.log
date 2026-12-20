@@ -1,0 +1,11 @@
+early.json: OK
+predictions.json: OK
+source.json: OK
+PRIMARY 155 {'M0': 21.98709677419355, 'M1': 15.844120707596247, 'M2': 13.518748662369935} {'diff': -8.468348111823614, 'lo': -10.645168596811772, 'hi': -6.414037374040032, 'reduction_pct': 38.515080907648475, 'verdict': 'supports M2'} {'diff': -2.3253720452263114, 'lo': -4.060953671637256, 'hi': -0.595225788636842, 'reduction_pct': 14.67656102942616, 'verdict': 'supports M2'} PASS
+primary_cells_Dataset8 by_unit {'M0': 21.99, 'M1': 15.84, 'M2': 13.52} M2-M0 -10.65 -6.41 M2-M1 -4.06 -0.6 True
+primary_cells_Dataset8 by_lr_pair {'M0': 21.99, 'M1': 15.84, 'M2': 13.52} M2-M0 -11.21 -6.0 M2-M1 -4.28 -0.25 True
+cells_Dataset7 by_unit {'M0': 18.87, 'M1': 15.98, 'M2': 11.47} M2-M0 -9.35 -5.44 M2-M1 -6.19 -2.91 True
+cells_Dataset7 by_lr_pair {'M0': 18.87, 'M1': 15.98, 'M2': 11.47} M2-M0 -9.7 -5.25 M2-M1 -6.48 -2.67 True
+cells_mean78 by_unit {'M0': 20.42, 'M1': 15.09, 'M2': 11.47} M2-M0 -10.96 -7.0 M2-M1 -5.25 -2.07 True
+cells_mean78 by_lr_pair {'M0': 20.42, 'M1': 15.09, 'M2': 11.47} M2-M0 -11.49 -6.69 M2-M1 -5.33 -1.96 True
+pairs_Dataset8_clustered_by_presynaptic_cell by_unit {'M0': 1.68, 'M1': 2.66, 'M2': 2.05} M2-M0 0.26 0.47 M2-M1 -0.67 -0.55 False
