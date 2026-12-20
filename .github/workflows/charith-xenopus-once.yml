@@ -1,0 +1,31 @@
+name: CH12 Xenopus metadata audit
+on:
+  push:
+    branches: [charith-himari-phases-1-2]
+    paths: [.github/workflows/charith-xenopus-once.yml]
+permissions:
+  contents: read
+jobs:
+  figshare:
+    if: github.repository == 'CharithL/VIRTUAL_EMBRYO' && github.event.head_commit.message == 'Run CH12-002 one-time public Figshare screening'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: research/charith_himari
+      - name: Check rules and run the registered public metadata search
+        working-directory: research/charith_himari/xenopus
+        run: |
+          python3 -m unittest -v test_screen
+          python3 batch.py
+      - name: Save item decisions and coverage
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: charith-xenopus-decisions
+          retention-days: 7
+          path: |
+            research/charith_himari/xenopus/local/direct/ledger.csv
+            research/charith_himari/xenopus/local/direct/summary.json
+            research/charith_himari/xenopus/local/figshare-100/log.jsonl
