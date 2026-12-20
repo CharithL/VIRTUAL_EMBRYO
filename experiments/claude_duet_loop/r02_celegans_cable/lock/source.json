@@ -1,0 +1,16 @@
+{
+ "commit": "0646af9d25896ae660f97d462eab2d67282f5625",
+ "in_Dataset7": 204,
+ "repo": "https://github.com/dwitvliet/nature2021",
+ "scale": {
+  "Dataset6": 1.1
+ },
+ "sha256": {
+  "data/skeletons/Dataset4_skeletons.json": "ac04e6fb9ccc23ea146f2d1defb05737680aa80225017d4c89c39f7bfd1e9e18",
+  "data/skeletons/Dataset5_skeletons.json": "9ff48b09416d9a0f23999dec7868a420253d9726c3a4fa40e8f4b3be94632a80",
+  "data/skeletons/Dataset6_skeletons.json": "7c30e266c19baa59db64135f37ae577f88164f15c4b338e40a70a78fe551542d",
+  "data/skeletons/Dataset7_skeletons.json": "7e462712f2b38864c03f9db31a5b6e8f879651e5dbfcd195f602fd746c585b21",
+  "data/skeletons/Dataset8_skeletons.json": "660bbca51439287adcc7cf600de0942e8c2f69d40b1bbd2526f299a08ce7487f"
+ },
+ "units": 204
+}
