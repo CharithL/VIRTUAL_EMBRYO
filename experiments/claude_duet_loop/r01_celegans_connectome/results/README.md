@@ -24,7 +24,7 @@ For 2,232 pre→post connections (target Dataset8, resampled by presynaptic neur
 
 ## Limits
 
-Retrospective: the paper's group trend (several-fold synapse addition) was public. Each age is a different isogenic animal, so units are named neurons followed across animals, and the neurons share a nervous system rather than being independent animals; the left/right clustering only partly addresses this. Both adults were imaged at the same nominal age. This shows the fixed M2 rule forecast per-neuron synapse totals better than the two baselines in this dataset. It does not show a biological 24 h half-life or anything about human development.
+Retrospective: the paper's group trend (several-fold synapse addition) was public. Each age is a different isogenic animal, so units are named neurons followed across animals, and the neurons share a nervous system rather than being independent animals; the left/right clustering only partly addresses this. Both adults were imaged at the same nominal age. This shows the fixed M2 rule forecast per-neuron synapse totals better than the two baselines in this dataset. It does not show a biological 24 h half-life or anything about human development. This run's shell could reach only GitHub and PyPI, so the round was limited to data published on GitHub.
 
 ## Evidence
 
