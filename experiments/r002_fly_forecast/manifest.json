@@ -1,0 +1,22 @@
+{
+  "protocol": "https://github.com/CharithL/VIRTUAL_EMBRYO/blob/6952531a57c4069f743d8f85dfe11eeb163244b8/research/proposals/r002/continuous-forecast.md",
+  "study": "Dombrovski et al. (2025), Molecular gradients shape synaptic specificity of a visuomotor transformation, Nature, Fig. 3d-e",
+  "doi": "https://doi.org/10.1038/s41586-025-09037-4",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "archive": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12350164.1/41586_2025_9037_MOESM4_ESM.zip",
+  "sha256": "252406a8b7b3f8f3c7811651739c895102d9816f56976cc0949b76c1c31424ca",
+  "primary": ["2024-09-18368B-f3.xlsx", "Fig. 3e", "7f6548c500033de2ee06182e2363bdc520400d3f936efac1c35d31e8243a7169"],
+  "crosscheck": ["2024-09-18368B-f1-4;sf1-4&6-11.xlsx", "FIg. 3e-g; Ext. Fig 6c-d", "b897a2d4cd5b30510e573418aece68fba159c031ebeb20e441de84c7ddafe971"],
+  "outcome": "LPLC2 axon to giant fiber dendrite overlap volume, cubic micrometres",
+  "clock": "hours after puparium formation",
+  "unit": "one side per brain per animal per Fig. 3d caption. No individual ID, side label or batch field in the sheet. Cell addresses identify observations, not longitudinal matches.",
+  "columns": [
+    ["A","DIP-ε+/+ 48h",48,"WT",11,"train"],
+    ["B","DIP-εnull 48h",48,"null",11,"train"],
+    ["C","DIP-ε+/+ 72h",72,"WT",10,"train"],
+    ["D","DIP-εnull 72h",72,"null",9,"train"],
+    ["E","DIP-ε+/+ 96h",96,"WT",14,"holdout"],
+    ["F","DIP-εnull 96h",96,"null",13,"holdout"]
+  ],
+  "bootstrap": {"seed":20261219, "draws":5000, "unit":"brain", "strata":"age x genotype"}
+}
