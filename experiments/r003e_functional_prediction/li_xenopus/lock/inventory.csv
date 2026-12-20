@@ -1,0 +1,35 @@
+file,sheet,path,format,columns,named_rows,row_labels
+Data2_cell + tectum volume.prism,Dendrite density (branch len / np vol),data/tables/84D77291-E1BF-4D28-848C-CEAD726F5D75/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data2_cell + tectum volume.prism,Branch tip density (tip number / np vol),data/tables/4643F86F-68EC-4D34-9C7D-8E8FAECE02D0/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data2_cell + tectum volume.prism,Volume - Neuropil,data/tables/C6C42057-358F-44EA-BC93-D5DE1AAF61B8/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data2_cell + tectum volume.prism,Branch tip number,data/tables/D650077E-6BE3-4303-845B-10F55100C2AE/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data2_cell + tectum volume.prism,Sholl analysis,data/tables/1803D23A-AC7C-406F-8221-B7CEDB794FF1/data.csv,grouped,Stage 45|Stage 48,0,
+Data2_cell + tectum volume.prism,Proportion change,data/tables/D55F4346-95CD-4F81-82F7-8D4F12688977/data.csv,grouped,Volume - tectum|Volume - neuropil|NP / tec|Branch len|Den volume|Tip number,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data2_cell + tectum volume.prism,Dendrite spanning volume,data/tables/E11C4B4B-CA2F-49B1-B724-FBEB38B64A5F/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data2_cell + tectum volume.prism,Volume - Tectum,data/tables/6A01BF1B-455A-4F16-B288-375DB812FB05/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data2_cell + tectum volume.prism,Dendrite total branch length,data/tables/C2ECD4C6-7B39-49C0-BBB5-898F006CBAE3/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data2_cell + tectum volume.prism,Dendrite coverage (dendrite vol / neuropil vol),data/tables/30B5ADEE-4991-44C0-8618-3E50406C7ECD/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data3_cell soma position.prism,Soma position (z dist from top),data/tables/CDAD99BA-F59B-406B-B5CF-039F5DC5D290/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data3_cell soma position.prism,Soma position x tot branch length,data/tables/210EF08A-FAC1-476F-87FB-74800184C168/data.csv,xy,Stage 45|Stage 48,0,
+Data3_cell soma position.prism,Soma position x dendrite spanning volume change,data/tables/0DF03F53-7059-491D-9D05-7F7E71E9E04B/data.csv,xy,Stage 45|Stage 48,0,
+Data3_cell soma position.prism,Soma position x dendrite coverage - neuropil,data/tables/1506859F-D511-4496-90FA-1AF3EA1F0E15/data.csv,xy,Stage 45|Stage 48,0,
+Data3_cell soma position.prism,Soma position (dist from caudal/tectum long axis length),data/tables/EB65A0A5-B4B7-4A11-8715-080756F8E876/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data3_cell soma position.prism,Soma position x dendrite spanning volume,data/tables/995B019A-F9CC-46E0-AA63-911066EAD3B6/data.csv,xy,Stage 45|Stage 48,0,
+Data3_cell soma position.prism,Tectum long axis length,data/tables/7857D2FD-7A60-4BD0-8D66-16ECFF6D5B07/data.csv,grouped,Stage 45|Stage 48,10,amaterasu anzu atavaka atropos banana bergamot blueberries boba brie bulgogi
+Data4_neuropil RF.prism,neuropil RF mean - Azimuth,data/tables/E206F9CB-1B4A-49FA-975A-49FEF25E8F51/data.csv,grouped,Stage 45|Stage 48,9,karna moksha onigiri oshizushi rudram sashimi spaghetti xiajiao xiaolongbao
+Data4_neuropil RF.prism,neuropil RF mean - Elevation,data/tables/FCAE6140-81EF-411A-8D17-AC72D9F24E24/data.csv,grouped,Stage 45|Stage 48,9,karna moksha onigiri oshizushi rudram sashimi spaghetti xiajiao xiaolongbao
+Data4_neuropil RF.prism,histogram intersection - match,data/tables/C4368AD0-2127-4F52-B3DB-312ADF3011DF/data.csv,grouped,Stage 45|Stage 48,9,karna moksha onigiri oshizushi rudram sashimi spaghetti xiajiao xiaolongbao
+Data5_cell body RF.prism,Phase mean azi,data/tables/0F137747-F1DE-4990-93BE-040E188F60F9/data.csv,grouped,Early|Late,6,karna moksha onigiri spaghetti xiajiao xiaolongbao
+Data5_cell body RF.prism,Phase mean ele,data/tables/707AAABD-0E71-490C-8DCF-534FD4ED3999/data.csv,grouped,Early|Late,6,karna moksha onigiri spaghetti xiajiao xiaolongbao
+Data6_SNR.prism,Ele Mag,data/tables/17F7E328-40A7-400E-83C9-394E5E28304E/data.csv,grouped,Stage 45|Stage 48,0,
+Data6_SNR.prism,Azi Noise,data/tables/1E88D080-59B3-4252-92C0-71072DE8EAD3/data.csv,grouped,Stage 45|Stage 48,0,
+Data6_SNR.prism,Azi SNR,data/tables/A6B0F3B9-0BB9-4F97-8765-19875617A270/data.csv,grouped,Stage 45|Stage 48,0,
+Data6_SNR.prism,Ele Noise,data/tables/FA9259DF-8BAE-4608-96F2-C971FB5BBDF9/data.csv,grouped,Stage 45|Stage 48,0,
+Data6_SNR.prism,Azi Mag,data/tables/8724CCA1-400C-45BB-A588-C631129B64CE/data.csv,grouped,Stage 45|Stage 48,0,
+Data6_SNR.prism,Ele SNR,data/tables/B240BE52-8E1A-4BFE-A06B-612AD4B3E4C2/data.csv,grouped,Stage 45|Stage 48,0,
+Data7_RC gradient.prism,azi slice 1,data/tables/5921A6D6-AE09-4D26-82FA-A55AB1804154/data.csv,grouped,Early|Late,10,karna moksha onigiri oshizushi rakshasa rudram sashimi spaghetti xiajiao xiaolongbao
+Data7_RC gradient.prism,ele slice 2,data/tables/97E77E83-C724-4F98-9A51-BFCC26CE53BB/data.csv,grouped,Early|Late,10,karna moksha onigiri oshizushi rakshasa rudram sashimi spaghetti xiajiao xiaolongbao
+Data7_RC gradient.prism,azi slice 2,data/tables/15318FB0-4EA7-4C33-A31E-08E17870A6E0/data.csv,grouped,Early|Late,10,karna moksha onigiri oshizushi rakshasa rudram sashimi spaghetti xiajiao xiaolongbao
+Data7_RC gradient.prism,ele slice 1,data/tables/6360D1D3-02B9-4AEA-9F5F-2CFBC01C2549/data.csv,grouped,Early|Late,10,karna moksha onigiri oshizushi rakshasa rudram sashimi spaghetti xiajiao xiaolongbao
+Data7_RC gradient.prism,ele slice 3,data/tables/1DEA7AA0-884A-452D-930D-32274FC9F8FB/data.csv,grouped,Early|Late,10,karna moksha onigiri oshizushi rakshasa rudram sashimi spaghetti xiajiao xiaolongbao
+Data7_RC gradient.prism,azi slice 3,data/tables/ED73047D-0886-4481-BED8-F68580E2C2EE/data.csv,grouped,Early|Late,10,karna moksha onigiri oshizushi rakshasa rudram sashimi spaghetti xiajiao xiaolongbao

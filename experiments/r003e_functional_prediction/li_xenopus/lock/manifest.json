@@ -1,0 +1,25 @@
+{
+  "code": {
+    "README.md": "431a60822d3c2e015906dd961f40b60f5e81341807c1a49734e7a5ce2e813481",
+    "li.py": "558f297a00f6203b282f2f33163f046e64fc1bc2843e0f44a764f7c7617031dc",
+    "test_li.py": "ebdb7647b104aa952b75383b59bf18744c6a9ef9406df31b63b0b4919bd7e00a"
+  },
+  "commit": "e1fbf5256e2ecf170c11e17adc3ae412b968986b",
+  "files": {
+    "RF_match.csv": "de4a59b7b08025d83c4e8e7e2c1486208b54a52454690042e1e04f20990572f9",
+    "early.csv": "4af73d5e9f901e5efbe2fde1fea2176cf0438ead8e8ba7db0674346e148d939f",
+    "inventory.csv": "82fa976649f1ecf68c8492fb7217946c3ede72f0f3c1270d35dfd9defe36d205",
+    "length_um.csv": "64b3ef722d740525d79ff09b154b9e40f14bbd1dffc5002f0d976bf392ce4410"
+  },
+  "seed": 30306,
+  "sources": {
+    "Data Appendix.docx": "e091f325cd3d6dccc7f58c74390c1554e7f682122fbdad9cba0aa026f4a8b4bb",
+    "Data1_plot data.xlsx": "fa676e2a1e8aba3564408c237d71b49e06055e341cee4c3a9572a9583dfb96da",
+    "Data2_cell + tectum volume.prism": "43d30b4e55cd3d56703673f34526e236f8c7017a86b0bdc33e527c1e1f6617b4",
+    "Data3_cell soma position.prism": "4323401c73519c45a2a263933fd99b767501cec82a799bae24ffb6e509fde5a9",
+    "Data4_neuropil RF.prism": "7a351cffe7d906b66d4ed9c432a533c2e4d4b372ba33cbe6cb4375ea54d43526",
+    "Data5_cell body RF.prism": "b86ec81ecb4e0c54909ed45295db0a7888d4e25fdf619cc9da12fb4de0026253",
+    "Data6_SNR.prism": "24bbd01a00b7c304f7ef29b38ecd3f9ed192daf537e8b8ffaec23d6b52b6b94f",
+    "Data7_RC gradient.prism": "aa65ac3d010f2374227be753e0a3a38c7fdaaac4cd06c16a85ade0137a534ad9"
+  }
+}
