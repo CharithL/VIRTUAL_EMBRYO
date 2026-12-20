@@ -1,0 +1,7 @@
+# After R05: what to test next (survey, 20 Dec 2026 04:19–04:25 UTC)
+
+**Pattern across R01–R05.** The fixed slowing rule wins when the measured quantity is levelling off over the forecast horizon (R01 synapse totals; R05 infancy and late adolescence), the line wins during steady growth (R05 ages 3.5–13; R003C perturbed groups), and persistence wins for small noisy counts (R003C tips, R02 ends, R04 gap junctions, R01 single connections). Growth-curve literature says the same: deceleration is phase-specific (e.g., Wu, Zou and Cline 1999 for tectal dendrites; human growth velocity curves), so no fixed rate shape fits all phases.
+
+**New method for R06.** A trend-adaptive rule, M6, chosen before seeing new data, that picks a shape from each unit's own three early points: with r1 and r2 the rates over the first and second early intervals, use M2 if both rates have the same sign and |r2| < |r1| (slowing); use M1 if both have the same sign and |r2| ≥ |r1| (steady or speeding up); use M0 otherwise (direction changed, as noise often does). No pooling, no tuning. It needs new held-out data to be tested.
+
+**Data for R06.** Still no reachable neural series (see R03 and R04 notes). The chick-weight experiment (Crowder and Hand 1990; R `datasets::ChickWeight`, CSV mirrored on GitHub in vincentarelbundock/Rdatasets) follows 50 chicks on four diets every two days from hatching to day 21: independent animals, a perturbation factor (diet), and a day time scale on which R003C's literal 24-hour half-life applies. Post-hatch body growth, not neural.
