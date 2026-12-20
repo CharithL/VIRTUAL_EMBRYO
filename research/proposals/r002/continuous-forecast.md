@@ -1,5 +1,7 @@
 # CHARITH R002 · Can we forecast hour 96 from hours 48 and 72?
 
+[Illustrated protocol (PDF)](CHARITH-R002-protocol.pdf) · Includes a worked example with hypothetical values.
+
 **Design v1 · 19 December 2026 · Proposed retrospective study.** This document describes an experiment. It contains no benchmark results, executable workflow or request for an automated run. Keep the original question about molecular predictors of synapse number open.
 
 **Order of work.** Push the protocol to GitHub first. Before any future run, push the implementation, input manifest, splits, scoring rules and environment. Verify the commit on GitHub and record its SHA with any results. Record subsequent changes as new versions. Keep the original predictions and scores.
@@ -22,7 +24,7 @@ Treat these as cross-sectional samples. A plotted line estimates a group mean at
 
 ## 2. How time advances between observations
 
-The bacterial precedent is [Thornburg et al., Cell](https://doi.org/10.1016/j.cell.2026.02.009). Their 4D model carried molecular and spatial state forward through a roughly 100-minute cycle. For instance, metabolic resources influenced DNA replication and adding membrane material changed geometry, which affected subsequent events. The [detailed methods preprint, Fig. 1 and morphology section](https://doi.org/10.1101/2025.06.10.658899) describes spatial steps of 50 microseconds, selected reaction and metabolic updates every simulated second, and chromosome exchange and shape updates every four seconds. Some events are discrete. A geometric rule constrained division shape because the full constriction mechanism was unresolved.
+The bacterial precedent is [Thornburg et al., Cell](https://doi.org/10.1016/j.cell.2026.02.009). Their 4D model carried molecular and spatial state forward through a roughly 100-minute cycle. For instance, metabolic resources influenced DNA replication and adding membrane material changed geometry, which affected subsequent events. The [detailed methods preprint, Fig. 1 and morphology section](https://doi.org/10.1101/2025.06.10.658899) describes spatial steps of 50 microseconds, selected reaction and metabolic updates every simulated second, and updates to chromosome positions and cell shape every four seconds. Some events are discrete. A geometric rule constrained division shape because the full constriction mechanism was unresolved.
 
 For the fly pilot, carry forward one state per group, mean overlap volume V. Let A and B be the observed 48 h and 72 h means for that group. For a forecast at time t between 72 and 96 h, put u = (t − 72) / 24. Lock all four rules before scoring.
 
