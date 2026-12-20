@@ -1,0 +1,13 @@
+/usr/local/lib/python3.13/dist-packages/pyreadr/pyreadr.py:107: UserWarning: the file has no readable objects (data frames, vectors, matrices or arrays). Lists, S4 objects and other unsupported objects are skipped.
+  warnings.warn(msg + " Lists, S4 objects and other unsupported objects are skipped.")
+Traceback (most recent call last):
+  File "/home/claude/virtual_embryo/experiments/claude_duet_loop/r05_human_height/run.py", line 30, in <module>
+    raise ValueError("components: " + ",".join(r.keys()))
+ValueError: components: 
+PRIMARY 93 {'M0': 3.219, 'M1': 0.84, 'M2': 1.77} M2-M0 [-1.448, -1.486, -1.411] M2-M1 [0.931, 0.89, 0.97] no pass
+mae_boy {'n': 39, 'M0': 3.466, 'M1': 0.861, 'M2': 1.889}
+mae_girl {'n': 54, 'M0': 3.04, 'M1': 0.824, 'M2': 1.684}
+band_<=3 {'windows': 279, 'M0': 4.729, 'M1': 1.884, 'M2': 1.334}
+band_3.5-8 {'windows': 465, 'M0': 6.699, 'M1': 1.278, 'M2': 4.776}
+band_8.5-13 {'windows': 930, 'M0': 3.012, 'M1': 0.512, 'M2': 1.666}
+band_13.5-18 {'windows': 930, 'M0': 1.232, 'M1': 0.634, 'M2': 0.502}
