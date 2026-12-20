@@ -1,0 +1,1576 @@
+{
+ "excluded": [],
+ "rows": [
+  {
+   "group": "p75-MO",
+   "id": "D001",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 143.34123958853255,
+     "roots": 1,
+     "tips": 9
+    },
+    {
+     "length": 202.81174083306297,
+     "roots": 1,
+     "tips": 7
+    },
+    {
+     "length": 208.4887299220399,
+     "roots": 1,
+     "tips": 9
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D002",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 404.44695096363074,
+     "roots": 1,
+     "tips": 35
+    },
+    {
+     "length": 594.0136394841668,
+     "roots": 1,
+     "tips": 39
+    },
+    {
+     "length": 783.1876569162304,
+     "roots": 1,
+     "tips": 47
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D003",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 268.33732212659015,
+     "roots": 1,
+     "tips": 30
+    },
+    {
+     "length": 544.8919167489574,
+     "roots": 1,
+     "tips": 70
+    },
+    {
+     "length": 597.3164384031984,
+     "roots": 1,
+     "tips": 64
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D004",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 397.62264141756725,
+     "roots": 1,
+     "tips": 29
+    },
+    {
+     "length": 477.57657179617496,
+     "roots": 1,
+     "tips": 34
+    },
+    {
+     "length": 588.1088331082676,
+     "roots": 1,
+     "tips": 31
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D005",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 103.67840822589986,
+     "roots": 1,
+     "tips": 10
+    },
+    {
+     "length": 496.4268861809983,
+     "roots": 1,
+     "tips": 39
+    },
+    {
+     "length": 624.0732782911916,
+     "roots": 1,
+     "tips": 30
+    }
+   ]
+  },
+  {
+   "group": "p75-MO",
+   "id": "D006",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 355.8651317365041,
+     "roots": 1,
+     "tips": 40
+    },
+    {
+     "length": 586.941417091847,
+     "roots": 1,
+     "tips": 56
+    },
+    {
+     "length": 663.7747816721062,
+     "roots": 1,
+     "tips": 66
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D007",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 196.32415192402135,
+     "roots": 1,
+     "tips": 19
+    },
+    {
+     "length": 543.2476274378204,
+     "roots": 1,
+     "tips": 50
+    },
+    {
+     "length": 819.466908840867,
+     "roots": 1,
+     "tips": 68
+    }
+   ]
+  },
+  {
+   "group": "p75-MO",
+   "id": "D008",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 313.7240682354334,
+     "roots": 1,
+     "tips": 35
+    },
+    {
+     "length": 615.3644796322553,
+     "roots": 1,
+     "tips": 63
+    },
+    {
+     "length": 642.2136747339234,
+     "roots": 1,
+     "tips": 55
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D009",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 344.7187048848438,
+     "roots": 1,
+     "tips": 21
+    },
+    {
+     "length": 682.5075754413901,
+     "roots": 1,
+     "tips": 30
+    },
+    {
+     "length": 951.3845868727138,
+     "roots": 1,
+     "tips": 53
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D010",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 126.71699537011129,
+     "roots": 1,
+     "tips": 14
+    },
+    {
+     "length": 384.5086260878677,
+     "roots": 1,
+     "tips": 33
+    },
+    {
+     "length": 420.1003694561759,
+     "roots": 1,
+     "tips": 23
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D011",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 175.46359523865243,
+     "roots": 1,
+     "tips": 17
+    },
+    {
+     "length": 695.3714597048539,
+     "roots": 1,
+     "tips": 41
+    },
+    {
+     "length": 629.4400732272329,
+     "roots": 1,
+     "tips": 50
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D012",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 127.59934236606573,
+     "roots": 1,
+     "tips": 18
+    },
+    {
+     "length": 505.29790372670163,
+     "roots": 1,
+     "tips": 58
+    },
+    {
+     "length": 569.1316990337315,
+     "roots": 1,
+     "tips": 67
+    }
+   ]
+  },
+  {
+   "group": "p75-MO",
+   "id": "D013",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 416.39816129261885,
+     "roots": 1,
+     "tips": 42
+    },
+    {
+     "length": 651.3248680664708,
+     "roots": 1,
+     "tips": 48
+    },
+    {
+     "length": 889.8653950372056,
+     "roots": 1,
+     "tips": 58
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D014",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 128.1409547255511,
+     "roots": 1,
+     "tips": 14
+    },
+    {
+     "length": 299.9607600163206,
+     "roots": 1,
+     "tips": 24
+    },
+    {
+     "length": 503.612235369676,
+     "roots": 1,
+     "tips": 43
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D015",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 659.6487754311538,
+     "roots": 1,
+     "tips": 58
+    },
+    {
+     "length": 816.9696400387379,
+     "roots": 1,
+     "tips": 71
+    },
+    {
+     "length": 763.1052515915306,
+     "roots": 1,
+     "tips": 66
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D016",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 159.69742588739223,
+     "roots": 1,
+     "tips": 15
+    },
+    {
+     "length": 295.1586699096772,
+     "roots": 1,
+     "tips": 29
+    },
+    {
+     "length": 278.0441025459241,
+     "roots": 1,
+     "tips": 23
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D017",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 199.57002663390747,
+     "roots": 1,
+     "tips": 14
+    },
+    {
+     "length": 259.6918505061107,
+     "roots": 1,
+     "tips": 18
+    },
+    {
+     "length": 412.1663398523164,
+     "roots": 1,
+     "tips": 31
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D018",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 69.7101207131282,
+     "roots": 1,
+     "tips": 11
+    },
+    {
+     "length": 286.0611987263772,
+     "roots": 1,
+     "tips": 40
+    },
+    {
+     "length": 479.5213071030705,
+     "roots": 1,
+     "tips": 43
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D019",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 90.9905730879265,
+     "roots": 1,
+     "tips": 8
+    },
+    {
+     "length": 223.37408198070267,
+     "roots": 1,
+     "tips": 29
+    },
+    {
+     "length": 359.38543466627425,
+     "roots": 1,
+     "tips": 35
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D020",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 215.37649755561,
+     "roots": 1,
+     "tips": 25
+    },
+    {
+     "length": 420.2430379117449,
+     "roots": 1,
+     "tips": 43
+    },
+    {
+     "length": 562.0281994150337,
+     "roots": 1,
+     "tips": 38
+    }
+   ]
+  },
+  {
+   "group": "p75-MO",
+   "id": "D021",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 267.9904185872411,
+     "roots": 1,
+     "tips": 26
+    },
+    {
+     "length": 403.1338686455406,
+     "roots": 1,
+     "tips": 38
+    },
+    {
+     "length": 586.9915751300266,
+     "roots": 1,
+     "tips": 54
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D022",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 150.2401635484237,
+     "roots": 1,
+     "tips": 12
+    },
+    {
+     "length": 208.23288634873575,
+     "roots": 1,
+     "tips": 19
+    },
+    {
+     "length": 193.2245473661385,
+     "roots": 1,
+     "tips": 17
+    }
+   ]
+  },
+  {
+   "group": "p75-MO",
+   "id": "D023",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 213.50953848659654,
+     "roots": 1,
+     "tips": 12
+    },
+    {
+     "length": 393.70995249562384,
+     "roots": 1,
+     "tips": 28
+    },
+    {
+     "length": 740.7334690974683,
+     "roots": 1,
+     "tips": 56
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D024",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 172.14014521272895,
+     "roots": 1,
+     "tips": 13
+    },
+    {
+     "length": 355.3962937373803,
+     "roots": 1,
+     "tips": 36
+    },
+    {
+     "length": 597.0248348642244,
+     "roots": 1,
+     "tips": 49
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D025",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 208.4336169037509,
+     "roots": 1,
+     "tips": 10
+    },
+    {
+     "length": 458.1412351598112,
+     "roots": 1,
+     "tips": 34
+    },
+    {
+     "length": 758.1330885794944,
+     "roots": 1,
+     "tips": 49
+    }
+   ]
+  },
+  {
+   "group": "p75-MO",
+   "id": "D026",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 240.62898466686298,
+     "roots": 1,
+     "tips": 10
+    },
+    {
+     "length": 328.4158613734309,
+     "roots": 1,
+     "tips": 21
+    },
+    {
+     "length": 249.492303309209,
+     "roots": 1,
+     "tips": 21
+    }
+   ]
+  },
+  {
+   "group": "p75-MO",
+   "id": "D027",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 440.79820052268263,
+     "roots": 1,
+     "tips": 26
+    },
+    {
+     "length": 805.8341660107236,
+     "roots": 1,
+     "tips": 43
+    },
+    {
+     "length": 880.9769939461879,
+     "roots": 1,
+     "tips": 46
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D028",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 340.15241936726534,
+     "roots": 1,
+     "tips": 38
+    },
+    {
+     "length": 468.12508348315583,
+     "roots": 1,
+     "tips": 38
+    },
+    {
+     "length": 716.1770305619215,
+     "roots": 1,
+     "tips": 67
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D029",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 175.20764242088813,
+     "roots": 1,
+     "tips": 16
+    },
+    {
+     "length": 359.0814047133546,
+     "roots": 1,
+     "tips": 33
+    },
+    {
+     "length": 491.8955691356959,
+     "roots": 1,
+     "tips": 37
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D030",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 226.6256463406645,
+     "roots": 1,
+     "tips": 21
+    },
+    {
+     "length": 468.1527546018518,
+     "roots": 1,
+     "tips": 44
+    },
+    {
+     "length": 799.6435887683484,
+     "roots": 1,
+     "tips": 54
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D031",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 180.8002000370724,
+     "roots": 1,
+     "tips": 24
+    },
+    {
+     "length": 385.4946184373751,
+     "roots": 1,
+     "tips": 38
+    },
+    {
+     "length": 622.276635936114,
+     "roots": 1,
+     "tips": 51
+    }
+   ]
+  },
+  {
+   "group": "p75-MO",
+   "id": "D032",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 272.87012176997376,
+     "roots": 1,
+     "tips": 23
+    },
+    {
+     "length": 272.29249739435556,
+     "roots": 1,
+     "tips": 20
+    },
+    {
+     "length": 300.2642987957528,
+     "roots": 1,
+     "tips": 24
+    }
+   ]
+  },
+  {
+   "group": "p75-MO",
+   "id": "D033",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 195.55649132757603,
+     "roots": 1,
+     "tips": 11
+    },
+    {
+     "length": 322.9461572645518,
+     "roots": 1,
+     "tips": 23
+    },
+    {
+     "length": 318.8432900093819,
+     "roots": 1,
+     "tips": 23
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D034",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 85.69358088724871,
+     "roots": 1,
+     "tips": 15
+    },
+    {
+     "length": 560.6192532071291,
+     "roots": 1,
+     "tips": 51
+    },
+    {
+     "length": 824.5889936915283,
+     "roots": 1,
+     "tips": 58
+    }
+   ]
+  },
+  {
+   "group": "TrkB-MO",
+   "id": "D035",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 84.90438283129282,
+     "roots": 1,
+     "tips": 7
+    },
+    {
+     "length": 373.9956616643859,
+     "roots": 1,
+     "tips": 44
+    },
+    {
+     "length": 466.2359491143963,
+     "roots": 1,
+     "tips": 35
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D036",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 212.25180798198318,
+     "roots": 1,
+     "tips": 15
+    },
+    {
+     "length": 347.87744749187453,
+     "roots": 1,
+     "tips": 33
+    },
+    {
+     "length": 370.2882955217684,
+     "roots": 1,
+     "tips": 40
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "D037",
+   "kind": "daily",
+   "values": [
+    {
+     "length": 290.4026331256664,
+     "roots": 1,
+     "tips": 32
+    },
+    {
+     "length": 660.1834552205687,
+     "roots": 1,
+     "tips": 44
+    },
+    {
+     "length": 1004.3399316684207,
+     "roots": 1,
+     "tips": 71
+    }
+   ]
+  },
+  {
+   "group": "TrkB-Fc",
+   "id": "F038",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 48
+    },
+    {
+     "roots": 1,
+     "tips": 55
+    },
+    {
+     "roots": 1,
+     "tips": 43
+    },
+    {
+     "roots": 1,
+     "tips": 45
+    },
+    {
+     "roots": 1,
+     "tips": 52
+    }
+   ]
+  },
+  {
+   "group": "TrkB-Fc",
+   "id": "F039",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 36
+    },
+    {
+     "roots": 1,
+     "tips": 33
+    },
+    {
+     "roots": 1,
+     "tips": 31
+    },
+    {
+     "roots": 1,
+     "tips": 31
+    },
+    {
+     "roots": 1,
+     "tips": 33
+    }
+   ]
+  },
+  {
+   "group": "TrkB-Fc",
+   "id": "F040",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 17
+    },
+    {
+     "roots": 1,
+     "tips": 16
+    },
+    {
+     "roots": 1,
+     "tips": 20
+    },
+    {
+     "roots": 1,
+     "tips": 25
+    },
+    {
+     "roots": 1,
+     "tips": 25
+    }
+   ]
+  },
+  {
+   "group": "TrkB-Fc",
+   "id": "F041",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 40
+    },
+    {
+     "roots": 1,
+     "tips": 51
+    },
+    {
+     "roots": 1,
+     "tips": 51
+    },
+    {
+     "roots": 1,
+     "tips": 51
+    },
+    {
+     "roots": 1,
+     "tips": 48
+    }
+   ]
+  },
+  {
+   "group": "Control",
+   "id": "F042",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 60
+    },
+    {
+     "roots": 1,
+     "tips": 51
+    },
+    {
+     "roots": 1,
+     "tips": 53
+    },
+    {
+     "roots": 1,
+     "tips": 56
+    },
+    {
+     "roots": 1,
+     "tips": 55
+    }
+   ]
+  },
+  {
+   "group": "CtrlMO",
+   "id": "F043",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 37
+    },
+    {
+     "roots": 1,
+     "tips": 35
+    },
+    {
+     "roots": 1,
+     "tips": 26
+    },
+    {
+     "roots": 1,
+     "tips": 30
+    },
+    {
+     "roots": 1,
+     "tips": 46
+    }
+   ]
+  },
+  {
+   "group": "CtrlMO",
+   "id": "F044",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 51
+    },
+    {
+     "roots": 1,
+     "tips": 78
+    },
+    {
+     "roots": 1,
+     "tips": 72
+    },
+    {
+     "roots": 1,
+     "tips": 65
+    },
+    {
+     "roots": 1,
+     "tips": 59
+    }
+   ]
+  },
+  {
+   "group": "CtrlMO",
+   "id": "F045",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 44
+    },
+    {
+     "roots": 1,
+     "tips": 37
+    },
+    {
+     "roots": 1,
+     "tips": 49
+    },
+    {
+     "roots": 1,
+     "tips": 46
+    },
+    {
+     "roots": 1,
+     "tips": 60
+    }
+   ]
+  },
+  {
+   "group": "p75MO",
+   "id": "F046",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 69
+    },
+    {
+     "roots": 1,
+     "tips": 93
+    },
+    {
+     "roots": 1,
+     "tips": 99
+    },
+    {
+     "roots": 1,
+     "tips": 95
+    },
+    {
+     "roots": 1,
+     "tips": 91
+    }
+   ]
+  },
+  {
+   "group": "CtrlMO",
+   "id": "F047",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 46
+    },
+    {
+     "roots": 1,
+     "tips": 44
+    },
+    {
+     "roots": 1,
+     "tips": 44
+    },
+    {
+     "roots": 1,
+     "tips": 48
+    },
+    {
+     "roots": 1,
+     "tips": 53
+    }
+   ]
+  },
+  {
+   "group": "CtrlMO",
+   "id": "F048",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 56
+    },
+    {
+     "roots": 1,
+     "tips": 68
+    },
+    {
+     "roots": 1,
+     "tips": 71
+    },
+    {
+     "roots": 1,
+     "tips": 70
+    },
+    {
+     "roots": 1,
+     "tips": 78
+    }
+   ]
+  },
+  {
+   "group": "TrkBMO",
+   "id": "F049",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 25
+    },
+    {
+     "roots": 1,
+     "tips": 40
+    },
+    {
+     "roots": 1,
+     "tips": 49
+    },
+    {
+     "roots": 1,
+     "tips": 59
+    },
+    {
+     "roots": 1,
+     "tips": 63
+    }
+   ]
+  },
+  {
+   "group": "TrkBMO",
+   "id": "F050",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 31
+    },
+    {
+     "roots": 1,
+     "tips": 48
+    },
+    {
+     "roots": 1,
+     "tips": 41
+    },
+    {
+     "roots": 1,
+     "tips": 43
+    },
+    {
+     "roots": 1,
+     "tips": 48
+    }
+   ]
+  },
+  {
+   "group": "TrkBMO",
+   "id": "F051",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 15
+    },
+    {
+     "roots": 1,
+     "tips": 31
+    },
+    {
+     "roots": 1,
+     "tips": 34
+    },
+    {
+     "roots": 1,
+     "tips": 36
+    },
+    {
+     "roots": 1,
+     "tips": 40
+    }
+   ]
+  },
+  {
+   "group": "p75MO",
+   "id": "F052",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 63
+    },
+    {
+     "roots": 1,
+     "tips": 81
+    },
+    {
+     "roots": 1,
+     "tips": 88
+    },
+    {
+     "roots": 1,
+     "tips": 107
+    },
+    {
+     "roots": 1,
+     "tips": 99
+    }
+   ]
+  },
+  {
+   "group": "p75MO",
+   "id": "F053",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 35
+    },
+    {
+     "roots": 1,
+     "tips": 61
+    },
+    {
+     "roots": 1,
+     "tips": 73
+    },
+    {
+     "roots": 1,
+     "tips": 69
+    },
+    {
+     "roots": 1,
+     "tips": 76
+    }
+   ]
+  },
+  {
+   "group": "TrkBMO",
+   "id": "F054",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 27
+    },
+    {
+     "roots": 1,
+     "tips": 32
+    },
+    {
+     "roots": 1,
+     "tips": 32
+    },
+    {
+     "roots": 1,
+     "tips": 37
+    },
+    {
+     "roots": 1,
+     "tips": 36
+    }
+   ]
+  },
+  {
+   "group": "TrkBMO",
+   "id": "F055",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 70
+    },
+    {
+     "roots": 1,
+     "tips": 84
+    },
+    {
+     "roots": 1,
+     "tips": 93
+    },
+    {
+     "roots": 1,
+     "tips": 104
+    },
+    {
+     "roots": 1,
+     "tips": 130
+    }
+   ]
+  },
+  {
+   "group": "p75MO",
+   "id": "F056",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 30
+    },
+    {
+     "roots": 1,
+     "tips": 38
+    },
+    {
+     "roots": 1,
+     "tips": 42
+    },
+    {
+     "roots": 1,
+     "tips": 54
+    },
+    {
+     "roots": 1,
+     "tips": 56
+    }
+   ]
+  },
+  {
+   "group": "TrkBMO",
+   "id": "F057",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 60
+    },
+    {
+     "roots": 1,
+     "tips": 61
+    },
+    {
+     "roots": 1,
+     "tips": 48
+    },
+    {
+     "roots": 1,
+     "tips": 48
+    },
+    {
+     "roots": 1,
+     "tips": 52
+    }
+   ]
+  },
+  {
+   "group": "CtrlMO",
+   "id": "F058",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 37
+    },
+    {
+     "roots": 1,
+     "tips": 54
+    },
+    {
+     "roots": 1,
+     "tips": 60
+    },
+    {
+     "roots": 1,
+     "tips": 71
+    },
+    {
+     "roots": 1,
+     "tips": 80
+    }
+   ]
+  },
+  {
+   "group": "p75MO",
+   "id": "F059",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 35
+    },
+    {
+     "roots": 1,
+     "tips": 43
+    },
+    {
+     "roots": 1,
+     "tips": 51
+    },
+    {
+     "roots": 1,
+     "tips": 59
+    },
+    {
+     "roots": 1,
+     "tips": 56
+    }
+   ]
+  },
+  {
+   "group": "CtrlMO",
+   "id": "F060",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 44
+    },
+    {
+     "roots": 1,
+     "tips": 43
+    },
+    {
+     "roots": 1,
+     "tips": 42
+    },
+    {
+     "roots": 1,
+     "tips": 43
+    },
+    {
+     "roots": 1,
+     "tips": 48
+    }
+   ]
+  },
+  {
+   "group": "TrkBMO",
+   "id": "F061",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 61
+    },
+    {
+     "roots": 1,
+     "tips": 78
+    },
+    {
+     "roots": 1,
+     "tips": 72
+    },
+    {
+     "roots": 1,
+     "tips": 75
+    },
+    {
+     "roots": 1,
+     "tips": 66
+    }
+   ]
+  },
+  {
+   "group": "p75MO",
+   "id": "F062",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 52
+    },
+    {
+     "roots": 1,
+     "tips": 74
+    },
+    {
+     "roots": 1,
+     "tips": 78
+    },
+    {
+     "roots": 1,
+     "tips": 84
+    },
+    {
+     "roots": 1,
+     "tips": 92
+    }
+   ]
+  },
+  {
+   "group": "CtrlMO",
+   "id": "F063",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 56
+    },
+    {
+     "roots": 1,
+     "tips": 61
+    },
+    {
+     "roots": 1,
+     "tips": 53
+    },
+    {
+     "roots": 1,
+     "tips": 52
+    },
+    {
+     "roots": 1,
+     "tips": 58
+    }
+   ]
+  },
+  {
+   "group": "p75MO",
+   "id": "F064",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 60
+    },
+    {
+     "roots": 1,
+     "tips": 67
+    },
+    {
+     "roots": 1,
+     "tips": 74
+    },
+    {
+     "roots": 1,
+     "tips": 76
+    },
+    {
+     "roots": 1,
+     "tips": 82
+    }
+   ]
+  },
+  {
+   "group": "CtrlMO",
+   "id": "F065",
+   "kind": "fast",
+   "values": [
+    {
+     "roots": 1,
+     "tips": 50
+    },
+    {
+     "roots": 1,
+     "tips": 60
+    },
+    {
+     "roots": 1,
+     "tips": 70
+    },
+    {
+     "roots": 1,
+     "tips": 75
+    },
+    {
+     "roots": 1,
+     "tips": 85
+    }
+   ]
+  }
+ ],
+ "source_sha256": "db6db940aaedc6472ca599863153c378151cd1e58ea3c8be5cee2ef6586310f7"
+}
