@@ -1,0 +1,12 @@
+{
+ "commit": "0646af9d25896ae660f97d462eab2d67282f5625",
+ "repo": "https://github.com/dwitvliet/nature2021",
+ "sha256": {
+  "data/synapses/Dataset4_gapjunctions.json": "7138b8ce523d1217a66b1747d92c4afc0c1a89fdd5e3b5435ffcee2fe0275a0b",
+  "data/synapses/Dataset5_gapjunctions.json": "5c0a3dedb4cbbe53d254c06d5d817aed0a71bdd780391f8efbfcd0d048cadd5f",
+  "data/synapses/Dataset6_gapjunctions.json": "cf0c3d4155318645c85ad1d47c4296c5e2a5d7c6ce89b73651536dac768d31b3",
+  "data/synapses/Dataset7_gapjunctions.json": "13a4672b03c3c6d14b2b817b8bf9b6a3f235dc0653e339bf42f902b4a107fc67",
+  "data/synapses/Dataset8_gapjunctions.json": "dfa14c7732acae5062892be8108a144a9b19f30c05d613055ab4f617797b3861"
+ },
+ "units": 169
+}
