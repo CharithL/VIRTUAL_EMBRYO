@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   figshare:
-    if: github.repository == 'CharithL/VIRTUAL_EMBRYO' && github.event.head_commit.message == 'Run CH12-002 one-time public Figshare screening'
+    if: github.repository == 'CharithL/VIRTUAL_EMBRYO' && github.event.head_commit.message == 'Run CH12-002 one-time public Figshare scope audit'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -19,13 +19,15 @@ jobs:
         working-directory: research/charith_himari/xenopus
         run: |
           python3 -m unittest -v test_screen
-          python3 batch.py
+          python3 scope.py
       - name: Save item decisions and coverage
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: charith-xenopus-decisions
+          name: charith-xenopus-scope
           retention-days: 7
           path: |
-            research/charith_himari/xenopus/local/direct/ledger.csv
-            research/charith_himari/xenopus/local/direct/summary.json
-            research/charith_himari/xenopus/local/figshare-100/log.jsonl
+            research/charith_himari/xenopus/local/scope-screen/ledger.csv
+            research/charith_himari/xenopus/local/scope-screen/summary.json
+            research/charith_himari/xenopus/local/scope/*.json
+            research/charith_himari/xenopus/local/scope/*.csv
+            research/charith_himari/xenopus/local/scope-*/log.jsonl
