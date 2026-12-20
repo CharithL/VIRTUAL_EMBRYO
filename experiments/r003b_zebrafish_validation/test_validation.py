@@ -82,12 +82,19 @@ class Validation(unittest.TestCase):
         incoming = self.root/"data.csv"
         incoming.write_text("cluster,fish,arbor,hour,count\n"+
                             "".join(f"u,f,a,{t},{t}\n" for t in GRID))
-        entry = dict(id="fixture", tier="internal", accession="test")
+        entry = dict(id="fixture", tier="internal", accession="test", ids_namespace="test",
+                     raw_sha256=digest(incoming), csv_sha256=digest(incoming))
         out = self.root/"split"
         with patch.dict(SPEC,approved_cohorts=[entry]),patch("audit.admission",return_value=incoming):
             with patch("audit.workbook",return_value=({tuple(GRID)},{})):
                 self.assertEqual(audit(None,self.root,out)["eligible"],[])
                 self.assertFalse(out.exists())
+            with patch("audit.workbook",return_value=(set(),{})):
+                self.assertEqual(audit(None,self.root,out)["eligible"],["fixture"])
+                e = load(out/"fixture"/"early.json")
+                self.assertEqual(e["counts"],[GRID[:5]])
+                self.assertEqual(e["late_sha256"],digest(out/"fixture"/"late.json"))
+                self.assertEqual(load(out/"fixture"/"late.json")["counts"],[GRID[5:]])
 
     def test_lock_tampering_and_plot(self):
         d = dict(cohort="unit",keys=self.keys,hours=GRID[:5],counts=[[5]*5]*3,
@@ -96,7 +103,8 @@ class Validation(unittest.TestCase):
         c = dict(id="unit",forecasts_public=True,raw_sha256=d["source"],csv_sha256=d["export"])
         folder = self.root/"locks"/"unit"
         with patch.dict(SPEC,approved_cohorts=[c]),patch("score.ROOT",self.root):
-            freeze(self.root/"early.json","0"*40,folder)
+            with patch("builtins.print"):
+                freeze(self.root/"early.json","0"*40,folder)
             path = folder/"forecast.json"
             self.assertEqual(digest(path),load(folder/"lock.json")["sha256"])
             expected = digest(path)
