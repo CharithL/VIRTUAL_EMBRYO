@@ -4,7 +4,7 @@ Started 20 December 2026, 03:22 UTC, on branch `claude-duet-experiment` (from ma
 
 **Pass standard (from R003C):** at least 12 complete units and a strictly negative upper 95% endpoint for M2 MAE minus M0 MAE and for M2 MAE minus M1 MAE. Every round is logged here, pass or fail, so any pass can be read against the number of tries. Each round freezes its protocol and pushes its forecast lock before any held-out value is read.
 
-Network note: this run's shell can reach GitHub and PyPI only (figshare, Zenodo, DANDI, OSF, NCBI, EBI and NeuroMorpho are refused), so rounds use data published in public GitHub repositories.
+Network note: this run's shell can reach GitHub, PyPI and the PMC open-access file bucket only (figshare, Zenodo, Dryad, DANDI, OSF, NCBI, EBI and NeuroMorpho are refused), so rounds use data published in public GitHub repositories or as journal supplementary files.
 
 | Round | Question | Data | Rule | Units | Result |
 |---|---|---|---|---:|---|
@@ -18,5 +18,6 @@ Network note: this run's shell can reach GitHub and PyPI only (figshare, Zenodo,
 | R08 | Age-13 socialization in children with autism from ages 3, 5, 9 (neurodevelopmental, human) | HLMdiag::autism via GitHub (Rdatasets) | M2 (half-life 1 year) vs M0, M1 | 41 | **Fail.** MAE M0 22.10, M1 15.51, M2 25.14; M2−M0 [+0.77, +5.27], M2−M1 [+2.86, +16.72], both favour the comparators. [Results](r08_autism_socialization/results/README.md) |
 | R09 | Grade-11 vocabulary from grades 8–10 (cognitive development, human) | heplots::VocabGrowth via GitHub (Rdatasets) | M2 (half-life 1 year) vs M0, M1 | 64 | **Partial (no pass).** MAE M0 1.058, M1 1.362, M2 1.015; M2−M0 [−0.193, +0.101], M2−M1 [−0.526, −0.173]. [Results](r09_vocabulary/results/README.md) |
 | R10 | Adult per-cell neurite volume (new endpoint, same animals as R01) | Witvliet 2021 volumes, 16/23/27 h → 50 h | R003C M2 vs M0, M1 | 205 | **Pass.** MAE M0 3.26, M1 1.72, M2 0.98 µm³; M2−M0 [−2.52, −2.06], M2−M1 [−0.97, −0.52]; holds with L/R pairs and the Dataset6 shrinkage correction; contact area also passes. Same animals as R01. [Results](r10_celegans_volume/results/README.md) |
+| R11 | Oligodendrocyte myelin sheath number per cell, 5-min time-lapse, controls plus Rab5WT and rab5DN (zebrafish, new species) | Almeida & Macklin 2023 eLife source data (PMC open-access copy), 3 equally spaced frames → 4th | R003C M2 vs M0, M1 | 37 | **Fail.** MAE M0 2.49, M1 12.23, M2 10.93; M2−M0 [+7.07, +9.77] favours persistence; M2−M1 [−1.60, −1.05]. Same in both perturbed groups. Counts peak within hours, then level off or fall. [Results](r11_zebrafish_myelin/results/README.md) |
 
 R01 met the pass standard on the first round. At 04:01 UTC Charith asked to keep going because the zebrafish and other runs on main passed only partly, so the loop resumed with a literature and data survey after each round ([notes](notes/)). All of the loop's files stay in this folder.
