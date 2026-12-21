@@ -1,0 +1,128 @@
+{
+  "study": "CHARITH R004B",
+  "revision": "0.2",
+  "status": "design_only",
+  "confirmatory_freeze": false,
+  "primary_task": {
+    "organism": "Caenorhabditis elegans",
+    "population": "wild_type",
+    "forecasts_per_embryo": 1,
+    "cutoff": "first_complete_consecutive_crossing",
+    "prior_count_lt": 50,
+    "current_count_gte": 50,
+    "history_seconds": 600,
+    "horizon_seconds": 300,
+    "max_timestamp_rounding_seconds": 0.5,
+    "allow_interpolated_truth": false,
+    "coordinates": "um",
+    "pose": "rigid_frozen_at_cutoff",
+    "forecast_key": "anonymous_founder_at_cutoff",
+    "target": "recursive_equal_weight_binary_branch_centre",
+    "missing_branch": "flag_incomplete_no_renormalization",
+    "supply_future_divisions": false
+  },
+  "split": {
+    "unit": "connected_acquisition_component",
+    "exposed_controls_development_only": 105,
+    "epic": "sealed",
+    "mount_strata": "separate",
+    "eligible_confirmation_source": null,
+    "independent_group_count": null,
+    "minimum_group_count": null
+  },
+  "primary_contrast": {
+    "candidate": "M7",
+    "comparator": "M3",
+    "loss": "euclidean_position_error_um",
+    "aggregation": [
+      "mean_founders_in_embryo",
+      "mean_embryos_in_group",
+      "mean_groups"
+    ],
+    "difference": "candidate_minus_comparator",
+    "lower_is_better": true,
+    "interval": "paired_percentile_cluster_bootstrap",
+    "confidence": 0.95,
+    "resamples": 10000,
+    "margin_rule_proposed": "max(0.10 * development_oof_M3_error_um, median_repeat_annotation_distance_um)",
+    "margin_um": null
+  },
+  "diagnostics": [
+    "M0",
+    "M1",
+    "M2",
+    "M3+",
+    "M3_with_prefix_names",
+    "M3+_with_prefix_names",
+    "M5",
+    "M6",
+    "M8",
+    "ridge",
+    "single_track_gru",
+    "M7_snapshot",
+    "M7_timing_only_history",
+    "M7_no_ancestors",
+    "M7_no_neighbors",
+    "M7_four_step_rollout",
+    "exchanged_corrections"
+  ],
+  "M7": {
+    "anonymous": true,
+    "atlas_input": false,
+    "mechanical_input": false,
+    "neighbors": 6,
+    "neighbor_rule": "symmetric_union_include_distance_ties",
+    "temporal_links": [
+      "past_same_track",
+      "observed_ancestor"
+    ],
+    "width": 64,
+    "blocks": 2,
+    "heads": 4,
+    "radial_basis_functions": 16,
+    "ffn": 128,
+    "dropout": 0.1,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "clip_norm": 1,
+    "embryos_per_batch": 4,
+    "max_epochs": 150,
+    "patience": 15,
+    "seeds": [
+      17,
+      29,
+      43,
+      71,
+      101
+    ],
+    "ensemble": "mean_displacement",
+    "output_dimension_per_founder": 3
+  },
+  "M4": {
+    "status": "separate_secondary_benchmark",
+    "origin": "first_both_sisters_visible",
+    "inclusive_count_range": [
+      24,
+      100
+    ],
+    "completed_ancestors_required": 2,
+    "velocity_start": "mother_last",
+    "velocity_end": "focal_last",
+    "denominator": "observed_focal_cycle_duration_s_scorer_only",
+    "fixed_phi": "(sqrt(5)-1)/2",
+    "nearer_coefficient": "-phi^2",
+    "older_coefficient": "-phi^3",
+    "use_in_300s_ranking": false
+  },
+  "order": [
+    "metadata_and_exposure_review",
+    "verify_code_commit",
+    "authorized_development_only_checks",
+    "freeze_confirmation_design",
+    "predict_from_prefixes",
+    "commit_and_verify_lock",
+    "score",
+    "retain_and_verify_results"
+  ]
+}
