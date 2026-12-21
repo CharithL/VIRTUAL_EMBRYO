@@ -1,0 +1,12 @@
+[claude-duet] real python 3.12.3, reported 3.12.16
+Launching folds
+Base fit 3 4517 transitions
+Base fit 1 4527 transitions
+Base fit 2 4523 transitions
+Correction fits 3
+Correction fits 1
+Correction fits 2
+Frozen fold 1
+Frozen fold 3
+Frozen fold 2
+Commit and verify the forecast hash on GitHub before scoring.

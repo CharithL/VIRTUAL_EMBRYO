@@ -1,0 +1,35 @@
+{
+  "arms": [
+    "base",
+    "teacher",
+    "rollout",
+    "joint",
+    "atlas"
+  ],
+  "code": {
+    "COVERAGE.md": "d983c98e54eccd6474ded4a021fdc49479f87030fb717ae309ead0f4fcd8d82e",
+    "README.md": "af955cad881f9c4e112c59aff49a720a634e958f0d393bb0d26e107a51e1222d",
+    "drift.py": "7b05ae83395eace6e8d95ca4cc0afe8184058e1bf7e9f57a94bb774f889be8c8",
+    "reach.py": "1d54110a95a87486e199ab98b711dee0d1dcbac1ac54f20acd3ffe9368cdd33e",
+    "scoring_d.py": "de5267bbb311ce3e3fc745a2688d1528a10c379529726fe94b3ca2e260bc3879",
+    "study_d.py": "a3f87d5b45ce680ff8b686f9ae33e77dec10d61ac9487c5956cdbef869766adb",
+    "test_d.py": "814aa91734f31f79bcdfdcc5d32b4969403a0cc2d8ecc638d998959a8eff0e76"
+  },
+  "inputs": {
+    "files.csv": "7c3c33c560bd46648261f0595e4be0fcdff99410c7e774bd54f2099e1e013ce1",
+    "inventory.csv": "83f8cb740a0fbc3540924b8b03ec83d793eeebb40bbe5becf5be7174e4474acf",
+    "overlap.csv": "8321012c8da90c9b1ce11f284e85ac231955d06c3897ab25586bbfbba0df34b2",
+    "split.json": "782908d193dca2d5ee4ec545d3713a292b88e276836f41fe045421d6d2a795d4"
+  },
+  "parameters_sha256": "f9df8f3e3c5d262d73a94eafc03ac64e83e1e75a7d7bb9785af7d262f8bdcb14",
+  "parent": "4573015348c457cf9abfbd365db33b86199b4a6859540135627b83d48461603d",
+  "predictions_sha256": "d99ff437c9c1eb3820c3bd89f398a9c61672c512390805c9282b262bb531fd45",
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "scope": "exploratory 50 toward 350, development roster only",
+  "steps": 108
+}

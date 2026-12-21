@@ -1,0 +1,110 @@
+[claude-duet] real python 3.12.3, reported 3.12.16
+Training cache 3 4517 transitions
+Training cache 1 4527 transitions
+Training cache 2 4523 transitions
+epoch 1 fold 3 transformer training loss 0.47622
+epoch 1 fold 1 transformer training loss 0.47618
+epoch 1 fold 2 transformer training loss 0.47865
+epoch 1 fold 1 stgraph training loss 0.45448
+epoch 2 fold 3 transformer training loss 0.43471
+epoch 2 fold 1 transformer training loss 0.43394
+epoch 2 fold 2 transformer training loss 0.43673
+epoch 2 fold 1 stgraph training loss 0.42153
+epoch 3 fold 1 transformer training loss 0.42349
+epoch 3 fold 2 transformer training loss 0.42718
+epoch 3 fold 3 transformer training loss 0.4248
+epoch 3 fold 1 stgraph training loss 0.41237
+epoch 4 fold 3 transformer training loss 0.41994
+epoch 4 fold 1 transformer training loss 0.41891
+epoch 4 fold 2 transformer training loss 0.42279
+Frozen 3 transformer
+epoch 4 fold 1 stgraph training loss 0.40845
+Frozen 1 transformer
+Frozen 2 transformer
+Frozen 1 stgraph
+epoch 1 fold 2 stgraph training loss 0.45591
+epoch 1 fold 3 stgraph training loss 0.4534
+epoch 1 fold 1 gru training loss 0.44948
+epoch 1 fold 2 gru training loss 0.45233
+epoch 2 fold 2 stgraph training loss 0.42549
+epoch 2 fold 3 stgraph training loss 0.42349
+epoch 2 fold 1 gru training loss 0.42734
+epoch 2 fold 2 gru training loss 0.42939
+epoch 3 fold 2 stgraph training loss 0.41579
+epoch 3 fold 3 stgraph training loss 0.41389
+epoch 3 fold 1 gru training loss 0.4183
+epoch 3 fold 2 gru training loss 0.42084
+epoch 4 fold 2 stgraph training loss 0.41202
+epoch 4 fold 1 gru training loss 0.41455
+epoch 4 fold 3 stgraph training loss 0.40993
+epoch 4 fold 2 gru training loss 0.41695
+Frozen 2 stgraph
+Frozen 1 gru
+Frozen 3 stgraph
+Frozen 2 gru
+epoch 1 fold 1 world training loss 0.45154
+epoch 1 fold 2 world training loss 0.45106
+epoch 1 fold 3 world training loss 0.44965
+epoch 2 fold 1 world training loss 0.42543
+epoch 2 fold 2 world training loss 0.42813
+epoch 2 fold 3 world training loss 0.42655
+epoch 3 fold 1 world training loss 0.41702
+epoch 3 fold 2 world training loss 0.41982
+epoch 3 fold 3 world training loss 0.41781
+epoch 1 fold 3 gru training loss 0.45007
+epoch 4 fold 1 world training loss 0.41336
+epoch 4 fold 2 world training loss 0.41604
+epoch 4 fold 3 world training loss 0.41359
+Frozen 1 world
+Frozen 2 world
+Frozen 3 world
+epoch 1 fold 1 mechanical training loss 0.44817
+epoch 1 fold 2 mechanical training loss 0.45038
+epoch 1 fold 3 mechanical training loss 0.44752
+epoch 2 fold 2 mechanical training loss 0.42866
+epoch 2 fold 1 mechanical training loss 0.42542
+epoch 2 fold 3 mechanical training loss 0.426
+epoch 3 fold 2 mechanical training loss 0.4199
+epoch 3 fold 1 mechanical training loss 0.41628
+epoch 2 fold 3 gru training loss 0.42757
+epoch 3 fold 3 mechanical training loss 0.41705
+epoch 4 fold 2 mechanical training loss 0.41578
+epoch 4 fold 1 mechanical training loss 0.41182
+epoch 4 fold 3 mechanical training loss 0.41247
+Frozen 2 mechanical
+Frozen 1 mechanical
+Frozen 3 mechanical
+epoch 1 fold 1 graph training loss 0.44502
+epoch 1 fold 2 graph training loss 0.44663
+epoch 2 fold 1 graph training loss 0.42299
+epoch 2 fold 2 graph training loss 0.42502
+epoch 1 fold 3 graph training loss 0.44416
+epoch 3 fold 3 gru training loss 0.41871
+epoch 3 fold 2 graph training loss 0.41596
+epoch 3 fold 1 graph training loss 0.41388
+epoch 2 fold 3 graph training loss 0.42298
+epoch 4 fold 2 graph training loss 0.41216
+epoch 3 fold 3 graph training loss 0.41421
+epoch 4 fold 1 graph training loss 0.4098
+epoch 4 fold 3 graph training loss 0.41005
+Frozen 2 graph
+epoch 1 fold 1 linear training loss 0.46329
+Frozen 1 graph
+epoch 2 fold 1 linear training loss 0.45679
+epoch 1 fold 2 linear training loss 0.46552
+epoch 3 fold 1 linear training loss 0.45253
+epoch 2 fold 2 linear training loss 0.4594
+epoch 4 fold 1 linear training loss 0.45092
+Frozen 3 graph
+epoch 3 fold 2 linear training loss 0.45553
+epoch 1 fold 3 linear training loss 0.46316
+epoch 4 fold 2 linear training loss 0.45356
+Frozen 1 linear
+epoch 2 fold 3 linear training loss 0.45693
+Frozen 2 linear
+epoch 4 fold 3 gru training loss 0.41494
+epoch 3 fold 3 linear training loss 0.45331
+epoch 4 fold 3 linear training loss 0.45115
+Frozen 3 linear
+Frozen 3 gru
+Verify the remote commitment before scoring.
