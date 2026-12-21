@@ -1,0 +1,38 @@
+{
+  "code": {
+    "README.md": "5e64f57389399de2954f6bc747f8a2a67f5e4e85a3f893fae63c24ed024f044f",
+    "atlas.py": "9b84e62a94e77e3345273d85d1e5f473139d07db268c18c1095446d22be19f97",
+    "cycles.py": "6213710ec56b72a8035e2f0d05edcadeecc4da5851990faf4d7b19f39d4b6500",
+    "exchange/README.md": "cac0d859e5e061ffb2e24326692e3e19a9cf1406282245a91406f26291f0a634",
+    "exchange/__init__.py": "8d90107479617450221551cd57686cb653a942c66325646ceba276b5baffcd82",
+    "exchange/methods.py": "d6d37cc1ba513ea57023570342adce797bf76e54b6063800e32d16d47cbfa273",
+    "exchange/run.py": "dd7ef735d0a35c74b627c9d948c7605af92dc85fcaf9a6017b76d657d03c7041",
+    "exchange/test_exchange.py": "07e7a74f4bacead5296c87b65b22de3c097abc9195257ac1aa92cd133cd6f6d5",
+    "hybrid/README.md": "07faa01d50ad8c9f1ab0138e7b4bde028f22c7ede00aeb05470b1ec9481f68f8",
+    "hybrid/__init__.py": "f83876ed2e04081dce13299a806a3e1d071d116a74106b05035b0cedcc7fdff3",
+    "hybrid/learn.py": "657a469b1720ddf171b51ac1ba62b1952b45ac6c18b7c737a1bf9d0ef4e9af7a",
+    "hybrid/run.py": "f9abd17adeeaf993c91abba886408ab7d89310ae4796e0cad8993505c865bf0b",
+    "hybrid/test_hybrid.py": "0eac4a64c3d1d6fada97da3abd3ceb87638a2bbd12acddb339c6f23de86e2779",
+    "models.py": "a5d0b4b91a775dd14c7f139ca43c43f3104fc219e8e55ef01b4d2c1f57591516",
+    "movies.py": "39c85c5f3efa1ddb3ae30d063c4843c2692dd4a56aa43ebc3e0425ed725fc016",
+    "requirements.txt": "d1e817948151834b56e6851d7639177460a7980937a81363bef2731fc96dc50f",
+    "sources.py": "982a225e91f7424b97968c8a4105fcf916ec946e51244e0999fca875340b20d7",
+    "study.py": "86e69a83422a333326248afef8408478ef5ebbdec10388958f918280c3667560",
+    "test_study.py": "17f7791f86504fdf1fc045862ad0e634d05489f78bd15666e92447831e17895a"
+  },
+  "forecasts_and_swaps": "5dd6f1e3d9f8c4470768e365cf094e236fc1fc43abb6c070581af0a47e97da18",
+  "inputs": {
+    "files.csv": "7c3c33c560bd46648261f0595e4be0fcdff99410c7e774bd54f2099e1e013ce1",
+    "inventory.csv": "83f8cb740a0fbc3540924b8b03ec83d793eeebb40bbe5becf5be7174e4474acf",
+    "overlap.csv": "8321012c8da90c9b1ce11f284e85ac231955d06c3897ab25586bbfbba0df34b2",
+    "split.json": "782908d193dca2d5ee4ec545d3713a292b88e276836f41fe045421d6d2a795d4"
+  },
+  "parent": "cb889756ff2194a40ed4f241187eab1e3248ccba066ebe9eebc45e013f102638",
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "scope": "R004B hybrid, exposed development movies only"
+}
