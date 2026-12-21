@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    "linear",
+    "gru",
+    "graph",
+    "stgraph",
+    "transformer",
+    "mechanical",
+    "world"
+  ],
+  "code": {
+    "README.md": "68effed38c0d3572a17f0496c6bfc9bf4420209fa4e989f0841eca4f3a6646bd",
+    "check_e.py": "918ad18d6cce9c56848e774ef9f95d66c8b33a8b52e9f8908be6eb003ca7334d",
+    "networks.py": "b1f8ddf6d4f83a44d93c6afd84be5a6331e89352e77a206857d7037b51b5fc42",
+    "study_e.py": "968efdd65dd5a06d6b75691804448d9cd75efead5e5adfd0851de0a985d0fb4e",
+    "test_e.py": "09c9364997641a684e14767ee2feeceb1c6c4e54a6daf2f9ad5d805f8a5c38eb",
+    "trajectories.py": "96aaa7a62cc1de1bbdc4a3b2521be72b5902d4d81c59d49ec8d04e6463952548"
+  },
+  "parameters_sha256": "1d762c3572b0ef27351a7e02be8ca3abb807fd02f3042193e40b9f82afa233c5",
+  "parent": "3709e67ac3c8cd497f545dd55d6eb252beb7554c8e83fca6afd1cedc77227e99",
+  "predictions_sha256": "292606078990077a73123de4d8060f694ab42ae871720c93f9ea65d4aa3e6ea4",
+  "references": [
+    "atlas",
+    "base",
+    "rollout",
+    "joint"
+  ],
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "scope": "R004E 50 toward 350, three development folds",
+  "steps": 108
+}
