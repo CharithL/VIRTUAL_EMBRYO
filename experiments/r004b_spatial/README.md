@@ -18,6 +18,40 @@ Development protocol, 20 December 2026. Scope is nuclear motion in tracked C. el
 
 [Li candidates](https://github.com/paulvill/cell_lineage/tree/f3e2a244d2e5641a32044cb5f3907be404805970) and [EmbAlign](https://github.com/mtran3357/EmbAlign/tree/486eb71936ca0f71fb53796d842ff10fb1d39720) are audit only. No pooling, forecasting or target scoring. Check raw hashes, duplicate tracks, movie labels, dimensions, gaps and units. No supplied canonical time or aligned XYZ. Do not count mirrors twice. Li to S-BIAD169 identity and original acquisition keys unresolved. Leave EPIC and reserved Zenodo cohorts untouched.
 
-## Checkpoint
+## Reproduce or resume in a new session
 
-Initial checkpoint includes this design, pinned sources, structural audit, prefix and outcome handling, inferred and named atlas and passive baseline. Neural training, scoring and execution records follow in subsequent commits.
+Work on branch `r004b-spatial`, under `experiments/r004b_spatial`. Always push new code and verify the remote branch SHA before testing that revision. Never force-push. Original data are not in this repository. Python 3.11+ with the pinned dependencies and Git suffice. No GPU, Torch or external weights are needed. From this directory, with a fresh scratch directory:
+
+```bash
+python -m pip install -r requirements.txt
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+work=$(mktemp -d)
+for repo in Jianguo-Wang/canalizationENV paulvill/cell_lineage mtran3357/EmbAlign
+do
+  git clone --filter=blob:none --no-checkout "https://github.com/$repo.git" "$work/${repo##*/}"
+done
+python sources.py "$work/input" --clones "$work" --out "$work/audit"
+diff -r audit "$work/audit"
+python -m unittest -v
+python study.py freeze "$work/input" --private "$work/private" --lock "$work/LOCK.json"
+```
+
+If Git clones are unavailable, use GitHub file reads at the exact revisions in sources.py. Put each raw blob in input/GROUP/BASENAME with a sibling BASENAME.gitid containing the blob SHA. Run sources.py without --clones. Do not normalize newlines. Verify all 135 SHA-256 digests against audit/files.csv. Skip any model run if the audit differs until the cause is explained. Large EmbAlign CSV reads can be paginated by line and rejoined with LF.
+
+The freeze command trains on 84 movies. It emits a private forecast file and public hash commitment. For the first run, add only LOCK.json to this directory, commit, push and fetch it back. For replay use the existing remote lock. Never overwrite a prior lock. For an exact replay the hashes must match, including code and dependency versions. A different runtime can change floating-point output. Preserve it as a new run with a new commitment if needed.
+
+```bash
+git fetch origin r004b-spatial
+git show origin/r004b-spatial:experiments/r004b_spatial/LOCK.json > "$work/remote.json"
+cmp "$work/remote.json" "$work/LOCK.json" || exit 1
+python study.py score "$work/input" --private "$work/private" --lock "$work/LOCK.json" \
+  --verified-sha256 "$(sha256sum "$work/remote.json" | cut -d' ' -f1)" --out "$work/results"
+```
+
+Publish per-movie metrics and all outcomes, never the private forecasts. If results already exist, compare to them. Do not use the 21 for model selection.
+
+## Implementation details
+
+M3 is the direct inferred atlas. The stronger offset and shrinkage controls are reported separately. Methods share a prefix-defined stage. The named atlas uses an oracle pose. For anonymous methods a training reference is constructed using training identities, but test names only link tracks, establish family relationships and assess identity. Registration uses proper rotations, PCA sign starts, soft doubly normalized correspondence, then discrete assignment. Unmatched nuclei fall back to persistence. For M1 a newborn without a previous same-cell position persists.
+
+Five-frame tokens encode position, motion, time, size, age, continuity, count and pace. M6 aggregates six neighbor embeddings. M7 uses single-head temporal and then spatial scaled dot-product attention, residual layers and a pointwise feedforward layer. M7_current removes movement, age and pace. M8 learns corrections to M5. All four use 24 hidden channels, fixed seed 4004, Adam at 0.002, 24 epochs, one movie per update. Heads predict centroid displacement, unordered half-separation and a division logit. Threshold zero selects a pair. Learning uses squared error with the best of both sister orderings plus logistic loss. More than two descendants remain in evaluation, beyond this decoder's capacity. Ridge predicts only centroid motion. Results are conditional on the visibility of curated links. An independent study would need blinded repeat tracking and controls for drift, shared endpoints and perturbation groups.
