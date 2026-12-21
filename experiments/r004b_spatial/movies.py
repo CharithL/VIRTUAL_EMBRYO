@@ -15,7 +15,7 @@ REVERSE = {child: p for p, pair in SPECIAL.items() for child in pair}
 def parent(name):
     if name in REVERSE:
         return REVERSE[name]
-    return name[:-1] if name and name[-1] in 'aplr dv'.replace(' ', '') else ''
+    return name[:-1] if name and name[-1] in 'aplrdv' else ''
 
 
 def movie(root, key):

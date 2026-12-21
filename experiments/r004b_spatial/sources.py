@@ -92,6 +92,7 @@ def describe(a):
 
 def audit(root, out):
     files, records = [], []
+    signatures = {}
     for group, (repo, ref, folder, names) in SOURCES.items():
         for name in names:
             path = root / group / name
@@ -100,16 +101,35 @@ def audit(root, out):
             files.append(dict(group=group, name=name, blob=gitid, sha256=digest(path),
                               revision=ref, rows=len(a), bytes=path.stat().st_size))
             if group == 'emb':
-                subsets = a.groupby(['embryo_id', 'source_file'], dropna=False)
+                subsets = (((key,''),t) for key,t in a.groupby('embryo_id',dropna=False))
             else:
                 subsets = [((name.split('_raw')[0].split('.')[0], ''), a)]
             for (embryo, source), table in subsets:
+                if group in ('li','wang'):
+                    # Detect excerpts with shifted origin/cadence indices and identical named geometry.
+                    ordered = table.sort_values(KEY)
+                    pos = ordered[XYZ].astype(float)
+                    z = pos - pos.groupby(ordered.time).transform('first')
+                    z['cell_name'] = ordered.cell_name
+                    h = pd.util.hash_pandas_object(z,index=False)
+                    g = h.groupby(ordered.time)
+                    signatures[embryo] = set(g.sum()[g.size()>=16])
                 records.append(dict(group=group, name=name, embryo=embryo,
+                                    source_labels=table.source_file.nunique() if group=='emb' else 1,
+                                    flagged=int((table.valid.astype(str)!='1').sum()) if group=='emb' else 0,
                                     movie_label=Path(str(source).replace('\\','/')).name,
                                     session='unknown', role='development' if group=='wang' else 'audit_only',
                                     **describe(table)))
     f, r = pd.DataFrame(files), pd.DataFrame(records)
     out.mkdir(parents=True, exist_ok=True)
+    overlaps = []
+    for a, x in signatures.items():
+        for b, y in signatures.items():
+            if a < b and x.intersection(y):
+                overlaps.append([a,b,len(x.intersection(y))])
+    pd.DataFrame(overlaps, columns=['a','b','shared_geometries']).to_csv(out/'overlap.csv',index=False)
+    require(not any(a.startswith('ctr') and b.startswith('ctr') and n>=2 for a,b,n in overlaps),
+            'Repeated control geometry, review grouping')
     f.to_csv(out/'files.csv',index=False)
     r['same_tracks'] = r.duplicated('shape_hash', keep=False)
     r.to_csv(out/'inventory.csv',index=False)

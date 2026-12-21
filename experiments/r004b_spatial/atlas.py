@@ -60,7 +60,7 @@ def template_for(train):
 
 
 def infer(s, template):
-    # Select the most frequent names at the landmark using only the training set.
+    # Select common names at the landmark using only the training set.
     keys = list(template)
     r,idx = register(s.x,np.array(list(template.values())))
     return r,[keys[j] if j>=0 else None for j in idx]
