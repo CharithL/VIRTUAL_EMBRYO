@@ -1,0 +1,11 @@
+test_binary_and_lost (test_study.Study.test_binary_and_lost) ... ok
+test_cycle (test_study.Study.test_cycle) ... ok
+test_gradients_and_permutation (test_study.Study.test_gradients_and_permutation) ... ok
+test_landmark (test_study.Study.test_landmark) ... ok
+test_ospa (test_study.Study.test_ospa) ... ok
+test_pose (test_study.Study.test_pose) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.045s
+
+OK
