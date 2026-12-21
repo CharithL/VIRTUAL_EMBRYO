@@ -1,0 +1,25 @@
+{
+  "code": {
+    "README.md": "6baa57c33d8b1b8cb4700edecbd1f3815a8fed6b81c770e2d3f822abef65912e",
+    "experiment.py": "24dfe7bff3a9d3b5bf3037276aeeda03265ade9f0836cca65f2dccf456777520",
+    "rollout.py": "e5e912d2a185350d2ac751ac97580eb4a575aa9db456ad99f37aed39bd3dfd85",
+    "scoring.py": "d1abddbee2d9217d76198292c81f82930ba11797480ab00ba4a9be47a1e0802f",
+    "test_rollout.py": "94effa2ca2ace07cadae1699890ccc359bca2f194db53ebbbb8a11fe4c50a454",
+    "transition.py": "4df5a180d40406310465a7f6931b17b00e4f10d088b2db18156b85afb128e9ec"
+  },
+  "inputs": {
+    "files.csv": "7c3c33c560bd46648261f0595e4be0fcdff99410c7e774bd54f2099e1e013ce1",
+    "inventory.csv": "83f8cb740a0fbc3540924b8b03ec83d793eeebb40bbe5becf5be7174e4474acf",
+    "overlap.csv": "8321012c8da90c9b1ce11f284e85ac231955d06c3897ab25586bbfbba0df34b2",
+    "split.json": "782908d193dca2d5ee4ec545d3713a292b88e276836f41fe045421d6d2a795d4"
+  },
+  "parent": "27a14f00ae185c78a84fb00bcda3196007b37528ae907ac45d3b8ff1d29f1a91",
+  "predictions_sha256": "08224fa86ba5bd09c8698b265c1ba41c01dcc067d36a624cca6b08b03e174279",
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "scope": "exploratory 50 to 100, original fitting movies only"
+}
