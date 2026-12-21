@@ -1,0 +1,33 @@
+{
+  "arms": [
+    "fusion",
+    "atlas",
+    "no_gru",
+    "no_gnn",
+    "best_gru",
+    "best_gnn",
+    "free",
+    "equal",
+    "gru",
+    "graph",
+    "joint"
+  ],
+  "code": {
+    "README.md": "c43464e1e1b03f8f93e29e539269ce3c77bfcae5ca4dc97bf33f9653c50b4a16",
+    "check_f.py": "3c6267af451a9c5b2a35beb596fbd398b95d1b327262ab8dc5f4fe691dc4f7bb",
+    "fusion.py": "de579b0b4715c35245b6b03b3a7f277e67b35cf768b613b34f1f6f30ce25ced8",
+    "study_f.py": "ab5721c3ef818a3437374680e7c1ad984daa8727c3c95833dbfeb5c08f7acbb9",
+    "test_f.py": "e99d835f822bf48bda84e76a9fdfff993d177876ecbb234534f7ca1c4084f028"
+  },
+  "parameters_sha256": "dc88f0267d11b07697b523a14cb2ab19dac1a45b2dbb8632a5842f44979775c4",
+  "parent": "210f6e2ba449a545fe21f5fdbc54f410eba703b750ae856ac43c316542bc00c2",
+  "predictions_sha256": "0cfded6f0b472ac1da215e4275f4d51cdbd5f3f4984defd8004404f073519be3",
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "scope": "R004F 50 toward 350, three development folds",
+  "steps": 108
+}
