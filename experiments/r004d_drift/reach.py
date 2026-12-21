@@ -1,7 +1,6 @@
 """Coverage audit before model design. Uses only the development roster and time column."""
 from pathlib import Path
 import sys
-import numpy as np
 import pandas as pd
 from sources import verify
 from movies import LANDMARK
@@ -12,7 +11,7 @@ if __name__=='__main__':
     split = verify(root,B/'audit')
     records = []
     for k in split['fit']:
-        series = pd.read_csv(root/'wang'/(k+'_raw_data.txt'),sep='\\t',usecols=['time']).time
+        series = pd.read_csv(root/'wang'/(k+'_raw_data.txt'),sep=chr(9),usecols=['time']).time
         n = series.value_counts().sort_index()
         t = n[n>=LANDMARK].index[0]
         row = dict(followup=n.index.max()-t,maximum=n.max(),end=n.iloc[-1])
