@@ -51,6 +51,18 @@ class Benchmark(unittest.TestCase):
                     w[:] = backup
                     self.assertAlmostEqual((plus-minus)/(2*eps),float((grad[key]*direction).sum()),delta=1e-6)
 
+    def test_daughter_symmetry(self):
+        frames = fixture()
+        for arm in ARMS:
+            model = Net(arm,np.float64)
+            value,grads = block_loss(model,frames)
+            for frame in frames:
+                frame[4][:,3:6] *= -1
+            other,alt = block_loss(model,frames)
+            self.assertEqual(value,other)
+            for k,v in grads.items():
+                np.testing.assert_array_equal(v,alt[k])
+
     def test_step(self):
         for arm in ARMS:
             net = Net(arm,np.float64)

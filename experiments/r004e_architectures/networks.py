@@ -136,7 +136,11 @@ class Net:
         self.w['bias'] = np.zeros((1,7),dtype=dtype)
         self.w['bias'][0,6] = -3.5
         if arm=='linear':
-            self.w['out'].fill(0.)
+            # Zero separation is a cusp of the unordered-pair loss.
+            # Break that tie without biasing centre motion or split odds.
+            self.w['out'][:,:3] = 0.
+            self.w['out'][:,3:6] *= .1
+            self.w['out'][:,6] = 0.
 
     def forward(self,z,edges,prior,memory=None):
         w,arm = self.w,self.arm
