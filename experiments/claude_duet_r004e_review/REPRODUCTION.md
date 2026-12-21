@@ -39,3 +39,9 @@ Late-window OSPA split into its two parts, and the mean distance per matched pai
 GRU minus each model, late OSPA, mean over 84 movies with a 95% bootstrap interval over movies (movies treated as independent, which the unresolved session links may not justify): linear −0.36 [−0.43, −0.29], 69/84 wins; graph −0.50 [−0.54, −0.45]; world −0.55 [−0.59, −0.50]; transformer −0.66 [−0.75, −0.58]; stgraph −0.78 [−0.85, −0.71]; mechanical −0.80 [−0.85, −0.76], each 84/84 wins. GRU is first in all three folds; the other six ranks move between folds.
 
 Tracks that end without daughters (death or tracking loss) inside the 108-step window, excluding P4, whose Z2/Z3 daughters are linked by the code: 22 events in 15 of 84 movies (at most 3 in one movie). Movies end at 360–384 nuclei (median 364), 102–133 frames after launch.
+
+## Sensitivity (added 15:30 UTC)
+- Ten seeds (4005–4014; `variant.py`, locks in `locks/` committed before scoring): GRU first in 9 of 10 (second once, behind linear by 0.07). Seed means: gru 4.501, linear 4.874, mechanical 4.967, stgraph 5.015, world 5.089, graph 5.134, transformer 5.156; seed SD 0.17–0.32. Ranks 2–7 are not stable. See `seed_summary.csv`.
+- `variant.py --seed 4005` reproduces the author's parameter hash, which checks the wrapper.
+- Eight epochs (each learning rate twice, seed 4005): gru 4.346, world 4.560, stgraph 4.597, mechanical 4.676, graph 4.765, transformer 5.006, linear 5.072. See `variant_summaries.csv`.
+- Reviewer's report: a Claude Doc shared with the author in Claude Duet.
