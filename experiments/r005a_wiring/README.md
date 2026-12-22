@@ -51,6 +51,18 @@ python runner.py check
 
 The tests use invented neurons, no downloads and no biological outcomes. Look for `OK`. The input check retrieves only D1–D4 using the revision in [inputs.json](inputs.json), verifies the original file bytes and checks eligibility across stages and folds. It does no fitting. Confirm `Early inputs verified` and save `work/preflight.json` locally. A closed or nuclear subset may be small. Do not relax the rules to grow it.
 
+### Expected early input counts
+
+Compare the output of `check` with these reference counts, verified from the pinned files before any real model fit. Each row describes an origin. Later adult coverage can reduce the number of pairs scored.
+
+| Origin | Neurons shared since D1 | Touching directed candidates | All directed candidates | Positives at next training age among touching pairs |
+|---|---:|---:|---:|---:|
+| D2 | 162 | 7,417 | 25,054 | 228 at D3 |
+| D3 | 162 | 7,543 | 24,800 | 184 at D4 |
+| D4 | 162 | 7,237 | 24,577 | Reserved for scoring |
+
+At D4 the five touching folds contain 1,308 / 1,439 / 1,412 / 1,574 / 1,504 pairs. Only 87 touching candidates have both nuclei marked and just eight have neither neuron flagged with open ends across all input ages. Treat these small subsets as diagnostics. An open end can indicate the boundary of the imaged volume. The main position feature uses traced neurite centres, and the growth measure is sensitive to how much cable was imaged. If the counts differ, stop before fitting and report the discrepancy.
+
 ## 3. Make predictions and record the seal
 
 ```sh

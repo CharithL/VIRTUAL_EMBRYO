@@ -127,6 +127,31 @@ class Tests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'differs'):
                 a.read_input(key,None,src)
 
+    def test_pinned_download_and_cache(self):
+        with TemporaryDirectory() as tmp, patch.dict(a.PIN,files={}), redirect_stdout(io.StringIO()):
+            root = Path(tmp)
+            fixture(root/'mirror',[1])
+            key = a.paths(1)['areas']
+            raw = (root/'mirror'/key).read_bytes()
+            with patch('urllib.request.urlopen',return_value=io.BytesIO(raw)) as get:
+                for _ in range(2):
+                    self.assertEqual(a.read_input(key,root/'cache',None),raw)
+                url = 'https://raw.githubusercontent.com/dwitvliet/nature2021/'+a.PIN['revision']+'/'+key
+                get.assert_called_once_with(url,timeout=120)
+
+    def test_forecast_excludes_held_group_from_both_transitions(self):
+        with TemporaryDirectory() as tmp, patch.dict(a.PIN,files={}):
+            src = Path(tmp)
+            fixture(src,a.EARLY)
+            hist = [a.snapshot(d,toy(),a.reader(src,src,a.EARLY)) for d in a.EARLY]
+            batches = [model.batch(hist[:d],toy(),'touching') for d in (2,3)]
+            rows,fits,_ = model.forecast(hist,toy(),'touching')
+            for r in rows:
+                held = r['fold']
+                expected = sum(int((b.folds!=held).sum()) for b in batches)
+                self.assertEqual(fits['full'][held]['training'],expected)
+                self.assertEqual(held,model.fold(r['post'],r['pre'],toy()))
+
     def test_end_to_end(self):
         with TemporaryDirectory() as tmp, patch.dict(a.PIN,files={}), \
                 patch.object(runner,'cells',side_effect=toy), redirect_stdout(io.StringIO()):
