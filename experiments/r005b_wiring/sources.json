@@ -1,0 +1,143 @@
+{
+  "pins": {
+    "witvliet": [
+      "dwitvliet/nature2021",
+      "0646af9d25896ae660f97d462eab2d67282f5625"
+    ],
+    "white": [
+      "cabrittin/elegansbrainmap",
+      "049a26a094e085bacc70f5b05ea04a007d00eb2c"
+    ],
+    "expression": [
+      "cengenproject/cengen-reference-data",
+      "370a5725c5ca9d2095351bd06de16f36bb48e34f"
+    ]
+  },
+  "files": {
+    "data/physical_contact/Dataset1_adjacency.csv": {
+      "source": "witvliet",
+      "bytes": 124001,
+      "git_blob": "854cb370ba5713f5d3e440edcf9a1a5d2a038f01"
+    },
+    "data/physical_contact/Dataset2_adjacency.csv": {
+      "source": "witvliet",
+      "bytes": 124628,
+      "git_blob": "dab3c0f694b2015ad2a6c541881ba02d7378adaa"
+    },
+    "data/physical_contact/Dataset3_adjacency.csv": {
+      "source": "witvliet",
+      "bytes": 129166,
+      "git_blob": "0a6d201244ec6cecdb2ed25c8734df69b5d08ab8"
+    },
+    "data/physical_contact/Dataset4_adjacency.csv": {
+      "source": "witvliet",
+      "bytes": 138551,
+      "git_blob": "24caeb46d2844c1e0470e9b3692db0539fb1026e"
+    },
+    "data/physical_contact/Dataset5_adjacency.csv": {
+      "source": "witvliet",
+      "bytes": 150465,
+      "git_blob": "bf77cd00cee760cc03528c2f5344800a100e3a07"
+    },
+    "data/physical_contact/Dataset6_adjacency.csv": {
+      "source": "witvliet",
+      "bytes": 143330,
+      "git_blob": "bb2fd28250f12ae168f3e40c22daf3089d470f0b"
+    },
+    "data/skeletons/Dataset1_skeletons.json": {
+      "source": "witvliet",
+      "bytes": 9624353,
+      "git_blob": "63f12c17590bb256843f83fda702ac980403e8f2"
+    },
+    "data/skeletons/Dataset2_skeletons.json": {
+      "source": "witvliet",
+      "bytes": 7079683,
+      "git_blob": "b3eccd88e776a628caad15d2a492e7f10769f259"
+    },
+    "data/skeletons/Dataset3_skeletons.json": {
+      "source": "witvliet",
+      "bytes": 8257762,
+      "git_blob": "68a88dc5aa0d81eb38801d540877c927d83236b7"
+    },
+    "data/skeletons/Dataset4_skeletons.json": {
+      "source": "witvliet",
+      "bytes": 10618230,
+      "git_blob": "3e5b14d8c6ca7335689d9e1f48184eb70fe7cf33"
+    },
+    "data/skeletons/Dataset5_skeletons.json": {
+      "source": "witvliet",
+      "bytes": 18514844,
+      "git_blob": "5f3c44d03c4b6fd28a9109046cbef50b05a39fb5"
+    },
+    "data/skeletons/Dataset6_skeletons.json": {
+      "source": "witvliet",
+      "bytes": 10820415,
+      "git_blob": "f90c765b41397ecb3aec2a65ecda2e2bef1ca4be"
+    },
+    "data/skeletons/Dataset7_skeletons.json": {
+      "source": "witvliet",
+      "bytes": 17736797,
+      "git_blob": "efbdd2d1668e09ce1294d3e2f14b0b4ebcf5fff6"
+    },
+    "data/skeletons/Dataset8_skeletons.json": {
+      "source": "witvliet",
+      "bytes": 27260206,
+      "git_blob": "1283d2feec3a531576010026b08ce0e368cb843c"
+    },
+    "data/synapses/Dataset1_synapses.json": {
+      "source": "witvliet",
+      "bytes": 341074,
+      "git_blob": "de6ab9482feeab40bec1c336ffe192463a50c097"
+    },
+    "data/synapses/Dataset2_synapses.json": {
+      "source": "witvliet",
+      "bytes": 454891,
+      "git_blob": "d8e53bb1be51fdeac7649636532f5314b2b6523b"
+    },
+    "data/synapses/Dataset3_synapses.json": {
+      "source": "witvliet",
+      "bytes": 541098,
+      "git_blob": "0d5d6829b77b22a114ed21c6135973ad8773ebeb"
+    },
+    "data/synapses/Dataset4_synapses.json": {
+      "source": "witvliet",
+      "bytes": 765815,
+      "git_blob": "21b05636e7d887a76f432b9d39120dab09eb83b8"
+    },
+    "data/synapses/Dataset5_synapses.json": {
+      "source": "witvliet",
+      "bytes": 1148687,
+      "git_blob": "1ebb1b2635956dd665218b5451d503eb55c25b29"
+    },
+    "data/synapses/Dataset6_synapses.json": {
+      "source": "witvliet",
+      "bytes": 1155727,
+      "git_blob": "6b54bc83a57a043f2094dd261d51b234d419e3e5"
+    },
+    "data/synapses/Dataset7_synapses.json": {
+      "source": "witvliet",
+      "bytes": 709774,
+      "git_blob": "9d4f9dddc1c3bc86bb6589e5d31aa69ddf9bfff3"
+    },
+    "data/synapses/Dataset8_synapses.json": {
+      "source": "witvliet",
+      "bytes": 2215286,
+      "git_blob": "f7b0bf8c49259c748481afbcad4fe97fd71b9006"
+    },
+    "data/zhen_data/white_1986_jsh.csv": {
+      "source": "white",
+      "bytes": 39065,
+      "git_blob": "15577df82afdc9c842ae2a661bbd2ad55651dece"
+    },
+    "data/zhen_data/white_1986_n2u.csv": {
+      "source": "white",
+      "bytes": 41889,
+      "git_blob": "945003a9949c73c98bd2ad90003ac5fd16f693d8"
+    },
+    "L1_herm/20260826T230746Z-14721/L1_herm.rds": {
+      "source": "expression",
+      "bytes": 38165401,
+      "git_blob": "ae897b3ffe2985b7a13173f3d95421986f7c89e4"
+    }
+  }
+}
