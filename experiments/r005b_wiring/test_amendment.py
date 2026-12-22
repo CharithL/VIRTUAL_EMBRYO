@@ -14,7 +14,7 @@ class Amendment(unittest.TestCase):
     def setUp(self):
         self.roster = {a:(a[0],'inter') for a in ['AL','AR','BL','BR','CL','CR','DL','DR','XL']}
         self.pairs = [('AL','BL'),('AL','BR'),('AR','CL'),('AR','CR'),
-                      ('BL','DR'),('BL','AL'),('DL','AR'),('DL','BR')]
+                      ('BL','DR'),('BL','AL'),('DL','CR'),('DL','BR')]
         self.y = np.array([1,0,0,1,1,0,1,0])
         self.p = np.array([.3,.3,.1,.9,.5,.2,.8,.8])
 
@@ -101,6 +101,16 @@ class Amendment(unittest.TestCase):
         self.assertTrue(all(r['low95'] is None for r in out))
         self.assertEqual(rb.DRAWS,2000)
         self.assertEqual(rb.SEED,5002)
+
+    def test_no_mixed_sender_is_unavailable(self):
+        pairs = [('AL','BL'),('AR','CR')]
+        y = np.array([0,1])
+        p = np.array([.3,.7])
+        with patch.object(rb,'DRAWS',12):
+            _,run = rb.score_draws(pairs,y,{'a':p},self.roster)
+        self.assertTrue(np.isnan(run['a'][:,1]).all())
+        self.assertEqual(run['a'][0,0],1.)
+        self.assertIsNone(e.sender_ap(y,p,np.array(['AL','AR']))[0])
 
 
 if __name__=='__main__':

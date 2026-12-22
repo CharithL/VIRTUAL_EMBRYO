@@ -52,6 +52,15 @@ The software tests use synthetic data. Expect `OK`. The real check reads D1–D6
 | D4, 16 hours | 162 | 24,577 | 7,237 | 1308 / 1439 / 1412 / 1574 / 1504 |
 | D6, 27 hours | 162 | 24,036 | 6,848 | 1206 / 1386 / 1322 / 1491 / 1443 |
 
+Verify the `network` fields too. Both cohorts have 150 neurons with matched left/right counterparts. Only a direction with two matched endpoints and a distinct mirrored pair is evaluable.
+
+| Origin | Earlier reverse connection | Evaluable mirror | Earlier mirrored connection |
+|---|---:|---:|---:|
+| D4 | 1,029 | 5,955 | 292 |
+| D6 | 1,264 | 5,618 | 360 |
+
+Earlier includes the origin itself. These figures describe input features and do not reveal either external outcome.
+
 D6 defines the forecast cohort. In 6,843 of its 6,848 directions at least one neuron's trace has an open end at some early stage. Image boundaries may affect length and branching. Only five directions avoid this limitation throughout. Keep the specified cohort and mention the limitation in the returned assessment.
 
 Use the default automatic expression check whenever possible. `eligible` runs the molecular comparison on its own matched subset. Report any other status verbatim. If the optional table is unavailable, the main study can proceed. To require the panel use `python runner.py check --expression required` in place of the default check. For a prespecified core-only run use `--expression off` and log the reason. Fix this choice before prediction. Input hash failures always require investigation.
