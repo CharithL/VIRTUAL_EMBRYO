@@ -110,7 +110,8 @@ class Tests(unittest.TestCase):
                 "crossings": {"50": {"timing_ae": 1, "missed": 0}}}
         self.assertFalse(M.decision([{"atlas": fake, "recursive": fake}]*3)["screen"])
 
-    def test_seal_tampering_and_repeat(self):
+    @patch("builtins.print")
+    def test_seal_tampering_and_repeat(self, _quiet):
         with tempfile.TemporaryDirectory() as d, patch.object(run, "fetch") as download, \
              patch.object(run, "train_predictions", return_value=b"{}"):
             w = Path(d)
@@ -130,7 +131,8 @@ class Tests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Already sealed"):
                 run.freeze(w, "synthetic", {}, "none")
 
-    def test_end_to_end_synthetic_score(self):
+    @patch("builtins.print")
+    def test_end_to_end_synthetic_score(self, _quiet):
         row = toy()
         bundle = {k: {"training": [], "models": {m: [[["P0"], [[0, 0, 0]]]]*241
                                                 for m in S.MODELS}}

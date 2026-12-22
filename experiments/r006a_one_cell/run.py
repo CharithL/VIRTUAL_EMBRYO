@@ -1,11 +1,14 @@
 """R006A independent operator CLI. Work in a new private directory outside the checkout."""
 import argparse
 from datetime import datetime, timezone
+import hashlib
 import json
 from pathlib import Path
 import platform
+import re
 import subprocess
 import sys
+import urllib.request
 import zipfile
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -22,10 +25,32 @@ def git(*args):
     return subprocess.check_output(["git", "-C", str(HERE), *args], text=True).strip()
 
 
-def revision():
+def archive_check(commit):
+    url = "https://api.github.com/repos/CharithL/VIRTUAL_EMBRYO/git/trees/" + commit + "?recursive=1"
+    with urllib.request.urlopen(url, timeout=60) as response:
+        tree = json.load(response)
+    prefix = "experiments/r006a_one_cell/"
+    locked = {obj["path"][len(prefix):]: obj["sha"] for obj in tree["tree"]
+              if obj["path"].startswith(prefix) and obj["type"] == "blob"}
+    require(not tree["truncated"] and len(locked) == 10, "Incomplete GitHub tree")
+    local = {}
+    for file in HERE.iterdir():
+        require(file.is_file() and not file.is_symlink(), "Unexpected directory or link")
+        data = file.read_bytes()
+        local[file.name] = hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()
+    require(local == locked, "Checkout differs from GitHub commit")
+
+
+def source_root(commit):
+    require(re.fullmatch("[0-9a-f]{40}", commit), "Need full Git SHA")
+    if (HERE.parents[1] / ".git").exists():
+        require(git("rev-parse", "HEAD") == commit, "Wrong commit")
+    else:
+        archive_check(commit)
+        return HERE.parents[1]
     require(not git("status", "--porcelain", "--untracked-files=all", "--", "."),
             "Use a clean checkout and a work directory outside git. Set PYTHONDONTWRITEBYTECODE=1.")
-    return git("rev-parse", "HEAD")
+    return Path(git("rev-parse", "--show-toplevel"))
 
 
 def runtime():
@@ -132,10 +157,10 @@ def main():
     parser.add_argument("--prior", choices=["none", "coverage-only", "outcomes-seen"])
     parser.add_argument("--seal")
     args = parser.parse_args()
-    require(args.commit == revision(), "Wrong commit")
+    repo_root = source_root(args.commit)
     env = runtime()
     work = args.work.resolve()
-    require(not work.is_relative_to(Path(git("rev-parse", "--show-toplevel"))), "Keep outputs outside git")
+    require(not work.is_relative_to(repo_root), "Keep outputs outside the experiment checkout")
     work.mkdir(mode=0o700, parents=True, exist_ok=True)
     if args.stage == "freeze":
         require(args.prior is not None and args.seal is None, "Declare operator exposure with --prior")

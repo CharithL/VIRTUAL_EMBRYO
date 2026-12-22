@@ -20,7 +20,7 @@ def summarize(sequence):
 
 
 def passage(counts, n):
-    idx = np.flatnonzero(counts >= n)
+    idx = np.flatnonzero(np.asarray(counts) >= n)
     return int(idx[0]) if idx.size else HORIZON+1
 
 

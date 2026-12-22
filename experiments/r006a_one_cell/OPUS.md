@@ -12,11 +12,17 @@ umask 077
 REV='PASTE_THE_40_CHARACTER_COMMIT_HERE'
 [[ "$REV" =~ ^[0-9a-f]{40}$ ]]
 BASE=$(mktemp -d)
-git clone --single-branch --branch r006a-one-cell --no-checkout \
+if git clone --single-branch --branch r006a-one-cell --no-checkout \
   https://github.com/CharithL/VIRTUAL_EMBRYO.git "$BASE/repo"
-git -C "$BASE/repo" checkout --detach "$REV"
-test "$(git -C "$BASE/repo" rev-parse HEAD)" = "$REV"
-cd "$BASE/repo/experiments/r006a_one_cell"
+then
+  git -C "$BASE/repo" checkout --detach "$REV"
+  test "$(git -C "$BASE/repo" rev-parse HEAD)" = "$REV"
+  cd "$BASE/repo/experiments/r006a_one_cell"
+else
+  curl -fsSL --retry 3 "https://codeload.github.com/CharithL/VIRTUAL_EMBRYO/zip/$REV" -o "$BASE/source.zip"
+  python3.12 -m zipfile -e "$BASE/source.zip" "$BASE/expanded"
+  cd "$BASE/expanded/VIRTUAL_EMBRYO-$REV/experiments/r006a_one_cell"
+fi
 python3.12 -m venv "$BASE/venv"
 source "$BASE/venv/bin/activate"
 export PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
@@ -29,7 +35,7 @@ W="$BASE/private"
 echo "Private work directory is $W"
 ```
 
-All 13 offline tests must pass. The test suite prints a synthetic example seal and ZIP hash. Ignore those. If a software, version, cohort, checksum or replay check fails, preserve the log and report the blocker. Do not edit the study.
+All 13 offline tests must pass. The ZIP fallback requires curl, codeload.github.com and api.github.com. For that path each run checks all ten study files against GitHub's tree at REV. Keep TLS verification enabled. If a software, version, cohort, checksum or replay check fails, preserve the log and report the blocker. Do not edit the study.
 
 ## 2. Make the forecasts
 
