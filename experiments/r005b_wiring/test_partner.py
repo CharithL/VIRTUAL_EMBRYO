@@ -18,7 +18,7 @@ from sources import np
 
 
 def roster():
-    return {f'n{i:02d}':(f'group{i//2}',f.KINDS[i%4]) for i in range(44)}
+    return {f'n{i:02d}':(f'group{i//2}',f.KINDS[i%4]) for i in range(56)}
 
 
 def input_file(src,key,data,source='witvliet'):
@@ -54,7 +54,7 @@ def fake_data(src,stages):
 
 def fake_white(src):
     for d,w in enumerate(['N2U','JSH']):
-        ids = list(roster())[:44-d]
+        ids = list(roster())[:len(roster())-d]
         out = ['pre\tpost\ttype\tsynapses']
         for i,a in enumerate(ids):
             out.append(f'{a}\t{ids[(i+1)%len(ids)]}\telectrical\t1')
@@ -149,7 +149,7 @@ class Tests(unittest.TestCase):
             np.testing.assert_array_equal(p[hold],q[hold])
 
     def run_flow(self,molecular):
-        with TemporaryDirectory() as tmp,patch.dict(s.PINS,files={}),patch.dict(s.WORMS,N2U=44,JSH=43), \
+        with TemporaryDirectory() as tmp,patch.dict(s.PINS,files={}),patch.dict(s.WORMS,N2U=len(roster()),JSH=len(roster())-1), \
               patch.object(runner,'cells',side_effect=roster),redirect_stdout(io.StringIO()):
             work = Path(tmp)
             source = work/'data_root'

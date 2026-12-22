@@ -45,7 +45,14 @@ python -m unittest discover -v
 python runner.py check
 ```
 
-The software tests use synthetic data. Expect `OK`. The real check reads D1–D6, builds features, checks the class folds and attempts the optional L1 panel if Rscript is available. No adult or White files are needed for this step. Read `work/preflight.json`. D4 should reproduce 162 common neurons and 7,237 directed candidates. D6 is the new forecast cohort.
+The software tests use synthetic data. Expect `OK`. The real check reads D1–D6, builds features, checks the class folds and attempts the optional L1 panel if Rscript is available. No adult or White files are needed for this step. Compare `work/preflight.json` with the following counts from the exact pinned input files. Stop before fitting if these differ.
+
+| Origin | Shared neurons | Directions with no earlier site | Touching directions | Folds 0 through 4 |
+|---|---:|---:|---:|---|
+| D4, 16 hours | 162 | 24,577 | 7,237 | 1308 / 1439 / 1412 / 1574 / 1504 |
+| D6, 27 hours | 162 | 24,036 | 6,848 | 1206 / 1386 / 1322 / 1491 / 1443 |
+
+D6 defines the forecast cohort. In 6,843 of its 6,848 directions at least one neuron's trace has an open end at some early stage. Image boundaries may affect length and branching. Only five directions avoid this limitation throughout. Keep the specified cohort and mention the limitation in the returned assessment.
 
 Use the default automatic expression check whenever possible. `eligible` runs the molecular comparison on its own matched subset. Report any other status verbatim. If the optional table is unavailable, the main study can proceed. To require the panel use `python runner.py check --expression required` in place of the default check. For a prespecified core-only run use `--expression off` and log the reason. Fix this choice before prediction. Input hash failures always require investigation.
 
