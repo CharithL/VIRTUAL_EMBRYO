@@ -1,4 +1,6 @@
-# R005B | Evidence and data separation
+# R005B v2 | Evidence and data separation
+
+The amendment changes the models and decision rule while retaining the [original input manifest](https://github.com/CharithL/VIRTUAL_EMBRYO/blob/a15ac07bab69f05cf18eea56eba6f16d6ec4e91e/experiments/r005b_wiring/sources.json). No additional test animals are claimed. Early chemical graphs use the same D1–D6 input files. The [R005A roster](../r005a_wiring/cells.csv) supplies the exact L/R and class names. Only available same-class L/R matches qualify, with no assumption of symmetry for midline neurons or dorsal and ventral RME members. The [upstream cell definitions](https://github.com/dwitvliet/nature2021/blob/0646af9d25896ae660f97d462eab2d67282f5625/src/data/neuron_info.py) are for provenance. R005B v2 uses its own stricter left/right rule and runs no upstream Python code.
 
 ## What is fresh?
 

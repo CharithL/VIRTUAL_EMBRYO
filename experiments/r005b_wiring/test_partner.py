@@ -14,6 +14,7 @@ import runner
 import sources as s
 import forecast as f
 import evaluate as e
+import robustness as rb
 from sources import np
 
 
@@ -150,7 +151,7 @@ class Tests(unittest.TestCase):
 
     def run_flow(self,molecular):
         with TemporaryDirectory() as tmp,patch.dict(s.PINS,files={}),patch.dict(s.WORMS,N2U=len(roster()),JSH=len(roster())-1), \
-              patch.object(runner,'cells',side_effect=roster),redirect_stdout(io.StringIO()):
+              patch.object(runner,'cells',side_effect=roster),patch.object(rb,'DRAWS',100),redirect_stdout(io.StringIO()):
             work = Path(tmp)
             source = work/'data_root'
             fake_data(source,range(1,7))
@@ -159,27 +160,40 @@ class Tests(unittest.TestCase):
             with patch.object(runner,'expression',return_value=value):
                 runner.check(work,source,'auto')
                 fake_data(source,[7,8])
-                seal = runner.freeze(work,source)
+                seal = runner.freeze(work,source,'none')
+                logged = runner.utc()
                 with self.assertRaises(ValueError):
-                    runner.freeze(work,source)
+                    runner.freeze(work,source,'none')
                 with self.assertRaisesRegex(ValueError,'Wrong seal'):
-                    runner.score(work,source,'a'*64)
+                    runner.score(work,source,'a'*64,logged)
+                with self.assertRaisesRegex(ValueError,'log time'):
+                    runner.score(work,source,seal,'2000-01-01T00:00:00Z')
                 p = work/'frozen'/'predictions.csv'
                 original = p.read_bytes()
                 self.assertEqual(b'with_products' in original,molecular)
                 p.write_bytes(original+b'\n')
                 with self.assertRaisesRegex(ValueError,'Changed'):
-                    runner.score(work,source,seal)
+                    runner.score(work,source,seal,logged)
                 p.write_bytes(original)
                 fake_white(source)
-                runner.score(work,source,seal)
+                runner.score(work,source,seal,logged)
                 with self.assertRaises(ValueError):
-                    runner.score(work,source,seal)
+                    runner.score(work,source,seal,logged)
             with zipfile.ZipFile(work/'results'/'share.zip') as z:
                 self.assertEqual(set(z.namelist()),{'REPORT.md','metrics.csv','coverage.csv',
-                    'calibration.csv','contrasts.csv','manifest.json','audit.json','receipt.json'})
+                    'calibration.csv','contrasts.csv','manifest.json','audit.json','receipt.json',
+                    'intervals.csv','decisions.csv','agreement.csv','repeat_ranking.csv'})
                 receipt = json.loads(z.read('receipt.json'))
                 self.assertEqual(receipt['seal'],seal)
+                self.assertEqual(receipt['operator_logged_utc'],logged)
+                self.assertEqual(receipt['prior_external_access'],'none')
+                self.assertLessEqual(logged,receipt['external_read_started_utc'])
+                read = lambda name:list(csv.DictReader(io.StringIO(z.read(name+'.csv').decode())))
+                self.assertEqual(len(read('agreement')),4)
+                self.assertEqual(len(read('intervals')),24)
+                self.assertEqual([(r['version'],r['animal']) for r in read('decisions')
+                                  if r['primary']=='1'],[('v2','N2U')])
+                self.assertEqual(len(read('repeat_ranking')),2*len(e.MAIN))
                 for n,h in receipt['files'].items():
                     self.assertEqual(hashlib.sha256(z.read(n)).hexdigest(),h)
                 self.assertNotIn(b'n00',z.read('metrics.csv'))

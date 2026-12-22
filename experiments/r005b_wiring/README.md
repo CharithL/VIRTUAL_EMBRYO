@@ -1,6 +1,6 @@
-# CHARITH R005B | Independent run guide
+# CHARITH R005B v2 | Independent run guide
 
-**Start here.** You need no previous chat, trained models or private data. The experiment asks which neurons that already touch in a juvenile worm are likely to have a directed chemical connection in an older worm. The main test compares extra anatomical measurements against contact history plus broad neuron types. JSH is one late larva and N2U is one adult. Both are different animals from the training specimens.
+**Opus 5.6 should start with [OPUS.md](OPUS.md).** You need no previous chat, trained models or private data. The experiment asks which neurons that already touch in a juvenile worm are likely to have a directed chemical connection in an older worm. The main test measures the extra value of anatomy beyond contact history, broad neuron types, reverse and mirrored connections and existing partner counts. JSH is one late larva and N2U is one adult. Both are different animals from the training specimens.
 
 > Run the supplied revision once using the steps below. Read the [data audit](DATA.md) and [fixed protocol](PROTOCOL.md). Do not inspect either White outcome file until the prediction seal has been logged externally. Return the aggregate archive even if the result is negative. Do not change the code, select features, adjust cutoffs or substitute another connectome.
 
@@ -11,7 +11,7 @@ Use a 64-bit CPU, Python 3.12 with pip and venv, Git and a network connection to
 Use an empty directory. Replace `REVISION` with the 40-character commit from the requester or from the permalink after `/blob/`. Keep the adjacent `r005a_wiring` folder because it contains shared helpers. You do not run any R005A experiment.
 
 ```sh
-git -c core.autocrlf=false clone --single-branch --branch r005b-wiring https://github.com/CharithL/VIRTUAL_EMBRYO.git
+git -c core.autocrlf=false clone --single-branch --branch r005b-wiring-v2 https://github.com/CharithL/VIRTUAL_EMBRYO.git
 cd VIRTUAL_EMBRYO
 git checkout --detach REVISION
 git rev-parse HEAD
@@ -19,7 +19,7 @@ git status --porcelain
 cd experiments/r005b_wiring
 ```
 
-Verify the revision and empty status output. If you received only the branch, record the exact revision returned by `git rev-parse HEAD` before any run. Keep that checkout and environment unchanged.
+Verify the revision and empty status output. Use the requested v2 permalink. The [original v1 revision](https://github.com/CharithL/VIRTUAL_EMBRYO/tree/a15ac07bab69f05cf18eea56eba6f16d6ec4e91e/experiments/r005b_wiring) is for comparison only. Use a fresh private work folder and keep the checkout and environment unchanged.
 
 Linux and macOS
 
@@ -59,34 +59,44 @@ Use the default automatic expression check whenever possible. `eligible` runs th
 ## 3. Train and freeze forecasts
 
 ```sh
-python runner.py predict
+python runner.py predict --prior-access none
 ```
 
-This step may fetch D7 and D8, which are **training data** from the completed R005A study. The external test files are still closed. The runner writes a private `work/frozen` folder and a 64-character SHA-256 seal to the terminal and `work/SEAL.txt`.
+Use `none` only if you have seen neither external label file nor its records. Reading this guide and the R005A report is fine. If you have only checked external file metadata such as size or schema, use `--prior-access metadata-only` and describe it in your log. An operator who has seen pair-level outcomes or held-out scores should stop and disclose this. D7 and D8 are **training data** from the completed R005A study. The external test files are still closed. The runner writes a private `work/frozen` folder and a 64-character SHA-256 seal to the terminal and `work/SEAL.txt`.
 
 **Pause before scoring.** Record the Git revision, UTC time, expression panel status, any prior access to JSH or N2U and the exact seal in an external timestamped task log or give this record to the requester. A local hash alone cannot prove when it was made. No public posting is necessary.
 
 ## 4. Score the two external animals once
 
-Replace `RECORDED_SEAL` with the 64 characters from that external log.
+Replace `RECORDED_SEAL` with the 64 characters from the external log and `LOGGED_UTC` with the timestamp of that entry in UTC, formatted `YYYY-MM-DDTHH:MM:SSZ`. The log time must fall between manifest generation and scoring. Preserve the original log. If your clocks disagree, report the discrepancy.
 
 ```sh
-python runner.py score --seal RECORDED_SEAL
+python runner.py score --seal RECORDED_SEAL --logged-utc LOGGED_UTC
 ```
 
-The runner verifies files and reproduces the predictions byte for byte before it accesses either external file. It evaluates N2U and JSH separately. Higher average precision means better ranking. Within-sender average precision measures partner ranking for each sending neuron. Smaller Brier score and log loss mean smaller probability errors. A primary pass requires both rankings to improve without either error worsening on N2U. Use the unrounded differences in `contrasts.csv`.
+The runner verifies files and reproduces the predictions byte for byte before it accesses either external file. It evaluates N2U and JSH separately. Higher average precision means better ranking. Within-sender average precision measures partner ranking for each sending neuron. Smaller Brier score and log loss mean smaller probability errors. For a primary pass on N2U both AP differences must reach +0.010 and have positive lower bounds in the class resampling analysis. Neither probability error may increase. Use the unrounded differences and both versions of the decision from `decisions.csv`. JSH is secondary.
 
 ## 5. Send the result to the requester
 
-Return **`work/results/share.zip`**, the printed ZIP checksum and the short summary below. The eight files in the archive are REPORT.md, metrics.csv, contrasts.csv, calibration.csv, coverage.csv, audit.json, manifest.json and receipt.json. No raw measurements, pair-level forecasts or model weights are included. Do not publish the work directory. The runner never uploads data.
+Return **`work/results/share.zip`**, the printed ZIP checksum and the short summary below. All 12 files are aggregate outputs. Keep the rest of the work folder private. The runner never uploads data.
+
+| Files | What to check |
+|---|---|
+| REPORT.md, decisions.csv | Amended primary verdict, original comparison and larval transfer |
+| metrics.csv, contrasts.csv, calibration.csv, coverage.csv | Individual scores, feature effects, probability errors and missing observations |
+| intervals.csv | Paired class resampling intervals and leave-one-class-out sensitivity |
+| agreement.csv, repeat_ranking.csv | Shared and single-specimen records and the ranking of repeatedly observed directions |
+| audit.json, manifest.json, receipt.json | Eligibility, sealed code and prediction digests, timing, access declaration and output checksums |
 
 ```text
-CHARITH R005B | Git revision and UTC seal time
+CHARITH R005B v2 | Git revision and external UTC log time
 Seal and ZIP SHA-256
 Prior external data access and any deviations
 N2U adult | evaluated pairs, positives and eligible senders | four primary differences | decision
 JSH L4 | same figures, clearly secondary
-Which omissions helped or hurt partner choice?
+Both v1 and v2 decisions, class intervals and sign flips
+Reverse, mirror, partner-count and length controls, plus anatomical omissions
+Overlap and differences among traceable directions in each pair of animals
 Did adult training or the odds correction reduce bias and log loss?
 Expression status and matched-subset differences, if eligible
 Main limitation and any unexpected behavior

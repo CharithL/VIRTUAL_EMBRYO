@@ -8,11 +8,19 @@ from scipy.spatial import cKDTree
 from scipy.special import expit, logit
 
 FULL = 'CTHLGBQ'
+NETWORK = 'CTRID'
+COMBINED = NETWORK+'HLGBQ'
 SPECS = {
     'prevalence':'', 'contact':'C', 'type':'T', 'reference':'CT', 'expanded':FULL,
     'no_type':'CHLGBQ', 'no_contact':'TLGBQ','no_length':'CTHGBQ',
     'no_growth':'CTHLBQ','no_branch':'CTHLGQ','no_proximity':'CTHLGB',
     'no_persistence':'CTLGBQ','with_position':FULL+'P',
+    'contact_length':'CL', 'reference_length':'CTL',
+    'reverse':'CTR', 'mirror':'CTI', 'degree':'CTD',
+    'network':NETWORK, 'network_length':NETWORK+'L', 'combined':COMBINED,
+    **{'combined_no_'+name:COMBINED.replace(code,'') for name,code in [
+        ('length','L'), ('growth','G'), ('persistence','H'), ('branch','B'),
+        ('proximity','Q'), ('reverse','R'), ('mirror','I'), ('degree','D')]},
 }
 MOLECULAR = {'matched':FULL,'with_expression':FULL+'M','with_products':FULL+'MX'}
 
@@ -24,6 +32,49 @@ class Panel:
     blocks: dict
     mapped: np.ndarray
     audit: dict
+
+
+def mirror_map(ids,roster):
+    """Only literal same-class L/R pairs with both traces in the prefix."""
+    known = set(ids)
+    result = {}
+    for name in sorted(known):
+        if name.endswith(('L','R')):
+            other = name[:-1]+('R' if name[-1]=='L' else 'L')
+            if other in known and roster[name][0]==roster[other][0]:
+                result[name] = other
+    return result
+
+
+def network_features(hist,ids,pairs,roster):
+    """No target-stage data. Degrees exclude the entire focal dyad."""
+    known = set(ids)
+    mirrors = mirror_map(ids,roster)
+    graphs = [{(a,b) for (a,b),n in h.counts.items()
+               if n>0 and a in known and b in known and a!=b} for h in hist]
+    unions = (set.union(*graphs),graphs[-1])
+    degrees = []
+    for edges in unions:
+        incoming,outgoing = {k:set() for k in ids},{k:set() for k in ids}
+        for a,b in edges:
+            outgoing[a].add(b)
+            incoming[b].add(a)
+        degrees.append((incoming,outgoing))
+    reverse,mirror,counts = [],[],[]
+    for a,b in pairs:
+        require((a,b) not in unions[0], 'Historical target in forecast set')
+        reverse.append([int((b,a) in g) for g in unions])
+        parallel = (mirrors.get(a),mirrors.get(b))
+        ok = None not in parallel and parallel not in ((a,b),(b,a))
+        mirror.append([int(ok),*[int(ok and parallel in g) for g in unions]])
+        counts.append([len(adj[k]-{other}) for both in degrees
+                       for k,other in ((a,b),(b,a)) for adj in both])
+    blocks = dict(R=np.asarray(reverse,float),I=np.asarray(mirror,float),D=np.log1p(counts))
+    summary = dict(mirrored_names=len(mirrors),
+                   mirror_evaluable=int(blocks['I'][:,0].sum()),
+                   mirror_ever=int(blocks['I'][:,1].sum()),
+                   reverse_ever=int(blocks['R'][:,0].sum()))
+    return blocks,summary
 
 
 def panel(hist,roster,genes):
@@ -84,6 +135,8 @@ def panel(hist,roster,genes):
                   G=np.column_stack((G[i],G[j],recent[i],recent[j])),
                   B=np.column_stack((branch[-1,i],branch[-1,j],bchange[i],bchange[j])),
                   Q=q,P=np.column_stack(geo))
+    network,graph_audit = network_features(hist,ids,pairs,roster)
+    blocks.update(network)
     require(all(np.isfinite(x).all() for x in blocks.values()),'Invalid feature value')
     mapped = np.array([a in genes and b in genes for a,b in pairs])
     if mapped.any():
@@ -91,7 +144,7 @@ def panel(hist,roster,genes):
         expr[mapped] = np.array([np.r_[genes[a],genes[b]] for a,b in pairs if a in genes and b in genes])
         blocks['M'] = expr
         blocks['X'] = expr[:,:4]*expr[:,[5,4,7,6]]
-    summary = dict(origin=d,shared_neurons=n,ordered_nonself=n*(n-1),no_earlier_site=len(pool),
+    summary = dict(origin=d,shared_neurons=n,network=graph_audit,ordered_nonself=n*(n-1),no_earlier_site=len(pool),
                    touching=len(pairs),class_folds=np.bincount(groups,minlength=FOLDS).tolist(),
                    mapped_pairs=int(mapped.sum()),mapped_neurons=len(set(ids)&set(genes)),
                    flagged_pairs=sum(any(x.traces[a].cut or x.traces[b].cut for x in hist) for a,b in pairs))

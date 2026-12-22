@@ -2,11 +2,17 @@
 from sources import np, require
 from forecast import SPECS, MOLECULAR
 from metrics import ap, gap, fmt
+import robustness as rb
 
 MAIN = [*SPECS,'short','short_shifted']
 COMPARISONS = [('expanded',k) for k in ('reference','contact','no_type','no_contact',
                'no_length','no_growth','no_branch','no_proximity','no_persistence','short','short_shifted')]
 COMPARISONS += [('reference','contact'),('with_position','expanded'),('short_shifted','short')]
+COMPARISONS += [('contact_length','contact'),('network_length','network'),
+                ('combined','network_length'),('combined','expanded')]
+COMPARISONS += [(name,'reference') for name in
+                ('reference_length','reverse','mirror','degree','network')]
+COMPARISONS += [('combined','network')]+[('combined',k) for k in SPECS if k.startswith('combined_no_')]
 EXTRA = [('with_expression','matched'),('with_products','matched'),('with_products','with_expression')]
 
 
@@ -14,6 +20,34 @@ def sender_ap(y,p,pre):
     scores = [ap(y[pre==a],p[pre==a]) for a in np.unique(pre)]
     valid = [s for s in scores if s is not None]
     return (float(np.mean(valid)) if valid else None),len(valid)
+
+
+def agreement(pairs,one,two,first,second,threshold):
+    """Coverage is the common observable set only. Never used in fitting."""
+    ids = one[0]&two[0]
+    keep = np.array([a in ids and b in ids for a,b in pairs],bool)
+    left,right = [np.array([c.get(p,0)>=threshold for p in pairs],bool)[keep]
+                  for _,c in (one,two)]
+    both,either = left&right,left|right
+    stats = dict(first=first,second=second,sites=threshold,common=int(keep.sum()),
+                 excluded=int((~keep).sum()),both=int(both.sum()),first_only=int((left&~right).sum()),
+                 second_only=int((right&~left).sum()),neither=int((~either).sum()),
+                 jaccard=float(both.sum()/either.sum()) if either.any() else None)
+    return stats,keep,both,either
+
+
+def external_agreement(rows,animals):
+    pairs = [(r['pre'],r['post']) for r in rows]
+    counts,rank = [],[]
+    for sites in (1,2):
+        stats,keep,both,either = agreement(pairs,animals['JSH'],animals['N2U'],'JSH','N2U',sites)
+        counts.append(stats)
+        for name in MAIN:
+            p = np.array([float(r[name]) for r in rows])[keep]
+            rank.append(dict(sites=sites,model=name,common=len(p),both=int(both.sum()),
+                single=int((either&~both).sum()),ap_both_vs_rest=ap(both,p),
+                ap_both_vs_single=ap(both[either],p[either])))
+    return counts,rank
 
 
 def evaluate(rows,animals):
@@ -69,6 +103,27 @@ def evaluate(rows,animals):
     return tables
 
 
+def diagnostics(rows,animals,roster,tables):
+    pairs = [(r['pre'],r['post']) for r in rows]
+    tables['agreement'],tables['repeat_ranking'] = external_agreement(rows,animals)
+    tables['intervals'] = []
+    tables['decisions'] = []
+    for animal,(ids,counts) in animals.items():
+        idx = [i for i,(a,b) in enumerate(pairs) if a in ids and b in ids]
+        observed = [pairs[i] for i in idx]
+        y = np.array([int(counts.get(p,0)>0) for p in observed])
+        prob = {k:np.array([float(rows[i][k]) for i in idx])
+                for k in {m for c in rb.CONTRASTS for m in c}}
+        intervals = rb.summarize(animal,observed,y,prob,roster)
+        tables['intervals'].extend(intervals)
+        for v,(a,b) in [('v2',rb.PRIMARY),('v1',('expanded','reference'))]:
+            comparison, = [x for x in tables['contrasts'] if x['animal']==animal and
+                           x['sites']==1 and x['model']==a and x['reference']==b]
+            verdict = rb.verdict(comparison,intervals) if v=='v2' else decision(comparison)
+            tables['decisions'].append(dict(version=v,primary=int(animal=='N2U' and v=='v2'),
+                verdict=verdict,**comparison))
+
+
 def decision(r):
     if any(r[k] is None for k in ('delta_ap','delta_sender_ap','delta_brier','delta_log_loss')):
         return 'Inconclusive'
@@ -77,29 +132,46 @@ def decision(r):
 
 
 def report(tables,seal,status):
-    lines = ['# CHARITH R005B | Partner selection','',
-             'N2U is the single primary adult. JSH is a separate L4 transfer check.',
-             'The expanded model must improve overall and within-sender average precision (AP)',
-             'without increasing either Brier score or log loss. Decisions use unrounded numbers.','']
+    lines = ['# CHARITH R005B v2 | Partner selection','',
+             'N2U is the sole primary adult. JSH is a separate L4 transfer check.',
+             'The combined model adds anatomy to contact, type and early wiring.',
+             'Both AP gains must reach 0.010 with positive lower resampling bounds.',
+             'Neither point estimate of probability error may increase. Decisions use unrounded values.','']
     for animal in ['N2U','JSH']:
-        r, = [x for x in tables['contrasts'] if x['animal']==animal and x['sites']==1
-              and x['model']=='expanded' and x['reference']=='reference']
-        lines.extend([f"## {animal} | {decision(r)}",'',
-            f"Reported edges among eligible pairs total {r['positive']} of {r['n']}.",
-            f"AP change {fmt(r['delta_ap'])}, within-sender AP change {fmt(r['delta_sender_ap'])},",
-            f"Brier change {fmt(r['delta_brier'])}, log loss change {fmt(r['delta_log_loss'])}.",'',
-            '| Model | AP | Sender AP | Brier | Log loss | Predicted | Observed |',
-            '|---|---:|---:|---:|---:|---:|---:|'])
+        results = {r['version']:r for r in tables['decisions'] if r['animal']==animal}
+        r = results['v2']
+        lines.extend([f"## {animal} | {r['verdict']}",'',
+            f"Reported chemical partners occur in {r['positive']} of {r['n']} eligible directions.",
+            f"Original v1 comparison, reported separately, gave **{results['v1']['verdict']}**.",'',
+            '| Combined minus network | Difference | 95% class resampling interval | Sign flips on class deletion |',
+            '|---|---:|---:|---:|'])
+        for s in tables['intervals']:
+            if s['animal']==animal and (s['model'],s['reference'])==rb.PRIMARY:
+                flips = 'NA' if s['sign_flips'] is None else f"{s['sign_flips']}/{s['deletions_valid']}"
+                lines.append(f"| {s['metric']} | {fmt(r['delta_'+s['metric']])} | "
+                             f"{fmt(s['low95'])} to {fmt(s['high95'])} | {flips} |")
+        lines.extend(['','| Model | AP | Sender AP | Brier | Log loss | Predicted | Observed |',
+                     '|---|---:|---:|---:|---:|---:|---:|'])
         for s in tables['metrics']:
             if s['animal']==animal and s['sites']==1:
                 numbers = [fmt(s[k]) for k in ('ap','sender_ap','brier','log_loss','mean_score','observed')]
                 lines.append('| '+' | '.join([s['model']]+numbers)+' |')
         lines.append('')
-    lines.extend(['## Scope','',f'Expression panel status is `{status}`.',
-                  'Compare matched, with_expression and with_products only with one another on their common subset.',
+    lines.extend(['## Shared and variable annotations','',
+        'Only directions observable in both specimens enter this table. D7 and D8 supplied training labels.',
+        'The JSH and N2U comparison spans ages and animals. An annotation in just one does not establish a developmental change.','',
+        '| Animals | Minimum sites | Common | Both | First only | Second only | Neither | Jaccard |',
+        '|---|---:|---:|---:|---:|---:|---:|---:|'])
+    for g in tables['agreement']:
+        lines.append('| '+g['first']+' / '+g['second']+' | '+
+                     ' | '.join(str(g[k]) for k in ('sites','common','both','first_only','second_only','neither'))+
+                     ' | '+fmt(g['jaccard'])+' |')
+    lines.extend(['','## Scope','',f'Expression panel status is `{status}`.',
+                  'Compare matched, with_expression and with_products only on their common subset.',
                   'Secondary outcomes cannot change the adult decision. Empty fields denote unavailable results.',
-                  'One animal per stage limits replication. A zero means no annotation in the legacy file.',
-                  'A stage difference across worms cannot date a synapse forming in one worm or establish causality.',
-                  'See coverage.csv, calibration.csv and contrasts.csv before interpreting the ranking.','',
+                  'Class resampling describes sensitivity within each animal with fixed fits.',
+                  'It cannot estimate variation across animals. A zero means no annotation in the legacy file.',
+                  'Trace boundaries can affect size, branching and proximity.',
+                  'See coverage.csv, calibration.csv, intervals.csv and contrasts.csv before interpreting the ranking.','',
                   'Recorded manifest seal `'+seal+'`',''])
     return '\n'.join(lines)

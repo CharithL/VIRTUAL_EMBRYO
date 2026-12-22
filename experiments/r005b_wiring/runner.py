@@ -1,5 +1,6 @@
-"""R005B. Check the inputs, predict, record the seal externally, then score once."""
+"""R005B v2. Check inputs, predict with disclosure, log the seal externally, score once."""
 import argparse
+from datetime import datetime,timezone
 import csv
 import json
 import platform
@@ -10,11 +11,11 @@ import zipfile
 from pathlib import Path
 from sources import (HERE,OLD,PINS,WORMS,np,cells,reader,history,adult,white,expression,sha,require)
 from forecast import panel,predict,FOLDS
-from evaluate import evaluate,report
+from evaluate import evaluate,report,diagnostics,agreement
 import scipy
 
 LOCK = ['runner.py','sources.py','forecast.py','evaluate.py','panel.R','sources.json',
-        'PROTOCOL.md','DATA.md','requirements.txt']
+        'PROTOCOL.md','DATA.md','requirements.txt','robustness.py','README.md','OPUS.md']
 PREVIOUS = ['anatomy.py','models.py','metrics.py','cells.csv','inputs.json']
 ARTIFACTS = ['predictions.csv','fits.json','audit.json']
 
@@ -41,7 +42,7 @@ def signature():
                 stderr=subprocess.DEVNULL,timeout=10).strip()
     except (OSError,subprocess.SubprocessError):
         rev = 'unavailable'
-    return dict(experiment='CHARITH R005B',commit=rev,code=digest(HERE,LOCK),
+    return dict(experiment='CHARITH R005B v2',commit=rev,code=digest(HERE,LOCK),
                 inherited=digest(OLD,PREVIOUS),sources=PINS['pins'],python=platform.python_version(),
                 numpy=np.__version__,scipy=scipy.__version__,platform=platform.system(),
                 machine=platform.machine())
@@ -72,7 +73,18 @@ def check(work,source,mode):
     print('Preflight complete. No training or White files opened.')
 
 
-def build(folder,work,source,preflight):
+def utc():
+    return datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
+def timestamp(value):
+    require(isinstance(value,str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z',value),
+            'Use UTC with seconds, formatted YYYY-MM-DDTHH:MM:SSZ')
+    return datetime.strptime(value,'%Y-%m-%dT%H:%M:%SZ')
+
+
+def build(folder,work,source,preflight,access,created=None):
+    require(access in ('none','metadata-only'),'Declare prior external access before prediction')
     read = reader(work,source,'predict')
     mode = 'required' if preflight['expression']=='eligible' else 'off'
     audit,(roster,hist,four,six) = prepare(read,mode)
@@ -87,45 +99,57 @@ def build(folder,work,source,preflight):
     write(folder/'audit.json',audit)
     write(folder/'fits.json',params)
     csvout(folder/'predictions.csv',rows)
-    write(folder/'manifest.json',dict(**signature(),artifacts=digest(folder,ARTIFACTS)))
-    return sha(folder/'manifest.json')
+    write(folder/'manifest.json',dict(**signature(),artifacts=digest(folder,ARTIFACTS),
+          prior_external_access=access,generated_utc=created or utc()))
+    return sha(folder/'manifest.json'),[agreement(six.pairs,*adults,'D7','D8',n)[0] for n in (1,2)]
 
 
-def freeze(work,source):
+def freeze(work,source,access):
     require(not any((work/p).exists() for p in ('SEAL.txt','frozen','results')),'Already used work folder')
     require((work/'preflight.json').exists(),'Run check first')
     audit = json.loads((work/'preflight.json').read_bytes())
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         stage = Path(tmp)/'frozen'
         stage.mkdir()
-        seal = build(stage,work,source,audit)
+        seal,_ = build(stage,work,source,audit,access)
         stage.rename(work/'frozen')
     (work/'SEAL.txt').write_text(seal+'\n',encoding='ascii')
-    print('Record Git commit, UTC time, expression status and this seal externally before scoring.')
+    info = json.loads((work/'frozen'/'manifest.json').read_bytes())
+    print('Record this block in a timestamped external task log BEFORE opening either White table.')
+    print('CHARITH R005B v2',info['commit'],info['generated_utc'],audit['expression'],access)
     print(seal)
     return seal
 
 
-def validate(work,source,seal):
+def validate(work,source,seal,logged):
     frozen = work/'frozen'
     require(re.fullmatch('[0-9a-f]{64}',seal or ''),'Supply the externally recorded SHA-256 seal')
     require(sha(frozen/'manifest.json')==seal==(work/'SEAL.txt').read_text().strip(),'Wrong seal')
     actual = json.loads((frozen/'manifest.json').read_bytes())
-    require(actual==dict(**signature(),artifacts=digest(frozen,ARTIFACTS)),'Changed code, environment or outputs')
+    access,created = actual['prior_external_access'],actual['generated_utc']
+    require(timestamp(created)<=timestamp(logged)<=timestamp(utc()),
+            'The external log time must fall between manifest generation and scoring. Check clock and log.')
+    require(actual==dict(**signature(),artifacts=digest(frozen,ARTIFACTS),
+                         prior_external_access=access,generated_utc=created),'Changed code, environment or outputs')
     audit = json.loads((frozen/'audit.json').read_bytes())
     with tempfile.TemporaryDirectory(dir=work) as tmp:
-        require(build(Path(tmp),work,source,audit)==seal,'Prediction replay mismatch')
+        replay,training = build(Path(tmp),work,source,audit,access,created)
+        require(replay==seal,'Prediction replay mismatch')
     with (frozen/'predictions.csv').open(encoding='utf8',newline='') as f:
-        return list(csv.DictReader(f)),audit['expression']
+        return list(csv.DictReader(f)),audit['expression'],training,created,access
 
 
-def score(work,source,seal):
+def score(work,source,seal,logged):
     require(not (work/'results').exists(),'A scored run already exists')
-    rows,status = validate(work,source,seal)
+    rows,status,training,created,access = validate(work,source,seal,logged)
     print('Exact replay passed. Opening the two external files.',flush=True)
     read = reader(work,source,'score')
     roster = cells()
-    tables = evaluate(rows,{n:white(n,roster,read) for n in WORMS})
+    opened = utc()
+    animals = {n:white(n,roster,read) for n in WORMS}
+    tables = evaluate(rows,animals)
+    diagnostics(rows,animals,roster,tables)
+    tables['agreement'] = training+tables['agreement']
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         stage = Path(tmp)/'results'
         stage.mkdir()
@@ -136,7 +160,9 @@ def score(work,source,seal):
         summary = report(tables,seal,status)
         (stage/'REPORT.md').write_text(summary,encoding='utf8')
         files = sorted(p.name for p in stage.iterdir())
-        write(stage/'receipt.json',dict(seal=seal,replay=True,files=digest(stage,files)))
+        write(stage/'receipt.json',dict(seal=seal,replay=True,files=digest(stage,files),
+              prior_external_access=access,generated_utc=created,operator_logged_utc=logged,
+              external_read_started_utc=opened,completed_utc=utc()))
         with zipfile.ZipFile(stage/'share.zip','w',zipfile.ZIP_DEFLATED) as z:
             for name in files+['receipt.json']:
                 z.write(stage/name,name)
@@ -153,16 +179,19 @@ def main():
     p.add_argument('--work',type=Path,default=Path('work'))
     p.add_argument('--expression',choices=['auto','required','off'],help='Only for check, default auto')
     p.add_argument('--seal',help='Required for score only')
+    p.add_argument('--prior-access',choices=['none','metadata-only'],help='Required for predict only')
+    p.add_argument('--logged-utc',help='External seal log timestamp YYYY-MM-DDTHH:MM:SSZ, score only')
     a = p.parse_args()
-    if (a.phase=='score')!=(a.seal is not None) or (a.phase!='check' and a.expression):
-        p.error('Supply --seal only and always for score. Use --expression only for check.')
+    if ((a.phase=='score')!=(a.seal is not None) or (a.phase=='score')!=(a.logged_utc is not None)
+            or (a.phase=='predict')!=(a.prior_access is not None) or (a.phase!='check' and a.expression)):
+        p.error('Use --expression only for check. Predict requires --prior-access. Score requires --seal and --logged-utc.')
     a.work.mkdir(parents=True,exist_ok=True)
     if a.phase=='check':
         check(a.work,a.source,a.expression or 'auto')
     elif a.phase=='predict':
-        freeze(a.work,a.source)
+        freeze(a.work,a.source,a.prior_access)
     else:
-        score(a.work,a.source,a.seal)
+        score(a.work,a.source,a.seal,a.logged_utc)
 
 
 if __name__=='__main__':
