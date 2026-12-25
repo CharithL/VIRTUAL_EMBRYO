@@ -2,6 +2,8 @@
 
 **Design only · 25 December 2026.** No model has been fitted, run or scored for this proposal. This is a protocol and data feasibility audit. It does not dispatch a research task or authorize training.
 
+[Dataset audit and measured normal variation](DATA.md) · [Fixed protocol and scoring rules](PROTOCOL.md) · [Normal split](normal-split.csv) · [Evaluator groups](challenge.csv)
+
 ## Decision
 
 Start with [ZSCAPE](https://cole-trapnell-lab.github.io/zscape/downloads/) zebrafish. Use ordinary, uninjected embryos to predict the direction and relative size of downstream RNA changes in a separate set of embryos at 36 hours post-fertilization (hpf). Test whether a forecast identifies **which gene was disrupted**, even among interventions sharing a collection plate. A generic prediction of developmental delay should fail that comparison.
@@ -23,7 +25,7 @@ Counts are based on released IDs and inferred plate codes. They do not establish
 ## Proposed experiment
 
 1. A data steward isolates normal embryos, replaces gene names with anonymous IDs and withholds the target map. Select downstream features from normal observations alone. No curated regulatory edges, pathways, target-specific settings, pretrained biological models or experimental response labels.
-2. Learn a single rule relating natural within-age fluctuations to the rest of the transcriptome. Apply one identical suppression operator to every measurable gene. Preserve predictions for weak targets and count unsupported cases. Compare with a time-only model, ordinary correlation, no change and broken embryo pairings.
+2. Estimate a single rule relating natural within-age fluctuations to the rest of the transcriptome. Apply one identical suppression operator to every measurable gene. Preserve predictions for weak targets and count unsupported cases. Compare with a time-only model, ordinary correlation, no change and broken embryo pairings.
 3. Freeze all predictions, failures, features, code, input hashes and scoring rules in GitHub. Independently verify the remote commit and prediction digest before the evaluator opens perturbation expression. Keep matched injected controls sealed too.
 4. Compare intervention-minus-control changes, excluding direct target genes. Test matched versus swapped intervention identities on the same plate. Report every target, the strongest simple comparator and the effect of removing each plate. Never tune on these results.
 
