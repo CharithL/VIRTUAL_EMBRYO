@@ -1,0 +1,93 @@
+{
+  "n_embryos_train": 300,
+  "n_embryos_test": 92,
+  "n_pairs_train": 4402,
+  "n_pairs_test": 410,
+  "within_age_difference_rank_max": 290,
+  "n_panel": 8110,
+  "n_visible": 4052,
+  "n_hidden": 4052,
+  "ridge_alpha": 10000.0,
+  "rff_features": 1500,
+  "rff_sigma_scale": 2.0,
+  "rff_alpha": 100.0,
+  "shuffle_mean_overlap_fraction": 0.2107317073170732,
+  "mean_pair_correlation": {
+    "B0_zero": 0.0,
+    "B1_other_half": 0.1647442953377995,
+    "B2_nearest": 0.12040451737471315,
+    "B3_ridge": 0.16774465858783086,
+    "candidate_rff": 0.1638829894613713,
+    "B4_shuffled_identity": -0.014321592155958312
+  },
+  "ci95": {
+    "B0_zero": [
+      0.0,
+      0.0
+    ],
+    "B1_other_half": [
+      0.14461731200133807,
+      0.1860781714192412
+    ],
+    "B2_nearest": [
+      0.09638161224908033,
+      0.14324414689267156
+    ],
+    "B3_ridge": [
+      0.14239531066189987,
+      0.19187356462192548
+    ],
+    "candidate_rff": [
+      0.13375893843263537,
+      0.19291528123758084
+    ],
+    "B4_shuffled_identity": [
+      -0.023808230036567367,
+      -0.005336598745788597
+    ],
+    "vs_B2": [
+      0.031135637983525342,
+      0.05554967294734332
+    ],
+    "vs_B3": [
+      -0.014762008589020546,
+      0.006872847366114669
+    ],
+    "vs_B4": [
+      0.14424688426992918,
+      0.21107440445771292
+    ]
+  },
+  "reference_only_not_a_gate": {
+    "B1_other_half": 0.1647442953377995,
+    "sqrt_B1_optimistic_upper_bound": 0.4058870475117425,
+    "note": "sqrt(mean r) >= mean sqrt(r) by Jensen, so this bounds the mean achievable score from above and is not an attainable ceiling."
+  },
+  "per_age_margin_over_ridge": {
+    "18.0": 0.0204996818142415,
+    "20.0": 0.01928558071700953,
+    "22.0": -0.03602455002505875,
+    "24.0": -0.029955939325544856,
+    "26.0": -0.02640283330207875,
+    "28.0": -0.05564324749371613,
+    "30.0": 0.050613909429941595,
+    "32.0": -0.02005880124860293,
+    "34.0": 0.026294779837455373,
+    "36.0": 0.010616247827665737
+  },
+  "leave_one_plate_out_margin_over_ridge": {
+    "drop_P12": -5.6318808606570236e-05,
+    "drop_P13": 0.00404421687048695,
+    "drop_P19": -0.005006850732684143,
+    "drop_P2": -0.0066376488622565955,
+    "drop_P4": -0.011871661251676602,
+    "drop_P7": -0.0033113609394140042
+  },
+  "pass_rule": {
+    "1_beats_B2_and_B3": false,
+    "2_beats_B4": true,
+    "3_margin_positive_in_7_of_10_ages": false
+  },
+  "seconds": 25.6,
+  "PASS": false
+}
