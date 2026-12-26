@@ -1,0 +1,51 @@
+{
+  "embryos": 392,
+  "nuclei": 253055,
+  "panel": 25194,
+  "selected_entries": 155328527,
+  "umi": 300318295,
+  "masks": [
+    {
+      "repeat": 0,
+      "size": 12597,
+      "ordered_masks_sha256": "f73d12103819efac812cbcf38b5ab87a90c9fd3fdf6bbee1f3af1b2ff1d2b987",
+      "ordinal_sha256": "6266a7379049901d1c651223dc14f378b7363fb05fd934dd5de5f472180e9da2"
+    },
+    {
+      "repeat": 1,
+      "size": 12597,
+      "ordered_masks_sha256": "7bc761844044582e5eb4df92d89869be5df74051ebf8632cdac1b50535fde68f",
+      "ordinal_sha256": "ce8931229177bc6af0b9536883e85dc60ef5dd85fba7a19b23aea4b2ff5083e3"
+    },
+    {
+      "repeat": 2,
+      "size": 12597,
+      "ordered_masks_sha256": "41d03192edc1cafb9a1174af2cd9ec7fa376a88390870e01dafde7ce0b8baeac",
+      "ordinal_sha256": "5d7fec1ce473abad548b388cf6ac0a5a2b4c48fc1fd7db0a86de0480fb68b36f"
+    },
+    {
+      "repeat": 3,
+      "size": 12597,
+      "ordered_masks_sha256": "dcdda7026285d0684823cf2d9d8f04b90341877c11c4127615434f801f1261e3",
+      "ordinal_sha256": "0c329b7162b4fad2f4dc0f7f41db781ca208f12d871cc7b10b481de91b44c5eb"
+    }
+  ],
+  "primary": 0.038400108148012216,
+  "conditional_jackknife_se": 0.001562201963331984,
+  "conditional_interval_95": [
+    0.03533819229988153,
+    0.041462023996142905
+  ],
+  "omit_block": {
+    "P12": 0.03750065623350222,
+    "P13": 0.03800999809872435,
+    "P19": 0.03849511070282768,
+    "P2": 0.039680298775414735,
+    "P4": 0.0386581661465033,
+    "P7": 0.03815697510106278
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0"
+}
