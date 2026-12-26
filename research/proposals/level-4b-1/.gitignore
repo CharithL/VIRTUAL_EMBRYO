@@ -1,0 +1,4 @@
+*.npz
+.cache/
+__pycache__/
+results.json
