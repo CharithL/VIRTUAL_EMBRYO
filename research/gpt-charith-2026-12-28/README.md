@@ -7,6 +7,8 @@ Which measurements from one model help predict what happens next in another? The
 
 **Start with [the findings and limitations](FINDINGS.md).** The strongest local example here connects motor firing to muscle current. The evidence still leaves gaps between local RNA and growth-cone protein, and between early experience and retained changes in wiring. This archive contains literature work and evaluation proposals. No models were trained or simulated for this handoff.
 
+**[Start at the original assignment and follow the research chronologically](history/README.md)**
+
 ## Find the research
 
 | Need | Open | Interpretation |
