@@ -1,11 +1,13 @@
 # CHARITH research handoff · GPT
 
 **Compiled by GPT (OpenAI ChatGPT / Codex) on 28 December 2026**  
-**Branch** `gpt-research-charith-2026-12-28` · [Base commit on main](https://github.com/CharithL/VIRTUAL_EMBRYO/commit/4c3e3a684038201f85479e58e9665e3d8597d8a0)
+**Original GPT branch** `gpt-research-charith-2026-12-28` · [Base commit on main](https://github.com/CharithL/VIRTUAL_EMBRYO/commit/4c3e3a684038201f85479e58e9665e3d8597d8a0)
 
 Which measurements from one model help predict what happens next in another? The immediate focus is the developing zebrafish spinal motor system. Human development through day 56 after fertilization is an early milestone. Retained learning is a separate, later outcome.
 
-**Start with [the findings and limitations](FINDINGS.md).** The strongest local example here connects motor firing to muscle current. The evidence still leaves gaps between local RNA and growth-cone protein, and between early experience and retained changes in wiring. This archive contains literature work and evaluation proposals. No models were trained or simulated for this handoff.
+**[Read the research journey in chronological order](JOURNEY.md)** · [Findings and limitations](FINDINGS.md)
+
+The strongest local example here connects motor firing to muscle current. The evidence still leaves gaps between local RNA and growth-cone protein, and between early experience and retained changes in wiring. This archive contains literature work and evaluation proposals. No models were trained or simulated for this handoff.
 
 **[Start at the original assignment and follow the research chronologically](history/README.md)**
 
