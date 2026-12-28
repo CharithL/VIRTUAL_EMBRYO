@@ -1,7 +1,7 @@
 Path,Bytes,SHA256,Provenance,Source file
 FINDINGS.md,7586,9694ea5b6d37019792d62ff220e8e0d30f7290035c61df2dd820c1c94e01ccda,GPT handoff,
-JOURNEY.md,6762,f7e52de495bdc24a253a8a7107ad06385f1a98cf9ed5cb76558d65177b00dc78,GPT handoff,
-README.md,5259,003d64dd031901b63f1c8c64ff3b83f3c04f25bc28a6291adb4dab648aac20b7,GPT handoff,
+JOURNEY.md,8514,b246e58c5db3f226d695abbc0ca6d1951e94b66967fd531ee5ffcec3c85896f1,GPT handoff,
+README.md,5473,103b10c79b1851a4db9d71759830b45972c52e4c5d70433e089a6f7b2c33c729,GPT handoff,
 history/README.md,4874,9d370d84ae581d936b9e84b78cbe84531c9e90ceeb54c70f325ffd18a5b7fb12,GPT handoff,
 history/initial-search-routes.csv,30254,9cd0032e7dba6b5f4632e4ed82bd81dda2a451de226378fe4d6a8be1d401d5c7,GPT handoff,
 history/original-185.csv,7948,b82adb2ad7f4c7a7e4548cbbe724f0fb6f1805a6b241b767168670117b98712c,GPT handoff,
@@ -66,3 +66,10 @@ pubmed/README.md,3292,f4e1d67777321537543fe88052084cb268b49ae6d68db93a24de5485af
 pubmed/round-3-parents.csv,43639,8822d7e9c1121230e9bf018953d375a57318d321012880758da91614c8e3e0bf,GPT handoff,
 pubmed/screen-crosswalk.csv,324460,ee4b3ae0f0e45c3c665e87ab9b45b9787959778e922e142321411fa499267b34,GPT handoff,
 tools/verify.py,4747,d0108323ad544204c6e77ad12c6bbeb28fa0108fa77b4a5117dec4279618aada,GPT handoff,
+validation/HANDOFF.md,11079,c0fc44a0a42432b00c0182bde9c54692a69137247ea1ca1f576dce388475dcec,GPT handoff,
+validation/README.md,4701,a56bc4e04dcc85b9d54e69632cbb033298a6c526a001ecc1afea93f60afc466e,GPT handoff,
+validation/reports/GitHub.md,58011,f13e7704f9a47ffb4215f7600d5e5567050192b56bee16f9b7b29265af1c5d30,Supplied research report,Pasted text(7).txt
+validation/reports/Hugging-Face.md,30652,f408e1440053b79f86766e490111b13ce1b47af2d6f6fc549926dee77b6518e7,Supplied research report,"Accessible Virtual-Cell Foundation Models for CHARITH_ Checkpoints, Evaluation Data and a Ranked Shortlist.md"
+validation/reports/Zenodo.md,45865,c77987fd7d499f432ae9b3d09c16d1f892bc5b808fa30ce7067c1257589f4b75,Supplied research report,Pasted text (2).txt
+validation/reports/bioRxiv.md,33086,e590b97fda2f0000087868f0afb69b0dede503de829b755844d837da95adef07,Supplied research report,CHARITH-review(1).md
+validation/reports/evidence.csv,19569,01deb12aae64473a6ce49f8d17f9b7d529d9944229a412ca9cce35a864637ed3,Supplied research report,CHARITH-evidence(1).csv

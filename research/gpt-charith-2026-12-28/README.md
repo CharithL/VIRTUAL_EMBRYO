@@ -11,6 +11,10 @@ The strongest local example here connects motor firing to muscle current. The ev
 
 **[Start at the original assignment and follow the research chronologically](history/README.md)**
 
+## Latest review · 28 December 2026
+
+[Four reports and revised GPT verdict](validation/README.md) · [Ranked evidence CSV](validation/reports/evidence.csv) · [Five validation assignments](validation/HANDOFF.md)
+
 ## Find the research
 
 | Need | Open | Interpretation |

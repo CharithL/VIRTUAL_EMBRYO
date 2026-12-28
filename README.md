@@ -4,9 +4,11 @@
 
 ## Research journey · 26–28 December 2026
 
-[Follow the 12 stages from the first assignment to the virtual-cell review](research/gpt-charith-2026-12-28/JOURNEY.md). Each stage links to the papers and data that shaped the next question.
+[Follow the 15 stages from the first assignment to the validation handoff](research/gpt-charith-2026-12-28/JOURNEY.md). Each stage links to the papers and data that shaped the next question.
 
 [46 biological relationships](research/gpt-charith-2026-12-28/interfaces/CHARITH-Relationships.csv) · [PubMed search history](research/gpt-charith-2026-12-28/pubmed/README.md) · [48 models and programs](research/gpt-charith-2026-12-28/models/CHARITH-Virtual-Cell-Models-R2.csv) · [GPT research archive](research/gpt-charith-2026-12-28/README.md)
+
+[Four new reports and revised verdict](research/gpt-charith-2026-12-28/validation/README.md) · [20-model evidence CSV](research/gpt-charith-2026-12-28/validation/reports/evidence.csv) · [Five validation assignments](research/gpt-charith-2026-12-28/validation/HANDOFF.md)
 
 ## Research workflow
 

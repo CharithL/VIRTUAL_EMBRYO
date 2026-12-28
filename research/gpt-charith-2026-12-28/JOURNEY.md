@@ -33,8 +33,16 @@ This guide follows the order of the investigation. Dates refer to research sessi
 | 11 · Second model search | A neural fate model predicted the effect of delayed signaling but missed persistence after withdrawal. This gave us a specific test of developmental memory. Adding 21 entries brought the register to 48. | [Dynamic Landscape Analysis, Fig. 12](https://doi.org/10.1371/journal.pbio.3003953.g012) · [CITE-VAE](https://doi.org/10.1145/3770855.3818868) · [WARP data and code](https://github.com/Zebrafish-WARP/WARP) · [Pass 2 CSV](models/CHARITH-Virtual-Cell-Models-R2.csv) |
 | 12 · Review ten further papers | CytoBridge raised a question about neighboring cells, PING supplied a statistical comparator and UCE raised a question about transfer across species. The ten papers overlap the model register. | [CytoBridge](https://doi.org/10.64898/2026.11.04.764438) · [PING](https://doi.org/10.64898/2026.12.18.775337) · [UCE transfer](https://doi.org/10.64898/2026.10.28.762457) · [Ten-paper CSV](models/ten-paper-review.csv) |
 
+## 28 December · Four searches return and the priorities change
+
+These reports arrived together after the four search assignments. Their order below follows the assignments. The findings concern different tests and should not be averaged into one leaderboard.
+
+| Step | What changed | Sources and records |
+|---|---|---|
+| 13 · Review all four searches | The [paper review](validation/reports/bioRxiv.md) favored STORIES for future ages. The [code audit](validation/reports/GitHub.md) highlighted Devo’s recursive predictions. The [archive review](validation/reports/Zenodo.md) identified KIF1A. The [checkpoint review](validation/reports/Hugging-Face.md) prioritized PerturbGen for access. | [20-model CSV](validation/reports/evidence.csv) · [STORIES paper](https://doi.org/10.1038/s41592-025-02855-4) · [Code](https://github.com/cantinilab/stories) · [Devo evaluation](https://github.com/zhoujt1994/devo_paper) |
+| 14 · Revise the verdict | Spatial CytoBridge reconstructed internal stages with later observations available. The MOSTA benchmark favored linear transport on average. We separated future prediction from recovering the interaction mechanism. | [Revised GPT verdict](validation/README.md) · [Spatial code](https://github.com/zhenyiizhang/cytobridge-spatial) · [S8 benchmark](https://cytobridge-spatial.readthedocs.io/en/latest/tutorials/paper_figures/loto_benchmark.html) · [Data and weights](https://cytobridge-spatial.readthedocs.io/en/latest/data_checkpoints.html) |
+| 15 · Prepare independent checks | Test forecast isolation, recursive error, recovery of known rules, unseen perturbations and cross-assay matching before designing a new system. | [Five detailed handoffs](validation/HANDOFF.md) · [RegVelo study](https://doi.org/10.1016/j.cell.2026.04.022) · [Code](https://github.com/theislab/regvelo_reproducibility) · [Data](https://figshare.com/projects/RegVelo_reproducibility_datasets/226860) · [KIF1A paper](https://doi.org/10.64898/2026.01.14.699478) · [Data](https://zenodo.org/records/22150245) |
+
 ## Where to resume
 
-The next question is whether a model can predict a later measurement in an unseen specimen using only information available at the starting time. Record what the model was given, compare it against a simple baseline and keep a record of failures. No new model was run during this review.
-
-Use the [architecture search](prompts/CHARITH-Architecture-Prior-Art-Prompt.md) or choose a specific assignment for [bioRxiv](prompts/01-bioRxiv.md), [Zenodo](prompts/02-Zenodo.md), [GitHub](prompts/03-GitHub.md) or [Hugging Face](prompts/04-Hugging-Face.md).
+Start with [assignment 1, the STORIES time-cutoff audit](validation/HANDOFF.md). The four [original discovery prompts](prompts/) remain available for expanding coverage. The validation assignments are proposed work. No new models were run for this update.
