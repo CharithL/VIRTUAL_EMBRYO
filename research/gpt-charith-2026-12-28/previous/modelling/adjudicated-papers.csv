@@ -1,0 +1,135 @@
+PMID,Original code,Method or label,System,Earlier assessment,PubMed
+39672099,X,AI vision,general cells,Perspective proposes representations and virtual instruments without a rollout,https://pubmed.ncbi.nlm.nih.gov/39672099/
+42387167,X,yeast vision,yeast cell,Eight proposed modules and orchestrator lack an integrated predictive test,https://pubmed.ncbi.nlm.nih.gov/42387167/
+38594592,F,SimuCell3D,epithelia,Imported meshes plus adhesion and tension reproduce layered shapes,https://pubmed.ncbi.nlm.nih.gov/38594592/
+39843746,I,moscot,mouse embryogenesis,"Transport across 20 measured times reconstructs 1.7M cells, human regulator check",https://pubmed.ncbi.nlm.nih.gov/39843746/
+41459648,F,differential growth,ferret and human cortex folding,MRI geometry plus expansion and thickness reproduce dysmorphology,https://pubmed.ncbi.nlm.nih.gov/41459648/
+19949465,F,CX3D,neocortical development,"Mechanical spheres and cylinders inherit modules, produce layers and fascicles",https://pubmed.ncbi.nlm.nih.gov/19949465/
+37547492,F,NeuroDevSim,neural outgrowth,"Collision-limited fronts branch or retract, scaling to 96 cores",https://pubmed.ncbi.nlm.nih.gov/37547492/
+38452066,F,fly sorting,fly pupal eye,"Filopodia steer mesh, target loss impairs stabilization only",https://pubmed.ncbi.nlm.nih.gov/38452066/
+25122119,F,Godfrey,retinal refinement,"Waves plus cues regulate branch and synapse survival, mutant fits",https://pubmed.ncbi.nlm.nih.gov/25122119/
+15007830,F,Yates,mouse chick retinal projection,"Repellents order map, density proxy needed for compact zones",https://pubmed.ncbi.nlm.nih.gov/15007830/
+29051550,F,Xenopus growth,tadpole cord,Attraction bundles axons and supports swimming at reduced counts,https://pubmed.ncbi.nlm.nih.gov/29051550/
+34898604,F,Xenopus body,tadpole CNS,"Skin drives 2300 neurons then hydrodynamic body, realistic swims",https://pubmed.ncbi.nlm.nih.gov/34898604/
+33835022,F,Potts,generic tissues,Interactive cellular rearrangement with browser speed compared to C++,https://pubmed.ncbi.nlm.nih.gov/33835022/
+41208472,X,MicroVerse,yeast and bacterial colonies,"Prescribed growth scripted into Unity, million organism scaling only",https://pubmed.ncbi.nlm.nih.gov/41208472/
+22083736,X,chapter,yeast and HEK,Instructional cases without clear new test,https://pubmed.ncbi.nlm.nih.gov/22083736/
+40971948,F,tripartite,neuron glia,Calcium drives spiking synchrony across connectivity regimes,https://pubmed.ncbi.nlm.nih.gov/40971948/
+38409223,P,scGPT,single cells,"Transformer transfer includes perturbation prediction, no inherited morphology",https://pubmed.ncbi.nlm.nih.gov/38409223/
+42444608,I,scDifformer,seven tissues,Diffusion post-training improves cross-study state annotation and trajectories,https://pubmed.ncbi.nlm.nih.gov/42444608/
+33290089,F,lamination continuum,developing cortex,Signal-assisted migration needs growth space for later cohorts,https://pubmed.ncbi.nlm.nih.gov/33290089/
+23357794,F,stress growth,mammal cortex,Deep stress response shortens wavelengths with faster cortical expansion,https://pubmed.ncbi.nlm.nih.gov/23357794/
+34871312,F,polarity mechanics,fly early dorsal fold,"Geometry feeds back to protein diffusion, robust folding",https://pubmed.ncbi.nlm.nih.gov/34871312/
+30397306,F,vertex,fly wing disc,Measured basal and lateral tension shifts generate distinct folds,https://pubmed.ncbi.nlm.nih.gov/30397306/
+31728791,F,vertex,insect primordium,"Division orientation changes folds, confinement sets spacing",https://pubmed.ncbi.nlm.nih.gov/31728791/
+33932341,I,timed flow,mouse gastrulation,153 embryos over 36 h support multifurcation over binary hierarchy,https://pubmed.ncbi.nlm.nih.gov/33932341/
+42673963,P,State,single cells,Set conditional transcript prediction gains over 30% discrimination on large data,https://pubmed.ncbi.nlm.nih.gov/42673963/
+42717098,P,ProteinTalks,breast cancer cells,Temporal protein representations transfer drug responses to organoids,https://pubmed.ncbi.nlm.nih.gov/42717098/
+41806832,F,syn3A,bacterial division,Imaging-constrained growth and chromosome dynamics predict daughter variability,https://pubmed.ncbi.nlm.nih.gov/41806832/
+22817898,F,Karr,M genitalium cycle,Integrated modules predict replication timing relationships and kinetic parameters,https://pubmed.ncbi.nlm.nih.gov/22817898/
+12220585,F,correlation map,developing visual cortex,Threshold replaces linear activation to refine maps under varying parameters,https://pubmed.ncbi.nlm.nih.gov/12220585/
+104744,F,terminal markers,ocular domains,Propagating terminal markers suffice for simulated stripes,https://pubmed.ncbi.nlm.nih.gov/104744/
+15476599,F,gradient sensing,growth cone,Filopodia sample gradients giving steep and shallow turns,https://pubmed.ncbi.nlm.nih.gov/15476599/
+31586065,F,BMP compartments,mouse epiblast human stem cells,"Receptor localization buffers gradients, ectopic signal after displacement",https://pubmed.ncbi.nlm.nih.gov/31586065/
+25570260,V,SPHARM,fetal sheep cortex,Adjacent scans interpolate surface to localize nonlinear folding,https://pubmed.ncbi.nlm.nih.gov/25570260/
+30742612,P,division geometry,Arabidopsis early embryo,"Centroid constrained minimum area predicts plane, live lineage check",https://pubmed.ncbi.nlm.nih.gov/30742612/
+26119341,F,fly sorting,fly pupal eye,Three imaging-derived rules predict partner sorting despite overlap,https://pubmed.ncbi.nlm.nih.gov/26119341/
+29491474,F,homeostatic rewiring,recurrent neural network,"Firing error changes edges, induced assemblies decay slowly",https://pubmed.ncbi.nlm.nih.gov/29491474/
+25474693,F,CX3D,prenatal cortical motif,"Specified precursor program grows circuit, waves tune weights later",https://pubmed.ncbi.nlm.nih.gov/25474693/
+20627961,F,MEX diffusion,worm zygote,Position dependent mobility explains anterior determinant enrichment,https://pubmed.ncbi.nlm.nih.gov/20627961/
+30507939,F,crowded arbors,fly brain outgrowth,Fitted stochastic collisions and branching generate diversity,https://pubmed.ncbi.nlm.nih.gov/30507939/
+33684098,F,ICM multiscale,mammal zygote to blastocyst,"Selective adhesion and fading FGF reproduce layers, imaging and subset checks",https://pubmed.ncbi.nlm.nih.gov/33684098/
+40759747,V,linear benchmark,cell perturbation,Seven deep methods fail to beat simple transcript baselines,https://pubmed.ncbi.nlm.nih.gov/40759747/
+34942757,F,volume lineage,worm before gastrulation,"Volume splits set cycle duration, observed pattern near optimal",https://pubmed.ncbi.nlm.nih.gov/34942757/
+32248972,X,visualization,mouse neurulation,Rosettes visualized without tested dynamic prediction,https://pubmed.ncbi.nlm.nih.gov/32248972/
+35574576,X,roadmap,worm embryo,Preliminary agenda lacks distinct quantified result in abstract,https://pubmed.ncbi.nlm.nih.gov/35574576/
+28216382,F,doming,zebrafish gastrulation,Surface tension and radial contraction theory explains simultaneous thinning and spreading,https://pubmed.ncbi.nlm.nih.gov/28216382/
+31851962,F,packing,worm cleavage,Division order and orientation stabilize simulated arrangements under disturbance,https://pubmed.ncbi.nlm.nih.gov/31851962/
+25625209,F,junction zipper,Ciona neurulation,Measured tension and detachment delay reproduce speed and direction,https://pubmed.ncbi.nlm.nih.gov/25625209/
+40997797,P,whole-cell surrogate,E coli division,"Surrogate cuts compute 95%, checked against simulator only",https://pubmed.ncbi.nlm.nih.gov/40997797/
+24850665,F,streak interactions,chick gastrulation,Local EMT feedback and intercalation generate global movements,https://pubmed.ncbi.nlm.nih.gov/24850665/
+39385470,V,strain tensors,fly gastrulation,Tracked clusters separate morphological domains by deformation,https://pubmed.ncbi.nlm.nih.gov/39385470/
+41381899,V,perturbation benchmark,single cells,27 methods on 29 datasets highlight context transfer limits,https://pubmed.ncbi.nlm.nih.gov/41381899/
+41202137,F,calcium topology,basal ganglia disease,Activity rewires contacts but bursting compromises compensation,https://pubmed.ncbi.nlm.nih.gov/41202137/
+40034255,F,closure ABM,vertebrate neural folds,"Signaling and bending produce simulated defect incidence, external accuracy unclear",https://pubmed.ncbi.nlm.nih.gov/40034255/
+35688832,F,surface buckling,fly gastrulation,3D force balance explains furrow without prescribed cell wedging,https://pubmed.ncbi.nlm.nih.gov/35688832/
+41184550,P,Squidiff,vessel organoid development,"Conditional denoising predicts expression states, no geometry",https://pubmed.ncbi.nlm.nih.gov/41184550/
+36742032,X,perspective,syn3A,Proposed molecular microscope lacks reported rollout,https://pubmed.ncbi.nlm.nih.gov/36742032/
+34343777,X,motor prediction,robot learning,Handwriting control task lacks reported developmental result,https://pubmed.ncbi.nlm.nih.gov/34343777/
+21331957,F,furrow FEM,fly embryo,Active and passive deformation compared in four furrow simulations,https://pubmed.ncbi.nlm.nih.gov/21331957/
+32988453,F,local barrels,rodent whisker pathway,Adjacent signaling plus gradients generate whisker maps,https://pubmed.ncbi.nlm.nih.gov/32988453/
+25940565,F,glial drive,cortical network,Local glial currents synchronize remote cells for hundreds of ms,https://pubmed.ncbi.nlm.nih.gov/25940565/
+16849182,F,Potts,vertebrate embryonic limb,Diffusing signals switch differentiation automaton to form skeletal patterns,https://pubmed.ncbi.nlm.nih.gov/16849182/
+25765281,X,atomistic assembly,M genitalium cytoplasm,Annotations and reaction network build static molecular initial state,https://pubmed.ncbi.nlm.nih.gov/25765281/
+17061055,F,guidance fields,developing axons,Signal fields couple to moving point states for map simulation,https://pubmed.ncbi.nlm.nih.gov/17061055/
+39075536,X,scCross,single cells,"Adversarial latent alignment generates missing modalities, accuracy unclear",https://pubmed.ncbi.nlm.nih.gov/39075536/
+36836784,F,Potts,epithelial invasion,Mechanics alters front speed at matched birth and death rates,https://pubmed.ncbi.nlm.nih.gov/36836784/
+28950595,F,sheet continuum,epithelium,Cell rearrangement tensors predict transverse flow,https://pubmed.ncbi.nlm.nih.gov/28950595/
+25410646,F,vertex,epithelial folding,Embedding polygons in 3D generates curved sheets,https://pubmed.ncbi.nlm.nih.gov/25410646/
+11036564,F,aggregate FEM,cell aggregates,Interfacial tension yields sorting and engulfment regimes,https://pubmed.ncbi.nlm.nih.gov/11036564/
+20865555,F,Potts,differentiating tissue,Energetic exchange generates dynamic fate patterns,https://pubmed.ncbi.nlm.nih.gov/20865555/
+17945691,V,Gillespie comparison,cell signaling,"Three implementations agree, two historically lacked varying inputs",https://pubmed.ncbi.nlm.nih.gov/17945691/
+15483613,P,relative EphA,mouse retinocollicular,Ratio competition predicts mutant maps confirmed genetically,https://pubmed.ncbi.nlm.nih.gov/15483613/
+18084624,F,Potts,morphogenesis,Subgrid synchronization scales adhesion simulations to ten million cells,https://pubmed.ncbi.nlm.nih.gov/18084624/
+10097413,F,Hebbian V1,visual cortex development,Normalized weights form orientation maps even from random inputs,https://pubmed.ncbi.nlm.nih.gov/10097413/
+7475109,F,CPL,mixed tissues,Random movement with local adhesion suffices for engulfment,https://pubmed.ncbi.nlm.nih.gov/7475109/
+20879342,F,skull constraint,human cortical folding,"Evolving skull alters growth simulation, claimed fit benefit",https://pubmed.ncbi.nlm.nih.gov/20879342/
+21436988,V,simulator comparison,neocortical culture days 1–21,NETMORPH and CX3D both fit connectivity after tuning,https://pubmed.ncbi.nlm.nih.gov/21436988/
+34966265,F,circular reactions,reaching simulation,Exploration trains local associations for noise tolerant reaching,https://pubmed.ncbi.nlm.nih.gov/34966265/
+34320001,F,MGSharp,mouse implantation,Apical repulsion and external mechanics generate lumen and cup,https://pubmed.ncbi.nlm.nih.gov/34320001/
+7891450,F,field overlap,neuronal culture development,Activity alters field overlap and inhibition timing changes overshoot,https://pubmed.ncbi.nlm.nih.gov/7891450/
+8762335,F,field overlap,neuronal network,Variable growth thresholds generate periodic connectivity,https://pubmed.ncbi.nlm.nih.gov/8762335/
+9135804,F,field overlap,two developing neurons,Inhibition and activity-driven growth permit multiple attractors,https://pubmed.ncbi.nlm.nih.gov/9135804/
+27302194,F,fetal embodiment,human fetal simulation,Body feedback statistics alter cortical integration inside vs outside uterus,https://pubmed.ncbi.nlm.nih.gov/27302194/
+37867618,F,distributed embodiment,mouse forelimb,ROS synchronizes spiking and muscles bidirectionally on distributed hardware,https://pubmed.ncbi.nlm.nih.gov/37867618/
+12662749,X,robotic interaction,robot learning,Entrainment case results insufficiently specified,https://pubmed.ncbi.nlm.nih.gov/12662749/
+36574659,I,movement inference,human neonate and 3 months,"Motion capture drives muscle estimates, recurring sequences increase",https://pubmed.ncbi.nlm.nih.gov/36574659/
+30900536,X,sensory memory,tadpole hindbrain,Pathway account lacks new computational test in abstract,https://pubmed.ncbi.nlm.nih.gov/30900536/
+29589828,F,Xenopus metamodel,hatchling cord,Simpler probabilistic edges still support rhythmic spiking,https://pubmed.ncbi.nlm.nih.gov/29589828/
+19672726,F,NETMORPH,neural outgrowth,Stochastic tips generate trees with proximity synapses,https://pubmed.ncbi.nlm.nih.gov/19672726/
+25249944,F,NeuroMaC,neural outgrowth,Contextual interactions recover reconstructed population variability,https://pubmed.ncbi.nlm.nih.gov/25249944/
+36373657,F,feedback reaching,simulated arm,"Differential Hebbian loop learns reaching under ten simulated minutes, ataxic",https://pubmed.ncbi.nlm.nih.gov/36373657/
+30018547,F,intrinsic goals,robot learning,"Competence feedback organizes tactile goals, morphology dependent",https://pubmed.ncbi.nlm.nih.gov/30018547/
+38690158,I,LFR,human adolescence,"5566 functional graphs calibrate synthetic maturation, not longitudinal",https://pubmed.ncbi.nlm.nih.gov/38690158/
+39492480,P,metabolic control,yeast and E coli,Resource constrained optimum predicts changing flux modes,https://pubmed.ncbi.nlm.nih.gov/39492480/
+10649638,X,bundle cues,axon development,Bundle comparison lacks explicit result in abstract,https://pubmed.ncbi.nlm.nih.gov/10649638/
+20194766,F,rate guidance,growing axon,Rate modulation guides shallow gradients without biased turning,https://pubmed.ncbi.nlm.nih.gov/20194766/
+34952037,F,motor delays,axon growth,"Transport oscillations regulate length, fits two earlier reports",https://pubmed.ncbi.nlm.nih.gov/34952037/
+15242518,F,stochastic turn,growth cone,Balanced random and directed forces enable repellent response,https://pubmed.ncbi.nlm.nih.gov/15242518/
+3987957,F,sheet bundle,vertebrate spinal development,"Combined constraints form sheets, bundles require patterned substrate here",https://pubmed.ncbi.nlm.nih.gov/3987957/
+33798338,F,morphoelastic rods,axon bundle,Stiffness interfaces predict refraction and reflection,https://pubmed.ncbi.nlm.nih.gov/33798338/
+28649443,F,FGF tristability,mouse preimplantation,"Noise plus FGF4 breaks symmetry, mutant and wild type fits",https://pubmed.ncbi.nlm.nih.gov/28649443/
+32463268,X,review,infants,Survey of contingency detection,https://pubmed.ncbi.nlm.nih.gov/32463268/
+29940487,I,compensability,robot learning,Matched sensory effects recover arm sensor geometry,https://pubmed.ncbi.nlm.nih.gov/29940487/
+33501325,P,sensorimotor algebra,toy learning,Sensory prediction recovers displacement combinations,https://pubmed.ncbi.nlm.nih.gov/33501325/
+26830461,X,stochastic turn,in vitro growth cones,RETRACTED. Omit saturation result and fitted mechanism,https://pubmed.ncbi.nlm.nih.gov/26830461/
+42629366,F,tube GRN,human neural tube emulation,Transient signals maintain organizer in supplied 3D domain,https://pubmed.ncbi.nlm.nih.gov/42629366/
+27303271,F,Hebbian wiring,cortical inference,Sparse task improves with wiring plus weight changes,https://pubmed.ncbi.nlm.nih.gov/27303271/
+22578501,P,calcium cAMP,axon guidance,Nonmonotone signaling predictions confirmed experimentally,https://pubmed.ncbi.nlm.nih.gov/22578501/
+31945865,F,longitudinal growth,early cortical folding,Thickness sensitivity measured by gyrification spectra,https://pubmed.ncbi.nlm.nih.gov/31945865/
+31353313,F,seeding competition,fly developing R7,"Competition limits competent filopodia, loss destabilizes terminals",https://pubmed.ncbi.nlm.nih.gov/31353313/
+31074745,F,assembly turnover,cortical memory,Rest reactivation preserves completion despite contact turnover,https://pubmed.ncbi.nlm.nih.gov/31074745/
+33019039,F,G2P,robot leg learning,Feedback beats open loop even with delays on hardware,https://pubmed.ncbi.nlm.nih.gov/33019039/
+28269649,F,INEXA,neuron glia,Glial inhibition reduces burst rate but spares duration,https://pubmed.ncbi.nlm.nih.gov/28269649/
+30760742,F,thermal growth,human cortex folding,Expansion analog links stiffness and thickness to malformation,https://pubmed.ncbi.nlm.nih.gov/30760742/
+40307105,X,opinion,developing cortex,Stress guidance synthesis without new model test,https://pubmed.ncbi.nlm.nih.gov/40307105/
+35709293,F,cohort transport,ferret developing cortex,"Birth cohorts advect and diffuse, density drives deformation, qualitative calibration",https://pubmed.ncbi.nlm.nih.gov/35709293/
+31808744,F,polarity automaton,cell sheets,Actin feedback and adhesion reproduce collective migration,https://pubmed.ncbi.nlm.nih.gov/31808744/
+27054883,F,Potts,micropatterned cells,Geometry predicts daughter arrangement and rotation across patterns,https://pubmed.ncbi.nlm.nih.gov/27054883/
+30472076,F,compartment cable,rat V1,Measured morphology and resistivity shift dendritic integration,https://pubmed.ncbi.nlm.nih.gov/30472076/
+39541410,F,stochastic ICM,mouse blastocyst,"Posterior fit to fate features, FGF reduces proportion errors 10–20% versus autonomous",https://pubmed.ncbi.nlm.nih.gov/39541410/
+26040013,F,stochastic turn,in vitro neurite,Measured diffusion drives biased branch choice verified against controls,https://pubmed.ncbi.nlm.nih.gov/26040013/
+23131803,F,patch fields,cortex II/III development,"Activator inhibitor field guides arbors, fitted spacing relation",https://pubmed.ncbi.nlm.nih.gov/23131803/
+35857718,F,MEDYAN,axon cytoskeleton,Polymer dynamics reproduce fragmentation and loss of cohesion,https://pubmed.ncbi.nlm.nih.gov/35857718/
+36444654,V,division geometry,Arabidopsis embryo,Geometry rule fits some domains but systematically misses others,https://pubmed.ncbi.nlm.nih.gov/36444654/
+31749071,F,viscoelastic mesh,liver and spheroids,Deformable cells need less migration force than rigid centers,https://pubmed.ncbi.nlm.nih.gov/31749071/
+23936404,F,CX3D,PC12 neurites,"Stress based alignment fits gratings, nonsignificance does not prove equivalence",https://pubmed.ncbi.nlm.nih.gov/23936404/
+41646378,X,regional growth,human prenatal cortex,Preprint superseded by 42463653,https://pubmed.ncbi.nlm.nih.gov/41646378/
+42463653,F,regional growth,human prenatal cortex,"Regional MRI-derived growth fields reproduce folds, check template leakage",https://pubmed.ncbi.nlm.nih.gov/42463653/
+37327241,F,whole colony,E coli colony,"Spatial environment couples whole cells, yields heterogeneous responses",https://pubmed.ncbi.nlm.nih.gov/37327241/
+37849186,F,size inheritance,E coli division,Environment-specific control explains persistent sister correlations,https://pubmed.ncbi.nlm.nih.gov/37849186/
+35021075,X,physiology,mouse immunity,No transferable developmental simulation reported,https://pubmed.ncbi.nlm.nih.gov/35021075/
+42297831,F,coupled Boolean agents,cancer cell fate,"Regulatory logic integrated into multicellular agents, portability varied by LLM",https://pubmed.ncbi.nlm.nih.gov/42297831/
+42753692,X,vision,virtual cell,Proposed persistent state lacks implementation results,https://pubmed.ncbi.nlm.nih.gov/42753692/
+29782151,X,format conversion,genetic circuits,Generates model specification without reported cell dynamics test,https://pubmed.ncbi.nlm.nih.gov/29782151/
+41936607,X,retrieval,documents,Document reasoning lacks biological dynamics,https://pubmed.ncbi.nlm.nih.gov/41936607/

@@ -1,0 +1,388 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHARITH | Virtual cells and neural development • second review</title>
+<style>
+:root{--ink:#142f3c;--sea:#056454;--paper:#f4f7f6;--edge:#d2dfdd;--gray:#4a636f;--orange:#f5bc74}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main,header>div{max-width:1530px;padding:0 4%;margin:auto}header{background:var(--ink);color:#f4fffc;padding:28px 0 32px}
+.eyebrow{display:flex;justify-content:space-between;text-transform:uppercase;font-size:12px;letter-spacing:1.6px;font-weight:650;color:#afdad5;gap:8px;flex-wrap:wrap}header h1{font-size:clamp(27px,3.9vw,52px);letter-spacing:-1.65px;line-height:1.12;margin:22px 0 14px}h2{font-size:23px;letter-spacing:-.5px;margin:0 0 4px}p{margin:5px 0 10px}
+header p{font-size:17px;max-width:865px;color:#d7e9eb;line-height:1.48;margin:0}header em{font-style:normal;color:var(--orange);font-weight:700}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0 27px}
+article,aside,details{border:1px solid var(--edge);background:white;border-radius:9px;padding:18px 20px}
+article{border-top:4px solid #137568}article h3{font-size:17px;margin:0 0 5px}article p{font-size:14px;margin:0;color:var(--gray)}
+.toolbar{display:flex;align-items:end;gap:10px;flex-wrap:wrap;padding:15px 0 10px}
+label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:650;color:var(--gray)}
+label:first-child{flex:1;min-width:180px}
+button,input,select{border:1px solid #aabfbe;border-radius:6px;padding:9px;color:var(--ink);background:white;font:inherit;font-size:14px;height:41px;font-weight:450}
+button{background:var(--ink);color:#fff;cursor:pointer;padding:0 16px}button:hover{background:var(--sea)}:focus-visible{outline:3px solid #ecaa54;outline-offset:1px}
+.thin{font-size:13px;color:var(--gray)}#count{font-weight:720;color:var(--sea)}a{color:var(--sea);text-underline-offset:3px;font-weight:600}
+table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:14px;line-height:1.45;background:white;border:1px solid var(--edge);border-radius:8px}
+th,td{padding:14px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+th{padding:12px 14px;background:#264755;color:white;font-size:13px;position:sticky;top:0}th:first-child{width:15%;border-top-left-radius:7px}th:nth-child(2){width:19%}th:nth-child(3){width:24%}th:nth-child(4){width:22%}th:last-child{border-top-right-radius:7px}
+td{border-bottom:1px solid var(--edge)}tr:last-child td{border:0}td:first-child{font-size:16px}
+tr[data-priority="First review"] td:first-child{background:#e1f4ee;border-left:3px solid #1b7768}
+tr:hover td{background:#f5faf9}.num,.sub{display:block;font-size:12px;font-weight:600;letter-spacing:.3px;color:#4c6872}.num{font-family:monospace;font-size:13px;color:var(--sea);margin-bottom:3px}.sub{margin-top:5px}
+.tag{display:table;padding:2px 7px;background:#eaf0f3;color:#304b58;font-size:12px;margin-bottom:6px;border-radius:4px}
+[data-access="Files listed"] .tag{background:#dbf0e9;color:#056455}
+.refs{display:flex;gap:5px 11px;margin-top:8px;flex-wrap:wrap;font-size:12px}
+aside{margin:24px 0 14px}aside li{margin:6px 0}footer{padding:5px 0 35px}ul{padding-left:20px;margin:8px 0}
+.mob,[hidden]{display:none!important}
+@media(max-width:1000px){.summary{grid-template-columns:1fr;gap:8px}article{padding:12px 14px}thead{display:none}table,tbody,tr,td{display:block;width:100%;border:0}table{background:none}tr{margin:12px 0;border:1px solid var(--edge);background:white;border-radius:8px;overflow:hidden}td{padding:9px 15px}td:first-child{background:#edf1f3}.num,.sub{display:inline;margin:0 9px 0 0}.sub{display:block;margin-top:4px}.mob{display:block!important;color:var(--gray);font-size:12px;font-weight:700}.toolbar>*{flex:1 0 145px;min-width:0}label:first-child{flex-basis:100%}input,select{min-width:0;max-width:100%}}
+@media print{@page{size:landscape;margin:9mm}.toolbar,button,.hideprint{display:none}header{background:white;color:var(--ink);padding:0}header p,header em,.eyebrow{color:var(--ink)}main,header>div{padding:0}td,th{font-size:10px!important;padding:6px}th{position:static;background:#edf1f3;color:#142f3c}tr{break-inside:avoid}.refs,.tag,.num,.sub{font-size:9px}article{padding:6px}.summary{margin:10px 0}article p,header p{font-size:11px}}
+details{margin:8px auto;padding:12px 18px;font-size:14px}summary{font-size:15px;font-weight:700;cursor:pointer;color:var(--sea)}details li{margin:6px 0}details+h2{margin-top:24px}.summary a{font-weight:700}ol{padding-left:20px}details[open] summary{margin-bottom:10px}a:hover{text-decoration-thickness:2px}
+</style></head>
+<body><header><div><div class="eyebrow"><span>CHARITH &nbsp; / &nbsp; Computational neuroscience</span><span>Research update &nbsp; 28 Dec 2026</span></div>
+<h1>What can a virtual cell predict next?</h1>
+<p><em>48 models and research programs</em> across two searches. The 21 additions cover developmental timing, perturbation models and the transition from gene expression to neural structure and activity. Use the search pass filter to see the additions alone.</p></div></header>
+<main>
+<section class="summary">
+<article><h3>Does the cell remember a signal?</h3><p><a href="https://doi.org/10.1371/journal.pbio.3003953.g012">Dynamic Landscape Analysis</a> captured the result of delayed activation but missed persistence after withdrawal. This makes the two conditions a useful test for any model that claims to retain developmental history.</p></article>
+<article><h3>Does RNA improve a forecast?</h3><p><b>GeneMorphGen</b> used RNA to improve five of six shape measures given an existing branching pattern. <b>MGRD</b> predicts later images from earlier ones. Neither tested whether RNA helps predict the future of a particular developing branch.</p></article>
+<article><h3>What is the right comparison?</h3><p>Compare <b>CITE-VAE</b> against regression for finding the genes most affected by a perturbation. For developmental stages, compare <b>Devo</b> against an age and cell-type baseline. For human neural RNA responses, prioritize <b>Telen-NOCAP</b>.</p></article>
+</section>
+<details><summary>Where the six CHARITH interfaces stand</summary>
+<ol>
+<li><b>RNA to local protein.</b> RNA-driven kinetics, RiboNN and PredSynRNA address different quantities. The missing test needs local RNA and protein measured at the same developing axon tip, with a defined delay.</li>
+<li><b>Gradients to growth-cone movement.</b> Xiong and colleagues measured signaling and neural fate. Kim and colleagues measured outgrowth by substrate. Neither establishes the effect of receptor density and local gradient on future turning.</li>
+<li><b>Synaptic state to branch fate.</b> MGRD supplies an image-history comparison. GeneMorphGen uses an existing branch structure. The missing comparison asks whether synapse measurements improve future extension, withdrawal or stabilization forecasts.</li>
+<li><b>Channel expression to release.</b> hh_sbi estimates conductances linked to firing. WARP pairs markers with activity. Neither provides release probability at a particular developing terminal.</li>
+<li><b>Activity to muscle force and feedback.</b> SBM and NEBULA relate neural dynamics and behavior. Measured force, body movement and sensory feedback still need separate calibration.</li>
+<li><b>Experience to durable wiring and learning.</b> None of the selected studies demonstrates this full link. A cell retaining its developmental fate is a different outcome from an animal retaining a learned response.</li>
+</ol></details>
+<details><summary>How to compare a new virtual cell with the existing candidates</summary>
+<ul>
+<li><b>Prediction of one endpoint.</b> Compare the perturbation effect in the same cell type with identical training information. Use Lingshu-Cell for a neural network comparator and the small-model perturbation baseline when responses from other lines are available. Show accuracy separately for new target genes, new contexts and new combinations.</li>
+<li><b>Biological time.</b> Compare Devo and CellFlow on a common neuron screen where possible. Use CITE-VAE for a separate temporal test. A model’s internal iterations have no measured duration unless calibrated against biological time points.</li>
+<li><b>History dependence.</b> Score delayed activation and withdrawal separately before any refitting. Compare a model using the current signal and age with a model that also sees past exposures. Retrospective use of public data can establish an improvement on withheld conditions. It cannot establish that a prediction preceded a public result.</li>
+</ul></details>
+<h2>Evidence register</h2>
+<p class="thin">Green highlights my first review priorities. Relevance and strength of evidence are separate judgments. Each row links to its sources.</p>
+<section class="toolbar" aria-label="Filter the evidence register"><label>Search<input type="search" id="term" placeholder="Try zebrafish, localization or firing"></label>
+<label>Biological question<select id="area"><option value="">All questions</option><option>Development</option><option>RNA &amp; protein</option><option>Cell interactions</option><option>Perturbations</option><option>Electrophysiology</option><option>Neural wiring &amp; activity</option></select></label>
+<label>Access<select id="access"><option value="">All access levels</option><option>Files listed</option><option>Release described</option><option>Code</option><option>Research only</option><option>Company</option></select></label>
+<label>Review order<select id="priority"><option value="">All entries</option><option>First review</option><option>Compare</option></select></label>
+<label>Search pass<select id="pass"><option value="">Both passes</option><option value="2">New in pass 2</option><option value="1">Initial register</option></select></label>
+<button id="reset">Reset</button><button id="print">Print selection</button></section>
+<p class="thin"><span id="count" aria-live="polite">Showing 48 of 48</span> &nbsp; · &nbsp; <b>Files listed</b> means model files appeared in an inspected listing. <b>Release described</b> means documentation, a directory, manifest or pointer names weights. <b>Code</b> includes partial analysis scripts. Model execution and license clearance were outside this review.</p>
+<noscript>All entries are shown. Open the file in a browser with JavaScript to filter.</noscript>
+<table aria-label="Virtual cell models and limitations">
+<thead><tr><th>Model</th><th>Predicted output</th><th>Evidence and test conditions</th><th>Where the evidence stops</th><th>Access and sources</th></tr></thead>
+<tbody><tr data-pass="1" data-area="Development" data-access="Code" data-priority="First review">
+<td><span class="num">01 · PASS 1</span><strong>Devo</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Forecast the next population of cell states from the current cells, developmental stage and context.</td>
+<td><span class="mob">Evidence</span>Arc reports up to 18 successive transitions. In one zebrafish split, data through 24 hours after fertilization were retained for five knockout conditions. Eight later combinations at 36 or 48 hours were held out.</td>
+<td><span class="mob">Limit</span>Cells at different ages come from snapshots. Each system has its own weights. The study does not establish a continuous history for an individual cell, axon or embryo.</td>
+<td><b class="tag">Code</b>Core and evaluation pipelines are public. A ready-to-load developmental checkpoint was not verified.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.64898/2026.12.13.773672">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/siyuh/Devo">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://github.com/zhoujt1994/devo_paper/blob/main/methods/4b_04_zebrafish_later_stages.md">Age split ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Development" data-access="Release described" data-priority="First review">
+<td><span class="num">02 · PASS 1</span><strong>Telen-NOCAP</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Predict RNA responses to a genetic perturbation in human forebrain organoid neurons.</td>
+<td><span class="mob">Evidence</span>The atlas includes 68 distinct experimentally perturbed genes. The authors used a 75/25 condition split. Pearson ΔDE of 0.901 measures expression changes for the top 20 genes selected from the observed test response.</td>
+<td><span class="mob">Limit</span>The score is conditional on knowing which genes changed most. The screen of 19,424 targets was computational. Neither the score nor the screen measures axon growth.</td>
+<td><b class="tag">Release described</b>Verified the Telen-NOCAP.pt Git LFS pointer. The repository links predicted expression matrices and the atlas. Checkpoint download was not tested.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.64898/2026.08.22.746387">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/joonan-lab/Brain-Organoid-AIVC">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.17106100">Predictions ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Development" data-access="Code" data-priority="First review">
+<td><span class="num">03 · PASS 1</span><strong>CellFlow</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Estimate the distribution of neuronal identities after combinations of developmental signals.</td>
+<td><span class="mob">Evidence</span>The public example uses induced human neurons and withholds combinations of patterning factors at different concentrations. Devo also evaluates the Lin and Janssens screen.</td>
+<td><span class="mob">Limit</span>Cell-fate distributions are distinct from the direction or speed of a growth cone. Reusing one screen across two models does not provide independent replication.</td>
+<td><b class="tag">Code</b>Training code and a worked neuron-fate example are available. The example describes a dataset-specific fit.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1101/2025.04.11.648220">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/theislab/CellFlow">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://cellflow.readthedocs.io/en/latest/notebooks/300_ineuron_tutorial.html">Neuron example ↗</a></div></td>
+</tr><tr data-pass="1" data-area="RNA &amp; protein" data-access="Release described" data-priority="First review">
+<td><span class="num">04 · PASS 1</span><strong>RiboNN</strong><span class="sub">RNA &amp; protein</span></td>
+<td><span class="mob">Biological question</span>Predict translation efficiency from the full transcript sequence across mammalian contexts.</td>
+<td><span class="mob">Evidence</span>Mean translation efficiency across human cell types reached a reported r² of 0.62 averaged over held-out folds. The repository points to pretrained multitask models.</td>
+<td><span class="mob">Limit</span>The outcome averages across cell types. Translation efficiency alone cannot establish how many protein molecules accumulate at a growing axon tip.</td>
+<td><b class="tag">Release described</b>Source code includes a Zenodo retrieval step. Trained files were not independently downloaded.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41587-025-02712-x">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/Sanofi-Public/RiboNN">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://zenodo.org/records/17258709">Model archive ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Electrophysiology" data-access="Code" data-priority="First review">
+<td><span class="num">05 · PASS 1</span><strong>hh_sbi</strong><span class="sub">Electrophysiology</span></td>
+<td><span class="mob">Biological question</span>Link ion-channel gene expression to fitted conductances and neuronal firing.</td>
+<td><span class="mob">Evidence</span>Paired mouse cortical Patch-seq recordings constrain Hodgkin–Huxley models. Sparse regression relates RNA to inferred biophysical parameters. Predictions capture broad family differences better than fine cell types.</td>
+<td><span class="mob">Limit</span>Channel densities were inferred. A fit to intrinsic firing cannot establish presynaptic release probability, muscle current or performance in developing motor neurons.</td>
+<td><b class="tag">Code</b>The authors provide notebooks, simulation archives and reproduction instructions.<div class="refs"><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/41142913/">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/berenslab/hh_sbi">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.15463046">Archive ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Perturbations" data-access="Files listed" data-priority="First review">
+<td><span class="num">06 · PASS 1</span><strong>Lingshu-Cell</strong><span class="sub">Perturbations</span></td>
+<td><span class="mob">Biological question</span>Generate gene-expression profiles after genetic or cytokine perturbations. Closest accessible alternative here to the original X-Cell endpoint task.</td>
+<td><span class="mob">Evidence</span>The release separates a Virtual Cell Challenge perturbation predictor, a cytokine model and an unconditional model. I verified all three 85M weight filenames.</td>
+<td><span class="mob">Limit</span>These models produce expression distributions. An ordered biological trajectory or a Looped X-Cell implementation would need separate evidence.</td>
+<td><b class="tag">Files listed</b>Three .pth files listed alongside gene embeddings. The implementation requires its matching gene panel.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2603.25240">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/alibaba-damo-academy/Lingshu-Cell">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://huggingface.co/bibona/lingshu-cell/tree/main">Weights ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Cell interactions" data-access="Release described" data-priority="First review">
+<td><span class="num">07 · PASS 1</span><strong>CellTRIP</strong><span class="sub">Cell interactions</span></td>
+<td><span class="mob">Biological question</span>Infer how cells interacting with their neighbors can change position or molecular state.</td>
+<td><span class="mob">Evidence</span>Multi-agent learning supports cross-modal reconstruction and spatial inference. Examples include simulations and adult mouse cortical data. The paper links pretrained policies.</td>
+<td><span class="mob">Limit</span>A reconstructed neighborhood is insufficient to identify a ligand, receptor or mechanical force. Simulated transitions need independent temporal measurements.</td>
+<td><b class="tag">Release described</b>Public repository and model archive reported by the authors. I checked the repository instructions.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s43588-026-01102-w">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/daifengwanglab/CellTRIP">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.23878893">Archive ↗</a></div></td>
+</tr><tr data-pass="1" data-area="RNA &amp; protein" data-access="Files listed" data-priority="Compare">
+<td><span class="num">08 · PASS 1</span><strong>PredSynRNA</strong><span class="sub">RNA &amp; protein</span></td>
+<td><span class="mob">Biological question</span>Classify whether human RNAs are likely to localize to synapses from developmental brain expression features.</td>
+<td><span class="mob">Evidence</span>The independent evaluation included 613 positive and 925 negative RNA examples. The repository lists three trained classifiers.</td>
+<td><span class="mob">Limit</span>An RNA localization label cannot be interpreted as a growth-cone RNA count, transport speed or protein abundance.</td>
+<td><b class="tag">Files listed</b>ANN.hdf5, RF.model and SVM.model are listed. These are older saved formats.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.3390/genes13081488">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/BioDataLearning/PredSynRNA">GitHub ↗</a></div></td>
+</tr><tr data-pass="1" data-area="RNA &amp; protein" data-access="Code" data-priority="Compare">
+<td><span class="num">09 · PASS 1</span><strong>Bergmann neuronal energy model</strong><span class="sub">RNA &amp; protein</span></td>
+<td><span class="mob">Biological question</span>Model mRNA and protein distributions along dendrites and in spines under energy constraints.</td>
+<td><span class="mob">Evidence</span>The study compares predictions about where proteins are synthesized with published neuronal datasets. It provides mechanistic hypotheses for transport and local synthesis.</td>
+<td><span class="mob">Limit</span>The compartment is a dendrite. Parameters, geometry and the energy objective require new validation for growing axons.</td>
+<td><b class="tag">Code</b>MATLAB analysis code and source-data instructions. No machine learning weights required.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41467-025-56640-0">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/CompNeuroTchuGroup/energyDeterminesMoleculesCode">GitHub ↗</a></div></td>
+</tr><tr data-pass="1" data-area="RNA &amp; protein" data-access="Code" data-priority="Compare">
+<td><span class="num">10 · PASS 1</span><strong>Pinferna</strong><span class="sub">RNA &amp; protein</span></td>
+<td><span class="mob">Biological question</span>Estimate whole-cell protein copy numbers from RNA with gene-specific calibration.</td>
+<td><span class="mob">Evidence</span>The calibrated core links 4,366 human genes to protein estimates using 369 cancer cell lines. It provides a simple baseline for more complex RNA-to-protein models.</td>
+<td><span class="mob">Limit</span>Whole-cell estimates omit axonal transport, compartment size and local synthesis. Line-specific calibration may fail in developing neurons.</td>
+<td><b class="tag">Code</b>R implementation listed in the public project.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s44320-024-00064-3">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/JanesLab/Pinferna">GitHub ↗</a></div></td>
+</tr><tr data-pass="1" data-area="RNA &amp; protein" data-access="Release described" data-priority="Compare">
+<td><span class="num">11 · PASS 1</span><strong>T2Pdecoder</strong><span class="sub">RNA &amp; protein</span></td>
+<td><span class="mob">Biological question</span>Map transcriptome profiles into relative protein abundance through a shared RNA and protein representation.</td>
+<td><span class="mob">Evidence</span>Uses paired RNA and protein samples. Transfer-learning experiments and code include cancer cohorts and cancer-specific saved models.</td>
+<td><span class="mob">Limit</span>Relative abundance in a specimen does not specify subcellular location or protein molecules per neurite.</td>
+<td><b class="tag">Release described</b>The repository describes saved models and cohort-specific fine-tuning. Compatibility was not tested.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41467-026-74209-3">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/Lucienxy/T2Pdecoder">GitHub ↗</a></div></td>
+</tr><tr data-pass="1" data-area="RNA &amp; protein" data-access="Code" data-priority="Compare">
+<td><span class="num">12 · PASS 1</span><strong>ProteinTalks</strong><span class="sub">RNA &amp; protein</span></td>
+<td><span class="mob">Biological question</span>Represent time-dependent proteomic responses to perturbations.</td>
+<td><span class="mob">Evidence</span>The authors report over 38 million protein abundance measurements over time in breast cancer cell lines. The model learns patterns of response that transfer to downstream tasks.</td>
+<td><span class="mob">Limit</span>The primary inputs already contain protein measurements. It does not supply the missing local RNA-to-protein mapping.</td>
+<td><b class="tag">Code</b>The linked PTV-1 repository documents analysis scripts. I could not verify a full model checkpoint there.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41586-026-11001-9">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/guomics-lab/PTV-1">GitHub ↗</a></div></td>
+</tr><tr data-pass="1" data-area="RNA &amp; protein" data-access="Release described" data-priority="Compare">
+<td><span class="num">13 · PASS 1</span><strong>CELL-Diff</strong><span class="sub">RNA &amp; protein</span></td>
+<td><span class="mob">Biological question</span>Predict protein localization images from sequence and cell landmarks.</td>
+<td><span class="mob">Evidence</span>The implementation supports Human Protein Atlas and OpenCell microscopy. This is a spatial comparison for PUPS.</td>
+<td><span class="mob">Limit</span>Localization images are not calibrated molecular counts. A developmental growth cone requires its own landmarks and measured target.</td>
+<td><b class="tag">Release described</b>The README gives a public checkpoint location and evaluation instructions. I did not retrieve the weights.<div class="refs"><a target="_blank" rel="noopener" href="https://proceedings.mlr.press/v267/zheng25e.html">Conference ↗</a> <a target="_blank" rel="noopener" href="https://github.com/BoHuangLab/CELL-Diff">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://virtualcellmodels.cziscience.com/model/cell-diff">Model card ↗</a></div></td>
+</tr><tr data-pass="1" data-area="RNA &amp; protein" data-access="Release described" data-priority="Compare">
+<td><span class="num">14 · PASS 1</span><strong>Riboformer</strong><span class="sub">RNA &amp; protein</span></td>
+<td><span class="mob">Biological question</span>Predict position-dependent ribosome occupancy along a transcript under particular conditions.</td>
+<td><span class="mob">Evidence</span>The authors provide pretrained models for selected experimental conditions. Ribosome profiles offer a more detailed translation readout than one transcript average.</td>
+<td><span class="mob">Limit</span>Ribosome position along RNA has no direct mapping to position inside a neuron. The supplied task models need cell-context validation.</td>
+<td><b class="tag">Release described</b>The README lists five trained models. No developing-neuron model was identified.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41467-024-46241-8">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/lingxusb/Riboformer">GitHub ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Perturbations" data-access="Files listed" data-priority="Compare">
+<td><span class="num">15 · PASS 1</span><strong>PerturbGen</strong><span class="sub">Perturbations</span></td>
+<td><span class="mob">Biological question</span>Predict how a change in an early cell state affects later transcriptional states.</td>
+<td><span class="mob">Evidence</span>The preprint describes over 100 million pretraining profiles and applications to human immune responses, blood formation and skin development.</td>
+<td><span class="mob">Limit</span>Performance in those systems does not demonstrate neuronal transfer. A target stage must be specified and time ordering must be checked.</td>
+<td><b class="tag">Files listed</b>I verified an encoder checkpoint on Hugging Face. It is a starting point for task-specific training.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.64898/2026.03.04.709254">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/Lotfollahi-lab/Perturbgen">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://huggingface.co/lotfollahi-lab/PerturbGen/tree/main">Encoder ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Development" data-access="Release described" data-priority="Compare">
+<td><span class="num">16 · PASS 1</span><strong>CellTempo</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Generate successive cell states and examine alternative paths from an intermediate state.</td>
+<td><span class="mob">Evidence</span>Training trajectories combine inferred transitions, RNA velocity and pseudotime. The repository includes a held-out sequence benchmark.</td>
+<td><span class="mob">Limit</span>Ordering inferred from snapshots is different from prospective tracking. Future measurements may influence inferred training labels.</td>
+<td><b class="tag">Release described</b>The public dataset lists a model_ckpt directory. The authors describe VQ-VAE and backbone checkpoints.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.64898/2026.02.08.704720">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/EperLuo/CellTempo">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://huggingface.co/datasets/EperLuo/scBaseTraj/tree/main">Dataset ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Development" data-access="Release described" data-priority="Compare">
+<td><span class="num">17 · PASS 1</span><strong>Chreode</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Predict population changes from unpaired cell snapshots using a shared expression encoder and dynamics model.</td>
+<td><span class="mob">Evidence</span>The repository provides temporal, intervention and spatial comparisons, including ablations. Its updated release uses a different protocol from the original arXiv report.</td>
+<td><span class="mob">Limit</span>The current 3D spatial model is trained separately from the pretrained expression encoder. Compare checkpoints within one release.</td>
+<td><b class="tag">Release described</b>The project includes a versioned manifest for weights and evaluation data. I verified its file references.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2605.28111">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/MufanQiu/Chreode">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://github.com/MufanQiu/Chreode/blob/main/releases/iclr2027.json">Manifest ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Development" data-access="Code" data-priority="Compare">
+<td><span class="num">18 · PASS 1</span><strong>Lineal positional information</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Test whether inherited lineage structure could carry positional information during brain development.</td>
+<td><span class="mob">Evidence</span>Kerstjens and colleagues compare developmental expression patterns in mouse and zebrafish brains. This offers a competing explanation for spatial organization.</td>
+<td><span class="mob">Limit</span>Conserved patterns alone cannot establish the mechanism or predict a growth cone’s next movement.</td>
+<td><b class="tag">Code</b>Public analysis package with data instructions. Use as a biological comparator.<div class="refs"><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/41775258/">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/stankerstjens/lineal-positional-information">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.18020537">Archive ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Cell interactions" data-access="Code" data-priority="Compare">
+<td><span class="num">19 · PASS 1</span><strong>MultiVCDiff</strong><span class="sub">Cell interactions</span></td>
+<td><span class="mob">Biological question</span>Generate a transcriptomic response and a cell morphology image under a drug perturbation.</td>
+<td><span class="mob">Evidence</span>The model learns a joint distribution over two measurement types. The authors report evaluation on unseen perturbations.</td>
+<td><span class="mob">Limit</span>Image and RNA agreement does not establish that changing one causes the other. Generated morphology does not resolve developmental branch histories.</td>
+<td><b class="tag">Code</b>Public training and sampling code. A data link is given separately. I did not confirm downloadable trained weights.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.crmeth.2026.101459">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/prsigma/MultiVCDiff">GitHub ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Cell interactions" data-access="Release described" data-priority="Compare">
+<td><span class="num">20 · PASS 1</span><strong>SPATIA</strong><span class="sub">Cell interactions</span></td>
+<td><span class="mob">Biological question</span>Use spatial context, cell images and expression to model morphology in a target condition.</td>
+<td><span class="mob">Evidence</span>Learns from image-based spatial transcriptomics. The generative module uses optimal transport to align distributions without requiring matched pre- and post-intervention cells.</td>
+<td><span class="mob">Limit</span>An inferred pairing cannot validate the future shape of a specific cell. Brain development needs a separate test.</td>
+<td><b class="tag">Release described</b>The project points to model weights and a MIST dataset. The checkpoint file itself was not verified.<div class="refs"><a target="_blank" rel="noopener" href="https://zitniklab.hms.harvard.edu/SPATIA/">Conference ↗</a> <a target="_blank" rel="noopener" href="https://github.com/mims-harvard/SPATIA">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://huggingface.co/mims-harvard/SPATIA">Model card ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Cell interactions" data-access="Files listed" data-priority="Compare">
+<td><span class="num">21 · PASS 1</span><strong>GB.Tissue-60M</strong><span class="sub">Cell interactions</span></td>
+<td><span class="mob">Biological question</span>Encode a cell with its eight nearest neighbors in spatial gene-expression data.</td>
+<td><span class="mob">Evidence</span>GenBio reports niche-label classification and cell-density prediction. A multimodal simulator could use this representation as a description of local context.</td>
+<td><span class="mob">Limit</span>Those endpoints describe the present neighborhood. They do not establish future receptor activation or a growth-cone response.</td>
+<td><b class="tag">Files listed</b>Verified the model weight filename. This is a standalone GenBio model, separate from the AIDO Cell simulator.<div class="refs"><a target="_blank" rel="noopener" href="https://huggingface.co/genbio-ai/GB.Tissue-60M">Model card ↗</a> <a target="_blank" rel="noopener" href="https://huggingface.co/genbio-ai/GB.Tissue-60M/tree/main">Weights ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Perturbations" data-access="Release described" data-priority="Compare">
+<td><span class="num">22 · PASS 1</span><strong>PerturbNet</strong><span class="sub">Perturbations</span></td>
+<td><span class="mob">Biological question</span>Estimate the distribution of cellular responses to new genetic or chemical perturbations.</td>
+<td><span class="mob">Evidence</span>The published model combines perturbation and cell representations to predict the distribution of states in a treated population.</td>
+<td><span class="mob">Limit</span>A distribution after intervention does not reveal which starting cell led to each outcome or the sequence of intervening events.</td>
+<td><b class="tag">Release described</b>Authors link a reproduction package containing data and model weights. Archive contents were not executed.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s44320-025-00131-3">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/welch-lab/PerturbNet">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://huggingface.co/cyclopeta/PerturbNet_reproduce/tree/main">Archive ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Perturbations" data-access="Research only" data-priority="Compare">
+<td><span class="num">23 · PASS 1</span><strong>VCLMU</strong><span class="sub">Perturbations</span></td>
+<td><span class="mob">Biological question</span>Represent perturbations as changes in latent units associated with molecular programs.</td>
+<td><span class="mob">Evidence</span>The authors hold out perturbation identities in downstream tests. The same perturbation could still have appeared in pretraining in a different context.</td>
+<td><span class="mob">Limit</span>Biologically coherent programs do not establish causal necessity. Test whether removing a program specifically destroys a relevant prediction.</td>
+<td><b class="tag">Research only</b>I found a preprint. Independent access to trained parameters was not confirmed.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2610.04475">Preprint ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Electrophysiology" data-access="Code" data-priority="Compare">
+<td><span class="num">24 · PASS 1</span><strong>PREPS</strong><span class="sub">Electrophysiology</span></td>
+<td><span class="mob">Biological question</span>Use brain-specific Geneformer representations and regression to predict cellular electrical properties.</td>
+<td><span class="mob">Evidence</span>Patch-seq connects transcriptomes to measurements such as input resistance and action-potential features. The work includes brain and glioma contexts.</td>
+<td><span class="mob">Limit</span>Electrical features are distinct from identified channel numbers or downstream synaptic transmission. Validate on the right cell type and age.</td>
+<td><b class="tag">Code</b>Public workflow for feature extraction and regression. A complete pretrained package was not verified.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.21203/rs.3.rs-7744481/v1">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/akdess/preps">GitHub ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Electrophysiology" data-access="Research only" data-priority="Compare">
+<td><span class="num">25 · PASS 1</span><strong>LangPatch</strong><span class="sub">Electrophysiology</span></td>
+<td><span class="mob">Biological question</span>Align RNA and intrinsic electrical features using contrastive learning with language-based gene representations.</td>
+<td><span class="mob">Evidence</span>The preprint reports evaluation in mouse visual and motor cortex and human cortex. A useful alternate representation for Patch-seq.</td>
+<td><span class="mob">Limit</span>Cross-modal associations do not establish a particular channel mechanism. Developmental motor-neuron transfer remains open.</td>
+<td><b class="tag">Research only</b>I found the research report. I did not establish access to compatible trained weights.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2609.37024">Preprint ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Perturbations" data-access="Company" data-priority="Compare">
+<td><span class="num">26 · PASS 1</span><strong>CT-Perturb</strong><span class="sub">Perturbations</span></td>
+<td><span class="mob">Biological question</span>Predict gene and pathway responses from a perturbation and cellular context.</td>
+<td><span class="mob">Evidence</span>CellType describes partner deployments. In its held-out pair test the compound and cell line each appear elsewhere in training.</td>
+<td><span class="mob">Limit</span>Predicting a missing combination is a weaker test than forecasting an entirely new cell type and intervention. Neural development remains untested here.</td>
+<td><b class="tag">Company</b>Partner deployment is described. Public access to CT-Perturb weights was not confirmed.<div class="refs"><a target="_blank" rel="noopener" href="https://www.celltype.com/blog/ct-perturb.html">Company report ↗</a></div></td>
+</tr><tr data-pass="1" data-area="Development" data-access="Company" data-priority="Compare">
+<td><span class="num">27 · PASS 1</span><strong>Cellular Intelligence</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Predict how external signals influence a cell’s differentiation path.</td>
+<td><span class="mob">Evidence</span>The company describes proprietary human stem-cell screening and an effort to model the consequences of combinations of signals.</td>
+<td><span class="mob">Limit</span>This is a research program. I found no independently verified developmental neural benchmark or downloadable universal simulator.</td>
+<td><b class="tag">Company</b>Company material only. It is tracked separately from released implementations.<div class="refs"><a target="_blank" rel="noopener" href="https://www.cellularintelligence.com/engineering-cell-fate">White paper ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Development" data-access="Code" data-priority="First review">
+<td><span class="num">28 · PASS 2</span><strong>Dynamic Landscape Analysis (DLA)</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Predict the fractions of different neural progenitor fates when the timing of a developmental signal changes.</td>
+<td><span class="mob">Evidence</span>In mouse stem-cell differentiation, the authors tested predictions derived from constant exposures. Delaying Hedgehog pathway activation by one day correctly favored the motor neuron lineage. After early withdrawal, cells largely retained this fate through day 6.</td>
+<td><span class="mob">Limit</span>The initial model predicted a return toward other progenitor states after withdrawal. The later fit used those measurements. Only the initial predictions count as tests on these conditions.</td>
+<td><b class="tag">Code</b>The code covers flow cytometry, RNA analysis and model fitting. The archive preserves the original version. See Fig. 12D–F.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1371/journal.pbio.3003953">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/MarineAFontaine/Dynamic-Landscape-Analysis-DLA-">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.15584010">Archive ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Development" data-access="Code" data-priority="First review">
+<td><span class="num">29 · PASS 2</span><strong>CITE-VAE</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Estimate later RNA distributions from unpaired time points, with separate representations for stable and perturbation-responsive features.</td>
+<td><span class="mob">Evidence</span>In the arXiv appendix, the auxiliary human cardiac differentiation test used four stages and left out one of five target genes at a time. Table 5 reports expression R² of 0.9852 and precision–recall area of 0.3061 for identifying the most affected genes. ElasticNet reached 0.3846 on that ranking task.</td>
+<td><span class="mob">Limit</span>Predicting an average expression profile and identifying responding genes are separate tasks. Neither score validates a neural fate, a particular lineage or a biological interpretation of the latent coordinates.</td>
+<td><b class="tag">Code</b>The minimal release for E-MTAB-14065 contains preprocessing, training and scoring scripts. The authors exclude data and checkpoints.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1145/3770855.3818868">ACM paper ↗</a> <a target="_blank" rel="noopener" href="https://github.com/week3ndzZ/CITEVAE">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2605.25581">Table 5 ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Neural wiring &amp; activity" data-access="Code" data-priority="First review">
+<td><span class="num">30 · PASS 2</span><strong>MGRD</strong><span class="sub">Neural wiring &amp; activity</span></td>
+<td><span class="mob">Biological question</span>Forecast the next twenty microscopy frames of neurites from the preceding ten.</td>
+<td><span class="mob">Evidence</span>The preprint reports a 39.6% reduction in trajectory-wise mean absolute error relative to gated spatiotemporal attention in human iPSC-derived neurons. The authors also checked transfer to mouse cortical neurospheres.</td>
+<td><span class="mob">Limit</span>The human task concerns deterioration. Errors on 2D images do not establish when a synapse will stabilize a branch or whether a developing axon will retract.</td>
+<td><b class="tag">Code</b>The README explicitly excludes trained weights, original experimental data and saved predictions.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2609.23990">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/CMU-CBML/NDD_Diffusion">GitHub ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Neural wiring &amp; activity" data-access="Research only" data-priority="First review">
+<td><span class="num">31 · PASS 2</span><strong>GeneMorphGen</strong><span class="sub">Neural wiring &amp; activity</span></td>
+<td><span class="mob">Biological question</span>Combine gene expression, local branch geometry and a supplied 3D branching pattern to generate neuron shapes.</td>
+<td><span class="mob">Evidence</span>In excitatory mouse motor cortex neurons, adding RNA to local geometry reduced discrepancies on five of six group-level shape measures. Error for mean branch path length rose from 4.427% to 8.435% (Table 2).</td>
+<td><span class="mob">Limit</span>The reference supplies branching topology. These aggregate morphology errors cannot establish which individual branch will appear next, or whether translation in that branch drives growth.</td>
+<td><b class="tag">Research only</b>I verified the ablation results in the paper. I could not confirm a usable public checkpoint.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.36609">Preprint ↗</a></div></td>
+</tr><tr data-pass="2" data-area="RNA &amp; protein" data-access="Research only" data-priority="First review">
+<td><span class="num">32 · PASS 2</span><strong>RNA-driven protein kinetics</strong><span class="sub">RNA &amp; protein</span></td>
+<td><span class="mob">Biological question</span>Estimate protein trajectories from changing RNA, accounting for synthesis and protein loss during differentiation.</td>
+<td><span class="mob">Evidence</span>For 3,551 of 4,580 proteins in differentiating mouse embryonic stem cells, the kinetic fit beat constant RNA scaling by the Bayesian information criterion, which penalizes extra parameters.</td>
+<td><span class="mob">Limit</span>This comparison uses the fitted population time course. It provides a baseline for RNA history, with no measurement of translation, transport or turnover at the tip of an individual axon.</td>
+<td><b class="tag">Research only</b>The authors identify the RNA data as GSE93301 and mass spectrometry data as MSV000080461. The fitted relationship is specific to this experiment.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1371/journal.pgen.1010744">Journal ↗</a> <a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93301">RNA data ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Development" data-access="Code" data-priority="First review">
+<td><span class="num">33 · PASS 2</span><strong>Xiong et al. reporter model</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Reconstruct the time course of Sonic hedgehog (Shh) response in a neural progenitor and compare it with that cell’s later fate.</td>
+<td><span class="mob">Evidence</span>Live imaging followed individual zebrafish progenitors. In the posterior neural tube, motor neuron progenitors and lateral floor plate cells had similar response dynamics despite different outcomes.</td>
+<td><span class="mob">Limit</span>This is a kinetic reconstruction of reporter signals. It exposes ambiguity in a single cellular signal. It does not establish a general fate classifier or axon guidance rule.</td>
+<td><b class="tag">Code</b>The lab links analysis scripts and data. Its README names the earlier preprint. The journal link gives the published study.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.7554/eLife.96980">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/xionglab/NT_heterogeneity">GitHub ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Perturbations" data-access="Code" data-priority="First review">
+<td><span class="num">34 · PASS 2</span><strong>Small-model perturbation baseline</strong><span class="sub">Perturbations</span></td>
+<td><span class="mob">Biological question</span>Estimate an unseen perturbation and cell-line pairing using measured responses from other lines, regression and a small neural network.</td>
+<td><span class="mob">Evidence</span>In the H1 human embryonic stem cell task, the authors report a mean rank of 8.43 across seven metrics against 26 published entries. They also compared controlled baselines in H1 and K562.</td>
+<td><span class="mob">Limit</span>The perturbation was measured elsewhere. The ranking is an author comparison against published results. It does not establish the ability to predict a wholly new target from normal development.</td>
+<td><b class="tag">Code</b>The repository documents source profiles, fitting, evaluation and CPU requirements.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.12026">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/yusif-mukhtarov/small-model-perturbation">GitHub ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Perturbations" data-access="Research only" data-priority="Compare">
+<td><span class="num">35 · PASS 2</span><strong>Theorema-Cell-1</strong><span class="sub">Perturbations</span></td>
+<td><span class="mob">Biological question</span>Transfer known perturbation effects using molecular annotations, including to cell lines with only control data.</td>
+<td><span class="mob">Evidence</span>The authors report mean correlation of expression changes of 0.546 versus 0.377 for rescored State on 1,657 held-out responses across four partially screened human lines. In a controls-only setting the comparison was 0.395 versus 0.355.</td>
+<td><span class="mob">Limit</span>The latter task has less target information. These are author comparisons on specific splits. No evidence here shows that a human growth cone follows the same relationship.</td>
+<td><b class="tag">Research only</b>I verified the preprint. I could not independently establish an executable release from the sources checked.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.29454">Preprint ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Perturbations" data-access="Research only" data-priority="Compare">
+<td><span class="num">36 · PASS 2</span><strong>Zo-1</strong><span class="sub">Perturbations</span></td>
+<td><span class="mob">Biological question</span>Retrieve measured responses to related interventions and rescale them to the query cell context. Estimate which predictions are most reliable.</td>
+<td><span class="mob">Evidence</span>The authors report mean correlation of expression changes increasing from 0.503 to 0.732 when retaining the half of predictions ranked most reliable. The unselected half remains part of the research problem.</td>
+<td><span class="mob">Limit</span>Selective reporting trades coverage for accuracy. The method relies on related perturbations having been measured. It cannot establish which mechanism produced a similar response.</td>
+<td><b class="tag">Research only</b>The paper announces code. The repository root showed docs, a license and a short README. I could not verify an implementation there.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.04139">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://github.com/Zo-Labs/zo-1">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://zo-labs.github.io/zo-1/">Project ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Perturbations" data-access="Research only" data-priority="Compare">
+<td><span class="num">37 · PASS 2</span><strong>CytoWave</strong><span class="sub">Perturbations</span></td>
+<td><span class="mob">Biological question</span>Align related genes across species and learn perturbed RNA responses after learning expression in control cells.</td>
+<td><span class="mob">Evidence</span>The authors held out datasets to evaluate genetic perturbation responses across studies. The cross-species design makes this a useful comparator for transfer from model organisms.</td>
+<td><span class="mob">Limit</span>Conserved gene identities do not guarantee conserved effects in a developing neuron. The readout is transcriptional and does not include local protein or axon mechanics.</td>
+<td><b class="tag">Research only</b>The author project page and paper describe the architecture. I could not verify a public weight archive.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2611.02311">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://mm-yy-ww.github.io/projects/cytowave.html">Project ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Development" data-access="Code" data-priority="Compare">
+<td><span class="num">38 · PASS 2</span><strong>STORIES</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Combine gene expression, spatial coordinates and sample age to estimate transitions and future tissue states.</td>
+<td><span class="mob">Evidence</span>The authors apply optimal transport across spatial samples, including mouse brain development and axolotl neural regeneration. The software supports time-indexed spatial transcriptomics.</td>
+<td><span class="mob">Limit</span>Different tissue sections provide population snapshots. The inferred coupling between cells is an estimate. It cannot identify the path of a specific axon through tissue.</td>
+<td><b class="tag">Code</b>The authors provide a Python package and tutorials. A new tissue requires an appropriate fit.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41592-025-02855-4">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/cantinilab/stories">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://stories.rtfd.io/">Docs ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Development" data-access="Release described" data-priority="Compare">
+<td><span class="num">39 · PASS 2</span><strong>PRESCIENT</strong><span class="sub">Development</span></td>
+<td><span class="mob">Biological question</span>Learn population dynamics from single-cell time courses and estimate the distribution of descendants from an initial cell state.</td>
+<td><span class="mob">Evidence</span>The study uses experimental lineage tracing to assess fate estimates in blood differentiation. The project also covers pancreatic beta-cell differentiation.</td>
+<td><span class="mob">Limit</span>The validation is informative for fate distributions outside the nervous system. A population model trained on snapshots cannot identify the full history of a given neuron.</td>
+<td><b class="tag">Release described</b>The analysis repository links pretrained models and preprocessed data. I did not test the external download.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41467-021-23518-w">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/gifford-lab/prescient">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://github.com/gifford-lab/prescient-analysis">Analysis ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Cell interactions" data-access="Research only" data-priority="Compare">
+<td><span class="num">40 · PASS 2</span><strong>Sig2Fate</strong><span class="sub">Cell interactions</span></td>
+<td><span class="mob">Biological question</span>Estimate fate-marker expression from several signaling measurements in human stem-cell colonies.</td>
+<td><span class="mob">Evidence</span>The model compresses a combination of signals into a small representation. The authors left out one colony at a time across six colonies.</td>
+<td><span class="mob">Limit</span>This is a same-snapshot test. An unseen colony tests transfer across specimens. An unseen future age would test something different.</td>
+<td><b class="tag">Research only</b>I verified the preprint and its evaluation description. I did not establish a public checkpoint.<div class="refs"><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/42239294/">Preprint ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Cell interactions" data-access="Files listed" data-priority="Compare">
+<td><span class="num">41 · PASS 2</span><strong>Nicheformer</strong><span class="sub">Cell interactions</span></td>
+<td><span class="mob">Biological question</span>Use a gene-expression profile to estimate spatial features such as local cellular composition and density.</td>
+<td><span class="mob">Evidence</span>The model learned from dissociated and spatial data. The authors evaluated neighborhood prediction, a way to estimate missing context when a physical tissue map is unavailable.</td>
+<td><span class="mob">Limit</span>An inferred neighborhood cannot establish which receptor is active, the physical concentration of a signal, or the future trajectory of the growth cone.</td>
+<td><b class="tag">Files listed</b>The Hugging Face listing includes a 196 MB model.safetensors file, configuration and vocabulary.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41592-025-02814-z">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/theislab/nicheformer">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://huggingface.co/theislab/Nicheformer/tree/main">Weights ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Cell interactions" data-access="Code" data-priority="Compare">
+<td><span class="num">42 · PASS 2</span><strong>MMIST</strong><span class="sub">Cell interactions</span></td>
+<td><span class="mob">Biological question</span>Connect measured changes in cell morphology and movement to RNA measurements from snapshots.</td>
+<td><span class="mob">Evidence</span>The authors use live imaging and transcript measurements in epithelial cell transitions to infer time-resolved changes in expression. The example follows MCF10A cells.</td>
+<td><span class="mob">Limit</span>Intermediate RNA values are inferred. This study does not repeatedly measure the transcriptome inside each tracked cell and does not validate neural growth.</td>
+<td><b class="tag">Code</b>The tutorial provides a worked example and links to the underlying analysis tools.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.cels.2026.101567">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/cancer-dynamics/MMIST_Copperman_2026">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.11455834">Archive ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Neural wiring &amp; activity" data-access="Code" data-priority="Compare">
+<td><span class="num">43 · PASS 2</span><strong>Kim et al. biased random walk</strong><span class="sub">Neural wiring &amp; activity</span></td>
+<td><span class="mob">Biological question</span>Estimate the shape of axon outgrowth around a cortical neurosphere using measured short-term axon movements.</td>
+<td><span class="mob">Evidence</span>Later in development, the reported mean step size per minute was 0.436 µm with laminin on poly-D-lysine versus 0.339 µm on poly-D-lysine alone. The fitted walk reproduced aspects of the aggregate growth pattern.</td>
+<td><span class="mob">Limit</span>This is a comparison of two substrates. It does not determine a continuous receptor–gradient response or predict which synaptic site will branch.</td>
+<td><b class="tag">Code</b>The project includes tracking scripts, stochastic analysis and trajectory resources.<div class="refs"><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/43117612/">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/CMU-BORG/CBET_Neurosphere_Tracking-and-Analysis">GitHub ↗</a> <a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.21249734">Archive ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Neural wiring &amp; activity" data-access="Research only" data-priority="Compare">
+<td><span class="num">44 · PASS 2</span><strong>Mouse visual cortex projection classifier</strong><span class="sub">Neural wiring &amp; activity</span></td>
+<td><span class="mob">Biological question</span>Relate RNA-associated neuronal types and local anatomy to long-range projection targets.</td>
+<td><span class="mob">Evidence</span>The study combined 1,528 excitatory neurons measured with Patch-seq and a separate set of 341 whole-neuron morphologies. A multistep classifier linked the datasets through cell types.</td>
+<td><span class="mob">Limit</span>These are two distinct samples. The inferred correspondence cannot be treated as a directly observed RNA and complete axon pair in the same cell, or as a developmental forecast.</td>
+<td><b class="tag">Research only</b>The publication describes cross-modal mapping. I did not verify a ready-to-run classifier.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41586-026-10424-8">Journal ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Neural wiring &amp; activity" data-access="Code" data-priority="Compare">
+<td><span class="num">45 · PASS 2</span><strong>Bilinear connectivity model</strong><span class="sub">Neural wiring &amp; activity</span></td>
+<td><span class="mob">Biological question</span>Relate gene expression in two neuronal types to their likelihood or strength of connectivity.</td>
+<td><span class="mob">Evidence</span>The model reconstructs known wiring patterns from molecular features in systems including retinal bipolar and ganglion cells. Code is organized by biological application.</td>
+<td><span class="mob">Limit</span>An estimated connectivity matrix is a constraint on possible partners. It does not specify the time of synapse formation, which branches survive or the amount of transmitter released.</td>
+<td><b class="tag">Code</b>The public repository includes application-specific analyses.<div class="refs"><a target="_blank" rel="noopener" href="https://elifesciences.org/articles/91532">Journal ↗</a> <a target="_blank" rel="noopener" href="https://github.com/muqiao0626/Bilinear_Model">GitHub ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Neural wiring &amp; activity" data-access="Research only" data-priority="Compare">
+<td><span class="num">46 · PASS 2</span><strong>ConnectionMiner</strong><span class="sub">Neural wiring &amp; activity</span></td>
+<td><span class="mob">Biological question</span>Jointly infer neuronal identity and expression patterns associated with synaptic strength using RNA and an existing circuit map.</td>
+<td><span class="mob">Evidence</span>In a fly leg motor circuit, the authors used gene expression and electron microscopy connectivity to refine uncertain neuron assignments and relate molecular signatures to connection strength.</td>
+<td><span class="mob">Limit</span>The wiring map is an input. A reconstruction that uses observed connectivity cannot independently establish a prediction of that same connectivity from RNA alone.</td>
+<td><b class="tag">Research only</b>The paper describes the inference. The authors list GSE290807 for motor neuron RNA and describe code access by request or on publication.<div class="refs"><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/40093165/">Preprint ↗</a> <a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE290807">RNA data ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Neural wiring &amp; activity" data-access="Research only" data-priority="Compare">
+<td><span class="num">47 · PASS 2</span><strong>SBM</strong><span class="sub">Neural wiring &amp; activity</span></td>
+<td><span class="mob">Biological question</span>Forecast neural spike probabilities under sensory stimulation and relate neural state to behavior in larval zebrafish.</td>
+<td><span class="mob">Evidence</span>The authors report mean absolute error below 0.02 on spike probabilities for a held-out animal. This tests transfer across subjects.</td>
+<td><span class="mob">Limit</span>The reported error refers to probabilities. It cannot be read as a movement, force or learning score. The direction from movement back to sensory activity remains a separate test.</td>
+<td><b class="tag">Research only</b>The paper describes the sparse-attention architecture. I could not verify a released checkpoint.<div class="refs"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2510.27366">Preprint ↗</a></div></td>
+</tr><tr data-pass="2" data-area="Neural wiring &amp; activity" data-access="Research only" data-priority="Compare">
+<td><span class="num">48 · PASS 2</span><strong>NEBULA</strong><span class="sub">Neural wiring &amp; activity</span></td>
+<td><span class="mob">Biological question</span>Model shared dynamics of neural activity and behavior over time in C. elegans.</td>
+<td><span class="mob">Evidence</span>The authors trained a generative model on brain-wide recordings and behavior. They used the shared representation to generate extended trajectories and study transitions between behaviors in simulation.</td>
+<td><span class="mob">Limit</span>Changing a model state in simulation does not validate a physical intervention in an animal. Muscle mechanics, developmental wiring and enduring changes in learning remain unmeasured by this test.</td>
+<td><b class="tag">Research only</b>I reviewed the preprint. A downloadable model was not verified.<div class="refs"><a target="_blank" rel="noopener" href="https://doi.org/10.64898/2026.06.05.730482">Preprint ↗</a></div></td>
+</tr></tbody></table><p id="empty" hidden>No entries match. Change a filter or use Reset.</p>
+<aside>
+<h2>How to interpret a model’s output</h2>
+<ul>
+<li><b>Computational steps and biological time.</b> <a href="https://arxiv.org/abs/2612.33491">Looped X-Cell</a> revisits a single endpoint. <a href="https://genbio.ai/aido-cell-scales-and-generalizes/">AIDO Cell</a> carries state between specified interventions. <a href="https://arcinstitute.org/news/devo">Devo</a> maps cell populations across ages. Only the last comparison directly asks about developmental stages. None of these three establishes the history of a particular neuron.</li>
+<li><b>Different forms of withholding.</b> Devo separates <a href="https://github.com/zhoujt1994/devo_paper/blob/main/methods/4b_03_zebrafish_heldout_combinations.md">missing combinations</a>, <a href="https://github.com/zhoujt1994/devo_paper/blob/main/methods/4b_04_zebrafish_later_stages.md">later ages</a> and <a href="https://github.com/zhoujt1994/devo_paper/blob/main/methods/4b_06_zebrafish_heldout_knockouts_and_stages.md">unseen knockout identities</a>. A retrospective split still differs from timestamped predictions tested on future experiments.</li>
+<li><b>How to score RNA predictions.</b> Compare models against unchanged expression, a training mean, a linear model and cell type plus age. Score changes across prespecified genes, recovery of the most changed genes, and cell-type frequencies separately. See the <a href="https://doi.org/10.1038/s41592-025-02772-6">linear baseline study</a> and <a href="https://doi.org/10.1038/s41587-026-03307-w">metric calibration study</a>.</li>
+</ul>
+<h2>Three resources for testing different claims</h2>
+<p>These resources sit outside the 48 model entries. The comparisons below are suggested tests for CHARITH.</p>
+<ul>
+<li><a href="https://doi.org/10.64898/2026.02.07.704095">WARP</a> registers expression of 41 genes, position and calcium activity in individual zebrafish neurons. The <a href="https://github.com/Zebrafish-WARP/WARP">analysis repository</a> links the <a href="https://figshare.com/s/d1d19b105c4f74865c32">three main fish</a> and <a href="https://figshare.com/s/72ceefe9844c1dda414a">three additional fish</a>. On the main cohort, leave one entire fish out at a time. Compare stimulus and position alone with the same inputs plus gene markers. Report results per fish and check registration quality. Exclude markers induced by the measured activity, such as <i>cfos</i>, from any purported baseline predictor. RNA was measured after imaging, so the test measures cross-modal prediction. A forward forecast would require earlier expression data.</li>
+<li><a href="https://github.com/google-research/zapbench">ZAPBench</a> evaluates a different question. How well can prior zebrafish neural activity predict future activity? Its <a href="https://arxiv.org/abs/2503.02618">benchmark</a> can test time-series performance separately from molecular information.</li>
+<li><a href="https://github.com/bm2-lab/scPerturBench">scPerturBench</a> compares generalization to new cell contexts and new perturbations. The <a href="https://doi.org/10.1038/s41592-025-02980-0">benchmark study</a> covers 27 methods and 29 datasets. That study does not provide an independent evaluation of every newer model here.</li>
+</ul>
+<h2>Three datasets for checking the molecular claims</h2>
+<ul>
+<li><a href="https://doi.org/10.1038/s41593-025-02173-0">Developing cortical growth cones</a> provide subtype- and stage-specific RNA localization evidence. These are useful for checking the compartment before attempting a protein prediction.</li>
+<li><a href="https://doi.org/10.1038/s41467-025-63119-5">Mouse hippocampus</a> provides RNA and proteomic measurements in different strata and synaptic fractions. This can check compartment enrichment. It cannot substitute for a developing growth cone.</li>
+<li><a href="https://doi.org/10.1038/s41587-025-02980-7">Developing human brain</a> provides single-cell mass spectrometry, including prenatal neurons. The reported coverage is around 800 proteins per cell. It can constrain whole-cell levels without supplying a matching local RNA-to-protein trajectory.</li>
+</ul>
+</aside>
+<footer class="thin"><b>Scope.</b> Targeted search of journal articles, bioRxiv, arXiv, PubMed, GitHub, model archives and company releases. I used the prior CHARITH decision table as context and revisited Devo because the project now has inspectable evaluation methods. Inclusion means a useful comparison for one question. It does not establish that systems work together, that their checkpoints load, or that the search reached saturation. Rows 1–27 retain the first review. Rows 28–48 add new models, mechanistic comparisons and neural applications. Access labels report the material I could verify and may miss releases elsewhere. I did not run the models or download weights.</footer>
+</main>
+<script>
+const pick=id=>document.getElementById(id),filters=['area','access','priority','pass'],rows=Array.from(document.querySelectorAll('tbody tr'));
+const update=()=>{const query=pick('term').value.toLowerCase().trim();let n=0;for(const row of rows){row.hidden=!(row.textContent.toLowerCase().includes(query)&&filters.every(f=>!pick(f).value||pick(f).value===row.dataset[f]));if(!row.hidden)n++}pick('count').textContent='Showing '+n+' of '+rows.length;pick('empty').hidden=n>0;};
+for(const f of filters)pick(f).addEventListener('change',update);
+pick('term').addEventListener('input',update);
+pick('reset').onclick=()=>{for(const f of filters.concat('term'))pick(f).value='';update()};
+pick('print').onclick=()=>window.print();update();
+</script></body></html>
