@@ -11,7 +11,11 @@ The strongest local example here connects motor firing to muscle current. The ev
 
 **[Start at the original assignment and follow the research chronologically](history/README.md)**
 
-## Latest review · 29 December 2026
+## Latest review · 29 December 2026 · Round 29
+
+[GPT update](validation/ROUND-29.md) · [Review](validation/reports/CHARITH-Review-29.md) · [162 records](validation/reports/CHARITH-Evidence-29.csv) · [186 searches](validation/reports/CHARITH-Log-29.csv)
+
+## Earlier on 29 December · Through Round 8
 
 [Revised GPT verdict and nine priorities](validation/VERDICT-2026-12-29.md) · [Five-study audit](validation/reports/Five-validation-studies.pdf) · [60 records in round order](validation/Rounds-1-8.csv) · [Continuation prompt](prompts/bioRxiv-round-9.md)
 

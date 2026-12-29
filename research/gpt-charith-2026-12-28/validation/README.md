@@ -1,5 +1,7 @@
 # From model discovery to validation
 
+> [Later on 29 December · Round 29 findings and updated GPT verdict](ROUND-29.md)
+
 **GPT revised verdict · 28 December 2026** · [Research journey](../JOURNEY.md) · [Five assignments](HANDOFF.md)
 
 > December 29 update — [Read the revised priorities after the five-study audit and eight literature rounds](VERDICT-2026-12-29.md). The December 28 assessment below remains available for comparison.

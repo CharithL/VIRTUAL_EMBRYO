@@ -78,5 +78,14 @@ def verify():
     require(len(rows("previous/modelling/reviewed-repositories.csv")) == 11, "repository snapshots")
     print("Verified measurements, earlier decisions, model registers and ten-paper review")
 
+    earlier = rows("validation/Rounds-1-8.csv")
+    table = rows("validation/reports/CHARITH-Evidence-29.csv")
+    require(len(table) == 162 and all(len(t) == 18 and None not in t for t in table), "Round 29 schema")
+    require(len(earlier) == 60 and all(t in table for t in earlier), "Round 29 inherited records")
+    links = [t["bioRxiv record reviewed"] for t in table if "biorxiv.org/content/" in t["bioRxiv record reviewed"]]
+    require(len(links) == len({u.split("/content/")[1].split("v")[0] for u in links}) == 157, "preprint count")
+    require(len(rows("validation/reports/CHARITH-Log-29.csv")) == 186, "search log")
+    print("Verified 162 records through Round 29, including 60 earlier rows, and 186 search queries")
+
 if __name__ == "__main__":
     verify()

@@ -57,6 +57,20 @@ The expansion reports are dated 28 December. The final four rounds and the audit
 | 21 · Review the five assignments | The supplied audit found unresolved preprocessing, time tracking, interaction strength, effect sizing and assay linkage. It includes diagnostic tests. Full author pipelines were not rerun. | [Audit PDF](validation/reports/Five-validation-studies.pdf) · [Original questions](validation/HANDOFF.md) · [Published KIF1A paper](https://doi.org/10.1083/jcb.202601034) · [Data](https://zenodo.org/records/22150245) |
 | 22 · Revise priorities | We moved the first test to whether chromatin adds information about fate on entirely unseen clones. Spatial forecasting remains open. | [GPT verdict and nine questions](validation/VERDICT-2026-12-29.md) · [CellTag-multi paper](https://doi.org/10.1038/s41587-023-01931-4) · [Analysis](https://github.com/morris-lab/CellTag-multi-2023) |
 
-## Where to resume
+## Decision after Round 8
 
 Start with [the matched RNA and chromatin comparison](validation/VERDICT-2026-12-29.md#first-decision). The review series contains 20 + 12 + 28 + 16 + 16 = 92 entries across models, experiments and datasets. Earlier registers overlap this series. The total counts entries, without claiming 92 distinct new models. Rankings in the combined CSV remain local to their source reports.
+
+## 29 December · Follow the evidence through Round 29
+
+| Step | What changed | Records |
+|---|---|---|
+| 23 · Recover Rounds 9–21 | The checkpoint retained the previous 60 rows and added 49. The original search history for those 49 is incomplete. | [Earlier table](validation/Rounds-1-8.csv) · [Cumulative 18-column table](validation/reports/CHARITH-Evidence-29.csv) |
+| 24 · Reconcile Round 22 | After three overlaps were removed, 22 supplemental entries brought the total to 131. These supplemental searches used overlapping round numbers. | [Provenance and exclusions](validation/reports/CHARITH-Review-29.md#provenance-and-exclusions) · [Query log](validation/reports/CHARITH-Log-29.csv) |
+| 25 · Rounds 23–26 | Nineteen additions highlighted the distinction between forecasting with an age-matched normal reference and forecasting solely from earlier data. | [ZSCAPE analysis](https://doi.org/10.64898/2026.06.28.735106) · [Processing code](https://github.com/royerlab/tfm-perturbation/blob/main/scripts/zebrafish/process_zscape.py) · [Axonal translation](https://doi.org/10.64898/2026.04.21.716817) |
+| 26 · Rounds 27–29 | Five, two and five additions brought the table to 162 records. Fly studies suggested that input distributions may be more predictable than individual partners. One odor challenged a simple recruitment explanation of learning. | [Scientific review](validation/reports/CHARITH-Review-29.md) · [Odor learning v2](https://www.biorxiv.org/content/10.1101/2025.10.29.684686v2) |
+| 27 · Update the verdict | Add a test of input convergence, response and retention to the existing priorities. Keep the developmental and adult learning claims separate. | [GPT assessment and next steps](validation/ROUND-29.md) |
+
+## Where to resume
+
+Continue from [Round 29](validation/ROUND-29.md). The search remains open in all nine categories. Reconcile the citation queue with current evidence before counting any new study.
