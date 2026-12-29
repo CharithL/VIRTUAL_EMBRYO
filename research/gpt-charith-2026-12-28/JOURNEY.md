@@ -1,6 +1,6 @@
 # CHARITH research journey
 
-**GPT · 26–28 December 2026**  |  [All files](README.md) · [Findings](FINDINGS.md) · [Latest model register](models/CHARITH-Virtual-Cell-Models-R2.csv)
+**GPT · 26–29 December 2026**  |  [All files](README.md) · [Findings](FINDINGS.md) · [48-model register](models/CHARITH-Virtual-Cell-Models-R2.csv)
 
 We began with a question about learning. How much organization must a nervous system develop before experience can teach it anything? That led us back to the first connections between neurons and muscles, then to a practical question. **Can the output of one developmental model predict what happens next in another?**
 
@@ -43,6 +43,20 @@ These reports arrived together after the four search assignments. Their order be
 | 14 · Revise the verdict | Spatial CytoBridge reconstructed internal stages with later observations available. The MOSTA benchmark favored linear transport on average. We separated future prediction from recovering the interaction mechanism. | [Revised GPT verdict](validation/README.md) · [Spatial code](https://github.com/zhenyiizhang/cytobridge-spatial) · [S8 benchmark](https://cytobridge-spatial.readthedocs.io/en/latest/tutorials/paper_figures/loto_benchmark.html) · [Data and weights](https://cytobridge-spatial.readthedocs.io/en/latest/data_checkpoints.html) |
 | 15 · Prepare independent checks | Test forecast isolation, recursive error, recovery of known rules, unseen perturbations and cross-assay matching before designing a new system. | [Five detailed handoffs](validation/HANDOFF.md) · [RegVelo study](https://doi.org/10.1016/j.cell.2026.04.022) · [Code](https://github.com/theislab/regvelo_reproducibility) · [Data](https://figshare.com/projects/RegVelo_reproducibility_datasets/226860) · [KIF1A paper](https://doi.org/10.64898/2026.01.14.699478) · [Data](https://zenodo.org/records/22150245) |
 
+## 28–29 December · Expand the evidence and reassess the five assignments
+
+The expansion reports are dated 28 December. The final four rounds and the audit were shared on 29 December. The round numbers here refer to the developmental literature search, separate from the earlier PubMed expansion.
+
+| Step | What changed | Reports and resources |
+|---|---|---|
+| 16 · First expansion | Twelve additional entries brought perturbation timing, signal history and tissue mechanics into the comparison. | [Additional 12](validation/reports/Additional-12.md) · [CellFlow](https://doi.org/10.1101/2025.04.11.648220) · [Neuroectoderm mechanics](https://doi.org/10.1101/2023.12.22.573058) |
+| 17 · Rounds 1–4 | The 28 records covered early fate decisions, growth, wiring and retention. We gave greater priority to local rules tested under a change in starting conditions. | [Report](validation/reports/CHARITH-Four-Rounds.md) · [CSV](validation/reports/CHARITH-Four-Rounds.csv) · [Saiz paper](https://doi.org/10.7554/eLife.56079) · [Data and code](https://github.com/nestorsaiz/saiz-et-al_2020) · [Branching code](https://github.com/MarcEricP/EncodingNeuronalShape) |
+| 18 · Rounds 5–6 | Sixteen records added early regulatory measurements and tests on unfamiliar developmental disturbances. Age overlap across atlases cannot identify a particular embryo’s earlier state. | [Report](validation/reports/CHARITH-Rounds-5-6.md) · [CSV](validation/reports/CHARITH-Rounds-5-6.csv) · [TF-MINDI](https://github.com/aertslab/TF-MINDI) · [DeepNeuralTube weights](https://doi.org/10.5281/zenodo.15280773) · [Human data](https://doi.org/10.5281/zenodo.15281826) · [Zebrahub data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164307) |
+| 19 · Rounds 7–8 | Sixteen records separated population forecasts from lineage recovery and added evidence that spontaneous activity shapes developing dendrites. | [Report](validation/reports/CHARITH-Rounds-7-8.md) · [CSV](validation/reports/CHARITH-Rounds-7-8.csv) · [scTimeBench](https://github.com/li-lab-mcgill/scTimeBench) · [Benchmark data](https://zenodo.org/records/19196641) · [Retinal waves](https://pubmed.ncbi.nlm.nih.gov/42224079/) |
+| 20 · Define when to stop | The eight rounds contain 60 records, 55 with bioRxiv links. The search was still productive. We set topic-specific stopping criteria for future searches. | [Combined CSV](validation/Rounds-1-8.csv) · [Round 9 prompt](prompts/bioRxiv-round-9.md) |
+| 21 · Review the five assignments | The supplied audit found unresolved preprocessing, time tracking, interaction strength, effect sizing and assay linkage. It includes diagnostic tests. Full author pipelines were not rerun. | [Audit PDF](validation/reports/Five-validation-studies.pdf) · [Original questions](validation/HANDOFF.md) · [Published KIF1A paper](https://doi.org/10.1083/jcb.202601034) · [Data](https://zenodo.org/records/22150245) |
+| 22 · Revise priorities | We moved the first test to whether chromatin adds information about fate on entirely unseen clones. Spatial forecasting remains open. | [GPT verdict and nine questions](validation/VERDICT-2026-12-29.md) · [CellTag-multi paper](https://doi.org/10.1038/s41587-023-01931-4) · [Analysis](https://github.com/morris-lab/CellTag-multi-2023) |
+
 ## Where to resume
 
-Start with [assignment 1, the STORIES time-cutoff audit](validation/HANDOFF.md). The four [original discovery prompts](prompts/) remain available for expanding coverage. The validation assignments are proposed work. No new models were run for this update.
+Start with [the matched RNA and chromatin comparison](validation/VERDICT-2026-12-29.md#first-decision). The review series contains 20 + 12 + 28 + 16 + 16 = 92 entries across models, experiments and datasets. Earlier registers overlap this series. The total counts entries, without claiming 92 distinct new models. Rankings in the combined CSV remain local to their source reports.

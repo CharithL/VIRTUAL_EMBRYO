@@ -2,13 +2,15 @@
 
 **Can the sensory consequences of movement change which neural connections form and survive?** CHARITH investigates how virtual progenitors differentiate, how axons select targets, and how spontaneous activity and sensory experience shape a developing circuit.
 
-## Research journey · 26–28 December 2026
+## Research journey · 26–29 December 2026
 
-[Follow the 15 stages from the first assignment to the validation handoff](research/gpt-charith-2026-12-28/JOURNEY.md). Each stage links to the papers and data that shaped the next question.
+[Follow the 22 stages from the first assignment to the revised validation priorities](research/gpt-charith-2026-12-28/JOURNEY.md). Each stage links to the papers and data that shaped the next question.
 
 [46 biological relationships](research/gpt-charith-2026-12-28/interfaces/CHARITH-Relationships.csv) · [PubMed search history](research/gpt-charith-2026-12-28/pubmed/README.md) · [48 models and programs](research/gpt-charith-2026-12-28/models/CHARITH-Virtual-Cell-Models-R2.csv) · [GPT research archive](research/gpt-charith-2026-12-28/README.md)
 
-[Four new reports and revised verdict](research/gpt-charith-2026-12-28/validation/README.md) · [20-model evidence CSV](research/gpt-charith-2026-12-28/validation/reports/evidence.csv) · [Five validation assignments](research/gpt-charith-2026-12-28/validation/HANDOFF.md)
+[29 December GPT verdict and nine priorities](research/gpt-charith-2026-12-28/validation/VERDICT-2026-12-29.md) · [Five-study audit PDF](research/gpt-charith-2026-12-28/validation/reports/Five-validation-studies.pdf) · [Rounds 1–8 evidence CSV](research/gpt-charith-2026-12-28/validation/Rounds-1-8.csv)
+
+[28 December platform reviews](research/gpt-charith-2026-12-28/validation/README.md) · [20-model evidence CSV](research/gpt-charith-2026-12-28/validation/reports/evidence.csv) · [Five validation assignments](research/gpt-charith-2026-12-28/validation/HANDOFF.md)
 
 ## Research workflow
 

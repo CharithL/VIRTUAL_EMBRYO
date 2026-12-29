@@ -7,11 +7,15 @@ Which measurements from one model help predict what happens next in another? The
 
 **[Read the research journey in chronological order](JOURNEY.md)** · [Findings and limitations](FINDINGS.md)
 
-The strongest local example here connects motor firing to muscle current. The evidence still leaves gaps between local RNA and growth-cone protein, and between early experience and retained changes in wiring. This archive contains literature work and evaluation proposals. No models were trained or simulated for this handoff.
+The strongest local example here connects motor firing to muscle current. The evidence still leaves gaps between local RNA and growth-cone protein, and between early experience and retained changes in wiring. The archive includes an external validation report with diagnostic simulations. GPT did not run model training or simulations for this update.
 
 **[Start at the original assignment and follow the research chronologically](history/README.md)**
 
-## Latest review · 28 December 2026
+## Latest review · 29 December 2026
+
+[Revised GPT verdict and nine priorities](validation/VERDICT-2026-12-29.md) · [Five-study audit](validation/reports/Five-validation-studies.pdf) · [60 records in round order](validation/Rounds-1-8.csv) · [Continuation prompt](prompts/bioRxiv-round-9.md)
+
+## Earlier review · 28 December 2026
 
 [Four reports and revised GPT verdict](validation/README.md) · [Ranked evidence CSV](validation/reports/evidence.csv) · [Five validation assignments](validation/HANDOFF.md)
 
@@ -23,7 +27,7 @@ The strongest local example here connects motor firing to muscle current. The ev
 | Earlier priorities and rejected uses | [Decision table](models/CHARITH-Model-Decisions.csv) · [Interactive review](models/CHARITH-Model-Decisions.html) | 54 model or method entries and 28 evidence entries. An exclusion applies to the stated use. |
 | Current model register | [Pass 2 CSV](models/CHARITH-Virtual-Cell-Models-R2.csv) · [Interactive review](models/CHARITH-Virtual-Cell-Models-R2.html) | 48 models and research programs, including 21 additions. Filter by search pass. The 34 GitHub links include analysis and documentation repositories. |
 | Initial model register | [Pass 1 CSV](models/CHARITH-Virtual-Cell-Models.csv) · [HTML](models/CHARITH-Virtual-Cell-Models.html) | The first 27 entries are retained in pass 2. |
-| Latest ten papers | [Rapid review](models/ten-paper-review.csv) | Includes CytoBridge, PING, UCE, evaluation methods and a repeat of DLA. These are ten papers of varying relevance. They do not add ten distinct models. |
+| Earlier ten papers | [Rapid review](models/ten-paper-review.csv) | Includes CytoBridge, PING, UCE, evaluation methods and a repeat of DLA. These are ten papers of varying relevance. They do not add ten distinct models. |
 | Literature trail | [PubMed instructions](pubmed/README.md) · [Screen crosswalk](pubmed/screen-crosswalk.csv) | One row per PMID, with the discovery label and the separate supplied abstract judgment side by side. |
 | Earlier project materials | [Index and attribution](previous/README.md) | Includes the original handoff, prior agent reviews, historical hypotheses, workbooks, search archives and limitations. |
 | File integrity | [Manifest](MANIFEST.csv) · [Verification script](tools/verify.py) | All research files except the manifest itself have a SHA-256 checksum. |

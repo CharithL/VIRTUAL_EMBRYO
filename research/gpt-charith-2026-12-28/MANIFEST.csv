@@ -1,7 +1,7 @@
 Path,Bytes,SHA256,Provenance,Source file
 FINDINGS.md,7586,9694ea5b6d37019792d62ff220e8e0d30f7290035c61df2dd820c1c94e01ccda,GPT handoff,
-JOURNEY.md,8514,b246e58c5db3f226d695abbc0ca6d1951e94b66967fd531ee5ffcec3c85896f1,GPT handoff,
-README.md,5473,103b10c79b1851a4db9d71759830b45972c52e4c5d70433e089a6f7b2c33c729,GPT handoff,
+JOURNEY.md,11924,a79600fe99d91c36c958266429de02e57052dfe207fdaeff82e6e08cfb66874e,GPT handoff,
+README.md,5796,6993e979b5cffeb846c1695b1f97b0d1909406e3def8b307ec336a8c48f571cc,GPT handoff,
 history/README.md,4874,9d370d84ae581d936b9e84b78cbe84531c9e90ceeb54c70f325ffd18a5b7fb12,GPT handoff,
 history/initial-search-routes.csv,30254,9cd0032e7dba6b5f4632e4ed82bd81dda2a451de226378fe4d6a8be1d401d5c7,GPT handoff,
 history/original-185.csv,7948,b82adb2ad7f4c7a7e4548cbbe724f0fb6f1805a6b241b767168670117b98712c,GPT handoff,
@@ -59,6 +59,7 @@ prompts/02-Zenodo.md,1962,c8e8be4dd4cdafae9284cc8220cff60e98dc958d4e4e6c5c8c4556
 prompts/03-GitHub.md,2061,40a4773ef9c4ac4f5d2a6acefd54efad2b4c0c41f88ccb480198129240a020eb,GPT handoff,
 prompts/04-Hugging-Face.md,1995,aadafd4181a47bb6f3d6d5cd6d005dd77d657acd82518949285f651bfe3eebd1,GPT handoff,
 prompts/CHARITH-Architecture-Prior-Art-Prompt.md,19582,ce054213b760daf9c6162816230765c67073fd59c0e4044603aa154b77f4e215,GPT research output,CHARITH-Architecture-Prior-Art-Prompt.md
+prompts/bioRxiv-round-9.md,1820,83363edc2fcecd567f06bcbb30c6396f717229deca90bbb846c60b42443ee75f,GPT handoff,
 pubmed/CHARITH-PubMed-Expansion.csv,169030,abbbf748edccdef327d770ca5628d80eb34544978a6a9bce6a90897b26542bd9,GPT research output,CHARITH-PubMed-Expansion.csv
 pubmed/CHARITH-Round-History.zip,1946005,4a9eb2cc7ca98e496fff7ad0af70ebfe4a5666e45e5e24c6b5a369102b180ae0,GPT research output,CHARITH-Round-History.zip
 pubmed/CHARITH-Round8.csv,1636419,269369efcbeee57de3712dc92c522006bca6fd3e0bd1cdc4d94babeaa488fd22,GPT research output,CHARITH-Round8.csv
@@ -67,7 +68,17 @@ pubmed/round-3-parents.csv,43639,8822d7e9c1121230e9bf018953d375a57318d3210128807
 pubmed/screen-crosswalk.csv,324460,ee4b3ae0f0e45c3c665e87ab9b45b9787959778e922e142321411fa499267b34,GPT handoff,
 tools/verify.py,4747,d0108323ad544204c6e77ad12c6bbeb28fa0108fa77b4a5117dec4279618aada,GPT handoff,
 validation/HANDOFF.md,11079,c0fc44a0a42432b00c0182bde9c54692a69137247ea1ca1f576dce388475dcec,GPT handoff,
-validation/README.md,4701,a56bc4e04dcc85b9d54e69632cbb033298a6c526a001ecc1afea93f60afc466e,GPT handoff,
+validation/README.md,4903,b77b17342dea7022cf1e289e2a933f2e5d9bea9c252226acdc3b55a71599a2bf,GPT handoff,
+validation/Rounds-1-8.csv,39426,8294d19ae5fc2d7e109ff58b6c9b3a8b64dd86a80248ab2c922fc62ae48a8987,GPT handoff,
+validation/VERDICT-2026-12-29.md,9151,1a43fdc740bf77739e3404cae5b420e5665daa29a315ccd8046ea1c477f0d66c,GPT handoff,
+validation/reports/Additional-12.md,16969,80ab21e1cf7b7ef40125403df8557e0755e92439ec608f38ea3af7a8501398a5,Supplied research report,Pasted text(8).txt
+validation/reports/CHARITH-Four-Rounds.csv,19668,96453aa433e52724f18c329a1e7796e53b85873c4d0b14d950a0f6a7495f2386,Supplied research report,CHARITH-Four-Rounds.csv
+validation/reports/CHARITH-Four-Rounds.md,7803,79385179098f0b8edea3020a99b570d8d779d79e7ec9243c76b94a38b197a988,Supplied research report,CHARITH-Four-Rounds.md
+validation/reports/CHARITH-Rounds-5-6.csv,12616,aa8443cb2d18d6f8a072408956610381a5ef85b9943bcca06ee6610c2c7f114e,Supplied research report,CHARITH-Rounds-5-6.csv
+validation/reports/CHARITH-Rounds-5-6.md,9311,2fdfe424a99d3723421dc72246bcf63a74dfe428e22ab3da7b63ac7477d07212,Supplied research report,CHARITH-Rounds-5-6.md
+validation/reports/CHARITH-Rounds-7-8.csv,9645,79849105752a5ad22403dfb115598932ec6bbc878e63602e149a213d654ea78b,Supplied research report,CHARITH-Rounds-7-8.csv
+validation/reports/CHARITH-Rounds-7-8.md,7755,94be1a4a65e690393fd9c5bf15e86680daee2276221fa50f88737f1a84d4a16a,Supplied research report,CHARITH-Rounds-7-8.md
+validation/reports/Five-validation-studies.pdf,44931,d9e0e55f96b831cb0fbb9c4840ae526ab068b2c9beb10568c760097912aecf49,Supplied research report,Five validation studies on the VIRTUAL_EMBRYO handoff.pdf
 validation/reports/GitHub.md,58011,f13e7704f9a47ffb4215f7600d5e5567050192b56bee16f9b7b29265af1c5d30,Supplied research report,Pasted text(7).txt
 validation/reports/Hugging-Face.md,30652,f408e1440053b79f86766e490111b13ce1b47af2d6f6fc549926dee77b6518e7,Supplied research report,"Accessible Virtual-Cell Foundation Models for CHARITH_ Checkpoints, Evaluation Data and a Ranked Shortlist.md"
 validation/reports/Zenodo.md,45865,c77987fd7d499f432ae9b3d09c16d1f892bc5b808fa30ce7067c1257589f4b75,Supplied research report,Pasted text (2).txt

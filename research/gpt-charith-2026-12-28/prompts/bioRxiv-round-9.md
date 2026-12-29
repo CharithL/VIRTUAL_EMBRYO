@@ -1,0 +1,9 @@
+# CHARITH · Continue the bioRxiv search from Round 9
+
+Read the [journey](../JOURNEY.md), [existing evidence](../validation/Rounds-1-8.csv) and [current priorities](../validation/VERDICT-2026-12-29.md). Discover relevant manuscripts available on bioRxiv. Match titles, authors, DOI and journal versions against all previous lists. Count a revised manuscript once and flag changes to earlier conclusions.
+
+Cover regulation and epigenetics, virtual cells, differentiation and local signaling, tissue mechanics, RNA localization and translation, neurite growth and synapses, wiring and spontaneous activity, sensorimotor development and retention, and recovery of developmental rules. Prioritize earlier measurements that predict later biological outcomes, including negative results.
+
+Search titles, abstracts and full texts across subject categories and years. For each important discovery, trace related bioRxiv papers, references, citing studies, authors and alternative terminology. Check the latest manuscript and any journal version. Record evidence for time isolation, biological independence, quantitative performance, comparators, code, data and weights. Flag missing full texts and withdrawals.
+
+After each round save the cumulative 18-column CSV, ranked findings, queries, date, duplicates, exclusions and yields per topic. Count a round for a topic only after fresh searches and citation follow-up. Stop when each topic has three consecutive comprehensive rounds with fewer than three new relevant records per round and no discovery that changes a priority. Finish all high-priority citation trails and check alternative terminology before declaring practical saturation. Separate blocked sources and incomplete searches from low yields. Do not impose a round limit, design an architecture or run simulations.

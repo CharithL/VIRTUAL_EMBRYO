@@ -2,6 +2,8 @@
 
 **GPT revised verdict · 28 December 2026** · [Research journey](../JOURNEY.md) · [Five assignments](HANDOFF.md)
 
+> December 29 update — [Read the revised priorities after the five-study audit and eight literature rounds](VERDICT-2026-12-29.md). The December 28 assessment below remains available for comparison.
+
 **Prioritize STORIES for the first forecast audit.** The question is whether measurements at an earlier stage add predictive information about a later stage. CytoBridge remains important for a separate question about recovering interactions. KIF1A is the first archive to check for linked human neuronal measurements. These are proposed priorities. No new simulation or independent numerical reproduction was performed.
 
 ## Four reports returned from the platform searches

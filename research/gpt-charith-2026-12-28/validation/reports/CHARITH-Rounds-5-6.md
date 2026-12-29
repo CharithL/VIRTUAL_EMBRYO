@@ -1,0 +1,46 @@
+# CHARITH • Additional searches 5 and 6
+28 December 2026 · 16 additional papers · 9 in round 5 and 7 in round 6
+
+## Most useful evidence
+
+**Early human neural development.** [DeepNeuralTube](https://www.biorxiv.org/content/10.64898/2026.01.14.699402v1) includes 25,785 quality-filtered cells from one human embryo head four weeks after conception. Its comparison with zebrafish addresses regulatory conservation. Target-species peaks were already identified and the motif analysis integrated fish sequences. The resulting scores cannot establish the ability to forecast neural anatomy at day 56.
+
+**Timing gap in the zebrafish work.** [Zebrahub-Multiome](https://www.biorxiv.org/content/10.1101/2024.10.18.618987v2) measures RNA and accessible chromatin in the same cells at six stages across 10–24 hpf. That supplies early reference states and overlap with ZSCAPE from 18 hpf. It cannot identify the pre-18 hpf history of a specific perturbed ZSCAPE embryo. The interval from fertilization to 10 hpf remains outside this atlas. [Analysis code](https://github.com/czbiohub-sf/zebrahub-multiome-analysis) and [raw data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164307) are identified in the study.
+
+**Forecasts with a later measured outcome.** The two human imaging studies examine blastocyst formation. Their image windows, cohorts and comparison methods differ. The 44-hour motion study used 69 test embryos and reported its best result after adding human judgment. The video benchmark included 531 embryos from 83 patients. Neither established patient-disjoint evaluation in the material reviewed. Neither measures subsequent nervous system development.
+
+**What survived an unfamiliar intervention?** The worm study grouped embryos by RNAi condition before splitting. Wider feature sets improved discrimination, but final feature interpretation used a refit across all embryos. The human somitoid study tested the response to a second input after fitting single-input responses. The test concerns clock phase. It does not validate a complete segmentation forecast.
+
+**A useful neural baseline.** In the fly visual system, the strongest presynaptic input alone often described responses as well as the weighted sum. Presynaptic responses were measured. The result tells us about functional inference given connectivity and activity. It does not show how to grow the connections.
+
+## Ranked reading list
+
+The first 11 entries prioritize development. The final five prioritize neural function. Priority weighs relevance, independence of validation and how directly the outcome was measured. It is not a comparison of incompatible accuracy metrics.
+
+|Priority and paper|What was measured|Main caution|
+|---|---|---|
+|[Development 1 · DeepNeuralTube and TF-MINDI](https://www.biorxiv.org/content/10.64898/2026.01.14.699402v1)|Fig 6e fish precision-recall area 0.307 embryo and 0.299 organoid|Fish peaks and seqlets entered joint clustering for the topic method. Peak specificity is a proxy for regulatory function. No time forecast|
+|[Development 2 · Developmental canal model](https://www.biorxiv.org/content/10.1101/2023.12.30.573745v1)|Fig 4d AUC 0.71 with 24 early cells and 0.78 with 56. Wider panel AUC 0.91|Reference normalization scope unclear. Final feature interpretation uses all embryos. Survival does not specify anatomy|
+|[Development 3 · Cytoplasmic movement classifiers](https://www.biorxiv.org/content/10.1101/2020.11.26.399832v1)|k-NN 72.5%, LSTM 71.0%, operator plus four models 82.6%|Preprint abstract can be misread. Results give 75.4% to operator. Hybrid uses human judgment. Candidate model selection independence unclear|
+|[Development 4 · Somitoid phase-transition curves](https://www.biorxiv.org/content/10.64898/2026.07.21.739756v1)|Fig 5G–H both response types described by composition. No numeric prediction error verified|Separate experiment but no donor holdout verified. Phase response does not predict segment anatomy|
+|[Development 5 · Zebrahub-Multiome](https://www.biorxiv.org/content/10.1101/2024.10.18.618987v2)|94,562 cells, about 640,000 regulatory elements in 402 modules. Counts only|Inferred trajectories use annotated roots and joint data. No repeated measurement of an individual embryo. Does not recover perturbation history|
+|[Development 6 · Cleavage-stage ResNet R(2+1)D](https://www.biorxiv.org/content/10.1101/2023.12.26.573382v1)|Table 4 sequence accuracy 77.74%|Patient overlap unresolved. Architecture ranking uses benchmark test. Methods and dataset table disagree about imaging interval|
+|[Development 7 · Patterned mechanical feedback](https://www.biorxiv.org/content/10.1101/2021.12.06.471321v1)|Fig 5 agreement reached about 80% near onset of extension|One constant fitted and evolving deformation supplied. Agreement metric is not per-cell accuracy|
+|[Development 8 · Data-driven phase-field embryo](https://www.biorxiv.org/content/10.1101/2020.12.13.422560v1)|Initial 8-cell model lost ABpr–MS contact. Revised parameters sustained 6-, 7- and 8-cell configurations|Observed division order and orientation supplied. Contact failures guided adjustment|
+|[Development 9 · Coupled axial organoids](https://www.biorxiv.org/content/10.1101/2022.05.10.491359v1)|Fig 3 approximately 4.5 h oscillation period, distinct from phase propagation|Measured clock period, no held-out simulation score. Culture time cannot be relabeled embryo age|
+|[Development 10 · scTour](https://www.biorxiv.org/content/10.1101/2022.04.17.488600v2)|Fig 3 displays Spearman 0.99 for pseudotime comparisons with full-data inference|3,696 cells and 2,000 variable genes. Training-only gene selection unclear. Missing-cell RNA or expected time provided. Reference is inferred|
+|[Development 11 · STEAM-v1](https://www.biorxiv.org/content/10.64898/2026.04.07.717039v2)|Supplementary Fig 12 mouse-human predicted score correlation 0.67|Both sides are predictions. Orthologs inform training and windows are selected. No independent measured human future|
+|[Neural 1 · Strongest-input model](https://www.biorxiv.org/content/10.1101/2025.03.06.641774v1)|Fig 6B strongest input described 28/43 types well. Weighted sum better for 4/43|Measured presynaptic function supplied. No new animal or age forecast verified. Do not treat counts as classification accuracy|
+|[Neural 2 · Parallel additive sensorimotor model](https://www.biorxiv.org/content/10.1101/2025.08.12.669772v1)|Fig 1 additive model fit best in 76/79 larvae. This is a fit count, not held-out accuracy|Inner test scores used to select parameters. Single-feature training matched multifeature training on validation stimuli. No delayed learning measure|
+|[Neural 3 · Mouse mesoconnectome ridge regression](https://www.biorxiv.org/content/10.1101/736520v1)|Median R² 0.54 and binary ROC AUC 0.89|Regional averaging, imputation and scaling. Fold-specific preprocessing unclear. Not neuron-to-neuron or human transfer|
+|[Neural 4 · Retinal waves and horizontal connectivity](https://www.biorxiv.org/content/10.1101/2020.03.18.997015v1)|Fig 5g empirical maps n=8, p=0.02. No individual edge score|Model assumptions include feedforward organization. No tracked newborn-to-later wiring split|
+|[Neural 5 · Chemical synapse polarity rules](https://www.biorxiv.org/content/10.1101/2020.05.22.110312v2)|Fig 2B assigned signs to 73% of synapses. Coverage only|Missing markers leave unknowns. Expression does not guarantee receptor localization at that synapse|
+
+## Search log
+
+- **Round 5.** Searched indexed bioRxiv records and PDFs for embryo forecasting, human time-lapse cleavage and blastulation, cell-cycle noise and hatching, phase-field cell positions, presomitic mesoderm oscillations, somitoid phase response, myosin feedback, withheld cell states and mammalian enhancer transfer. Followed exact titles to journal records. Experimental organoids were retained where they constrain a computational claim.
+- **Round 6.** Searched neural enhancer models, fetal accessibility, expression-to-connectivity, synaptic polarity, retinal waves, connectome-to-function and larval sensorimotor prediction. Followed DeepNeuralTube reference 60 to Zebrahub-Multiome, including v2. Searched for related sequence models and linked journal titles. Earlier leads such as CellTempo, FramePredictor, BLOOM and neural-fold mechanics were excluded.
+- **Deduplication.** Checked DOI stems against the 28-row attached table and the earlier 20-row evidence table, plus names and subject matches against the intervening 12-paper list. This defines “new” relative to this review series. Journal and preprint versions count once.
+- **Status.** Relevant methods and results inspected in the linked preprint versions. Selected correction, withdrawal and journal-title searches found no confirmed withdrawal in the retained set. Version checks are incomplete. A linked journal article may report revised numbers. Question marks mean unverified. Code and model links reflect reported availability. No simulations, model training or new architecture work.
+
+The companion CSV uses the previous 18 columns. Some rows include experimental counts or qualitative comparisons because no independent prediction metric was verified. hpf means hours post-fertilization. Culture time and pseudotime are distinct from human embryonic age.
