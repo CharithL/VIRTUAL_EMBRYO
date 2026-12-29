@@ -101,8 +101,15 @@ The PubMed and bioRxiv searches ran in parallel. [Checkpoint files and recovery 
 | 37 · Reconcile the two searches | 21 manuscripts matched assessed PubMed records and two more were probable matches. The fly follow-up separated molecular rescue from recovery of neuron counts. | [Crosswalk](validation/learning/CHARITH-Study-Crosswalk.csv) · [Naganos](https://pmc.ncbi.nlm.nih.gov/articles/PMC4822261/) · [Compensation model](https://github.com/aclinlab/CompensatoryVariability) |
 | 38 · Revisit the earliest evidence | Zebrafish learned threat avoidance by day five in a larger arena. Circuit tests used older larvae. A separate social reward task demonstrated retention through 36 hours. | [Zocchi](https://pubmed.ncbi.nlm.nih.gov/39719697/) · [Data and code](https://data.mendeley.com/datasets/wkxwggvfbx/1) · [Hinz](https://pmc.ncbi.nlm.nih.gov/articles/PMC6618464/) · [Evidence addendum](validation/learning/CHARITH-Learning-Evidence-Addendum.csv) |
 
+## 29 December 2026 · Regional wiring
+
+39. [Zebrafish to day five](validation/fly/zebrafish/CHARITH-ZF-Review.md) raised the question of age-matched validation.
+40. [Recheck the scope](validation/fly/README.md). Brain-wide imaging, traced circuits and regional projections support different tests.
+41. [Choose fly regional growth first](validation/fly/CHARITH-FLY-Research-Handoff.md). Start with embryonic lineages and withhold L1 wiring.
+42. [Search past evidence](validation/fly/Corpus-prompt.md) · [Preliminary matches](validation/fly/fly-leads.csv).
+
 ## Where to resume
 
 [GPT verdict](validation/learning/CHARITH-Learning-Readiness.md) · [Search checkpoints](validation/learning/README.md)
 
-Prioritize zebrafish for developmental timing and flies and worms for testing alternative circuit configurations. Which properties measured before training predict acquisition, delayed retention and reversal in the same task? No universal minimum has been established. All 14 search topics remain open.
+For the earlier learning work, prioritize zebrafish for developmental timing and flies and worms for testing alternative circuit configurations. Which properties measured before training predict acquisition, delayed retention and reversal in the same task? No universal minimum has been established. All 14 search topics remain open.

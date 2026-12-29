@@ -1,0 +1,19 @@
+CHARITH-ZF cumulative snapshot
+generated: 20261229T195409
+
+CHARITH-ZF-Citation-Trails.csv	bytes=1541	lines=13
+CHARITH-ZF-Connectomes.csv	bytes=7862	lines=10
+CHARITH-ZF-Contradictions.csv	bytes=6055	lines=13
+CHARITH-ZF-Datasets.csv	bytes=8491	lines=12
+CHARITH-ZF-GitHub.csv	bytes=5146	lines=9
+CHARITH-ZF-Interfaces.csv	bytes=12992	lines=19
+CHARITH-ZF-Models.csv	bytes=15456	lines=25
+CHARITH-ZF-Papers.csv	bytes=21445	lines=48
+CHARITH-ZF-Recovery.md	bytes=9167	lines=122
+CHARITH-ZF-Review.md	bytes=28774	lines=220
+CHARITH-ZF-Saturation.csv	bytes=2241	lines=15
+CHARITH-ZF-Search-Log.csv	bytes=6450	lines=53
+CHARITH-ZF-Timeline.csv	bytes=5563	lines=13
+CHARITH-ZF-Validation.csv	bytes=4686	lines=15
+
+Note: supersedes prior snapshots; prior snapshots retained separately as cumulative history.

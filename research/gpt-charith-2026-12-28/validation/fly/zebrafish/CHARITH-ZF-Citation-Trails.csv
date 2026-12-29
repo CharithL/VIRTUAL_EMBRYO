@@ -1,0 +1,13 @@
+parent_id,parent_title,child_id,child_title,relationship,source
+P24,Dense synapse-resolution connectomes review,P22,Fish1 release,review cites/describes zebrafish whole-brain resource,forward citation review
+P24,Dense synapse-resolution connectomes review,P14,Hildebrand 2017,ancestor dataset in scaling timeline,review
+P13,Kunst 2019 cellular-resolution atlas,P20,Svara automated synapse-level reconstruction,atlas provides registration/EM association,mapzebrain association
+P13,Kunst 2019,P25,Shainer gene expression atlas,same atlas extended with expression,atlas review
+P15,Z-Brain 2015,P16,ViBE-Z 2012,predecessor atlas; registered together,atlas review PMC10541682
+P02,Zocchi 2025,P04,Palumbo 2020,related reversal-learning evidence; different age/task,CHARITH audit
+P02,Zocchi 2025,P03,Hinz 2013,separate zebrafish learning paradigm; retention evidence,CHARITH audit
+P26,Kerstjens constructive connectomics,P37,C. elegans generative connectome PNAS 2025,conceptual lineage: connectivity from developmental rules; empirical test in another organism,independent discovery
+P37,C. elegans generative connectome,P24,Dense connectomes review,vertebrate stereotypy caveat constrains transfer,review synthesis
+P27,NeuroDevSim,P28,CX3D,shared lineage of growth-cone agent simulators,literature
+P33,Roussel 2021 spinal CPG,P34,simZFish,CPG component reused/extended in embodied model,paper comparison
+P35,individualized digital zebrafish brain,P22,Fish1 release,uses mesoscopic projectome constraints of same kind,method inference

@@ -1,0 +1,53 @@
+date,source,query,results_returned,relevant_found,category,notes
+2026-12-29,web,Zebrahub zebrafish developmental cell atlas,,,R02/R03,led to Zebrahub portal + Cell 2024 paper
+2026-12-29,web,Zebrahub-Multiome RNA chromatin zebrafish,,,R03,"bioRxiv 2024.10.18.618987; 94,562 cells"
+2026-12-29,web,Z-Brain zebrafish atlas Randlett,,,R08,Randlett 2015; 29 labels/294 regions
+2026-12-29,web,MapZebrain Kunst cellular resolution atlas larval zebrafish,,,R08,Kunst 2019; 2000+ neurons; fishatlas.mpg
+2026-12-29,web,whole-brain connectome larval zebrafish electron microscopy,,,R08,KEY: found bioRxiv 2025.06.12.659365 (25M synapses)
+2026-12-29,web,Hildebrand whole-brain serial-section electron microscopy larval zebrafish,,,R08,"Nature 2017 volume, not connectome"
+2026-12-29,web,ZSCAPE zebrafish developmental perturbation atlas,,,R03/R11,"Saunders 2023; 1,812 embryos"
+2026-12-29,web,FishExplorer zebrafish functional neuronal activity database,,,R08/R09,Chen 2018 Neuron; platform
+2026-12-29,web,Virtual Brain Explorer zebrafish atlas,,,R08,ViBE-Z 3 dpf; atlas review PMC10541682
+2026-12-29,web,DANDI archive zebrafish neural data,,,R09,dandiset 000350 located
+2026-12-29,web,EMPIAR zebrafish electron microscopy dataset,,,R08,only tissue-level entries; no whole brain
+2026-12-29,web,OpenOrganelle zebrafish,,,R08,zebrafish cardiac FIB-SEM only (not neural)
+2026-12-29,web,Dense synapse-resolution connectomes fruit fly zebrafish mouse review,,,R08,Dorkenwald 2026 Sci Adv review
+2026-12-29,web,NeuroDevSim neuronal development simulation,,,R13,PMC10400717; emergent circuits
+2026-12-29,web,CX3D neural development simulator,,,R13,Zubler 2009/2013
+2026-12-29,web,NETMORPH neuronal morphology simulation,,,R13,Koene 2009
+2026-12-29,web,BioDynaMo brain development simulation,,,R13,Breitwieser 2022
+2026-12-29,web,CompuCell3D zebrafish embryogenesis simulation,,,R04,lateral line rosette model
+2026-12-29,web,whole embryo simulation zebrafish morphogenesis computational model,,,R04,MecaGen Nat Commun 2017
+2026-12-29,web,gene expression guided axon navigation model computational,,,R06,Kerstjens 2022 constructive connectomics
+2026-12-29,web,zebrafish whole brain simulation neural circuit model larva,,,R13,2026 digital zebrafish brain; in silico zebrafish arXiv
+2026-12-29,web,OpenWorm whole organism simulation C elegans,,,R13,302 neurons + 95 muscles
+2026-12-29,web,inverse developmental modeling infer rules from final structure,,,R12,Lobo planarian; Bayesian morphogenesis
+2026-12-29,web,generative connectome model predict connectivity from development,,,R12,KEY: PNAS 2025 C. elegans AUROC 0.78-0.81
+2026-12-29,web,simulation-based inference developmental biology,,,R12,mouse embryogenesis SBI; ABC Waddington
+2026-12-29,web,zebrafish neuromechanical model swimming MuJoCo,,,R10,simZFish; ZebrafishSNN; Ravel escape swim
+2026-12-29,web,zebrafish spinal central pattern generator model,,,R10,Roussel eLife 2021
+2026-12-29,web,whole brain simulation Drosophila connectome activity,,,R13,Shiu Nature 2024
+2026-12-29,web,human neural organoid computational model development,,,R13,BCNNM; organoid reviews
+2026-12-29,web,zebrafish maternal to zygotic transition timing hpf,,,R01,SLAMseq; m6A; chromatin review
+2026-12-29,web,zebrafish motor neuron muscle force measurement neuromuscular junction development,,,R10,Sloboda JoVE method; desma/desmb force
+2026-12-29,web,zebrafish proprioceptive feedback spinal neurons movement,,,R10,Wyart CSF-cN; Piezo2 proprioception
+2026-12-29,web,Zocchi 2025 zebrafish threat conditioning 5 days predator robot,,,R11,Curr Biol 2025; PMID 39719697
+2026-12-29,web,Hinz 2013 zebrafish associative learning memory retention,,,R11,J Neurosci 2013; 36 h retention
+2026-12-29,web,zebrafish synapse formation timing synaptogenesis 24 48 hpf,,,R07,NMJ MuSK; neuroligin
+2026-12-29,web,zebrafish cell number 24 hours post fertilization,,,R02,"~50,000 cells in 24 h"
+2026-12-29,web,zebrafish larval brain neuron number 5 days post fertilization,,,R05,"~100,000 neurons at 4-7 dpf"
+2026-12-29,web,Kimmel zebrafish staging series developmental stages hpf 28.5C,,,R02,Kimmel 1995; ZFIN series
+2026-12-29,web,zebrafish neural induction gastrulation timing hpf,,,R04,neurulation begins ~10 hpf
+2026-12-29,web,zebrafish spontaneous activity neural circuit development calcium,,,R09,patterned activity emergence; tectal independence
+2026-12-29,web,zebrafish habenula noradrenergic circuit development larva,,,R11,habenula functional maturation PMC7473745
+2026-12-29,web,ZAPBench whole brain zebrafish activity benchmark,,,R14,Google Research benchmark; github repo
+2026-12-29,web,zebrafish connectome data release download 2025 EM,,,R08,KEY: Fish1 + Fish1.5 releases
+2026-12-29,web,GPU simulation million neurons real time performance benchmark,,,R14,GeNN 200x speedup for 1M HH neurons
+2026-12-29,web,Arbor simulator GPU performance benchmark neurons,,,R14,Arbor compute-bound; accelerator-suitable
+2026-12-29,web,zebrafish morphogen gradient measurement quantitative embryo,,,R04,P-Smad1/5 BMP gradient quantification
+2026-12-29,web,zebrafish neuronal migration differentiation single cell resolved 24 hpf,,,R05,"200,000 brain cells 12 stages 12 hpf-15 dpf"
+2026-12-29,web,whole brain simulation cost compute requirements connectome scale,,,R14,CerebroSim 100T synapses; scaling emulation
+2026-12-29,github-api,zebrafish simulation; zebrafish connectome; zebrafish brain model; zebrafish neuron reconstruction; virtual zebrafish; zebrafish embryo 4D; zebrafish axon guidance; developmental connectome; generative connectome; neural development simulation; axon guidance simulation; embryogenesis simulation; zebrafish whole brain; zebrafish larvae circuit; neuromechanical zebrafish; inverse developmental; differentiable embryogenesis; self organizing neural development; zebrafish synaptogenesis; cell lineage tracking zebrafish,,,R13/R14,20 GitHub searches; no established integrated zebrafish developmental simulator found; ZAPBench and ZebrafishSNN the substantive hits
+2026-12-29,direct-fetch,"PubMed abstracts 26715759, 22457492, 16571768, 26946992, 30626971",,,R06/R07/R09/R10,"verified quantitative claims; found two attribution issues (CX02, CX07)"
+2026-12-29,direct-fetch,Fish1 and Fish1.5 release pages,,,R08,"verified 187,053 / 62,745 cell counts and CAVE access"
+2026-12-29,direct-fetch,Crossref DOI resolution,,,R14,corrected BioDynaMo DOI; confirmed Zebrahub DOI

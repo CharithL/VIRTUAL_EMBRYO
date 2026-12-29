@@ -1,0 +1,534 @@
+file,record_after_header,title_or_label,identifier
+history/round-1.csv,65,Development of the embryonic neuromuscular synapse of Drosophila melanogaster.,8093713
+history/round-1.csv,153,Properties of short-term synaptic depression at larval neuromuscular synapses in wild-type and temperature-sensitive paralytic mutants of Drosophila.,15845998
+history/round-1.csv,158,Dendritic and Axonal L-Type Calcium Channels Cooperate to Enhance Motoneuron Firing Output during Drosophila Larval Locomotion.,28986465
+history/round-2.csv,81,The Formin DAAM Functions as Molecular Effector of the Planar Cell Polarity Pathway during Axonal Development in Drosophila.,26180192
+previous/architecture/CHARITH-6571-screen.csv,63,Development of the embryonic neuromuscular synapse of Drosophila melanogaster.,8093713
+previous/architecture/CHARITH-6571-screen.csv,150,Properties of short-term synaptic depression at larval neuromuscular synapses in wild-type and temperature-sensitive paralytic mutants of Drosophila.,15845998
+previous/architecture/CHARITH-6571-screen.csv,155,Dendritic and Axonal L-Type Calcium Channels Cooperate to Enhance Motoneuron Firing Output during Drosophila Larval Locomotion.,28986465
+previous/architecture/CHARITH-6571-screen.csv,375,The Formin DAAM Functions as Molecular Effector of the Planar Cell Polarity Pathway during Axonal Development in Drosophila.,26180192
+previous/architecture/CHARITH-6571-screen.csv,725,Drosophila growth cones: a genetically tractable platform for the analysis of axonal growth dynamics.,19937774
+previous/architecture/CHARITH-6571-screen.csv,893,Ectopic expression of Drosophila ELAV and human HuD in Drosophila wing disc cells reveals functional distinctions and similarities.,12006625
+previous/architecture/CHARITH-6571-screen.csv,1135,Drosophila Imp iCLIP identifies an RNA assemblage coordinating F-actin formation.,26054396
+previous/architecture/CHARITH-6571-screen.csv,1312,Differential ligand regulation of PlexB signaling in motor neuron axon guidance in Drosophila.,27637927
+previous/architecture/CHARITH-6571-screen.csv,1330,Drosophila Plexin B is a Sema-2a receptor required for axon guidance.,16672342
+previous/architecture/CHARITH-6571-screen.csv,1362,The transmembrane Semaphorin Sema I is required in Drosophila for embryonic motor and CNS axon guidance.,9491983
+previous/architecture/CHARITH-6571-screen.csv,1532,Semaphorin-1a acts in concert with the cell adhesion molecules fasciclin II and connectin to regulate axon fasciculation in Drosophila.,11014819
+previous/architecture/CHARITH-6571-screen.csv,1540,Semaphorin-1a functions as a guidance receptor in the Drosophila visual system.,16611816
+previous/architecture/CHARITH-6571-screen.csv,1628,Growth cone choices of Drosophila motoneurons in response to muscle fiber mismatch.,8426233
+previous/architecture/CHARITH-6571-screen.csv,1637,Axonal guidance and the development of muscle fiber-specific innervation in Drosophila embryos.,2512376
+previous/architecture/CHARITH-6571-screen.csv,1675,Drosophila semaphorin2b is required for the axon guidance of a subset of embryonic neurons.,23606306
+previous/architecture/CHARITH-6571-screen.csv,1692,Semaphorin 2a secreted by oenocytes signals through plexin B and plexin A to guide sensory axons in the Drosophila embryo.,17109838
+previous/architecture/CHARITH-6571-screen.csv,1731,Drosophila spastin regulates synaptic microtubule networks and is required for normal motor function.,15562320
+previous/architecture/CHARITH-6571-screen.csv,1745,"The Drosophila homologue of the hereditary spastic paraplegia protein, spastin, severs and disassembles microtubules.",15823537
+previous/architecture/CHARITH-6571-screen.csv,1748,Cold temperature improves mobility and survival in Drosophila models of autosomal-dominant hereditary spastic paraplegia (AD-HSP).,24906373
+previous/architecture/CHARITH-6571-screen.csv,1777,The Drosophila Netrin receptor Frazzled guides axons by controlling Netrin distribution.,10972289
+previous/architecture/CHARITH-6571-screen.csv,1782,Netrins guide Drosophila commissural axons at short range.,16429137
+previous/architecture/CHARITH-6571-screen.csv,1787,Genetic analysis of Netrin genes in Drosophila: Netrins guide CNS commissural axons and peripheral motor axons.,8780645
+previous/architecture/CHARITH-6571-screen.csv,2573,Neuron-glia interaction in the insect nervous system.,15721742
+previous/architecture/CHARITH-6571-screen.csv,3632,Bi-directional Control of Walking Behavior by Horizontal Optic Flow Sensors.,30528583
+previous/architecture/CHARITH-6571-screen.csv,3655,Stabilizing responses to sideslip disturbances in Drosophila melanogaster are modulated by the density of moving elements on the ground.,33653094
+previous/architecture/CHARITH-6571-screen.csv,3738,A group of segmental premotor interneurons regulates the speed of axial locomotion in Drosophila larvae.,25438948
+previous/architecture/CHARITH-6571-screen.csv,3886,The Oviposition Inhibitory Neuron is a Potential Hub of Multi-Circuit Integration in the <i>Drosophila</i> Brain.,40854708
+previous/architecture/CHARITH-6571-screen.csv,3887,Multi-regional circuits underlying visually guided decision-making in Drosophila.,33217639
+previous/architecture/CHARITH-6571-screen.csv,3889,Parallel neural pathways in higher visual centers of the Drosophila brain that mediate wavelength-specific behavior.,24574974
+previous/architecture/CHARITH-6571-screen.csv,4066,Visual Control of Walking Speed in Drosophila.,30415994
+previous/architecture/CHARITH-6571-screen.csv,4171,Spectral response properties of higher visual neurons in Drosophila melanogaster.,31834470
+previous/architecture/CHARITH-6571-screen.csv,4267,Seeing the light: photobehavior in fruit fly larvae.,22222349
+previous/architecture/CHARITH-6571-screen.csv,4271,Light Spot-Based Assay for Analysis of Drosophila Larval Phototaxis.,31609336
+previous/architecture/CHARITH-6571-screen.csv,4578,The functional organization of descending sensory-motor pathways in Drosophila.,29943730
+previous/architecture/CHARITH-6571-screen.csv,4582,Gap Junction-Mediated Signaling from Motor Neurons Regulates Motor Generation in the Central Circuits of Larval Drosophila.,28115483
+previous/architecture/CHARITH-6571-screen.csv,4597,Data-driven analysis of motor activity implicates 5-HT2A neurons in backward locomotion of larval Drosophila.,29985473
+previous/architecture/CHARITH-6571-screen.csv,4749,Genetic analysis of an overlapping functional requirement for L1- and NCAM-type proteins during sensory axon guidance in Drosophila.,15607949
+previous/architecture/CHARITH-6571-screen.csv,5445,Postsynaptic activation of calcium/calmodulin-dependent protein kinase II promotes coordinated pre- and postsynaptic maturation of Drosophila neuromuscular junctions.,12617966
+previous/architecture/CHARITH-6571-screen.csv,5457,Presynaptic calcium/calmodulin-dependent protein kinase II regulates habituation of a simple reflex in adult Drosophila.,9787001
+previous/development/CHARITH-1330.csv,365,"Different levels of the Tripartite motif protein, Anomalies in sensory axon patterning (Asap), regulate distinct axonal projections of Drosophila sensory neurons.",22084112
+previous/development/CHARITH-1330.csv,461,Drosophila semaphorin2b is required for the axon guidance of a subset of embryonic neurons.,23606306
+previous/development/CHARITH-1330.csv,732,The laminar organization of the Drosophila ellipsoid body is semaphorin-dependent and prevents the formation of ectopic synaptic connections.,28632130
+previous/development/CHARITH-1330.csv,985,Molecular Mechanisms Underlying Motor Axon Guidance in Drosophila.,34385406
+previous/development/CHARITH-1330.csv,1069,Regulation of Off-track bidirectional signaling by Semaphorin-1a and Wnt signaling in the Drosophila motor axon guidance.,36244650
+previous/development/CHARITH-1330.csv,1124,Two distinct mechanisms of Plexin A function in Drosophila optic lobe lamination and morphogenesis.,37609142
+previous/development/CHARITH-1330.csv,1183,Isoforms of terminal selector Mamo control axon guidance during adult Drosophila memory center construction via Semaphorin-1a.,38906235
+previous/development/CHARITH-1480.csv,10,Axonal self-sorting without target guidance in Drosophila visual map formation.,38452066
+previous/development/CHARITH-1480.csv,459,Cyclic nucleotide-induced bidirectional long-term synaptic plasticity in Drosophila mushroom body.,37808762
+previous/development/CHARITH-1480.csv,1068,The transmembrane Semaphorin Sema I is required in Drosophila for embryonic motor and CNS axon guidance.,9491983
+previous/development/CHARITH-1480.csv,1199,Regulation of Drosophila Brain Wiring by Neuropil Interactions via a Slit-Robo-RPTP Signaling Complex.,27780041
+previous/development/CHARITH-1480.csv,1249,Semaphorin-1a acts in concert with the cell adhesion molecules fasciclin II and connectin to regulate axon fasciculation in Drosophila.,11014819
+previous/development/CHARITH-719-Review.csv,57,Quantitative dynamics and increased variability of segmentation gene expression in the Drosophila Krüppel and knirps mutants.,23333947
+previous/development/CHARITH-719-Review.csv,77,A Drosophila single-cell 3D spatiotemporal multi-omics atlas unveils panoramic key regulators of cell-type differentiation.,40578340
+previous/development/CHARITH-719-Review.csv,313,High-resolution 3D spatiotemporal transcriptomic maps of developing Drosophila embryos and larvae.,35512700
+previous/development/CHARITH-PubMed-Followup.csv,240,Quantitative dynamics and increased variability of segmentation gene expression in the Drosophila Krüppel and knirps mutants.,23333947
+previous/development/CHARITH-PubMed-Followup.csv,326,High-resolution 3D spatiotemporal transcriptomic maps of developing Drosophila embryos and larvae.,35512700
+previous/development/CHARITH-PubMed-Followup.csv,385,A Drosophila single-cell 3D spatiotemporal multi-omics atlas unveils panoramic key regulators of cell-type differentiation.,40578340
+previous/learning/CHARITH-264.csv,150,Regulation of Off-track bidirectional signaling by Semaphorin-1a and Wnt signaling in the Drosophila motor axon guidance.,36244650
+previous/modelling/01_eligible_papers.csv,30,Computational 3D epithelial morphogenesis using vertex models,25410646
+previous/modelling/01_eligible_papers.csv,35,The developmental rules of neural superposition in Drosophila,26119341
+previous/modelling/01_eligible_papers.csv,38,Junction tension sets clone to wild-type contact in Drosophila,26811379
+previous/modelling/01_eligible_papers.csv,40,Flow-dependent myosin recruitment during Drosophila cellularization,27226317
+previous/modelling/01_eligible_papers.csv,51,From cells to tissue: a continuum model of epithelial mechanics,28950595
+previous/modelling/01_eligible_papers.csv,53,Mitotic waves in early Drosophila embryogenesis,29449348
+previous/modelling/01_eligible_papers.csv,61,Serial synapse formation through filopodial competition,31353313
+previous/modelling/01_eligible_papers.csv,67,Autophagy-dependent filopodial kinetics restrict partner choice,32165611
+previous/modelling/01_eligible_papers.csv,76,Self-organized cell morphology via mechanosensitive feedback,33769281
+previous/modelling/01_eligible_papers.csv,83,Autonomous epithelial folding from mechano-polarity feedback,34871312
+previous/modelling/01_eligible_papers.csv,92,Axonal self-sorting without target guidance in Drosophila visual map,38452066
+previous/modelling/01_eligible_papers.csv,167,Biophysical account of multiplication by a single neuron,35197635
+previous/modelling/01_eligible_papers.csv,172,A Drosophila computational brain model reveals sensorimotor processing,39358519
+previous/modelling/01_eligible_papers.csv,174,NeuroMechFly v2 embodied sensorimotor fly simulator,39533006
+previous/modelling/01_eligible_papers.csv,201,Heterogeneous dopamine signaling in the mushroom body,34375329
+previous/modelling/01_eligible_papers.csv,207,Mapping model units to visual neurons for social behaviour,38778103
+previous/modelling/01_eligible_papers.csv,225,Parameter estimation for stochastic reaction-diffusion systems,20219114
+previous/modelling/01_eligible_papers.csv,226,Mechanical stress inference for two-dimensional cell arrays,22615550
+previous/modelling/01_eligible_papers.csv,234,Experimental validation of force inference in epithelia,31601854
+previous/modelling/01_eligible_papers.csv,237,"ScoMAP: spatial integration of transcriptomics, epigenomics",32431014
+previous/modelling/01_eligible_papers.csv,252,Flysta3D-v2: Drosophila 3D spatiotemporal multi-omics atlas,40578340
+previous/modelling/01_eligible_papers.csv,278,Segmentation and tracking of adherens junctions in 3D,25884654
+previous/modelling/adjudicated-papers.csv,39,crowded arbors,30507939
+pubmed/CHARITH-PubMed-Expansion.csv,65,Development of the embryonic neuromuscular synapse of Drosophila melanogaster.,8093713
+pubmed/CHARITH-PubMed-Expansion.csv,153,Properties of short-term synaptic depression at larval neuromuscular synapses in wild-type and temperature-sensitive paralytic mutants of Drosophila.,15845998
+pubmed/CHARITH-PubMed-Expansion.csv,158,Dendritic and Axonal L-Type Calcium Channels Cooperate to Enhance Motoneuron Firing Output during Drosophila Larval Locomotion.,28986465
+pubmed/CHARITH-PubMed-Expansion.csv,379,The Formin DAAM Functions as Molecular Effector of the Planar Cell Polarity Pathway during Axonal Development in Drosophila.,26180192
+pubmed/CHARITH-Round8.csv,65,Development of the embryonic neuromuscular synapse of Drosophila melanogaster.,8093713
+pubmed/CHARITH-Round8.csv,153,Properties of short-term synaptic depression at larval neuromuscular synapses in wild-type and temperature-sensitive paralytic mutants of Drosophila.,15845998
+pubmed/CHARITH-Round8.csv,158,Dendritic and Axonal L-Type Calcium Channels Cooperate to Enhance Motoneuron Firing Output during Drosophila Larval Locomotion.,28986465
+pubmed/CHARITH-Round8.csv,379,The Formin DAAM Functions as Molecular Effector of the Planar Cell Polarity Pathway during Axonal Development in Drosophila.,26180192
+pubmed/CHARITH-Round8.csv,731,Drosophila growth cones: a genetically tractable platform for the analysis of axonal growth dynamics.,19937774
+pubmed/CHARITH-Round8.csv,902,Ectopic expression of Drosophila ELAV and human HuD in Drosophila wing disc cells reveals functional distinctions and similarities.,12006625
+pubmed/CHARITH-Round8.csv,1145,Drosophila Imp iCLIP identifies an RNA assemblage coordinating F-actin formation.,26054396
+pubmed/CHARITH-Round8.csv,1323,Differential ligand regulation of PlexB signaling in motor neuron axon guidance in Drosophila.,27637927
+pubmed/CHARITH-Round8.csv,1341,Drosophila Plexin B is a Sema-2a receptor required for axon guidance.,16672342
+pubmed/CHARITH-Round8.csv,1374,The transmembrane Semaphorin Sema I is required in Drosophila for embryonic motor and CNS axon guidance.,9491983
+pubmed/CHARITH-Round8.csv,1546,Semaphorin-1a acts in concert with the cell adhesion molecules fasciclin II and connectin to regulate axon fasciculation in Drosophila.,11014819
+pubmed/CHARITH-Round8.csv,1554,Semaphorin-1a functions as a guidance receptor in the Drosophila visual system.,16611816
+pubmed/CHARITH-Round8.csv,1642,Growth cone choices of Drosophila motoneurons in response to muscle fiber mismatch.,8426233
+pubmed/CHARITH-Round8.csv,1651,Axonal guidance and the development of muscle fiber-specific innervation in Drosophila embryos.,2512376
+pubmed/CHARITH-Round8.csv,1689,Drosophila semaphorin2b is required for the axon guidance of a subset of embryonic neurons.,23606306
+pubmed/CHARITH-Round8.csv,1706,Semaphorin 2a secreted by oenocytes signals through plexin B and plexin A to guide sensory axons in the Drosophila embryo.,17109838
+pubmed/CHARITH-Round8.csv,1747,Drosophila spastin regulates synaptic microtubule networks and is required for normal motor function.,15562320
+pubmed/CHARITH-Round8.csv,1761,"The Drosophila homologue of the hereditary spastic paraplegia protein, spastin, severs and disassembles microtubules.",15823537
+pubmed/CHARITH-Round8.csv,1764,Cold temperature improves mobility and survival in Drosophila models of autosomal-dominant hereditary spastic paraplegia (AD-HSP).,24906373
+pubmed/CHARITH-Round8.csv,1793,The Drosophila Netrin receptor Frazzled guides axons by controlling Netrin distribution.,10972289
+pubmed/CHARITH-Round8.csv,1798,Netrins guide Drosophila commissural axons at short range.,16429137
+pubmed/CHARITH-Round8.csv,1803,Genetic analysis of Netrin genes in Drosophila: Netrins guide CNS commissural axons and peripheral motor axons.,8780645
+pubmed/CHARITH-Round8.csv,3693,Stabilizing responses to sideslip disturbances in Drosophila melanogaster are modulated by the density of moving elements on the ground.,33653094
+pubmed/CHARITH-Round8.csv,3777,A group of segmental premotor interneurons regulates the speed of axial locomotion in Drosophila larvae.,25438948
+pubmed/CHARITH-Round8.csv,3929,The Oviposition Inhibitory Neuron is a Potential Hub of Multi-Circuit Integration in the &lt;i&gt;Drosophila&lt;/i&gt; Brain.,40854708
+pubmed/CHARITH-Round8.csv,3931,Multi-regional circuits underlying visually guided decision-making in Drosophila.,33217639
+pubmed/CHARITH-Round8.csv,3933,Parallel neural pathways in higher visual centers of the Drosophila brain that mediate wavelength-specific behavior.,24574974
+pubmed/CHARITH-Round8.csv,4110,Visual Control of Walking Speed in Drosophila.,30415994
+pubmed/CHARITH-Round8.csv,4219,Spectral response properties of higher visual neurons in Drosophila melanogaster.,31834470
+pubmed/CHARITH-Round8.csv,4316,Seeing the light: photobehavior in fruit fly larvae.,22222349
+pubmed/CHARITH-Round8.csv,4321,Light Spot-Based Assay for Analysis of Drosophila Larval Phototaxis.,31609336
+pubmed/CHARITH-Round8.csv,4631,The functional organization of descending sensory-motor pathways in Drosophila.,29943730
+pubmed/CHARITH-Round8.csv,4635,Gap Junction-Mediated Signaling from Motor Neurons Regulates Motor Generation in the Central Circuits of Larval Drosophila.,28115483
+pubmed/CHARITH-Round8.csv,4650,Data-driven analysis of motor activity implicates 5-HT2A neurons in backward locomotion of larval Drosophila.,29985473
+pubmed/CHARITH-Round8.csv,4802,Genetic analysis of an overlapping functional requirement for L1- and NCAM-type proteins during sensory axon guidance in Drosophila.,15607949
+pubmed/CHARITH-Round8.csv,5502,Postsynaptic activation of calcium/calmodulin-dependent protein kinase II promotes coordinated pre- and postsynaptic maturation of Drosophila neuromuscular junctions.,12617966
+pubmed/CHARITH-Round8.csv,5514,Presynaptic calcium/calmodulin-dependent protein kinase II regulates habituation of a simple reflex in adult Drosophila.,9787001
+validation/Rounds-1-8.csv,10,BMP integration and transcription onset,https://doi.org/10.1016/j.cub.2026.04.064
+validation/Rounds-1-8.csv,18,Anomalous diffusion and branching,?
+validation/Rounds-1-8.csv,25,Spiking prediction-error model,https://doi.org/10.1016/j.isci.2023.108640
+validation/Rounds-1-8.csv,27,Expectation-based dynamic foraging,?
+validation/learning/CHARITH-Findings.csv,3,Breaking free from the clock’s tyranny restores memory to brain damaged flies.,43057231
+validation/learning/CHARITH-Findings.csv,4,Breaking free from the clock’s tyranny restores memory to brain damaged flies.,43057231
+validation/learning/CHARITH-Findings.csv,7,Hierarchical architecture of dopaminergic circuits enables second-order conditioning in *Drosophila*,36692262
+validation/learning/CHARITH-Findings.csv,9,Cholinergic relay from punishment- to reward-encoding dopamine neurons signals punishment withdrawal as reward in *Drosophila*,33602917
+validation/learning/CHARITH-Findings.csv,17,Predictive olfactory learning in *Drosophila*,33762640
+validation/learning/CHARITH-Findings.csv,20,"Cognitive limits of larval *Drosophila*: Testing for conditioned inhibition, sensory preconditioning and second-order conditioning",38862170
+validation/learning/CHARITH-Findings.csv,21,"Cognitive limits of larval *Drosophila*: Testing for conditioned inhibition, sensory preconditioning and second-order conditioning",38862170
+validation/learning/CHARITH-Findings.csv,22,"Cognitive limits of larval *Drosophila*: Testing for conditioned inhibition, sensory preconditioning and second-order conditioning",38862170
+validation/learning/CHARITH-Findings.csv,24,Serotonergic Neurons Mediate Operant Conditioning in *Drosophila* Larvae,36305588
+validation/learning/CHARITH-Findings.csv,25,Serotonergic Neurons Mediate Operant Conditioning in *Drosophila* Larvae,36305588
+validation/learning/CHARITH-Findings.csv,30,Olfactory Loss Enhances Visual Learning in *Drosophila* through Structural and Functional Reorganisation,unknown
+validation/learning/CHARITH-Findings.csv,31,Olfactory Loss Enhances Visual Learning in *Drosophila* through Structural and Functional Reorganisation,unknown
+validation/learning/CHARITH-Findings.csv,36,A pair of dopaminergic neurons DAN-c1 mediate *Drosophila* larval aversive olfactory learning through D2-like receptors,unknown
+validation/learning/CHARITH-Findings.csv,37,A pair of dopaminergic neurons DAN-c1 mediate *Drosophila* larval aversive olfactory learning through D2-like receptors,unknown
+validation/learning/CHARITH-Findings.csv,38,Minimal circuit motifs for second-order conditioning in the insect mushroom body,38269060
+validation/learning/CHARITH-Findings.csv,40,Connectome-constrained modeling identifies neurons and synapses that sustain spontaneous activity in *Drosophila*,unknown
+validation/learning/CHARITH-Findings.csv,58,Rest is Required to Learn an Appetitively-Reinforced Operant Task in Drosophila,34220464
+validation/learning/CHARITH-Findings.csv,61,Prediction error drives associative olfactory learning and conditioned behavior in a spiking model of *Drosophila larva*,38292165
+validation/learning/CHARITH-Findings.csv,62,Models of heterogeneous dopamine signaling in an insect learning and memory center,unknown
+validation/learning/CHARITH-Findings.csv,63,Learning with reward prediction errors in a model of the *Drosophila* mushroom body,unknown
+validation/learning/CHARITH-Findings.csv,64,A neuromorphic model of olfactory processing and sparse coding in the Drosophila larva brain,unknown
+validation/learning/CHARITH-Findings.csv,65,Context makes the difference: Temporally Resolved Dopaminergic Teaching Signals Shape Associative Memory in *Drosophila* Larvae,unknown
+validation/learning/CHARITH-Findings.csv,66,Dopaminergic neurons dynamically update sensory values during navigation,unknown
+validation/learning/CHARITH-Findings.csv,67,The complete connectome of a learning and memory center in an insect brain,28796202
+validation/learning/CHARITH-Findings.csv,85,A Priming Circuit Controls the Olfactory Response and Memory in *Drosophila*,unknown
+validation/learning/CHARITH-Findings.csv,86,Lateral Axonal Modulation is Required for Stimulus-Specific Olfactory Conditioning in *Drosophila*,36130601
+validation/learning/CHARITH-Findings.csv,87,A mechanistic model for reward prediction and extinction learning in the fruit fly,33785523
+validation/learning/CHARITH-Findings.csv,88,Optogenetically induced reward and ‘frustration’ memory in larval *Drosophila*,35924545
+validation/learning/CHARITH-Findings.csv,110,Metamorphosis of memory circuits in *Drosophila* reveal a strategy for evolving a larval brain.,36695420
+validation/learning/CHARITH-Findings.csv,111,Spatial constraints and cell surface molecule depletion structure a randomly connected learning circuit,40578357
+validation/learning/CHARITH-Findings.csv,112,Presynaptic developmental plasticity allows robust sparse wiring of the *Drosophila* mushroom body,31913123
+validation/learning/CHARITH-Findings.csv,113,Insulin signaling gates long-term memory formation in *Drosophila* larvae,unknown
+validation/learning/CHARITH-Findings.csv,114,Revisiting the role of cAMP in Drosophila aversive olfactory memory formation,unknown
+validation/learning/CHARITH-Findings.csv,115,Modular presynaptic assemblages scale to postsynaptic partner number,unknown
+validation/learning/CHARITH-Findings.csv,118,The cellular architecture of memory modules in Drosophila supports stochastic input integration,36916672
+validation/learning/CHARITH-Findings.csv,122,Compensatory variability in network parameters enhances memory performance in the *Drosophila* mushroom body,34845010
+validation/learning/CHARITH-Findings.csv,124,Hacking brain development to test models of sensory coding,unknown
+validation/learning/CHARITH-Findings.csv,144,Spaced training forms complementary long-term memories of opposite valence in *Drosophila*,32289250
+validation/learning/CHARITH-Findings.csv,149,Compromising tyrosine hydroxylase function establishes a delusion-like temporal profile of reinforcement by dopamine neurons in *Drosophila*,39753299
+validation/learning/CHARITH-Findings.csv,150,Multi-timescale learning signals in *Drosophila* dopaminergic neurons,unknown
+validation/learning/CHARITH-Findings.csv,159,A conserved role for sleep in supporting spatial learning in *Drosophila*,32959053
+validation/learning/CHARITH-Findings.csv,167,Structured sampling of olfactory input by the fly mushroom body,35797998
+validation/learning/CHARITH-Findings.csv,185,A Programmable Model for Exploring the Functional Logic of the *Drosophila* Mushroom Body,unknown
+validation/learning/CHARITH-Findings.csv,192,The incentive circuit: memory dynamics in the mushroom body of *Drosophila melanogaster*,35363138
+validation/learning/CHARITH-Findings.csv,196,Drosophila larval Odd neurons process innate and learned information to regulate chemotaxis behavior,unknown
+validation/learning/CHARITH-Findings.csv,197,An opposing self-reinforced odor pre-exposure memory produces latent inhibition in *Drosophila*,unknown
+validation/learning/CHARITH-Findings.csv,198,Object manipulation and affordance learning in *Drosophila*,unknown
+validation/learning/CHARITH-Findings.csv,211,Associative learning reconfigures colour-guided behaviour in Drosophila larvae,unknown
+validation/learning/CHARITH-Findings.csv,212,Associative learning reconfigures colour-guided behaviour in Drosophila larvae,unknown
+validation/learning/CHARITH-Findings.csv,222,Long-term memory performance optimization via Neural network-based curve fitting in *Drosophila*,unknown
+validation/learning/CHARITH-Findings.csv,225,Elements of Olfactory Intelligence in *Drosophila*,unknown
+validation/learning/CHARITH-Findings.csv,230,Enhanced long-term memory and increased mushroom body plasticity in *Heliconius* butterflies,unknown
+validation/learning/CHARITH-Findings.csv,242,Diversity of visual inputs to Kenyon cells of the *Drosophila* mushroom body,unknown
+validation/learning/CHARITH-Findings.csv,254,A neural m⁶A/YTHDF pathway is required for learning and memory in *Drosophila*,33674589
+validation/learning/CHARITH-Findings.csv,255,CREB repressor in mushroom body enhances *Drosophila* LTM formation,unknown
+validation/learning/CHARITH-Learning-Evidence-Addendum.csv,7,Naganos et al. 2016,27048332
+validation/learning/CHARITH-R2-Evidence.csv,3,Input density tunes Kenyon cell sensory responses in the Drosophila mushroom body.,37348501
+validation/learning/CHARITH-R2-Evidence.csv,4,Input density tunes Kenyon cell sensory responses in the Drosophila mushroom body.,37348501
+validation/learning/CHARITH-R2-Evidence.csv,5,Multiple memory traces for olfactory reward learning in Drosophila.,17928455
+validation/learning/CHARITH-R2-Evidence.csv,8,Drosophila larvae establish appetitive olfactory memories via mushroom body neurons of embryonic origin.,20702697
+validation/learning/CHARITH-R2-Evidence.csv,9,"Sparse, decorrelated odor coding in the mushroom body enhances learned odor discrimination.",24561998
+validation/learning/CHARITH-R2-Evidence.csv,10,Heterosynaptic Plasticity Underlies Aversive Olfactory Learning in Drosophila.,26637800
+validation/learning/CHARITH-R2-Evidence.csv,11,Reversal learning in Drosophila larvae.,31615854
+validation/learning/CHARITH-R2-Evidence.csv,13,Rewarding Capacity of Optogenetically Activating a Giant GABAergic Central-Brain Interneuron in Larval Drosophila.,37734947
+validation/learning/CHARITH-R2-Evidence.csv,42,Prediction error drives associative learning and conditioned behavior in a spiking model of Drosophila larva.,38292165
+validation/learning/CHARITH-R2-Evidence.csv,43,Minimal circuit motifs for second-order conditioning in the insect mushroom body.,38269060
+validation/learning/CHARITH-R2-Evidence.csv,54,Induction of associative olfactory memory by targeted activation of single olfactory neurons in Drosophila larvae.,24762789
+validation/learning/CHARITH-R2-Evidence.csv,55,Induction of aversive learning through thermogenetic activation of Kenyon cell ensembles in Drosophila.,24860455
+validation/learning/CHARITH-R2-Evidence.csv,56,Reward signaling in a recurrent circuit of dopaminergic neurons and peptidergic Kenyon cells.,31308381
+validation/learning/CHARITH-R2-Evidence.csv,57,Activity of defined mushroom body output neurons underlies learned olfactory behavior in Drosophila.,25864636
+validation/learning/CHARITH-R2-Evidence.csv,58,Sequential use of mushroom body neuron subsets during drosophila odor memory processing.,17196534
+validation/learning/CHARITH-R2-Evidence.csv,59,Serotonin receptor 5-HT7 in Drosophila mushroom body neurons mediates larval appetitive olfactory learning.,33277559
+validation/learning/CHARITH-R2-Evidence.csv,60,Appetitive learning requires the alpha1-like octopamine receptor OAMB in the Drosophila mushroom body neurons.,23345239
+validation/learning/CHARITH-R2-Evidence.csv,61,D1 dopamine receptor dDA1 is required in the mushroom body neurons for aversive and appetitive learning in Drosophila.,17634358
+validation/learning/CHARITH-R2-Evidence.csv,62,A distinct set of Drosophila brain neurons required for neurofibromatosis type 1-dependent learning and memory.,20668197
+validation/learning/CHARITH-R2-Evidence.csv,63,Elongator complex is required for long-term olfactory memory formation in Drosophila .,29545390
+validation/learning/CHARITH-R2-Evidence.csv,65,Compensatory variability in network parameters enhances memory performance in the Drosophila mushroom body.,34845010
+validation/learning/CHARITH-R2-Evidence.csv,67,Habituation and dishabituation of a cleaning reflex in normal and mutant Drosophila.,2913213
+validation/learning/CHARITH-R2-Evidence.csv,74,A GABAergic inhibitory neural circuit regulates visual reversal learning in Drosophila.,22915099
+validation/learning/CHARITH-R2-Evidence.csv,75,The GABAergic anterior paired lateral neurons facilitate olfactory reversal learning in Drosophila.,22988290
+validation/learning/CHARITH-R2-Evidence.csv,76,Dopaminergic mechanism underlying reward-encoding of punishment omission during reversal learning in Drosophila.,33602917
+validation/learning/CHARITH-R2-Evidence.csv,81,Roles for Drosophila mushroom body neurons in olfactory learning and memory.,16980542
+validation/learning/CHARITH-R2-Evidence.csv,82,Short- and long-term memory in Drosophila require cAMP signaling in distinct neuron types.,19646879
+validation/learning/CHARITH-R2-Evidence.csv,83,Dopamine Receptor Dop1R2 Stabilizes Appetitive Olfactory Memory through the Raf/MAPK Pathway in Drosophila .,32102921
+validation/learning/CHARITH-R2-Evidence.csv,84,"Drosophila Middle-Term Memory: Amnesiac is Required for PKA Activation in the Mushroom Bodies, a Function Modulated by Neprilysin 1.",32303647
+validation/learning/CHARITH-R2-Evidence.csv,86,"Dopamine, sleep, and neuronal excitability modulate amyloid-β-mediated forgetting in Drosophila.",34613972
+validation/learning/CHARITH-R2-Evidence.csv,94,The role of dopamine in Drosophila larval classical olfactory conditioning.,19521527
+validation/learning/CHARITH-R2-Evidence.csv,95,Requirement of the combination of mushroom body γ lobe and α/β lobes for the retrieval of both aversive and appetitive early memories in Drosophila.,23955170
+validation/learning/CHARITH-R2-Evidence.csv,96,Two pairs of mushroom body efferent neurons are required for appetitive long-term memory retrieval in Drosophila.,24209748
+validation/learning/CHARITH-R2-Evidence.csv,97,Communication from Learned to Innate Olfactory Processing Centers Is Required for Memory Retrieval in Drosophila.,30244885
+validation/learning/CHARITH-R2-Evidence.csv,98,Presynaptic developmental plasticity allows robust sparse wiring of the Drosophila mushroom body.,31913123
+validation/learning/CHARITH-R2-Evidence.csv,99,Insulin signaling represents a gating mechanism between different memory phases in Drosophila larvae.,33104728
+validation/learning/CHARITH-R2-Evidence.csv,101,Combinatory Actions of Co-transmitters in Dopaminergic Systems Modulate Drosophila Olfactory Memories.,37429719
+validation/learning/CHARITH-R2-Evidence.csv,105,Dopamine and mushroom bodies in Drosophila: experience-dependent and -independent aspects of sexual behavior.,10454380
+validation/learning/CHARITH-R2-Evidence.csv,107,Gustatory habituation in Drosophila relies on rutabaga (adenylate cyclase)-dependent plasticity of GABAergic inhibitory neurons.,23169996
+validation/learning/CHARITH-R2-Evidence.csv,108,The differential requirement of mushroom body α/β subdivisions in long-term memory retrieval in Drosophila.,23722532
+validation/learning/CHARITH-R2-Evidence.csv,109,"Two Components of Aversive Memory in Drosophila , Anesthesia-Sensitive and Anesthesia-Resistant Memory, Require Distinct Domains Within the Rgk1 Small GTPase.",28416593
+validation/learning/CHARITH-R2-Evidence.csv,111,Social facilitation of long-lasting memory is mediated by CO 2 in Drosophila.,33740428
+validation/learning/CHARITH-R2-Evidence.csv,112,Prior experience conditionally inhibits the expression of new learning in Drosophila.,34146482
+validation/learning/CHARITH-R2-Evidence.csv,118,Rapid consolidation to a radish and protein synthesis-dependent long-term memory after single-session appetitive olfactory conditioning in Drosophila.,18354013
+validation/learning/CHARITH-R2-Evidence.csv,124,Temporally specific engagement of distinct neuronal circuits regulating olfactory habituation in Drosophila .,30576281
+validation/learning/CHARITH-R2-Evidence.csv,128,System-like consolidation of olfactory memories in Drosophila.,23739981
+validation/learning/CHARITH-R2-Evidence.csv,134,"Choline Transporter regulates olfactory habituation via a neuronal triad of excitatory, inhibitory and mushroom body neurons.",34914708
+validation/learning/CHARITH-R2-Evidence.csv,144,Dopamine and octopamine differentiate between aversive and appetitive olfactory memories in Drosophila.,14627633
+validation/learning/CHARITH-R2-Evidence.csv,145,A subset of dopamine neurons signals reward for odour memory in Drosophila.,22810589
+validation/learning/CHARITH-R2-Evidence.csv,147,Appetitive associative olfactory learning in Drosophila larvae.,23438816
+validation/learning/CHARITH-R2-Evidence.csv,148,Different kenyon cell populations drive learned approach and avoidance in Drosophila.,24012007
+validation/learning/CHARITH-R2-Evidence.csv,149,Shared mushroom body circuits underlie visual and olfactory memories in Drosophila.,25139953
+validation/learning/CHARITH-R2-Evidence.csv,151,The complete connectome of a learning and memory centre in an insect brain.,28796202
+validation/learning/CHARITH-R2-Evidence.csv,153,Mushroom body input connections form independently of sensory activity in Drosophila melanogaster.,35977547
+validation/learning/CHARITH-R2-Evidence.csv,155,Parallel pathways for cross-modal memory retrieval in Drosophila.,23678121
+validation/learning/CHARITH-R2-Evidence.csv,158,Metamorphosis of memory circuits in Drosophila reveals a strategy for evolving a larval brain.,36695420
+validation/learning/CHARITH-R2-Evidence.csv,159,A pair of dopaminergic neurons DAN-c1 mediate Drosophila larval aversive olfactory learning through D2-like receptors.,40801811
+validation/learning/CHARITH-R2-Evidence.csv,160,Diversity of visual inputs to Kenyon cells of the Drosophila mushroom body.,38972924
+validation/learning/CHARITH-R2-Evidence.csv,161,Evolution of connectivity architecture in the Drosophila mushroom body.,38849331
+validation/learning/CHARITH-R2-Evidence.csv,162,Spatial constraints and cell surface molecule depletion structure a randomly connected learning circuit.,40578357
+validation/learning/CHARITH-Studies.csv,5,Hierarchical architecture of dopaminergic circuits enables second-order conditioning in *Drosophila*,36692262
+validation/learning/CHARITH-Studies.csv,7,Cholinergic relay from punishment- to reward-encoding dopamine neurons signals punishment withdrawal as reward in *Drosophila*,33602917
+validation/learning/CHARITH-Studies.csv,13,Predictive olfactory learning in *Drosophila*,33762640
+validation/learning/CHARITH-Studies.csv,16,"Cognitive limits of larval *Drosophila*: Testing for conditioned inhibition, sensory preconditioning and second-order conditioning",38862170
+validation/learning/CHARITH-Studies.csv,18,Serotonergic Neurons Mediate Operant Conditioning in *Drosophila* Larvae,36305588
+validation/learning/CHARITH-Studies.csv,22,Olfactory Loss Enhances Visual Learning in *Drosophila* through Structural and Functional Reorganisation,unknown
+validation/learning/CHARITH-Studies.csv,26,A pair of dopaminergic neurons DAN-c1 mediate *Drosophila* larval aversive olfactory learning through D2-like receptors,unknown
+validation/learning/CHARITH-Studies.csv,27,Minimal circuit motifs for second-order conditioning in the insect mushroom body,38269060
+validation/learning/CHARITH-Studies.csv,29,Connectome-constrained modeling identifies neurons and synapses that sustain spontaneous activity in *Drosophila*,unknown
+validation/learning/CHARITH-Studies.csv,40,Rest is Required to Learn an Appetitively-Reinforced Operant Task in Drosophila,34220464
+validation/learning/CHARITH-Studies.csv,43,Prediction error drives associative olfactory learning and conditioned behavior in a spiking model of *Drosophila larva*,38292165
+validation/learning/CHARITH-Studies.csv,45,Learning with reward prediction errors in a model of the *Drosophila* mushroom body,unknown
+validation/learning/CHARITH-Studies.csv,46,A neuromorphic model of olfactory processing and sparse coding in the Drosophila larva brain,unknown
+validation/learning/CHARITH-Studies.csv,47,Context makes the difference: Temporally Resolved Dopaminergic Teaching Signals Shape Associative Memory in *Drosophila* Larvae,unknown
+validation/learning/CHARITH-Studies.csv,66,A Priming Circuit Controls the Olfactory Response and Memory in *Drosophila*,unknown
+validation/learning/CHARITH-Studies.csv,67,Lateral Axonal Modulation is Required for Stimulus-Specific Olfactory Conditioning in *Drosophila*,36130601
+validation/learning/CHARITH-Studies.csv,68,A mechanistic model for reward prediction and extinction learning in the fruit fly,33785523
+validation/learning/CHARITH-Studies.csv,69,Optogenetically induced reward and ‘frustration’ memory in larval *Drosophila*,35924545
+validation/learning/CHARITH-Studies.csv,90,Metamorphosis of memory circuits in *Drosophila* reveal a strategy for evolving a larval brain.,36695420
+validation/learning/CHARITH-Studies.csv,92,Presynaptic developmental plasticity allows robust sparse wiring of the *Drosophila* mushroom body,31913123
+validation/learning/CHARITH-Studies.csv,93,Insulin signaling gates long-term memory formation in *Drosophila* larvae,unknown
+validation/learning/CHARITH-Studies.csv,94,Revisiting the role of cAMP in Drosophila aversive olfactory memory formation,unknown
+validation/learning/CHARITH-Studies.csv,95,Modular presynaptic assemblages scale to postsynaptic partner number,unknown
+validation/learning/CHARITH-Studies.csv,98,The cellular architecture of memory modules in Drosophila supports stochastic input integration,36916672
+validation/learning/CHARITH-Studies.csv,102,Compensatory variability in network parameters enhances memory performance in the *Drosophila* mushroom body,34845010
+validation/learning/CHARITH-Studies.csv,122,Spaced training forms complementary long-term memories of opposite valence in *Drosophila*,32289250
+validation/learning/CHARITH-Studies.csv,127,Compromising tyrosine hydroxylase function establishes a delusion-like temporal profile of reinforcement by dopamine neurons in *Drosophila*,39753299
+validation/learning/CHARITH-Studies.csv,128,Multi-timescale learning signals in *Drosophila* dopaminergic neurons,unknown
+validation/learning/CHARITH-Studies.csv,137,A conserved role for sleep in supporting spatial learning in *Drosophila*,32959053
+validation/learning/CHARITH-Studies.csv,144,Structured sampling of olfactory input by the fly mushroom body,35797998
+validation/learning/CHARITH-Studies.csv,162,A Programmable Model for Exploring the Functional Logic of the *Drosophila* Mushroom Body,unknown
+validation/learning/CHARITH-Studies.csv,169,The incentive circuit: memory dynamics in the mushroom body of *Drosophila melanogaster*,35363138
+validation/learning/CHARITH-Studies.csv,173,Drosophila larval Odd neurons process innate and learned information to regulate chemotaxis behavior,unknown
+validation/learning/CHARITH-Studies.csv,174,An opposing self-reinforced odor pre-exposure memory produces latent inhibition in *Drosophila*,unknown
+validation/learning/CHARITH-Studies.csv,175,Object manipulation and affordance learning in *Drosophila*,unknown
+validation/learning/CHARITH-Studies.csv,187,Associative learning reconfigures colour-guided behaviour in Drosophila larvae,unknown
+validation/learning/CHARITH-Studies.csv,197,Long-term memory performance optimization via Neural network-based curve fitting in *Drosophila*,unknown
+validation/learning/CHARITH-Studies.csv,200,Elements of Olfactory Intelligence in *Drosophila*,unknown
+validation/learning/CHARITH-Studies.csv,205,Enhanced long-term memory and increased mushroom body plasticity in *Heliconius* butterflies,unknown
+validation/learning/CHARITH-Studies.csv,217,Diversity of visual inputs to Kenyon cells of the *Drosophila* mushroom body,unknown
+validation/learning/CHARITH-Studies.csv,228,A neural m⁶A/YTHDF pathway is required for learning and memory in *Drosophila*,33674589
+validation/learning/CHARITH-Studies.csv,229,CREB repressor in mushroom body enhances *Drosophila* LTM formation,unknown
+validation/learning/Evidence.csv,11,Hydroxyurea-induced partial mushroom body ablation does not affect acquisition and retention of olfactory differential conditioning in honeybees.,12382262
+validation/learning/Evidence.csv,23,Punishment prediction by dopaminergic neurons in Drosophila.,16271874
+validation/learning/Evidence.csv,24,Drosophila dorsal paired medial neurons provide a general mechanism for memory consolidation.,16890528
+validation/learning/Evidence.csv,27,Light-induced activation of distinct modulatory neurons triggers appetitive or aversive learning in Drosophila larvae.,16950113
+validation/learning/Evidence.csv,28,Olfactory conditioning of proboscis activity in Drosophila melanogaster.,16964495
+validation/learning/Evidence.csv,30,Function of the Drosophila CPEB protein Orb2 in long-term courtship memory.,17965711
+validation/learning/Evidence.csv,34,Increased dopaminergic signaling impairs aversive olfactory memory retention in Drosophila.,18342622
+validation/learning/Evidence.csv,41,Specific retention of the protostome-specific PsGEF may parallel with the evolution of mushroom bodies in insect and lophotrochozoan brains.,19422675
+validation/learning/Evidence.csv,51,Epigenetic regulation of learning and memory by Drosophila EHMT/G9a.,21245904
+validation/learning/Evidence.csv,54,Cellular site and molecular mode of synapsin action in associative learning.,21518740
+validation/learning/Evidence.csv,62,Gamma neurons mediate dopaminergic input during aversive olfactory memory formation in Drosophila.,22425153
+validation/learning/Evidence.csv,68,"Drosophila rugose is a functional homolog of mammalian Neurobeachin and affects synaptic architecture, brain morphology, and associative learning.",23100440
+validation/learning/Evidence.csv,73,Drosophila ORB protein in two mushroom body output neurons is necessary for long-term memory formation.,23610406
+validation/learning/Evidence.csv,74,KCNQ channels regulate age-related memory impairment.,23638087
+validation/learning/Evidence.csv,79,Imaging a population code for odor identity in the Drosophila mushroom body.,23785169
+validation/learning/Evidence.csv,89,Dopaminergic modulation of cAMP drives nonlinear plasticity across the Drosophila mushroom body lobes.,24684937
+validation/learning/Evidence.csv,90,Multiple redundant medulla projection neurons mediate color vision in Drosophila.,24766346
+validation/learning/Evidence.csv,91,Octopamine indirectly affects proboscis extension response habituation in Drosophila melanogaster by controlling sucrose responsiveness.,24819202
+validation/learning/Evidence.csv,100,A single pair of neurons links sleep to memory consolidation in Drosophila melanogaster.,25564731
+validation/learning/Evidence.csv,103,Delayed dopamine signaling of energy level builds appetitive long-term memory in Drosophila.,25704807
+validation/learning/Evidence.csv,109,Neurons forming optic glomeruli compute figure-ground discriminations in Drosophila.,25972183
+validation/learning/Evidence.csv,118,Four Individually Identified Paired Dopamine Neurons Signal Reward in Larval Drosophila.,26877086
+validation/learning/Evidence.csv,120,Transgenerational influence of sensorimotor training on offspring behavior and its neural basis in Drosophila.,27044678
+validation/learning/Evidence.csv,132,Olfactory learning without the mushroom bodies: Spiking neural network models of the honeybee lateral antennal lobe tract reveal its capacities in odour memory tasks of varied complexities.,28640825
+validation/learning/Evidence.csv,133,The Drosophila melanogaster tribbles pseudokinase is necessary for proper memory formation.,28669782
+validation/learning/Evidence.csv,134,Trace Conditioning in Drosophila Induces Associative Plasticity in Mushroom Body Kenyon Cells and Dopaminergic Neurons.,28676744
+validation/learning/Evidence.csv,135,Drosophila mutants lacking octopamine exhibit impairment in aversive olfactory associative learning.,28715094
+validation/learning/Evidence.csv,137,Behavioral Sensitization to the Disinhibition Effect of Ethanol Requires the Dopamine/Ecdysone Receptor in Drosophila .,28824387
+validation/learning/Evidence.csv,140,Cyclic AMP-dependent plasticity underlies rapid changes in odor coding associated with reward learning.,29284750
+validation/learning/Evidence.csv,146,The interruptive effect of electric shock on odor response requires mushroom bodies in Drosophila melanogaster.,29808570
+validation/learning/Evidence.csv,148,The Drosophila Receptor Tyrosine Kinase Alk Constrains Long-Term Memory Formation.,30030398
+validation/learning/Evidence.csv,162,Selective suppression and recall of long-term memories in Drosophila.,31454345
+validation/learning/Evidence.csv,163,Long-term memory is formed immediately without the need for protein synthesis-dependent consolidation in Drosophila.,31591396
+validation/learning/Evidence.csv,182,Identification of FoxP circuits involved in locomotion and object fixation in Drosophila .,33321059
+validation/learning/Evidence.csv,207,"Dual roles of dopaminergic pathways in olfactory learning and memory in the oriental fruit fly, Bactrocera dorsalis.",38582589
+validation/learning/Evidence.csv,221,Long-term social memory of mate copying in Drosophila melanogaster is localized in mushroom bodies.,39939402
+validation/learning/Evidence.csv,232,A pair of interneurons that confer positive real-time valence to sweet sensation in Drosophila.,41616771
+validation/learning/Evidence.csv,238,Selective octopaminergic tuning of mushroom body circuits during memory formation.,41980099
+validation/learning/Evidence.csv,268,"Conditioned visual flight orientation in Drosophila: dependence on age, practice, and diet.",10456076
+validation/learning/Evidence.csv,270,Mushroom body ablation impairs short-term memory and long-term memory of courtship conditioning in Drosophila melanogaster.,10624959
+validation/learning/Evidence.csv,280,The amnesiac gene product is expressed in two neurons in the Drosophila brain that are critical for memory.,11114336
+validation/learning/Evidence.csv,286,Drosophila fasciclinII is required for the formation of odor memories and for normal sensitivity to alcohol.,11440718
+validation/learning/Evidence.csv,327,"A clock gene, period, plays a key role in long-term memory formation in Drosophila.",15522971
+validation/learning/Evidence.csv,328,The S6KII (rsk) gene of Drosophila melanogaster differentially affects an operant and a classical learning task.,15525759
+validation/learning/Evidence.csv,330,Odorant-specific requirements for arrestin function in Drosophila olfaction.,15627264
+validation/learning/Evidence.csv,331,Partial unilateral lesions of the mushroom bodies affect olfactory learning in honeybees Apis mellifera L.,15673446
+validation/learning/Evidence.csv,334,Two functional but noncomplementing Drosophila tyrosine decarboxylase genes: distinct roles for neural tyramine and octopamine in female fertility.,15691831
+validation/learning/Evidence.csv,339,NMDA receptors mediate olfactory learning and memory in Drosophila.,15823532
+validation/learning/Evidence.csv,366,Presynaptic plasticity and associative learning are impaired in a Drosophila presenilin null mutant.,17562530
+validation/learning/Evidence.csv,369,The AKAP Yu is required for olfactory long-term memory formation in Drosophila.,17690248
+validation/learning/Evidence.csv,378,Serotonin is necessary for place memory in Drosophila.,18385379
+validation/learning/Evidence.csv,391,Protein kinase A inhibits a consolidated form of memory in Drosophila.,19075226
+validation/learning/Evidence.csv,392,ben Functions with scamp during synaptic transmission and long-term memory formation in Drosophila.,19144841
+validation/learning/Evidence.csv,404,Shared visual attention and memory systems in the Drosophila brain.,19543525
+validation/learning/Evidence.csv,410,Associative conditioning tunes transient dynamics of early olfactory processing.,19692594
+validation/learning/Evidence.csv,413,Suppressor of Hairless is required for long-term memory formation in Drosophila.,19863271
+validation/learning/Evidence.csv,414,Sleep deprivation specifically impairs short-term olfactory memory in Drosophila.,19928381
+validation/learning/Evidence.csv,423,Parallel processing of olfactory memories in Drosophila.,20224292
+validation/learning/Evidence.csv,425,The Drosophila gene RanBPM functions in the mushroom body to regulate larval behavior.,20498842
+validation/learning/Evidence.csv,432,Drosophila PQBP1 regulates learning acquisition at projection neurons in aversive olfactory conditioning.,20962230
+validation/learning/Evidence.csv,439,Fatty-acid binding proteins modulate sleep and enhance long-term memory consolidation in Drosophila.,21298037
+validation/learning/Evidence.csv,444,Visual place learning in Drosophila melanogaster.,21654803
+validation/learning/Evidence.csv,446,Serotonin receptor activity is necessary for olfactory learning and memory in Drosophila melanogaster.,21749913
+validation/learning/Evidence.csv,456,G(o) activation is required for both appetitive and aversive memory acquisition in Drosophila.,22190729
+validation/learning/Evidence.csv,461,"Mutations in the Drosophila insulin receptor substrate, CHICO, impair olfactory associative learning.",22342328
+validation/learning/Evidence.csv,466,The role of octopamine and tyramine in Drosophila larval locomotion.,22627970
+validation/learning/Evidence.csv,470,The visual orientation memory of Drosophila requires Foraging (PKG) upstream of Ignorant (RSK2) in ring neurons of the central complex.,22815538
+validation/learning/Evidence.csv,476,A permissive role of mushroom body α/β core neurons in long-term memory consolidation in Drosophila.,23063437
+validation/learning/Evidence.csv,483,"Dopaminergic neurons encode a distributed, asymmetric representation of temperature in Drosophila.",23365252
+validation/learning/Evidence.csv,510,The neuronal and molecular basis of quinine-dependent bitter taste signaling in Drosophila larvae.,24478653
+validation/learning/Evidence.csv,528,Epigenetic control of learning and memory in Drosophila by Tip60 HAT action.,25326235
+validation/learning/Evidence.csv,531,Secretory Carrier Membrane Protein (SCAMP) deficiency influences behavior of adult flies.,25478561
+validation/learning/Evidence.csv,539,Synaptic Orb2A Bridges Memory Acquisition and Late Memory Consolidation in Drosophila.,26095367
+validation/learning/Evidence.csv,543,Propagation of Homeostatic Sleep Signals by Segregated Synaptic Microcircuits of the Drosophila Mushroom Body.,26455303
+validation/learning/Evidence.csv,544,Neural substrate for higher-order learning in an insect: Mushroom bodies are necessary for configural discriminations.,26460021
+validation/learning/Evidence.csv,553,DISC1 causes associative memory and neurodevelopmental defects in fruit flies.,26976042
+validation/learning/Evidence.csv,554,Cell-Type-Specific Transcriptome Analysis in the Drosophila Mushroom Body Reveals Memory-Related Changes in Gene Expression.,27160913
+validation/learning/Evidence.csv,576,Interference of the complex between NCS-1 and Ric8a with phenothiazines regulates synaptic function and is an approach for fragile X syndrome.,28119500
+validation/learning/Evidence.csv,590,Age- and Wavelength-Dependency of Drosophila Larval Phototaxis and Behavioral Responses to Natural Lighting Conditions.,28473759
+validation/learning/Evidence.csv,592,Upregulated energy metabolism in the Drosophila mushroom body is the trigger for long-term memory.,28580949
+validation/learning/Evidence.csv,604,The mushroom body D1 dopamine receptor controls innate courtship drive.,28902472
+validation/learning/Evidence.csv,606,Hormonal Signaling Cascade during an Early-Adult Critical Period Required for Courtship Memory Retention in Drosophila.,28918947
+validation/learning/Evidence.csv,616,Dunce Phosphodiesterase Acts as a Checkpoint for Drosophila Long-Term Memory in a Pair of Serotonergic Neurons.,29673482
+validation/learning/Evidence.csv,623,Amnesiac Is Required in the Adult Mushroom Body for Memory Formation.,30201766
+validation/learning/Queue.csv,11,Hydroxyurea-induced partial mushroom body ablation does not affect acquisition and retention of olfactory differential conditioning in honeybees.,12382262
+validation/learning/Queue.csv,23,Punishment prediction by dopaminergic neurons in Drosophila.,16271874
+validation/learning/Queue.csv,24,Drosophila dorsal paired medial neurons provide a general mechanism for memory consolidation.,16890528
+validation/learning/Queue.csv,27,Light-induced activation of distinct modulatory neurons triggers appetitive or aversive learning in Drosophila larvae.,16950113
+validation/learning/Queue.csv,28,Olfactory conditioning of proboscis activity in Drosophila melanogaster.,16964495
+validation/learning/Queue.csv,30,Function of the Drosophila CPEB protein Orb2 in long-term courtship memory.,17965711
+validation/learning/Queue.csv,34,Increased dopaminergic signaling impairs aversive olfactory memory retention in Drosophila.,18342622
+validation/learning/Queue.csv,41,Specific retention of the protostome-specific PsGEF may parallel with the evolution of mushroom bodies in insect and lophotrochozoan brains.,19422675
+validation/learning/Queue.csv,51,Epigenetic regulation of learning and memory by Drosophila EHMT/G9a.,21245904
+validation/learning/Queue.csv,62,Gamma neurons mediate dopaminergic input during aversive olfactory memory formation in Drosophila.,22425153
+validation/learning/Queue.csv,68,"Drosophila rugose is a functional homolog of mammalian Neurobeachin and affects synaptic architecture, brain morphology, and associative learning.",23100440
+validation/learning/Queue.csv,73,Drosophila ORB protein in two mushroom body output neurons is necessary for long-term memory formation.,23610406
+validation/learning/Queue.csv,79,Imaging a population code for odor identity in the Drosophila mushroom body.,23785169
+validation/learning/Queue.csv,89,Dopaminergic modulation of cAMP drives nonlinear plasticity across the Drosophila mushroom body lobes.,24684937
+validation/learning/Queue.csv,90,Multiple redundant medulla projection neurons mediate color vision in Drosophila.,24766346
+validation/learning/Queue.csv,91,Octopamine indirectly affects proboscis extension response habituation in Drosophila melanogaster by controlling sucrose responsiveness.,24819202
+validation/learning/Queue.csv,100,A single pair of neurons links sleep to memory consolidation in Drosophila melanogaster.,25564731
+validation/learning/Queue.csv,103,Delayed dopamine signaling of energy level builds appetitive long-term memory in Drosophila.,25704807
+validation/learning/Queue.csv,109,Neurons forming optic glomeruli compute figure-ground discriminations in Drosophila.,25972183
+validation/learning/Queue.csv,118,Four Individually Identified Paired Dopamine Neurons Signal Reward in Larval Drosophila.,26877086
+validation/learning/Queue.csv,120,Transgenerational influence of sensorimotor training on offspring behavior and its neural basis in Drosophila.,27044678
+validation/learning/Queue.csv,132,Olfactory learning without the mushroom bodies: Spiking neural network models of the honeybee lateral antennal lobe tract reveal its capacities in odour memory tasks of varied complexities.,28640825
+validation/learning/Queue.csv,133,The Drosophila melanogaster tribbles pseudokinase is necessary for proper memory formation.,28669782
+validation/learning/Queue.csv,134,Trace Conditioning in Drosophila Induces Associative Plasticity in Mushroom Body Kenyon Cells and Dopaminergic Neurons.,28676744
+validation/learning/Queue.csv,135,Drosophila mutants lacking octopamine exhibit impairment in aversive olfactory associative learning.,28715094
+validation/learning/Queue.csv,137,Behavioral Sensitization to the Disinhibition Effect of Ethanol Requires the Dopamine/Ecdysone Receptor in Drosophila .,28824387
+validation/learning/Queue.csv,146,The interruptive effect of electric shock on odor response requires mushroom bodies in Drosophila melanogaster.,29808570
+validation/learning/Queue.csv,148,The Drosophila Receptor Tyrosine Kinase Alk Constrains Long-Term Memory Formation.,30030398
+validation/learning/Queue.csv,162,Selective suppression and recall of long-term memories in Drosophila.,31454345
+validation/learning/Queue.csv,163,Long-term memory is formed immediately without the need for protein synthesis-dependent consolidation in Drosophila.,31591396
+validation/learning/Queue.csv,182,Identification of FoxP circuits involved in locomotion and object fixation in Drosophila .,33321059
+validation/learning/Queue.csv,207,"Dual roles of dopaminergic pathways in olfactory learning and memory in the oriental fruit fly, Bactrocera dorsalis.",38582589
+validation/learning/Queue.csv,221,Long-term social memory of mate copying in Drosophila melanogaster is localized in mushroom bodies.,39939402
+validation/learning/Queue.csv,232,A pair of interneurons that confer positive real-time valence to sweet sensation in Drosophila.,41616771
+validation/learning/Queue.csv,238,Selective octopaminergic tuning of mushroom body circuits during memory formation.,41980099
+validation/learning/Queue.csv,268,"Conditioned visual flight orientation in Drosophila: dependence on age, practice, and diet.",10456076
+validation/learning/Queue.csv,270,Mushroom body ablation impairs short-term memory and long-term memory of courtship conditioning in Drosophila melanogaster.,10624959
+validation/learning/Queue.csv,280,The amnesiac gene product is expressed in two neurons in the Drosophila brain that are critical for memory.,11114336
+validation/learning/Queue.csv,286,Drosophila fasciclinII is required for the formation of odor memories and for normal sensitivity to alcohol.,11440718
+validation/learning/Queue.csv,327,"A clock gene, period, plays a key role in long-term memory formation in Drosophila.",15522971
+validation/learning/Queue.csv,328,The S6KII (rsk) gene of Drosophila melanogaster differentially affects an operant and a classical learning task.,15525759
+validation/learning/Queue.csv,330,Odorant-specific requirements for arrestin function in Drosophila olfaction.,15627264
+validation/learning/Queue.csv,331,Partial unilateral lesions of the mushroom bodies affect olfactory learning in honeybees Apis mellifera L.,15673446
+validation/learning/Queue.csv,334,Two functional but noncomplementing Drosophila tyrosine decarboxylase genes: distinct roles for neural tyramine and octopamine in female fertility.,15691831
+validation/learning/Queue.csv,339,NMDA receptors mediate olfactory learning and memory in Drosophila.,15823532
+validation/learning/Queue.csv,366,Presynaptic plasticity and associative learning are impaired in a Drosophila presenilin null mutant.,17562530
+validation/learning/Queue.csv,369,The AKAP Yu is required for olfactory long-term memory formation in Drosophila.,17690248
+validation/learning/Queue.csv,378,Serotonin is necessary for place memory in Drosophila.,18385379
+validation/learning/Queue.csv,391,Protein kinase A inhibits a consolidated form of memory in Drosophila.,19075226
+validation/learning/Queue.csv,392,ben Functions with scamp during synaptic transmission and long-term memory formation in Drosophila.,19144841
+validation/learning/Queue.csv,404,Shared visual attention and memory systems in the Drosophila brain.,19543525
+validation/learning/Queue.csv,413,Suppressor of Hairless is required for long-term memory formation in Drosophila.,19863271
+validation/learning/Queue.csv,414,Sleep deprivation specifically impairs short-term olfactory memory in Drosophila.,19928381
+validation/learning/Queue.csv,423,Parallel processing of olfactory memories in Drosophila.,20224292
+validation/learning/Queue.csv,425,The Drosophila gene RanBPM functions in the mushroom body to regulate larval behavior.,20498842
+validation/learning/Queue.csv,432,Drosophila PQBP1 regulates learning acquisition at projection neurons in aversive olfactory conditioning.,20962230
+validation/learning/Queue.csv,439,Fatty-acid binding proteins modulate sleep and enhance long-term memory consolidation in Drosophila.,21298037
+validation/learning/Queue.csv,444,Visual place learning in Drosophila melanogaster.,21654803
+validation/learning/Queue.csv,446,Serotonin receptor activity is necessary for olfactory learning and memory in Drosophila melanogaster.,21749913
+validation/learning/Queue.csv,456,G(o) activation is required for both appetitive and aversive memory acquisition in Drosophila.,22190729
+validation/learning/Queue.csv,461,"Mutations in the Drosophila insulin receptor substrate, CHICO, impair olfactory associative learning.",22342328
+validation/learning/Queue.csv,466,The role of octopamine and tyramine in Drosophila larval locomotion.,22627970
+validation/learning/Queue.csv,470,The visual orientation memory of Drosophila requires Foraging (PKG) upstream of Ignorant (RSK2) in ring neurons of the central complex.,22815538
+validation/learning/Queue.csv,476,A permissive role of mushroom body α/β core neurons in long-term memory consolidation in Drosophila.,23063437
+validation/learning/Queue.csv,483,"Dopaminergic neurons encode a distributed, asymmetric representation of temperature in Drosophila.",23365252
+validation/learning/Queue.csv,510,The neuronal and molecular basis of quinine-dependent bitter taste signaling in Drosophila larvae.,24478653
+validation/learning/Queue.csv,528,Epigenetic control of learning and memory in Drosophila by Tip60 HAT action.,25326235
+validation/learning/Queue.csv,539,Synaptic Orb2A Bridges Memory Acquisition and Late Memory Consolidation in Drosophila.,26095367
+validation/learning/Queue.csv,543,Propagation of Homeostatic Sleep Signals by Segregated Synaptic Microcircuits of the Drosophila Mushroom Body.,26455303
+validation/learning/Queue.csv,544,Neural substrate for higher-order learning in an insect: Mushroom bodies are necessary for configural discriminations.,26460021
+validation/learning/Queue.csv,553,DISC1 causes associative memory and neurodevelopmental defects in fruit flies.,26976042
+validation/learning/Queue.csv,554,Cell-Type-Specific Transcriptome Analysis in the Drosophila Mushroom Body Reveals Memory-Related Changes in Gene Expression.,27160913
+validation/learning/Queue.csv,590,Age- and Wavelength-Dependency of Drosophila Larval Phototaxis and Behavioral Responses to Natural Lighting Conditions.,28473759
+validation/learning/Queue.csv,592,Upregulated energy metabolism in the Drosophila mushroom body is the trigger for long-term memory.,28580949
+validation/learning/Queue.csv,604,The mushroom body D1 dopamine receptor controls innate courtship drive.,28902472
+validation/learning/Queue.csv,606,Hormonal Signaling Cascade during an Early-Adult Critical Period Required for Courtship Memory Retention in Drosophila.,28918947
+validation/learning/Queue.csv,616,Dunce Phosphodiesterase Acts as a Checkpoint for Drosophila Long-Term Memory in a Pair of Serotonergic Neurons.,29673482
+validation/learning/Queue.csv,623,Amnesiac Is Required in the Adult Mushroom Body for Memory Formation.,30201766
+validation/learning/Queue.csv,630,Inverse Control of Turning Behavior by Dopamine D1 Receptor Signaling in Columnar and Ring Neurons of the Central Complex in Drosophila.,30713106
+validation/learning/Queue.csv,645,A neural mechanism for deprivation state-specific expression of relevant memories in Drosophila.,31659341
+validation/learning/Queue.csv,670,Rac1 Impairs Forgetting-Induced Cellular Plasticity in Mushroom Body Output Neurons.,33061890
+validation/learning/Queue.csv,684,Drosophila Graf regulates mushroom body β-axon extension and olfactory long-term memory.,33892766
+validation/learning/Queue.csv,686,Associative Learning Requires Neurofibromin to Modulate GABAergic Inputs to Drosophila Mushroom Bodies.,33972401
+validation/learning/Queue.csv,687,"The Drosophila ortholog of the schizophrenia-associated CACNA1A and CACNA1B voltage-gated calcium channels regulate memory, sleep and circadian rhythms.",34015490
+validation/learning/Queue.csv,688,Associative learning in larval and adult Drosophila is impaired by the dopamine-synthesis inhibitor 3-Iodo-L-tyrosine.,34106227
+validation/learning/Queue.csv,692,Rest Is Required to Learn an Appetitively-Reinforced Operant Task in Drosophila.,34220464
+validation/learning/Queue.csv,706,Consolidation and maintenance of long-term memory involve dual functions of the developmental regulator Apterous in clock neurons and mushroom bodies in the Drosophila brain.,34860826
+validation/learning/Queue.csv,710,Pairing-Dependent Plasticity in a Dissected Fly Brain Is Input-Specific and Requires Synaptic CaMKII Enrichment and Nighttime Sleep.,35474278
+validation/learning/Queue.csv,732,Neural circuit mechanisms linking courtship and reward in Drosophila males.,37160122
+validation/learning/Queue.csv,737,The ortholog of human ssDNA-binding protein SSBP3 influences neurodevelopment and autism-like behaviors in Drosophila melanogaster.,37486945
+validation/learning/Queue.csv,739,A subset of cholinergic mushroom body neurons blocks long-term memory formation in Drosophila.,37590142
+validation/learning/Queue.csv,742,Mate copying requires the coincidence detector Rutabaga in the mushroom bodies of Drosophila melanogaster.,37694137
+validation/learning/Queue.csv,745,Cyclic nucleotide-induced bidirectional long-term synaptic plasticity in Drosophila mushroom body.,37808762
+validation/learning/Queue.csv,753,IR76b-expressing neurons in Drosophila melanogaster are necessary for associative reward learning of an amino acid mixture.,38351746
+validation/learning/Queue.csv,755,Cyclic nucleotide-induced bidirectional long-term synaptic plasticity in Drosophila mushroom body.,38488688
+validation/learning/Queue.csv,757,Choline Metabolites Reverse Differentially the Habituation Deficit and Elevated Memory of Tau Null Drosophila.,38727282
+validation/learning/Queue.csv,801,From perception to valence: a pair of interneurons that assign positive valence to sweet sensation in Drosophila.,41279519
+validation/learning/Queue.csv,825,Nighttime sleep promotes mechanosensory habituation in Drosophila.,42094557
+validation/learning/Queue.csv,859,"Clock misalignment, not structural loss, underlies memory impairment following disruption of the mushroom body.",43057231
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,3,Input density tunes Kenyon cell sensory responses in the Drosophila mushroom body.,37348501
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,4,Input density tunes Kenyon cell sensory responses in the Drosophila mushroom body.,37348501
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,5,Multiple memory traces for olfactory reward learning in Drosophila.,17928455
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,8,Drosophila larvae establish appetitive olfactory memories via mushroom body neurons of embryonic origin.,20702697
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,9,"Sparse, decorrelated odor coding in the mushroom body enhances learned odor discrimination.",24561998
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,10,Heterosynaptic Plasticity Underlies Aversive Olfactory Learning in Drosophila.,26637800
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,11,Reversal learning in Drosophila larvae.,31615854
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,13,Rewarding Capacity of Optogenetically Activating a Giant GABAergic Central-Brain Interneuron in Larval Drosophila.,37734947
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,42,Prediction error drives associative learning and conditioned behavior in a spiking model of Drosophila larva.,38292165
+validation/reports/CHARITH-Adaptive-Learning-Evidence.csv,43,Minimal circuit motifs for second-order conditioning in the insect mushroom body.,38269060
+validation/reports/CHARITH-Evidence-29.csv,9,BMP integration and transcription onset,https://doi.org/10.1016/j.cub.2026.04.064
+validation/reports/CHARITH-Evidence-29.csv,18,Anomalous diffusion and branching,?
+validation/reports/CHARITH-Evidence-29.csv,25,Spiking prediction-error model,https://doi.org/10.1016/j.isci.2023.108640
+validation/reports/CHARITH-Evidence-29.csv,27,Expectation-based dynamic foraging,?
+validation/reports/CHARITH-Evidence-29.csv,94,Fly connectome model of spontaneous activity,?
+validation/reports/CHARITH-Evidence-29.csv,117,Geometric basis of epithelial convergent extension,10.7554/eLife.95521
+validation/reports/CHARITH-Evidence-29.csv,123,Tensile and shear effects on adhesion,10.1038/s41467-018-07448-8
+validation/reports/CHARITH-Evidence-29.csv,128,Eichler larval mushroom body,10.1038/nature23455
+validation/reports/CHARITH-Evidence-29.csv,131,Programmable mushroom body model,Unconfirmed
+validation/reports/CHARITH-Evidence-29.csv,132,Presynaptic compensation in fly mushroom body,10.7554/eLife.52278
+validation/reports/CHARITH-Evidence-29.csv,139,Time inference from fixed embryos,10.1038/s41467-025-61907-7
+validation/reports/CHARITH-Evidence-29.csv,144,Larval and adult fly network comparison,10.1162/netn.a.26
+validation/reports/CHARITH-Evidence-29.csv,150,Heterogeneous dopamine signaling model,10.1371/journal.pcbi.1009205
+validation/reports/CHARITH-Evidence-29.csv,151,Spatial limits on random learning circuit wiring,10.1016/j.cub.2025.05.062
+validation/reports/CHARITH-Evidence-29.csv,152,Pair1 postmitotic synapse regulation,10.1016/j.cub.2022.04.025
+validation/reports/CHARITH-Evidence-29.csv,153,Structured sampling of olfactory inputs,10.1016/j.cub.2022.06.031
+validation/reports/CHARITH-Evidence-29.csv,154,Larval feeding connectome,10.7554/eLife.40247
+validation/reports/CHARITH-Evidence-29.csv,155,Generative replay and long-term fly memory,Unconfirmed
+validation/reports/CHARITH-Evidence-29.csv,156,Sensory dependence of mushroom body inputs,10.1016/j.cub.2022.07.055
+validation/reports/CHARITH-Evidence-29.csv,157,Structured connectivity across multiple mushroom bodies,Unconfirmed
+validation/reports/CHARITH-Evidence-29.csv,158,"Projection neuron bias, odor responses and learning",Unconfirmed
+validation/reports/CHARITH-Evidence-30.csv,9,BMP integration and transcription onset,https://doi.org/10.1016/j.cub.2026.04.064
+validation/reports/CHARITH-Evidence-30.csv,18,Anomalous diffusion and branching,?
+validation/reports/CHARITH-Evidence-30.csv,25,Spiking prediction-error model,https://doi.org/10.1016/j.isci.2023.108640
+validation/reports/CHARITH-Evidence-30.csv,27,Expectation-based dynamic foraging,?
+validation/reports/CHARITH-Evidence-30.csv,94,Fly connectome model of spontaneous activity,?
+validation/reports/CHARITH-Evidence-30.csv,117,Geometric basis of epithelial convergent extension,10.7554/eLife.95521
+validation/reports/CHARITH-Evidence-30.csv,123,Tensile and shear effects on adhesion,10.1038/s41467-018-07448-8
+validation/reports/CHARITH-Evidence-30.csv,128,Eichler larval mushroom body,10.1038/nature23455
+validation/reports/CHARITH-Evidence-30.csv,131,Programmable mushroom body model,Unconfirmed
+validation/reports/CHARITH-Evidence-30.csv,132,Presynaptic compensation in fly mushroom body,10.7554/eLife.52278
+validation/reports/CHARITH-Evidence-30.csv,139,Time inference from fixed embryos,10.1038/s41467-025-61907-7
+validation/reports/CHARITH-Evidence-30.csv,144,Larval and adult fly network comparison,10.1162/netn.a.26
+validation/reports/CHARITH-Evidence-30.csv,150,Heterogeneous dopamine signaling model,10.1371/journal.pcbi.1009205
+validation/reports/CHARITH-Evidence-30.csv,151,Spatial limits on random learning circuit wiring,10.1016/j.cub.2025.05.062
+validation/reports/CHARITH-Evidence-30.csv,152,Pair1 postmitotic synapse regulation,10.1016/j.cub.2022.04.025
+validation/reports/CHARITH-Evidence-30.csv,153,Structured sampling of olfactory inputs,10.1016/j.cub.2022.06.031
+validation/reports/CHARITH-Evidence-30.csv,154,Larval feeding connectome,10.7554/eLife.40247
+validation/reports/CHARITH-Evidence-30.csv,155,Generative replay and long-term fly memory,Unconfirmed
+validation/reports/CHARITH-Evidence-30.csv,156,Sensory dependence of mushroom body inputs,10.1016/j.cub.2022.07.055
+validation/reports/CHARITH-Evidence-30.csv,157,Structured connectivity across multiple mushroom bodies,Unconfirmed
+validation/reports/CHARITH-Evidence-30.csv,158,"Projection neuron bias, odor responses and learning",Unconfirmed
+validation/reports/CHARITH-Evidence-30.csv,163,Input density tunes Kenyon cell sensory responses (Ahmed et al.),10.1016/j.cub.2023.05.064
+validation/reports/CHARITH-Evidence-30.csv,164,Connectivity patterns that shape olfactory representation in a mushroom body network model (Zavitz et al.),Unconfirmed
+validation/reports/CHARITH-Evidence-30.csv,165,Lateral axonal modulation and stimulus specificity,10.1016/j.cub.2022.09.007
+validation/reports/CHARITH-Evidence-30.csv,166,Octopaminergic modulation of larval odor discrimination,10.1101/lm.052159.120
+validation/reports/CHARITH-Evidence-30.csv,168,Effects of stochastic coding on olfactory discrimination,10.1371/journal.pbio.3002206
+validation/reports/CHARITH-Evidence-30.csv,169,Prior experience conditionally inhibits the expression of new learning,10.1016/j.cub.2021.05.056
+validation/reports/CHARITH-Four-Rounds.csv,9,BMP integration and transcription onset,https://doi.org/10.1016/j.cub.2026.04.064
+validation/reports/CHARITH-Four-Rounds.csv,18,Anomalous diffusion and branching,?
+validation/reports/CHARITH-Four-Rounds.csv,25,Spiking prediction-error model,https://doi.org/10.1016/j.isci.2023.108640
+validation/reports/CHARITH-Four-Rounds.csv,27,Expectation-based dynamic foraging,?
