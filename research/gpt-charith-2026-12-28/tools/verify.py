@@ -87,5 +87,32 @@ def verify():
     require(len(rows("validation/reports/CHARITH-Log-29.csv")) == 186, "search log")
     print("Verified 162 records through Round 29, including 60 earlier rows, and 186 search queries")
 
+    current = rows("validation/reports/CHARITH-Evidence-30.csv")
+    queries = rows("validation/reports/CHARITH-Log-30.csv")
+    require(len(current) == 169 and current[:162] == table, "Round 30 evidence history")
+    require(all(len(t) == 18 and None not in t and None not in t.values() for t in current), "Round 30 schema")
+    require(all(t["Round"] == "30" for t in current[162:]), "Round 30 additions")
+    require(len(queries) == 209 and queries[:186] == rows("validation/reports/CHARITH-Log-29.csv"), "Round 30 query history")
+    require([(q["Round"], q["Key"]) for q in queries[186:]] == [("30", f"R30-{i}") for i in range(23)], "Round 30 query IDs")
+    dois = [r["bioRxiv record reviewed"].split("/content/")[1].split("v")[0]
+            for r in current if "biorxiv.org/content/" in r["bioRxiv record reviewed"]]
+    require(len(dois) == len(set(dois)) == 164, "Round 30 preprints")
+    hits = " ".join(q["Raw DOI hits including noise and references"] for q in queries[186:]).split()
+    require(set(dois[-7:]) <= set(hits), "Round 30 DOI coverage")
+    print("Verified 169 cumulative evidence records, 209 queries and seven Round 30 additions")
+
+    from decimal import Decimal
+    from statistics import median
+    pairs = rows("validation/Round-30-odor-comparison.csv")
+    require([int(r["Table S3 sample"]) for r in pairs] == list(range(1, 20)), "Table S3 sample order")
+    for odor, cells in (("Farnesol", 9904), ("Pyrrolidine", 9799)):
+        require(sum(int(r[odor + " cells"]) for r in pairs) == cells, odor + " cell total")
+        require(all(Decimal(r[odor + " responders (%)"]) + Decimal(r[odor + " non-responders (%)"]) == 100
+                    for r in pairs), odor + " percentages")
+    diffs = [Decimal(r["Pyrrolidine responders (%)"]) - Decimal(r["Farnesol responders (%)"]) for r in pairs]
+    require(diffs == [Decimal(r["Pyrrolidine minus farnesol (percentage points)"]) for r in pairs], "Table S3 differences")
+    require(sum(d > 0 for d in diffs) == 17 and median(diffs) == Decimal("9.6"), "Table S3 comparison")
+    print("Verified the Round 30 paired calculation for all 19 Table S3 samples")
+
 if __name__ == "__main__":
     verify()

@@ -11,7 +11,13 @@ The strongest local example here connects motor firing to muscle current. The ev
 
 **[Start at the original assignment and follow the research chronologically](history/README.md)**
 
-## Latest review · 29 December 2026 · Round 29
+## Latest review · 29 December 2026 · Round 30
+
+**What does a model need to get right between neural wiring and learned behavior?** A comparison of two odors reversed the predicted order of neural recruitment in 17 of 19 imaging samples. This round separates sensory responses, discrimination, reinforcement and recall.
+
+[Revised GPT verdict and resource links](validation/ROUND-30.md) · [Seven-paper report](validation/reports/CHARITH-Review-30.md) · [169 evidence records](validation/reports/CHARITH-Evidence-30.csv) · [209 logged searches](validation/reports/CHARITH-Log-30.csv) · [19 samples](validation/Round-30-odor-comparison.csv)
+
+## Earlier on 29 December · Round 29
 
 [GPT update](validation/ROUND-29.md) · [Review](validation/reports/CHARITH-Review-29.md) · [162 records](validation/reports/CHARITH-Evidence-29.csv) · [186 searches](validation/reports/CHARITH-Log-29.csv)
 

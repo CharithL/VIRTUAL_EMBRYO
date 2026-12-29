@@ -4,9 +4,11 @@
 
 ## Research journey · 26–29 December 2026
 
-[Follow the 27 stages from the first assignment through Round 29](research/gpt-charith-2026-12-28/JOURNEY.md). Each stage links to the papers and data that shaped the next question.
+[Follow the 30 stages from the first assignment through Round 30](research/gpt-charith-2026-12-28/JOURNEY.md). Each stage links to the papers and data that shaped the next question.
 
 [46 biological relationships](research/gpt-charith-2026-12-28/interfaces/CHARITH-Relationships.csv) · [PubMed search history](research/gpt-charith-2026-12-28/pubmed/README.md) · [48 models and programs](research/gpt-charith-2026-12-28/models/CHARITH-Virtual-Cell-Models-R2.csv) · [GPT research archive](research/gpt-charith-2026-12-28/README.md)
+
+[Round 30 GPT verdict](research/gpt-charith-2026-12-28/validation/ROUND-30.md) · [Seven-paper review](research/gpt-charith-2026-12-28/validation/reports/CHARITH-Review-30.md) · [169 evidence records](research/gpt-charith-2026-12-28/validation/reports/CHARITH-Evidence-30.csv) · [209 searches](research/gpt-charith-2026-12-28/validation/reports/CHARITH-Log-30.csv) · [19-sample comparison](research/gpt-charith-2026-12-28/validation/Round-30-odor-comparison.csv)
 
 [Round 29 GPT verdict](research/gpt-charith-2026-12-28/validation/ROUND-29.md) · [Research report](research/gpt-charith-2026-12-28/validation/reports/CHARITH-Review-29.md) · [162 evidence records](research/gpt-charith-2026-12-28/validation/reports/CHARITH-Evidence-29.csv) · [Search log](research/gpt-charith-2026-12-28/validation/reports/CHARITH-Log-29.csv)
 

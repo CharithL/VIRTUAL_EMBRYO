@@ -1,6 +1,6 @@
 # From model discovery to validation
 
-> [Later on 29 December · Round 29 findings and updated GPT verdict](ROUND-29.md)
+> [Round 30 · Revised verdict, papers, repositories and datasets](ROUND-30.md) · [Seven-paper report](reports/CHARITH-Review-30.md) · [Round 29 findings](ROUND-29.md)
 
 **GPT revised verdict · 28 December 2026** · [Research journey](../JOURNEY.md) · [Five assignments](HANDOFF.md)
 

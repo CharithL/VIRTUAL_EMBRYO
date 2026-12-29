@@ -1,7 +1,7 @@
 Path,Bytes,SHA256,Provenance,Source file
 FINDINGS.md,7586,9694ea5b6d37019792d62ff220e8e0d30f7290035c61df2dd820c1c94e01ccda,GPT handoff,
-JOURNEY.md,13883,3f6e51bb94730a3dcd792a05bdd3745ca453e8a000fa8f33100baeb6398e7797,GPT handoff,
-README.md,6063,267529ff4ea53edf1e50f6fbc030a86a33bdd6887862c64c5aea042ad625a938,GPT handoff,
+JOURNEY.md,16226,8e5de1a04e61f96e7843ed6da71ef50dd780f98152bad3b9ed0f69ece47121c0,GPT handoff,
+README.md,6697,7335c0281dbada5e1f5d1bf2bddeef7e16f75d93afe32f6f120fe59b037f1986,GPT handoff,
 history/README.md,4874,9d370d84ae581d936b9e84b78cbe84531c9e90ceeb54c70f325ffd18a5b7fb12,GPT handoff,
 history/initial-search-routes.csv,30254,9cd0032e7dba6b5f4632e4ed82bd81dda2a451de226378fe4d6a8be1d401d5c7,GPT handoff,
 history/original-185.csv,7948,b82adb2ad7f4c7a7e4548cbbe724f0fb6f1805a6b241b767168670117b98712c,GPT handoff,
@@ -66,18 +66,23 @@ pubmed/CHARITH-Round8.csv,1636419,269369efcbeee57de3712dc92c522006bca6fd3e0bd1cd
 pubmed/README.md,3292,f4e1d67777321537543fe88052084cb268b49ae6d68db93a24de5485afdb6689,GPT handoff,
 pubmed/round-3-parents.csv,43639,8822d7e9c1121230e9bf018953d375a57318d321012880758da91614c8e3e0bf,GPT handoff,
 pubmed/screen-crosswalk.csv,324460,ee4b3ae0f0e45c3c665e87ab9b45b9787959778e922e142321411fa499267b34,GPT handoff,
-tools/verify.py,5478,ea68304d96da997ffd75a4c34c6c41480de9ff5720d3f55fd08e6937a24afbb9,GPT handoff,
+tools/verify.py,7614,5b025ed6d5797879e19f26a99f37561be9ca8445b2fc3bd0cd31392aa06cb21a,GPT handoff,
 validation/HANDOFF.md,11079,c0fc44a0a42432b00c0182bde9c54692a69137247ea1ca1f576dce388475dcec,GPT handoff,
-validation/README.md,4987,85744d3c55ad1a86f15842a0842cd843b0d9f5fcd1b45cf2305746b47954a2e0,GPT handoff,
+validation/README.md,5074,9ceb7879ac8f2a080d8e5f456348414774cea4c3c0fa2dd8a61d129df117b2e5,GPT handoff,
 validation/ROUND-29.md,4175,43190213c9506212c2a95b64319adc15ca9adfaebd0e4e5e900ccec6ba0df08b,GPT handoff,
+validation/ROUND-30.md,9532,888917819feeb35524fe66566d64778cf1a7a3a5ad57d00ac3ea41b21c8e21f4,GPT handoff,
+validation/Round-30-odor-comparison.csv,859,c1d9c62319e82b6ce16f3f6f51a422da81e7a5130b61c0615295d00dde954056,GPT handoff,
 validation/Rounds-1-8.csv,39426,8294d19ae5fc2d7e109ff58b6c9b3a8b64dd86a80248ab2c922fc62ae48a8987,GPT handoff,
 validation/VERDICT-2026-12-29.md,9235,a0592f3e6b352c4171173a9f18996dfe187f18639aeec6bb2ac955673392a47a,GPT handoff,
 validation/reports/Additional-12.md,16969,80ab21e1cf7b7ef40125403df8557e0755e92439ec608f38ea3af7a8501398a5,Supplied research report,Pasted text(8).txt
 validation/reports/CHARITH-Evidence-29.csv,102756,89caf81d4718503e521a94703c5a056a8d818a2437e3dd4e7a18458999700057,Supplied research report,CHARITH-Evidence-29.csv
+validation/reports/CHARITH-Evidence-30.csv,107493,05688aab0ae499ebafb7f6b26930ad6dc63151acb65f95282be78c5fe5a565fd,Supplied research report,CHARITH-Evidence-30.csv
 validation/reports/CHARITH-Four-Rounds.csv,19668,96453aa433e52724f18c329a1e7796e53b85873c4d0b14d950a0f6a7495f2386,Supplied research report,CHARITH-Four-Rounds.csv
 validation/reports/CHARITH-Four-Rounds.md,7803,79385179098f0b8edea3020a99b570d8d779d79e7ec9243c76b94a38b197a988,Supplied research report,CHARITH-Four-Rounds.md
 validation/reports/CHARITH-Log-29.csv,41261,2d0224f2e64226638cb8b644c58182dab46dd6a323d1054fdd9bcfad59946bd0,Supplied research report,CHARITH-Log-29.csv
+validation/reports/CHARITH-Log-30.csv,47029,c5322af885a918f58e54666590d7661caff611856752999ecbbc7efd8508bfdb,Supplied research report,CHARITH-Log-30.csv
 validation/reports/CHARITH-Review-29.md,18853,7acad4602560f7a9cee3347f9b7f21c507c54f497e9f25c4d733855d61a5714a,Supplied research report,CHARITH-Review-29.md
+validation/reports/CHARITH-Review-30.md,5635,44f5d99efff26e8a3a25f871e706bb6507391ae1e70974098df98d1c52532870,GPT handoff,
 validation/reports/CHARITH-Rounds-5-6.csv,12616,aa8443cb2d18d6f8a072408956610381a5ef85b9943bcca06ee6610c2c7f114e,Supplied research report,CHARITH-Rounds-5-6.csv
 validation/reports/CHARITH-Rounds-5-6.md,9311,2fdfe424a99d3723421dc72246bcf63a74dfe428e22ab3da7b63ac7477d07212,Supplied research report,CHARITH-Rounds-5-6.md
 validation/reports/CHARITH-Rounds-7-8.csv,9645,79849105752a5ad22403dfb115598932ec6bbc878e63602e149a213d654ea78b,Supplied research report,CHARITH-Rounds-7-8.csv
