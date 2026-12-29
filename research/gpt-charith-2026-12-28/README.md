@@ -11,7 +11,13 @@ The strongest local example here connects motor firing to muscle current. The ev
 
 **[Start at the original assignment and follow the research chronologically](history/README.md)**
 
-## Latest review · 29 December 2026 · Adaptive learning
+## Latest review · 29 December 2026 · Learning during development
+
+[GPT verdict](validation/learning/CHARITH-Learning-Readiness.md) · [All reports and archives](validation/learning/README.md) · [Study matches](validation/learning/CHARITH-Study-Crosswalk.csv) · [Evidence addendum](validation/learning/CHARITH-Learning-Evidence-Addendum.csv)
+
+Zebrafish showed conditioned threat avoidance by five days after fertilization. The circuit tests used older larvae. The minimum developmental requirements remain open.
+
+## Earlier on 29 December · Adaptive learning
 
 [Revised GPT verdict](validation/ADAPTIVE-LEARNING.md) · [Review](validation/reports/CHARITH-Adaptive-Learning-Review.md) · [Evidence](validation/reports/CHARITH-Adaptive-Learning-Evidence.csv) · [Search log](validation/reports/CHARITH-Adaptive-Learning-Search-Log.csv) · [Saturation](validation/reports/CHARITH-Adaptive-Learning-Saturation.csv)
 

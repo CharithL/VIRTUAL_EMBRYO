@@ -1,0 +1,896 @@
+﻿Queue,PMID,Title,Status,Abstract SHA256
+1,10085351,Properties of conditioned abducens nerve responses in a highly reduced in vitro brain stem preparation from the turtle.,assessed,6c7b10ae7b6b7962740d4454cd38fcba9a38796f01ce1f3fe04aef3cc9768ebc
+2,10196106,Interactions between perinatal and neonatal associative learning defined by contiguous olfactory and tactile stimulation.,assessed,57f8b012a52ca3722142862938ebd46e51b9dbd10e11401f4936630b92cc5ac4
+3,10468642,Associative plasticity in striatal transplants.,assessed,52a088ee9a147fb5640fdcf08054e7b80b7fb220194bb536d0ce3a3a2ab7aa3e
+4,10641763,Dissociation between the effects of damage to perirhinal cortex and area TE.,assessed,ec7640b6c6eaeb65f83c65230caffe662b64919300674b548cfb8ecd151d5ac5
+5,10700255,Enrichment induces structural changes and recovery from nonspatial memory deficits in CA1 NMDAR1-knockout mice.,assessed,f37ca2ab7669575d56c1cfbe852fab9f9ff90af8bb3c7e590d03b496d7d951f4
+6,10775495,"Appetitive learning using visual conditioned stimuli in the pond snail, lymnaea.",assessed,0dd530e558252e373be4bc4ceb49e2dbf40141291dece3fc6b3725bc18e00154
+7,10939339,Prolonged activation of cAMP-dependent protein kinase during conditioning induces long-term memory in honeybees.,assessed,bfe3b68427d99ab70abe3586a6319e2172688d1ef9a59b8ca5c1f0e9f4eb82b4
+8,11332781,Social facilitation of object-oriented hand use in a Rett syndrome variant girl: implications for partial preservation of an hypothesized specialized cerebral network.,assessed,0b17b0754c92b224d9608c85d8110afc755570173cd864f3e217fffb1de8699e
+9,11589990,Enhanced auditory reversal learning by genetic activation of protein kinase C in small groups of rat hippocampal neurons.,assessed,f50412e231f990d9f1be340de8585514516ffcf45519a5b8c236bbad4d98ca15
+10,11914393,Dual antennular chemosensory pathways mediate odor-associative learning and odor discrimination in the Caribbean spiny lobster Panulirus argus.,assessed,9fbc1ae033773cab681b442d83d5e4be43e554f1bd6f76f21d233047949910fe
+11,12382262,Hydroxyurea-induced partial mushroom body ablation does not affect acquisition and retention of olfactory differential conditioning in honeybees.,assessed,fb9b00f71fd0b5f2932a6476d24659d8f072f52306a84b429489c53e37b71c83
+12,12536214,PKA phosphorylation of AMPA receptor subunits controls synaptic trafficking underlying plasticity.,assessed,f89d7eab31078616a6a4ec4ba6b807152b18b73af25d0dfbb7289591e4eb721c
+13,12814554,A persistent cellular change in a single modulatory neuron contributes to associative long-term memory.,assessed,ef3fd06e0d0d7ecb409c34981dd04e073dd0eea98a85ed15271dff518ec4b9bb
+14,1331362,Equipotentiality of thalamo-amygdala and thalamo-cortico-amygdala circuits in auditory fear conditioning.,assessed,fcc94659355a18e4b4c3633e8cb883880b1a6a759871f15650cf31edb9ee28e6
+15,1480342,Olfactory pathways and the sense of smell.,assessed,511a6d588b866ca14eb24362383fef0a198ea3257208c3a7146ccfa4ad7a4e86
+16,1486137,Associative learning in a network model of Hermissenda crassicornis. I. Theory.,assessed,46b98dd1a3374db47b9bf9759e8f37baac1df5c46c365d4f757f989fb8d601fb
+17,14960350,"Latent inhibition is spared by N-methyl-D-aspartate (NMDA)-induced ventral hippocampal lesions, but is attenuated following local activation of the ventral hippocampus by intracerebral NMDA infusion.",assessed,3c83f0373a50fb24c8d0122e86c76d1dbc19d5698542ad59337e53bb2c8e4707
+18,15725430,Maternal immune activation leads to behavioral and pharmacological changes in the adult offspring.,assessed,c56ce346ee00015f42ef3530677f177e2261175a0f7386cae69e30cf23f93afb
+19,15802676,Boosting intermediate-term into long-term memory.,assessed,6ba5cbdf31c73cff262fae3f9cd1c240cce6521efecdea9cd8c62de5d4114cfb
+20,15998185,Developmental study of the hippocampal formation in rhesus monkeys (Macaca mulatta): I. Early ablations spare discrimination learning but not recognition memory.,assessed,e8d866013fca30612de32dc9045fe18271e4427fe27ecb7070539cf4bd191a22
+21,15998200,Impairing forgetting by preventing new learning and memory.,assessed,748ae07c03c08377636b2117f403b7e4f6ef63a99a6605cfccb249b8721f6f10
+22,16033885,Conditional inactivation of presenilin 1 prevents amyloid accumulation and temporarily rescues contextual and spatial working memory impairments in amyloid precursor protein transgenic mice.,assessed,753b1456541b811c37dc696bc6bc49e108e1dc7345a30dd384759309d49203cf
+23,16271874,Punishment prediction by dopaminergic neurons in Drosophila.,assessed,306de14cdad6c2a3d3623984dc98a57869d965ba645c86e02ecffeacf75dc18a
+24,16890528,Drosophila dorsal paired medial neurons provide a general mechanism for memory consolidation.,assessed,b0aa74087b4c30c46710f6054456574dde0be12dbd8672d86c503d790c8fb489
+25,16914956,Resurgence of alcohol seeking produced by discontinuing non-drug reinforcement as an animal model of drug relapse.,assessed,9a9ac479f58da3c398e9921fe0d2a2dfe80f70d4ce08c697735f0f76fc980c77
+26,16943545,"Temporal coding mediates discrimination of ""bitter"" taste stimuli by an insect.",assessed,2f94c4e666c2e10b08c00cd081071adeb23a1d4b8ca80121d2987de464c4525b
+27,16950113,Light-induced activation of distinct modulatory neurons triggers appetitive or aversive learning in Drosophila larvae.,assessed,b355ffba91cb5f2f06792989306e3f7cf27f4fd4174960e3713add380301b974
+28,16964495,Olfactory conditioning of proboscis activity in Drosophila melanogaster.,assessed,58d8c0ae6774f0ee897bcb051d25035b07cd96274a9a06db9a088cba8bf16ec8
+29,17476313,Unique Characteristics of Neonatal Classical Conditioning: The Role of the Amygdala and Locus Coeruleus.,assessed,b164efa85d9d42db7dce08655a397fbc72d35e20366458f40d01de6bbd145d71
+30,17965711,Function of the Drosophila CPEB protein Orb2 in long-term courtship memory.,assessed,05260ca90581f7c8ba21535a1c5a439fc39b3338b747063a276f6c7cc94cdc84
+31,18031937,Lasting changes in a network of interneurons after synapse regeneration and delayed recovery of sensitization.,assessed,541a60abe826e6179be27c9e98e551713403a7ffd00cfeb0d47f289c459dbc45
+32,1822558,Pavlovian conditioning in the rabbit during inactivation of the interpositus nucleus.,assessed,6d26bf215cef92b6e41547e81940bec91ff2fceb3f5b6ea5e02d14bb9fd07d9e
+33,18337402,Electrophysiological and behavioral evidence demonstrating that predator detection alters adaptive behaviors in the snail Lymnaea.,assessed,2786aa25c976fd5157f7ae137aa8bf664756a1c49d29522b39e5b09e49179138
+34,18342622,Increased dopaminergic signaling impairs aversive olfactory memory retention in Drosophila.,assessed,2a4ed041580c1061e2ca86ba3eb09854031c030501245b544754899d781917ff
+35,18495887,Prefrontal-inferotemporal interaction is not always necessary for reversal learning.,assessed,23539792aa6c14081f3e9f170fa1696ebb3779204540011858406ce2a81abc63
+36,18515713,Redundancy of olfactory sensory pathways for odor-aversion memory in the terrestrial slug Limax valentianus.,assessed,34e51f520b256f650074882d8d6f4b2aff493b755e73f0f70eed76ad1a6a81e5
+37,18667617,Ras signaling mechanisms underlying impaired GluR1-dependent plasticity associated with fragile X syndrome.,assessed,140066f32a770c1d32590d25de2e9f5f8c0368bc1924da754baa182fe066c508
+38,18689421,"Crowding, an environmental stressor, blocks long-term memory formation in Lymnaea.",assessed,ddd5f927267186673ce40ec6a83afb005759c20c7fbd0442b461668f7250923b
+39,18828909,Characterization of mouse orofacial pain and the effects of lesioning TRPV1-expressing neurons on operant behavior.,assessed,4884e595635d32eaa7658a98978fef23adbe3776e1b5c33edc5876bfeb19e0a2
+40,19018519,Attenuation of the effects of d-amphetamine on interval timing behavior by central 5-hydroxytryptamine depletion.,assessed,86c57d3988b237f3f7f39e15f6bace9d1fbca465190899c97938cd7ad0c9afc4
+41,19422675,Specific retention of the protostome-specific PsGEF may parallel with the evolution of mushroom bodies in insect and lophotrochozoan brains.,assessed,79129f3e7dcfc677e48674575b75afad7e829f375224c9b08f6397147574427f
+42,19553448,A cholinergic-dependent role for the entorhinal cortex in trace fear conditioning.,assessed,7cddf051dbf2ab63b77681d7e1fa51649e9c22cf6c49acf950553368678cf9cf
+43,20002199,Distinct thermal migration behaviors in response to different thermal gradients in Caenorhabditis elegans.,assessed,391c0584746512fe3138764d9eca97a52356b7e476b1cc959737370483e011aa
+44,20006973,Cerebellum lesion impairs eyeblink-like classical conditioning in goldfish.,assessed,c3ae4056f512be5fd5e7526ce838b2f2db6d703587f431095609d22c47982db6
+45,20189958,The role of amygdala nuclei in the expression of auditory signaled two-way active avoidance in rats.,assessed,11df915c519881d0608237260e4b28d87ca4ccf96bde10c4991a29ff0d8e41dc
+46,20805489,D1 and D2 dopamine receptors in separate circuits cooperate to drive associative long-term potentiation in the prefrontal cortex.,assessed,8a614da8cd279c4ac42f7873d0a037e8f91156ca41bdad14aae0a57c709c1ce1
+47,20808436,NMDA receptors on non-dopaminergic neurons in the VTA support cocaine sensitization.,assessed,f9306d5dfa1422797802a2a88446590d4d23a2966cd2d1b4013dc3ed133f133a
+48,20877424,Role of tonic inhibition in associative reward conditioning in lymnaea.,assessed,40031151aa151e3f6dbae4122e747b46e8f158d87a258b08252c859ad161b122
+49,21152260,"Long-term habituation of the gill-withdrawal reflex in aplysia requires gene transcription, calcineurin and L-type voltage-gated calcium channels.",assessed,d92ec64af99d45776122c1a2e2a24052588a74adc00030bf22cd3aed08755001
+50,21186265,Reversal of autophagy dysfunction in the TgCRND8 mouse model of Alzheimer's disease ameliorates amyloid pathologies and memory deficits.,assessed,2912c00323bad086c954c2dd4cfa756430c4b08b47ed614b01475f50559c00fa
+51,21245904,Epigenetic regulation of learning and memory by Drosophila EHMT/G9a.,assessed,8130dc460a734fb3023bcb2874d64bbbca462035aad2ba075fe46bc859849836
+52,21368063,Behavioral and synaptic plasticity are impaired upon lack of the synaptic protein SAP47.,assessed,3671efea68cffb9584dd8ccabc745b5501abaa37d89c4a89f9ccef978ab01c1d
+53,21441301,Serotonin- and training-induced dynamic regulation of CREB2 in Aplysia.,assessed,2938ad4e0c3d1dd2d4742e4082de0bb43d8ffd43f45977d1750400a312d893d5
+54,21518740,Cellular site and molecular mode of synapsin action in associative learning.,assessed,5bbb45ae277355f2ef42901e969b0a9c1964878e299b6b6bf07bb9b06df5b175
+55,21757019,Intermediate and long-term memory are different at the neuronal level in Lymnaea stagnalis (L.).,assessed,9fe6c8e4156d86048f9be12cd296f3baab2ccac09ecb975f30e8ea30ed9ac795
+56,21803451,Allopregnanolone restores hippocampal-dependent learning and memory and neural progenitor survival in aging 3xTgAD and nonTg mice.,assessed,4ebec380b3d7464070d3bc20f22881eb9cdfb3d11ef85b68f4bf67ef44fa4e91
+57,21867889,Perceptual learning reduces interneuronal correlations in macaque visual cortex.,assessed,eda5e86e035e04d5cd9af4fd4fd3ea2aa52d3561312f562852f051093ed633e0
+58,21993786,Visual conditioning of the sting extension reflex in harnessed honeybees.,assessed,7e47c21f56c81fb415c20032f824e892e2448e65eb63b60ea71eb0b15dc60511
+59,22080836,In vivo neuronal function of the fragile X mental retardation protein is regulated by phosphorylation.,assessed,92f0157c27d0f37e656ce305431f62b9d5963b0d8d2466ca0a7a4f253f63b053
+60,22365813,"Young dentate granule cells mediate pattern separation, whereas old granule cells facilitate pattern completion.",assessed,dc7783f43a77bb640416399e07251980784266fcebba4454f1f1955b1faff80c
+61,22388818,Corticostriatal plasticity is necessary for learning intentional neuroprosthetic skills.,assessed,e540896b0da11d2ae8eaaa1c90595d422530f1caff401f8ef475c3174fbbd382
+62,22425153,Gamma neurons mediate dopaminergic input during aversive olfactory memory formation in Drosophila.,assessed,3a88937f9c8ab0f2360ce513158545dd5e914df33a53a40c45096f2411bbceac
+63,22441246,Optogenetic stimulation of a hippocampal engram activates fear memory recall.,assessed,6b94cd3e77b9044016ff744c6a2ef62563b46b455aa22180f39b17301aa6c46d
+64,22452925,Histone acetylation rescues contextual fear conditioning in nNOS KO mice and accelerates extinction of cued fear conditioning in wild type mice.,assessed,fd14a8fd89797eab2e623c12d64d4de95d509c4d16f548386ce00f31f5a15c15
+65,22642885,Appetitive-aversive interactions in Pavlovian fear conditioning.,assessed,d6e3a761fa8069b937024c237341a4fa2a455ac56cf8768c49f0c2686f245bd3
+66,2285487,Age and sex differences in the effects of selective temporal lobe lesion on the formation of visual discrimination habits in rhesus monkeys (Macaca mulatta).,assessed,aac6399657d1402691bc22123878655660aedc5ab8394a64f952b73e570568a9
+67,23055953,Encoding of aversion by dopamine and the nucleus accumbens.,assessed,cc27715de4459d59176854f772b200b57d74ccf0580d06ebe2de66e608d99500
+68,23100440,"Drosophila rugose is a functional homolog of mammalian Neurobeachin and affects synaptic architecture, brain morphology, and associative learning.",assessed,f0340642565bf560e1d9902f94269e8369028a94145607439e60fa15a1e2ee78
+69,2331490,Pattern-recognition by an artificial network derived from biologic neuronal systems.,assessed,955c201dcb2812988778cfc8a9e0ae6a4adb3056a831e2a670fadedc416a3059
+70,23355389,Lifetime memories from persistently supple synapses.,assessed,5d27b568098016bdb173b99a76f14a1a04f83fdd8b89e4f93e4e84158a30d51b
+71,23575857,Immature doublecortin-positive hippocampal neurons are important for learning but not for remembering.,assessed,85f9a1507151481e3b39b976217d7ee41c78e8b0f3e7e62fd4dc29c42a781704
+72,23596507,Amphetamine-induced sensitization has little effect on multiple learning paradigms and fails to rescue mice with a striatal learning defect.,assessed,1519cc718fbc2f97a6d5d53801088f02bcd24bff15a1aa8b5d8262f2c5f26a0d
+73,23610406,Drosophila ORB protein in two mushroom body output neurons is necessary for long-term memory formation.,assessed,17d7c4f24e4e0140e899a43b45091ac3f6685137358847a5397958dca40c3110
+74,23638087,KCNQ channels regulate age-related memory impairment.,assessed,85135aa78de2cfc14e374693bd2bf69b44e7ea555f139174a51641a9427a2634
+75,23651226,The orbitofrontal cortex regulates outcome-based decision-making via the lateral striatum.,assessed,a8c4350d78f48b4dfa4714e730fb132a5e9e0742bf7c5e7eb0601a0cbb0866c3
+76,23678109,Genetic reconstruction of dopamine D1 receptor signaling in the nucleus accumbens facilitates natural and drug reward responses.,assessed,4f3703ea9cd2b71d041ccc27f70716f7b29ce05564b45e411a6cc978b64b4101
+77,23729474,Storage of a naturally acquired conditioned response is impaired in patients with cerebellar degeneration.,assessed,e3d1df1ff025d78d6e5f9f1d33123431695c375dd4d4c0efb6a3bff70969d00e
+78,23747567,Neither time nor number of context-shock pairings affect long-term dependence of memory on hippocampus.,assessed,584d77227ac429d41d132eadac5af0d8aa5b4035c7570044935d4284ee179c1e
+79,23785169,Imaging a population code for odor identity in the Drosophila mushroom body.,assessed,04104e953e03637b73c8e399bc2b40b0b7c801049b4431c8a9402187e1d850d5
+80,23883307,The role of speech-specific properties of the background in the irrelevant sound effect.,assessed,8a4f1711462177110ed4df47ddd94e0db688664074b9afd46d521ca1ce435c00
+81,23893530,Vulnerability to the Irrelevant Sound Effect in Adult ADHD.,assessed,d007d7957a2cd7931265ccb33a7d166b4c0e25f9b13ca6f9c3a3bb0eefb75be5
+82,23954832,"Response elimination, reinforcement rate and resurgence of operant behavior.",assessed,2049bd4f80be46b9d6d49db0f1336e077d663e274f8572ac025a61fc0505eed1
+83,23981466,Identification of key structural elements for neuronal calcium sensor-1 function in the regulation of the temperature-dependency of locomotion in C. elegans.,assessed,ec5c35c73e7e627a1329aad247fc6366006cdf79d137d706d67f2f76b6bbf71d
+84,24062638,"CASK regulates CaMKII autophosphorylation in neuronal growth, calcium signaling, and learning.",assessed,e4f720dacf02e38e5e80a5efda5ed8320b6f8488f2078115ce4a1cdb50da7018
+85,24324147,A theory for how sensorimotor skills are learned and retained in noisy and nonstationary neural circuits.,assessed,4a82c897fb93156110ac305392a28e7a56f9b94e1910677be8bdc29a9d2e2d40
+86,24550310,Enhanced cognitive flexibility in reversal learning induced by removal of the extracellular matrix in auditory cortex.,assessed,1cf5d2b1d7837e4d39153c3343cf8ccad5b2df4f3a5f73109d4bf603f431c829
+87,24630719,Forgetting is regulated via Musashi-mediated translational control of the Arp2/3 complex.,assessed,016bc2d3f397443a0b06324e7e2afdd6fb90d2ea5d1003afdd44cf55122a450a
+88,24631552,NCS-1 deficiency causes anxiety and depressive-like behavior with impaired non-aversive memory in mice.,assessed,c3c1977fbe01aee7ae4d8ff7780ff96db6c39c638aac2d828c86415ce0750064
+89,24684937,Dopaminergic modulation of cAMP drives nonlinear plasticity across the Drosophila mushroom body lobes.,assessed,38367f07767c095a84df01f20ad3186afd7a32b56714790a332960c6c84a1178
+90,24766346,Multiple redundant medulla projection neurons mediate color vision in Drosophila.,assessed,62ff74abef39062d3bee2661a96bcceba1b612b09dda3aedadff903f8330d327
+91,24819202,Octopamine indirectly affects proboscis extension response habituation in Drosophila melanogaster by controlling sucrose responsiveness.,assessed,72a67361e5d3294aafc850af2b3050e84dcff9698c19fe07757f627ead082f27
+92,24886155,Oxidative-stress induced increase in circulating fatty acids does not contribute to phospholipase A2-dependent appetitive long-term memory failure in the pond snail Lymnaea stagnalis.,assessed,85ba1c4dbe45e37cec12caf47e2342f5c22936e4e03ab3e8eef73c29ed5b0e61
+93,24886577,A wide range of pheromone-stimulated sexual and reproductive behaviors in female mice depend on G protein Gαo.,assessed,245335486952bd55dc582a6d23213386ef68906149499372a8ce6102a72372dd
+94,24896707,The missing link between neurobiology and behavior in Aplysia conditioning.,assessed,1f60b9533ea432e6a1ec8afbbe6bf23fc228fa169fa84a99d7eb182838bae044
+95,24911434,Long-term recovery from hippocampal-related behavioral and biochemical abnormalities induced by noise exposure during brain development. Evaluation of auditory pathway integrity.,assessed,69408fedf1ab638cbec566edcf88393e9d7842b3f55113ac6352379e8d0e29f7
+96,25322798,Optogenetic activation of presynaptic inputs in lateral amygdala forms associative fear memory.,assessed,4333ba890572612357bc0af13a5dbde0d44707a8c934386a97e49553270aaaf8
+97,25348603,GABAAα1-mediated plasticity in the orbitofrontal cortex regulates context-dependent action selection.,assessed,364579fc9d794787dad25cc9265869f06075eb8e1bbca985eb98311e0c9146a6
+98,25447327,Neonatal sensitization to ethanol-induced breathing disruptions as a function of late prenatal exposure to the drug in the rat: modulatory effects of ethanol's chemosensory cues.,assessed,88ffa6d4fe9c5283e5400fb155f3ec97f8621e30d13267ee1db0cfedb05637cb
+99,25489083,Restoration of visual function by expression of a light-gated mammalian ion channel in retinal ganglion cells or ON-bipolar cells.,assessed,da85056717f764d9492ca0961e382858fb0fc93794fbe86631e0ad40eb3434ba
+100,25564731,A single pair of neurons links sleep to memory consolidation in Drosophila melanogaster.,assessed,2a1cf4a9e4d545a0c8806f15d44c145fbce0ac7bb0693ffca983b9fe47f88a6a
+101,25568104,Pharmacogenetic excitation of dorsomedial prefrontal cortex restores fear prediction error.,assessed,9dd0b44fcac57cf4f2116f8ddd1e2b61c7db62ebc400c01ac83c14573fc44fed
+102,25698009,Effects of age and hearing loss on the intelligibility of interrupted speech.,assessed,04fab655a6b16ad9f089ee4daf7a1d48567bed31b40cf7462897f954ebf138ca
+103,25704807,Delayed dopamine signaling of energy level builds appetitive long-term memory in Drosophila.,assessed,fc9e1048584088be622ea28d15ab37e81536c4964c83edb6b796db053e271dc8
+104,25736529,mGluR5 in the nucleus accumbens shell regulates morphine-associated contextual memory through reactive oxygen species signaling.,assessed,b361e697874b1f43f88ebba03f507a49c2b59629d2f345d5aabf632c98f0eac8
+105,25762688,BDNF interacts with endocannabinoids to regulate cocaine-induced synaptic plasticity in mouse midbrain dopamine neurons.,assessed,d8a8f14bff6a7c1a685bc9f78799205e87252335a892788cfad44398ba3e0560
+106,25904806,Requirement for BDNF in the reconsolidation of fear extinction.,assessed,933a368a58590c77cf3692de08cea144b284383b1bcecdbfeded2849e156d698
+107,25928947,The motivational drive to natural rewards is modulated by prenatal glucocorticoid exposure.,assessed,d2d60206d12baa7706b5d0840bd4c223a12206fb78c296e70f4bfff9737b55d2
+108,25972175,Synapsin determines memory strength after punishment- and relief-learning.,assessed,41e0e16612b61aa90142b2d45f6ad426e83c6fc1aac2b1ec9e20a1341fa0f68a
+109,25972183,Neurons forming optic glomeruli compute figure-ground discriminations in Drosophila.,assessed,fa4ed7e60b23978aa434d93be30e76b522f0532a88369973cc88b77a30f5cc53
+110,25979086,Evidence for Mediodorsal Thalamus and Prefrontal Cortex Interactions during Cognition in Macaques.,assessed,5288f7c15b51f33ac1b1f6c12e9fecf0103f4cf67879c7201b2c4dfbe0c43a04
+111,26004763,Selective activation of a putative reinforcement signal conditions cued interval timing in primary visual cortex.,assessed,1b8161f5e5b3094426bd4b9f1268e538520737e74f24e4f1676845f016049334
+112,26062787,Hunger Promotes Fear Extinction by Activation of an Amygdala Microcircuit.,assessed,1ad42f5478ee45eba7525ae6bd847db601ea4492906e33fc03a35261d5007789
+113,26199415,Memory formation and retrieval of neuronal silencing in the auditory cortex.,assessed,6302bbc5e17a956d98ad04616cb6cb3d4cb85a482b093e0e1672d6778c5ef16a
+114,26227545,Postnatal maturation of GABAergic modulation of sensory inputs onto lateral amygdala principal neurons.,assessed,fac5622f99ca9d087972044929c097151e05872e13e0b70404e9e0ab1275bb6c
+115,26290234,Differential Dopamine Release Dynamics in the Nucleus Accumbens Core and Shell Reveal Complementary Signals for Error Prediction and Incentive Motivation.,assessed,b8f5e15399ae75303d3bfc9bd7dab45bd678be0133ab1132efe0490b5d81d7d7
+116,26399568,Maternal iron deficiency worsens the associative learning deficits and hippocampal and cerebellar losses in a rat model of fetal alcohol spectrum disorders.,assessed,6e335fdc3b3d452ec72fc2d9ff6ca9e729d4c5d9f37fdffc129b4d0eaf731c6d
+117,26642092,Brief optogenetic inhibition of dopamine neurons mimics endogenous negative reward prediction errors.,assessed,4175d363ae698bb641f620cc04d19516b85826709360e98871eeeb13037c7faa
+118,26877086,Four Individually Identified Paired Dopamine Neurons Signal Reward in Larval Drosophila.,assessed,edb91f18b00965ad714b0eadbea4788eb9e85727825b8741ab6bcbbb3b90c15e
+119,27025552,A lasting effect of postnatal sevoflurane anesthesia on the composition of NMDA receptor subunits in rat prefrontal cortex.,assessed,786c4f374891c908aacab484a0aafb2df8d0add7e23ed53b1ce243d0ff02b495
+120,27044678,Transgenerational influence of sensorimotor training on offspring behavior and its neural basis in Drosophila.,assessed,110d883593be7674ce39f77786091ee36fbe99aaba33b57d3513761830f35c7a
+121,27098701,The Medial Orbitofrontal Cortex Regulates Sensitivity to Outcome Value.,assessed,33525a34df8545bce943ff5f00e555ba914898d40f194f86dcbe96ac9f54278f
+122,27135927,Opponent and bidirectional control of movement velocity in the basal ganglia.,assessed,ba731ba5d8f8a18e9749ca87e0fedf0fb84629c40e74648306d10435749401be
+123,27296152,Cannabidiol Modulates Fear Memory Formation Through Interactions with Serotonergic Transmission in the Mesolimbic System.,assessed,8f3bb578f38a46a6594a93e344970889d316919e1dfd1eb47697597abbc74301
+124,27633878,Chelation of hippocampal zinc enhances long-term potentiation and synaptic tagging/capture in CA1 pyramidal neurons of aged rats: implications to aging and memory.,assessed,e4afd75a0d539c41014c847ba2e17b6a7f22e46d00f1b5814bac581d2e1c21f9
+125,27806290,Linking Memories across Time via Neuronal and Dendritic Overlaps in Model Neurons with Active Dendrites.,assessed,1ef407a20667f53cfb042bec4645a84fa9fb5a42b5f63eafbfb8dd6580015c8e
+126,27903722,Adenosine Kinase Deficiency in the Brain Results in Maladaptive Synaptic Plasticity.,assessed,4fac1ba4bd94868442dd37683adb6503522509403ac9a04c4d9d73008e3ae9ef
+127,28178513,The Role of Histone Deacetylase 6 in Synaptic Plasticity and Memory.,assessed,e66cf42e00fad8dbb5e705d20a3114ab3fbda9553bf289abce1370fd6cdb6f4f
+128,28254590,Subacute ibuprofen treatment rescues the synaptic and cognitive deficits in advanced-aged mice.,assessed,8b1e1d91166291ffde75d44d24d65635556b10e5aded8fc21dd7f3000bd692f7
+129,28485407,Lipocalin-2 regulates adult neurogenesis and contextual discriminative behaviours.,assessed,ebfedf887ad6ea5c399e87115db459ebb3f02af7de31ddb5b4a912cc5b8a69f3
+130,28539420,A Selective Role for Dopamine in Learning to Maximize Reward But Not to Minimize Effort: Evidence from Patients with Parkinson's Disease.,assessed,2068c7410562ff7efa7ce984d31bebc2d81ed137bd82710a4ed0a0b97304dcab
+131,28542295,Therapeutic benefits of phosphodiesterase 4B inhibition after traumatic brain injury.,assessed,62682f9e13f9b2faf64a6051be0e67beb893e52cb6863d0c4ddcffba93a74cf2
+132,28640825,Olfactory learning without the mushroom bodies: Spiking neural network models of the honeybee lateral antennal lobe tract reveal its capacities in odour memory tasks of varied complexities.,assessed,ad7c46c952207c02998b46878284d6ce6f065fa71eaa4ec666d78e4e3b77cacc
+133,28669782,The Drosophila melanogaster tribbles pseudokinase is necessary for proper memory formation.,assessed,6c57f00adcd610457338b589ecc6943a50f0ba3d1d87ac9784718b0a9f4b8201
+134,28676744,Trace Conditioning in Drosophila Induces Associative Plasticity in Mushroom Body Kenyon Cells and Dopaminergic Neurons.,assessed,a35cd0bb7de7ebb2d554ef82e5a7bc66d8ea0dedb7a47607737d5459a513d1e8
+135,28715094,Drosophila mutants lacking octopamine exhibit impairment in aversive olfactory associative learning.,assessed,62f7040823a5b6acb2bdfd353766120f217f1a0acc37d0c9504cca1b44c6aaf2
+136,28823727,Encoding of Discriminative Fear Memory by Input-Specific LTP in the Amygdala.,assessed,9f9c255abd03d9fdafe8da2da60aad9bab685c62450dbb21331259871c420522
+137,28824387,Behavioral Sensitization to the Disinhibition Effect of Ethanol Requires the Dopamine/Ecdysone Receptor in Drosophila .,assessed,013f629f644b8e95d685a245b6a22c12d474e21834cd58c71bc1cb6c66741b39
+138,28824389,Impaired Fear Extinction Due to a Deficit in Ca 2+ Influx Through L-Type Voltage-Gated Ca 2+ Channels in Mice Deficient for Tenascin-C.,assessed,e9d524e85ca2f2574f53243e51c1c02839f12c850ab73447ae03d09110fe1759
+139,28986462,The Lateral Habenula and Its Input to the Rostromedial Tegmental Nucleus Mediates Outcome-Specific Conditioned Inhibition.,assessed,143517218ce51000812e02326bf8d2684fe537ea65754353355ad28f96a1cbd1
+140,29284750,Cyclic AMP-dependent plasticity underlies rapid changes in odor coding associated with reward learning.,assessed,ca4517c7be2d56a3ebc21b4c8a3d059ac19b34fc49aa155f9c6204f1a295e667
+141,29452227,Age and experience dependent changes in Egr-1 expression during the ontogeny of the context preexposure facilitation effect (CPFE).,assessed,560449f4c6004448c6a16514aaebf02d19145ae879e125c97af82174b44007fa
+142,29529016,Dentate granule cell recruitment of feedforward inhibition governs engram maintenance and remote memory generalization.,assessed,7fb7c805fc4ed845d6e7e6bf13d6aecaf36407d423c2f6a98c1406ffe64c5805
+143,29626114,Combination anti-Aβ treatment maximizes cognitive recovery and rebalances mTOR signaling in APP mice.,assessed,719707445a0d4607a2e27fe9ea04bd141d4424f96497dedb29bcd3788fe5f65b
+144,29656871,Activation of G αq Signaling Enhances Memory Consolidation and Slows Cognitive Decline.,assessed,31e6f1d28c11695a4398ece4d443959d4172665aa71582bafb68c645d6504cc1
+145,29709023,"Relationship between brain plasticity, learning and foraging performance in honey bees.",assessed,d2aa609ee7fe323d6756866ff84a10ca00bb43fc24696d967e82005c610af153
+146,29808570,The interruptive effect of electric shock on odor response requires mushroom bodies in Drosophila melanogaster.,assessed,21999a2029c518ce9dc4e84cfbf11b97e2050ea48b4fe25306a67871fd43ef7a
+147,29936793,Impaired Taste Associative Memory and Memory Enhancement by Feeding Omija in Parkinson's Disease Fly Model.,assessed,63e7b48f9056635211c39a60f6611e1f55b74116d024ef037ca797db0159b359
+148,30030398,The Drosophila Receptor Tyrosine Kinase Alk Constrains Long-Term Memory Formation.,assessed,4e34548c30f7f39f13ced2e69fec2f900c3bcb229d9bed845cc5118dc3d03eb9
+149,30054852,Cues Associated with Alternative Reinforcement During Extinction Can Attenuate Resurgence of an Extinguished Instrumental Response.,assessed,9c281edc78d8bac2749b153f8f33b389ed9cafbf92841dd26f067c56ac632674
+150,30120206,Medial Auditory Thalamus Is Necessary for Expression of Auditory Trace Eyelid Conditioning.,assessed,2bf2723061d6d29a3d44acea3e25b75a55925efba615a62f4bb9e891b9b25e57
+151,30242051,Sox14 Is Required for a Specific Subset of Cerebello-Olivary Projections.,assessed,6fe4b3514da26bd25f43c15f8247807d08d8890f30014cfc6d0c6e1373a57cc3
+152,30352064,Restoring striatal WAVE-1 improves maze exploration performance of GluN1 knockdown mice.,assessed,e9e55eadbc6b7e5c4f2c76a12c4cadbc777e7d8eb2c5188c4bbe7af6ac5afeca
+153,30926324,"Effects of adult enriched environment on cognition, hippocampal-prefrontal plasticity and NMDAR subunit expression in MK-801-induced schizophrenia model.",assessed,23ecd0451ac386fd79fc4bcb8731e7201a8f40c0cdcf587f3ebbed2384f0d524
+154,30940719,Reward-Related Expectations Trigger Dendritic Spine Plasticity in the Mouse Ventrolateral Orbitofrontal Cortex.,assessed,0f48e4e63ea219a2fb80c9d56a440bc31eeec9961e4dd24f288778400f6ca2e9
+155,30941837,Loss of striatal tyrosine-hydroxylase interneurons impairs instrumental goal-directed behavior.,assessed,945a71697220fbebe7f5a9933539c4e36470bb711d1b5bb6e2f4181d8a8a6e61
+156,31020998,Long-term depression of presynaptic cannabinoid receptor function at parallel fibre synapses.,assessed,981bb09ae9662a6a60388a1402cd18ddc2fec53bf6e5207cbd6dc776e6aa0619
+157,31056393,A Memory Circuit for Coping with Impending Adversity.,assessed,bd78e98af25d068b7dd6df020a6b99a3a4dcccdb2b8e63ae4693f1a52bea8eba
+158,31104950,A Fear Memory Engram and Its Plasticity in the Hypothalamic Oxytocin System.,assessed,acb1dc6f1aeedb62a0335527c117b0da47d2efe8acc2393b464af05afddf81c8
+159,31127098,Memory strength gates the involvement of a CREB-dependent cortical fear engram in remote memory.,assessed,f2cb2854a33add710a7137ea170a95ee1516c6646288f02bd7667013b4d3a57c
+160,31130452,Artificially Enhancing and Suppressing Hippocampus-Mediated Memories.,assessed,33270fa768156e2dbe937db47ddb7200c61426508041344a52b7cd2469286c9d
+161,31194345,"Physiology, Motor Cortex",assessed,3fcda152e228337912751e1d7b8112f6bacc493556718009b79e36d2e72d5413
+162,31454345,Selective suppression and recall of long-term memories in Drosophila.,assessed,853827e9764aeb3d8970587e2b7bffdb084534967650ee8c0a0a754f8d77ef35
+163,31591396,Long-term memory is formed immediately without the need for protein synthesis-dependent consolidation in Drosophila.,assessed,72eda7c1ce6583cd30fbc793cf205254e68996d7b889085fdf08519e113824c2
+164,31597726,Activity of Insula to Basolateral Amygdala Projecting Neurons is Necessary and Sufficient for Taste Valence Representation.,assessed,54e3a775ff427cd263fc2193285d15cdf718b22b0fc90e3d601de2bcfd1fbf76
+165,31719672,A ventral CA1 to nucleus accumbens core engram circuit mediates conditioned place preference for cocaine.,assessed,2b017e549697f486a7d2c8996e0eef93163275225c46911e757a1f3fad92a733
+166,31837649,A time-dependent role for the transcription factor CREB in neuronal allocation to an engram underlying a fear memory revealed using a novel in vivo optogenetic tool to modulate CREB function.,assessed,e851aadec187ecbb78d2fa8798cc188030fd5ed40213d5b473da0680fa25e6d5
+167,31855381,Mu Receptors,assessed,c9c937f17508eccd8c6e0df8d9c43ebb729dde751c713b795adf6d4f556fe96f
+168,3204334,Classical conditioning alters the efficacy of identified gill motor neurones in producing gill withdrawal movements in Aplysia.,assessed,f7ff91bec8c387703b6e004f926c8b8d619dbfba14b8c1a8c660cbc2f8ca8ef5
+169,32152108,Cerebellar plasticity and associative memories are controlled by perineuronal nets.,assessed,c1c908c2aa0a79e41d8b424cd6133974bb95db906cb15b5ed68e966b139fe2ca
+170,32285544,"Small lesions of the dorsal or ventral hippocampus subregions are associated with distinct impairments in working memory and reference memory retrieval, and combining them attenuates the acquisition rate of spatial reference memory.",assessed,a7d88f628f6ab93f9dce8e7136e997bb887eb045631cabafb469dc4f50b16614
+171,32345734,Effect of Circuit Structure on Odor Representation in the Insect Olfactory System.,assessed,ed1a15125c16de91f22ec3c96d884bec29a65380c5a576aea3a8fe6ddb5bb2e3
+172,32587365,Sustaining temporal attention prevents habit expression during operant learning in rats.,assessed,43b915bade176a6a92db3644bed432c9bfc7d64e5986a6902a2bcf5e677c8db4
+173,3272291,Neuronal mechanisms of learning in an in vitro Aplysia preparation: sites other than the sensory-motor neuron synapse are involved.,assessed,356bb8bc53fd0c3f073e96538199e2c650fc25b0a97b36a9082f48502c5b0d00
+174,32814049,Specific Hippocampal Interneurons Shape Consolidation of Recognition Memory.,assessed,96579603f9d18974fa9834f09b88a01918a4fde4ae33aa1bd9323010a9a80a49
+175,32846116,The Zebrafish Dorsolateral Habenula Is Required for Updating Learned Behaviors.,assessed,bb93bec69a8721be8e3b8d4a923a1a2f5d925e6c1b2dc3df93c522a4eba8649e
+176,32946184,Chronic activation of fear engrams induces extinction-like behavior in ethanol-exposed mice.,assessed,b4a10a7bcff09a1acc6b212c747f80ad12d836331d192ca22f5057abca118278
+177,32950559,Prenatal alcohol exposure reduces posterior dorsomedial striatum excitability and motivation in a sex- and age-dependent fashion.,assessed,bdada6d5f0bc0d6819248edec4acbac06d0c57428e92cdf96bfce9ad18759339
+178,33002632,Acute neuroimmune stimulation impairs verbal memory in adults: A PET brain imaging study.,assessed,ed4462ce0d352f066e47f0506fd8553f86bc8c01620af3b685bed2d73f6040cf
+179,33098528,Neuronal Protein Farnesylation Regulates Hippocampal Synaptic Plasticity and Cognitive Function.,assessed,a9e4455251562989140321ed5afa7d1693708c15eac59df36475f4507035525e
+180,33106351,Regulation of Olfactory Associative Memory by the Circadian Clock Output Signal Pigment-Dispersing Factor (PDF).,assessed,da8d9b3998351c6f0f2c2622c827398901590e77d41b58f0826f71f2a119708a
+181,33140839,"Imidazoline ligand BU224 reverses cognitive deficits, reduces microgliosis and enhances synaptic connectivity in a mouse model of Alzheimer's disease.",assessed,40743ae95b03df4472c59f24ffaceca5c7fc7e7b071e13f90eea92297b28fca2
+182,33321059,Identification of FoxP circuits involved in locomotion and object fixation in Drosophila .,assessed,003199c70f4b6fc8aeb0407da0cd47011b800f6bbd5dc838f3b9d67f89db152a
+183,33888609,Cue and Reward Evoked Dopamine Activity Is Necessary for Maintaining Learned Pavlovian Associations.,assessed,f97a26f0f6800c850542a2dbd9b15174129da1ea7018a77c90573bce09883a6d
+184,34168140,Synaptic plasticity-dependent competition rule influences memory formation.,assessed,0af953001d3edbee178290815d053bfd69904663e5ade97939095399bae8244e
+185,34281981,Within-Trial Persistence of Learned Behavior as a Dissociable Behavioral Component in Hippocampus-Dependent Memory Tasks: A Potential Postlearning Role of Immature Neurons in the Adult Dentate Gyrus.,assessed,72f18db586fda2b9d6d3339438c2b29cb01f2bf7ba3240ddfe9dcaad48022939
+186,34363751,Synaptic correlates of associative fear memory in the lateral amygdala.,assessed,16a34f2dddb11672c3c5af3b530ba18efdaa39027b54fdeb9988eb75990bb08a
+187,34606152,Lateral entorhinal cortex supports the development of prefrontal network activity that bridges temporally discontiguous stimuli.,assessed,0975bffc4c0179311a136d816f0e574f5217be0126765d81c77a3ddfae8cf921
+188,35286206,Social reactivation of fear engrams enhances memory recall.,assessed,b070eeb5409854ea6b333852583729248aa45b1bab274c6c2525f94971efacd1
+189,35907087,Offline memory replay in recurrent neuronal networks emerges from constraints on online dynamics.,assessed,48d04fbb5de1705a44abe251db40bb8f0fbb1eb0d590f7cff7fb41b56bc57259
+190,35941286,Hippocampus and amygdala fear memory engrams re-emerge after contextual fear relapse.,assessed,4b84d89700254210c649320dc25b5acd6a51b8182f0db162021b823e2c3161d3
+191,36008159,JADE2 Is Essential for Hippocampal Synaptic Plasticity and Cognitive Functions in Mice.,assessed,ae2094182c85f148a6b29ae21d37715cff4e754fb79210a6c0b85711afd5e298
+192,36122214,Multilevel development of cognitive abilities in an artificial neural network.,assessed,ff17891d9090dbf616dcc8248104eff87ec87124a0170827745b57873f14ec01
+193,36253083,Social Play Behavior Is Critical for the Development of Prefrontal Inhibitory Synapses and Cognitive Flexibility in Rats.,assessed,c8b1bce9692217839fa2c93db3306d75d76518fce8d45be00486a821129ba421
+194,36466176,The inhibition of NCS-1 binding to Ric8a rescues fragile X syndrome mice model phenotypes.,assessed,32e94c9dddd6c543e55dfa9a7346fb0c2f2e54633524da36853c10a4a6c46da9
+195,3675824,Role of dorsomedial thalamic nucleus and piriform cortex in processing olfactory information.,assessed,c2009ad4cc9ca12bfd48b3c07e5c97c69bc380fe0b777fb224709286f630d844
+196,3703252,Interruption of projections from the medial geniculate body to an archi-neostriatal field disrupts the classical conditioning of emotional responses to acoustic stimuli.,assessed,45b71164fbf7f32b585680993c0e314c821ae9f306ac918bd29ae3f712826165
+197,37351153,Novel EAAT2 activators improve motor and cognitive impairment in a transgenic model of Huntington's disease.,assessed,bc74f4238649b28a3d376d5ad112da6ac556d801a6c92fd22691012efbf762a3
+198,37639584,AMPK-FOXO-IP3R signaling pathway mediates neurological and developmental defects caused by mitochondrial DNA mutations.,assessed,331fad30805558f40de17f7a4295481ea74e61eca5add6202c5716437ef68f31
+199,37684234,Training-induced circuit-specific excitatory synaptogenesis in mice is required for effort control.,assessed,4c23088475ded8c4aeb232ef06e7e24d5b9dd98c718325f3945d36643cddab4d
+200,3768689,Intrinsic neurons in the amygdaloid field projected to by the medial geniculate body mediate emotional responses conditioned to acoustic stimuli.,assessed,2a395292ed8f2d4f8fc7eac13772459f7e8e71e154bf2af44fb1d81bf22f7927
+201,37690518,Acute inhibition of hunger-sensing AgRP neurons promotes context-specific learning in mice.,assessed,3c3214b72a9cf4ecbca34f49ad41311412868c8830167468b2117bff2f165c28
+202,38093522,Nucleus accumbens and dorsal medial striatal dopamine and neural activity are essential for action sequence performance.,assessed,6d6cd8fa3c8d865634b5bf5dd50b2557d7c4ecad4c574483c5cd82877ce678ad
+203,38190683,Compact Goal Representation Learning via Information Bottleneck in Goal-Conditioned Reinforcement Learning.,assessed,f15e22dddbc00dfa4f0d9a8c9fa8b99324d4acc5925a70c233a06a61160faeb4
+204,38243089,Dynamic and selective engrams emerge with memory consolidation.,assessed,8989f1bb955ad301dfdd0030b5b43fc5492c5ccce9f148572594e4a5ee5ccc4d
+205,38388692,Problem-solving skills are predicted by technical innovations in the wild and brain size in passerines.,assessed,3dea9fc6518297547d4b94a995a4b0c94943594a43bbf4b42bdf402509092835
+206,38487679,Sources of richness and ineffability for phenomenally conscious states.,assessed,a13847574b1e97a70a908b6adfa3c3307983cd3b45e178dee7430e7d321e918a
+207,38582589,"Dual roles of dopaminergic pathways in olfactory learning and memory in the oriental fruit fly, Bactrocera dorsalis.",assessed,afc5c17506fe255f1422c3cd03a5994b4c70d8e5e3761c21ce09b8f2f49fd199
+208,38609585,Dentate gyrus is needed for memory retrieval.,assessed,a2685825a38106e3903fe4abcaf618971f2ef1f5eb3f4f5f1b341e14740366f1
+209,38650479,Role of dopamine neurons in familiarity.,assessed,e102235f242a87bba81dc20f0915f805e45de211b29e02bb06d77aabb2d1ca02
+210,38743544,TODO-Net: Temporally Observed Domain Contrastive Network for 3-D Early Action Prediction.,assessed,c6240a73387bae205f519abc70bbdb362031e1f076ebc018e50dbce9281afd07
+211,38750960,Astrocytic GDNF ameliorates anesthesia and surgery-induced cognitive impairment by promoting hippocampal synaptic plasticity in aged mice.,assessed,c8c3ff8671030176e910079018b710380eafbff4204531695181ef1c5cf4bab8
+212,38853560,Comparing behaviours induced by natural memory retrieval and optogenetic reactivation of an engram ensemble in mice.,assessed,6fe9942512e7f39637ee1bec0a463c5e7e09563a98bf2715ceaa8f78e5900244
+213,38995985,Dominant activities of fear engram cells in the dorsal dentate gyrus underlie fear generalization in mice.,assessed,cb34cb0514ec135084f570f5afd7e85c20e806a2d1f16b24080671845767ef85
+214,39294095,Cognitive behavioral phenotyping of DSCAM heterozygosity as a model for autism spectrum disorder.,assessed,f538dbaaabc42431aa8fa0a1220811e41e014e06700834c2a26cec6da7866461
+215,39466125,Mitigating neuroinflammation in cognitive areas: exploring the impact of HMG-CoA reductase inhibitor.,assessed,bdf4da596274f36670ee53a1a3cd8dde5009aeedb2957510f60ee29648802bbc
+216,39516200,VTA dopamine neurons are hyperexcitable in 3xTg-AD mice due to casein kinase 2-dependent SK channel dysfunction.,assessed,3555eca62896dde7d3be4f5645bcca709fc7903e564be4f1b09bd32c70c0f06f
+217,39549697,Stress disrupts engram ensembles in lateral amygdala to generalize threat memory in mice.,assessed,95daf24219acd9a293dc9f2d164a6cd97690136c7b32a45dc07f9f3513f05158
+218,39586475,Opponent control of reinforcement by striatal dopamine and serotonin.,assessed,c1b9cc0e5db601a788372e787439add72059d6275a0e7f66096c1d565fa7d50d
+219,39615870,Medial septal cholinergic neurotransmission is essential for social memory in mice.,assessed,0f311dd1e39fe7bb14cd073fda583dfa53a0862e9f4a1a2845204d2d9f040f65
+220,39739791,Aberrant neuronal hyperactivation causes an age-dependent behavioral decline in Caenorhabditis elegans .,assessed,04be21f1e7ffbb57c6c3207ec774715ec5ad1f705563debb0a0388ca03beb911
+221,39939402,Long-term social memory of mate copying in Drosophila melanogaster is localized in mushroom bodies.,assessed,78ba34f263316cdfafb199bd1cf4bd8aed2efc7bb949fefb289888dccebcb914
+222,39982994,A non-Hebbian code for episodic memory.,assessed,4a2af4466ac5e2712e48a9049f08906b209714a048836ae2f2650a197a0bc5b2
+223,40030600,sEMG-Based Gesture Recognition via Multi-Feature Fusion Network.,assessed,cc46077e8c1a2fa3593aed311866cda22936e43c65686127a219fd0d25b816f9
+224,40419471,Cortical circuits for cross-modal generalization.,assessed,4cdb171b445fab61e270a06e579c0deb166938af86e5a43c43246d8f4cf956b7
+225,40749767,miR-497-5p augments sevoflurane-induced neurotoxicity by facilitating ubiquitination-dependent degradation of NOTCH1 via targeting SMURF2.,assessed,e57dbe2f1cce99fd6be43896447c0176ee1cbb7b745fc17bcd61a095ab34ed4b
+226,40755210,Treatment-resistant recurrent unipolar and bipolar depression: associative learning abnormalities.,assessed,b54a5fe1a26a6adb647a0bcb0ecfab92dc80f4bcaabc6ed334194fa3617e8924
+227,41111913,Entirely synthetic memory inception via dual optogenetic activation of sensory and dopaminergic neurons.,assessed,a14ecaca0ea6b6522e0eaf43fbdd2aa8f7667a66206fa6207526c1bac03e76c6
+228,41118757,PV-dependent reorganization of prelimbic cortex sub-engrams during systems consolidation.,assessed,41bcdf9b6fd1aa9ddecd77e715fbec4e5825d0e8df3eb4615716ff8f3fea1a38
+229,41177215,Lgi2-deficient mice manifest epileptiform activity in the developing hippocampal network and ADHD-like behavioural comorbidity in adulthood.,assessed,62ccabcdaf40d2fbbd02e3e7e5df3aa8acbc9605a706c3877772c2e32bcbf05b
+230,41307180,Chemogenetic manipulation of learning-tagged neurons is sufficient to rescue progressive memory deficits in a mouse model of Alzheimer's disease.,assessed,f2b26136a3de2e24966ba7b1b46ca803c67841bf1e3196dfae95a0a455a40721
+231,41580974,A Non-Mitophagy Activity of BNIP3L/NIX in Amygdala Glutamatergic Neurons is Essential for Contextual Fear Memory Formation.,assessed,05d988c74e31b18e75f3cd24869ab85bfa383b023d5e15db2112a7c5f3408310
+232,41616771,A pair of interneurons that confer positive real-time valence to sweet sensation in Drosophila.,assessed,4b4e7902fd11dba24b9d19e7d5bc410d07624b6c1b7f313877a3848ecb117a14
+233,41641321,Distinct spatial distribution of potentiated dendritic spines in encoding- and recall-activated hippocampal neurons.,assessed,a4fb816eb93fc1d61602ee7bf4d4eb710a0579ddd6c405c712afa60e05305461
+234,41803517,AI-Generated Synthetic Panoramic Radiograph for Enhanced Dental Image Analysis.,assessed,35e41c66836c1d58cdb49ce53379f70e224e982ede049abd9fd0e0aab5d417a9
+235,41814090,Deconstruction of a memory engram reveals distinct ensembles recruited at learning.,assessed,bcc023c0af8bceac9e1c98b7c8e62c8457efde2b2ded6525e7d0dd5517522e21
+236,41844155,Sleep facilitates pattern separation through SK channel-mediated sparse coding.,assessed,7f63b837e5ecfa6e0b1ca25baec31042db8d80cbf64e89f68cdf459bca50dc22
+237,41933665,Immunometabolic dysregulation drives selective executive cognitive dysfunction in male db/db mice.,assessed,239cf731d742fda89dd0b25e10c8851efccb226af296bdc7c888cce41af20917
+238,41980099,Selective octopaminergic tuning of mushroom body circuits during memory formation.,assessed,c06468d165c185c5abd38be92cca27d80d8b33ea760968a614ce2004988fc6e5
+239,41985453,Dual-engram architecture within a single striatal cell type distinctly controls alcohol relapse and extinction.,assessed,70a278b24f692ab9ea73f75f8ae7e3e4cdf2ff0da3a1c70e2bb598ffd8aa4e82
+240,42013862,"Neuronal competition shapes the encoding, consolidation, and retrieval of precise spatial memories in mice.",assessed,20ed7ff4d8f8f0904db2f70ea40597d3b4d1b6253a80db53b234119ecfd77887
+241,42026254,Early dopamine disruption in the entorhinal cortex of a knock-in model of Alzheimer's disease.,assessed,7d890d2272395a39475272da85d952df9d1b0d56beacbcf2d62f9cf98525424a
+242,42096113,"Regional Crosstalk Between the Amygdala, Hippocampus, and Prefrontal Cortex Following Na + ,K + -ATPase Inhibition by Ouabain.",assessed,34b5a30a937a3215f1fabe942da33e51b5832cf05b8b6417039a4ec4d85ff4d6
+243,42475469,Personality Theories,assessed,28861cc155741a3e30483c9e1cf6e0f24571c45cbf6faef12bd611644f76b72b
+244,42956102,Nicotinic receptor in dopamine neurons mediates learned odor choice.,assessed,c8334838699abdf76969fbcea8024f48fd7b86749631695d4a480d90b589d110
+245,43227086,Astrocyte activation improves memory and engram-associated plasticity deficits in a Down syndrome mouse model.,assessed,d7b1eac8a1371aaa05a0d838108d860df0ee840b5e13d7625eba0120f3174c59
+246,4672719,The behavior of chronic cats with lesions in the frontal association cortex.,assessed,25819913c0bf7e55b7222bbdd4f08dee80f2b2a786555bcb24d2561bc03a076c
+247,487088,Deficits in luminous flux discimination by cats with lesions of the superior colliculus-pretectum.,assessed,f1e45785dce022bddb049c7c9581cbf5893fd1bad20b1766232bdf5a34a8146a
+248,6663342,Mechanoafferent neurons innervating tail of Aplysia. II. Modulation by sensitizing stimulation.,assessed,85cee52cefcc7def95a24da3d0bae7c27e5f2d1d81bb641aaeea15cc6bc72338
+249,7358905,Auditory cortex and the pitch of complex tones.,assessed,85b0de03af1e74e72343ab0da337d8d40a7cb3ea3dd02b66d73ed204873aa789
+250,7472485,Basal forebrain cholinergic lesions disrupt increments but not decrements in conditioned stimulus processing.,assessed,dc8ac09de8b3f234fc9773cfa1246e780af5f063773fd7da8030557a619e37ca
+251,7576225,Spared retention of inhibitory avoidance learning after posttraining amygdala lesions.,assessed,3575bc56ca62a96656f20ae3c5faaac628575a9934867b9c9633bbbba8ef41cc
+252,7623125,Neuronal activity in the primate hippocampal formation during a conditional association task based on the subject's location.,assessed,c711bef7ff940b68650b4c49fe6ec28ad23ec41b7d371b1d5730f88b4a96f247
+253,8283244,"Pairing-specific, activity-dependent presynaptic facilitation at Aplysia sensory-motor neuron synapses in isolated cell culture.",assessed,4b72f403289694c717e149d8444f3dafd0b41817017bfb6ad4dd6c164e8fda3d
+254,8536482,Fornix damage and memory. A case report.,assessed,4a23a5df40f6f9f8dedf020d0a1a52112844a2a4cf049f30f934d5969981fe1a
+255,8589799,Effects of hippocampal lesions on spatial delayed responses in dog.,assessed,c40f70619f90f81c06fafad2d8557bb6bb7fe1e4f08284436f0ceac501317e84
+256,8652067,"Area postrema mediates the formation of rapid, conditioned palatability shifts in lithium-treated rats.",assessed,98c09b0b5e2e0fcd5d6ffb08278bedda3af372ce65301002aea96a6dcb450336
+257,970244,The effects of cerebral sensory cortical ablation on instrumental conditioned reflex in cats with cerebellar lesions.,assessed,cb2cf9e983754c3e9ee17fbe8655262ee913d8e84cf289f40573b94cf2fd3042
+258,9704988,Pharmacological analysis of cerebellar contributions to the timing and expression of conditioned eyelid responses.,assessed,93d28bc069a4114d36198aab413a79350e712d600f1b1e404622a96aab1f1d25
+259,9790189,Who reads temporal information contained across synchronized and oscillatory spike trains?,assessed,7decc521f55aa87e0d10dab050233ae8678080d530984bb7adbd1f4d4c75e282
+260,9822156,Motor and learning dysfunction during postnatal development in mice defective in dopamine neuronal transmission.,assessed,169e1512d33ba7f9741c77de310c996a7ce6b6d929a1bbf0367de2c59a5f0d90
+261,1014888,[Role of the auditory cortex in animal recognition of synthesized vowels].,assessed,2088436c1b60910b8bba31447fe4b1cbe0a13445d15902106bcd1475f39e2fc3
+262,10210524,Ibotenate lesions of the hippocampus impair spatial learning but not contextual fear conditioning in mice.,assessed,64e0886b6f91099c4339d3eb2377ad50a190c99cedadb8f002c2dad8362542d5
+263,10359686,No evidence for olfactory blocking in honeybee classical conditioning.,assessed,14770a3e7de0b3bc30279bc59293f40ceef013890a50deea47e2f7c3582069c5
+264,10363814,Restoration of decaying long-term potentiation in the hippocampal formation by stimulation of neuromodulatory nuclei in freely moving rats.,assessed,7892277fb3d920309d291d1bd8a099470433e3d67d25db92c94b7c985c08d3a6
+265,10377356,Different contributions of the human amygdala and ventromedial prefrontal cortex to decision-making.,assessed,9c57289baadf8bc3ad0fa1b34247b96245596bc07c1ee86ad68b5c280a4d57ce
+266,10397896,A lack of evidence in 4-month-old human infants for paternal voice preference.,assessed,0fac002024ea2820ba36243820fac86f5ca4f7674a1624905cbc94df44aeb2d5
+267,10454365,Multiple memory processes following training that a food is inedible in Aplysia.,assessed,60736200c65e6da1c2154c452033375dc30e1761736699a06c6322851ac15409
+268,10456076,"Conditioned visual flight orientation in Drosophila: dependence on age, practice, and diet.",assessed,64e918e56eee3f6a90cb18e81966e04d35770582f1d729287c06984e91ec67e0
+269,10520563,Default nominal inflection in Hebrew: evidence for mental variables.,assessed,e61fde966b316aa2870457e5d95a14f8d57d82c43d669b9d580c0f5e50e62cb0
+270,10624959,Mushroom body ablation impairs short-term memory and long-term memory of courtship conditioning in Drosophila melanogaster.,assessed,d78551755b2070eebdf590f7db6b218f4b27ee784babb4a784077a1e5f48f2cf
+271,10684903,Modulation of presynaptic action potential kinetics underlies synaptic facilitation of type B photoreceptors after associative conditioning in Hermissenda.,assessed,8bdd3da2c73c59faf3fb45ca42f846104221d45c717f6891dca416d8b8399447
+272,10699661,Reversal learning deficit in a spatial task but not in a cued one after telencephalic ablation in goldfish.,assessed,25758bcd703db526154625047a51f606aed8988ea7a8bc8b35861e943be798c4
+273,10701872,Protein synthesis-dependent memory and neuronal enhancement in Hermissenda are contingent on parameters of training and retention.,assessed,f0bf0c8a5dbce6cafe83bbd25ba0b8219c821463783765c84ed974f52f24a591
+274,10701873,Identification of specific mRNAs affected by treatments producing long-term facilitation in Aplysia.,assessed,7705a8903ad774a6538ce1b2aa0d85a821e27ef9cc664d59651db0f47aae43fb
+275,10701882,Backward inhibitory learning in honeybees: a behavioral analysis of reinforcement processing.,assessed,07711a503e025781c870f907d94645de8d73feb37f5eed24b173c10edaebb294
+276,10704516,Modest neuropsychological deficits caused by reduced noradrenaline metabolism in mice heterozygous for a mutated tyrosine hydroxylase gene.,assessed,1df57fa156ce3cb83bbd4eba4419ba54aadd7b42360124ca11c2e14e68d4edcc
+277,10715572,Repeated immunolesions display diminished stress response signal.,assessed,aa8efd675917ee4bd6441547acecbd5f583246b4b52fa4a9e22c3cb023290577
+278,10718266,Amygdala lesions do not impair shock-probe avoidance retention performance.,assessed,6e0b49fbf70ddb749a82994b657a67bd975beeaed196245acb2fc9b6bece3f36
+279,10934272,The role of ventromedial prefrontal cortex in the recovery of extinguished fear.,assessed,d67c8e4f50ab6db7d0455f70efaf5ce39cf74e74e05ffc47dd06c28bb943405d
+280,11114336,The amnesiac gene product is expressed in two neurons in the Drosophila brain that are critical for memory.,assessed,582b501deca3b7f9779ac055fa699f7b3cef13e3c320fd95cb4f94006f09cb8a
+281,11160412,Non-associative learning and serotonin induce similar bi-directional changes in excitability of a neuron critical for learning in the medicinal leech.,assessed,c322caae8ff6cc8ef346f3914cabc5d0832fda32eb884d1ec6582417a2f46536
+282,11227082,On stability of nonlinear continuous-time neural networks with delays.,assessed,34b6de84007ebb58b6a0e9831e397f27cd48d3bde572ebe8ac03ffca8ba6c111
+283,11272475,Effects of postlesion experience on behavioral recovery and neurophysiologic reorganization after cortical injury in primates.,assessed,52a7dc5a7951593c2c03e53071994002f4676ed752b8abf05ceda87a649ac830
+284,11312312,"Medial geniculate, amygdalar and cingulate cortical training-induced neuronal activity during discriminative avoidance learning in rabbits with auditory cortical lesions.",assessed,c4adac570c90b802b6bf283338361d5ea1d8a0e82c16642b41c2f682c1558878
+285,11356899,Injections of the NMDA receptor antagonist aminophosphonopentanoic acid into the lateral nucleus of the amygdala block the expression of fear-potentiated startle and freezing.,assessed,c56ddd8c0b50166ca1a160b1bd4cfbc3cab874ca83b7c47e5fbabcb0af5c70eb
+286,11440718,Drosophila fasciclinII is required for the formation of odor memories and for normal sensitivity to alcohol.,assessed,e0f45e0db9b98367f9c34620f3e6ab0bab5eb3af89a291c11c453ada3a308253
+287,11509211,The anxiolytic-like effect of nicotine undergoes rapid tolerance in a model of contextual fear conditioning in rats.,assessed,5b3f6879c387356562776783463c27a448fbfa4b7af0bea015240cb441f7a97a
+288,11726237,Is there savings for pavlovian fear conditioning after neurotoxic basolateral amygdala lesions in rats?,assessed,14a9da293fd043cd66a2de41b061def2bf053eca6ebb9f3ce60afa0e7d68ad43
+289,11852442,Stability of dead zone bidirectional associative memory neural networks involving time delays.,assessed,28b05bce96be33d873301368303ec94b45e0cf7ed5f50f68b16e7f7e8f19817b
+290,11876778,Crossed unilateral lesions of temporal lobe structures and cholinergic cell bodies impair visual conditional and object discrimination learning in monkeys.,assessed,f60ba961756b0c4739a1b7651be74831ca6778144700bfb0bc790c49643227fa
+291,11906788,17beta-estradiol enhances cortical cholinergic innervation and preserves synaptic density following excitotoxic lesions to the rat nucleus basalis magnocellularis.,assessed,0edc341ca02c6d7a1460b22b60c46193802134dbbafc303812d4926da5ca35ab
+292,12062582,Reinforcing effects of the neurosteroid allopregnanolone in rats.,assessed,e6acb034be7259e9e36392f75cb7fb33dfc2a71ce0a724703870ff3ee8e4c2ad
+293,12212772,AF150(S) and AF267B: M1 muscarinic agonists as innovative therapies for Alzheimer's disease.,assessed,93fbd19df3cd688aa9147bdef76f7ca92b14457bf4963d31fa1b943a644adeaa
+294,12453481,Angiotensin II and the transcription factor Rel/NF-kappaB link environmental water shortage with memory improvement.,assessed,eff713c5bf8e19169261b3fa0a0d1e26add8b159ddf3cea053fb3d97a65b0016
+295,12482683,"Electrolytic, but not neurotoxic, lesions to the lateral tegmental tract increase acoustic startle amplitude and reduce startle stimulus-induced freezing.",assessed,5f92084e0d1592732578cab9cf97ec83984eabffd2b115832b3f7de6892f27e8
+296,12492436,mGluR1 in cerebellar Purkinje cells is required for normal association of temporally contiguous stimuli in classical conditioning.,assessed,6e2545a7cbb8eae9b4f70173f1217e78f6067e1cf5aaeb211c54a8c5cb12a9ce
+297,12527475,"Lack of self-administration and behavioural sensitisation to morphine, but not cocaine, in mice lacking NK1 receptors.",assessed,b53da6bbf29ef1b2deb14b0555b424c0860458e2c2d5a805d3d1848774f42aae
+298,12541325,Progressive recovery of learning during regeneration of a single synapse in the medicinal leech.,assessed,ee9e9f0b6fc38ca06810a5c57a39052f6de20b1c8c2ac47f2298b715dfc99692
+299,12551963,Long-term memory survives nerve injury and the subsequent regeneration process.,assessed,9005faa5ad9c4c09abfd33eea5e1b52457b56a1e0a193ac571370d58a921147c
+300,12591220,Time windows for effects of protein synthesis inhibitors on Pavlovian conditioning in Hermissenda: behavioral aspects.,assessed,ddc3a8a6ee454213dca7f372e091f29a5fd7efedfee75769b62b5e4106ddf438
+301,12629194,Localized lesion of caudal part of lobus parolfactorius caused impulsive choice in the domestic chick: evolutionarily conserved function of ventral striatum.,assessed,33c7c8fcd5716f065dccaaf27e0a64cea81afff550f462c9b17979ae3f272fa5
+302,12662521,A Dynamic Theory of Acquisition and Extinction in Operant Learning.,assessed,5b2cfa2facb9f37d560f39caa44a0dcef99915ba63cc1c56c44669ba33015468
+303,12782214,Postoperative haptic training facilitates the retrieval of visual-based memories after visual cortex lesions in rats.,assessed,57be04f34c6fb3721d011b2f51f82ca3f8c61323b7979bc1e96f58755fdd6abb
+304,12882314,Memory retrieval after contextual fear conditioning induces c-Fos and JunB expression in CA1 hippocampus.,assessed,eb2b46a69e2b14cd7b1cfc9b3c15095518257cac2e6b3c9d6854c2f8a5fd2e6f
+305,12888544,Spared anterograde memory for shock-probe fear conditioning after inactivation of the amygdala.,assessed,971c62e26c5753eb97e1aa1f00592831a610f5d5929a3841c39b888d9e4f4962
+306,12954865,Reconsolidation of a long-term memory in Lymnaea requires new protein and RNA synthesis and the soma of right pedal dorsal 1.,assessed,45683367c8ec7474639917d6efe1c3c73926ef3860c4ab51b6108c3bbafa692f
+307,14504787,Wax perception in honeybees: contact is not necessary.,assessed,4c6f49f7bf5acf4485845d701480e9d4d438b008f6874987f2e470b53c0d5952
+308,14507971,Central amygdala lesions block ultrasonic vocalization and freezing as conditional but not unconditional responses.,assessed,871725fcb52490fce5bdb7ddfce50a45087b7cb5e31a30af170193bcfec981cb
+309,14529812,Non-elemental processing in olfactory discrimination tasks needs bilateral input in honeybees.,assessed,d5b0c169b0fbebe88211028e2a7c8c0e5cdf84b57351cbf471a88f34202085fa
+310,14534245,Impaired long-term memory and NR2A-type NMDA receptor-dependent synaptic plasticity in mice lacking c-Fos in the CNS.,assessed,cee469a89392440ac901a3f564b631eca86aa50a80f624e82a1334e789d7b443
+311,14643467,The role of prelimbic cortex in instrumental conditioning.,assessed,96e6a3c0c83682caf8842ec268cf541c1e718cc016f911ca56338827fcd5e53e
+312,14645475,Reward without dopamine.,assessed,d34ceff8381cd0aade91b50fd710e98b5a9eb4599aa3ae3690a276ed25a6fa6d
+313,14670362,A comparison of neuronal reactions during classical and instrumental conditioning under similar conditions.,assessed,8fe2ee470a4f64cb0e1cb5f6e018f65327d440cf1b467245d62f336ff74e7aa0
+314,1482542,Rabbit classically conditioned eyelid responses do not reappear after interpositus nucleus lesion and extensive post-lesion training.,assessed,85f4faff047363c3f150310c55bede08be73a7ec3ecbb84a19fe4686d4430c3f
+315,1491260,Nimodipine increases excitability of rabbit CA1 pyramidal neurons in an age- and concentration-dependent manner.,assessed,5fcfc44df47a064b19151280c5106c87ff31f327479649fbd95d70c77d366378
+316,14960336,"Dorsal striatum and stimulus-response learning: lesions of the dorsolateral, but not dorsomedial, striatum impair acquisition of a stimulus-response-based instrumental discrimination task, while sparing conditioned place preference learning.",assessed,3fd85c3e40682b26e8ba51a66b1ba69bc6cfeadc7679cf208e8344efac27af2e
+317,15074836,Differential effects of dopamine D1 and D2 receptor antagonists on conditioned orienting behavior in the rat.,assessed,09f02cbabd2ce369d5cdc0cfa63148c855267b499fe98d8ddd238dfba0bf3ae4
+318,15084422,Effects of ibotenic acid lesions of the dorsal hippocampus on contextual fear conditioning in mice: comparison with mammillary body lesions.,assessed,cd6edee8d8513cc67ce70314115a4a286cef867c42766917bfb926a4329894e1
+319,15106822,Cognitive impairment in mice over-expressing gamma-aminobutyric acid transporter 1 (GAT1).,assessed,6cdac55d380e286f504f7fe438f30292e2e3b018001c961a909e56638ec29f69
+320,15109680,How laminar frontal cortex and basal ganglia circuits interact to control planned and reactive saccades.,assessed,dfd369ca20b45fc62d7745fead5bf4eab8ff3cf9388bafef5b9d1d770d0907a2
+321,15119377,Lesions of the rat nucleus basalis magnocellularis disrupt appetitive-to-aversive transfer learning.,assessed,e51903350a370b66769c2523770ed387cd8d0e8e0d4dfa8b61e34b775e2ca1be
+322,15201633,Discriminative stimulus effects of ethanol in mice lacking the gamma-aminobutyric acid type A receptor delta subunit.,assessed,5e9642f1657193eea1a6e59ce6b87aec89666cad1fddc6f69657515f03db5362
+323,15219704,Hippocampal lesions do not disrupt navigational map retention in homing pigeons under conditions when map acquisition is hippocampal dependent.,assessed,a25415982fbb4a0ff72b9610dc06fe2e1e03d6f9a60d8e8aff72f149b66b795d
+324,15296846,Cognitive and neurological deficits induced by early and prolonged basal forebrain cholinergic hypofunction in rats.,assessed,4ad5c72ea841b8642d3aa423886d6ca5e0059c5179b3eb4cd8306b07d4c30a24
+325,15320380,Origins of a stereotype: categorization of facial attractiveness by 6-month-old infants.,assessed,ef6245458cd6427af4ff0b940cc9cd417cec35749cb2f5f17ff8f75def592dfd
+326,15325961,The use of alert behaving mice in the study of learning and memory processes.,assessed,ecb260a5cc5505903925c18a8759fe0729ff5a7addd0c44fe1c6b043a246b0da
+327,15522971,"A clock gene, period, plays a key role in long-term memory formation in Drosophila.",assessed,15b52702819b03690fe0b91b887bf26a4f5dfd0fe5abfa1d1082ad0d53bf40a1
+328,15525759,The S6KII (rsk) gene of Drosophila melanogaster differentially affects an operant and a classical learning task.,assessed,391d4394c40e04a08ba97672e663ac4935558161495948fdf6bc458f33b49787
+329,1554439,N-methyl-D-aspartate lesions of the lateral and basolateral nuclei of the amygdala block fear-potentiated startle and shock sensitization of startle.,assessed,e2e9778f5dbd87ab940ade81f0087763ba0c8183e5021fda3bd4374a6ba44499
+330,15627264,Odorant-specific requirements for arrestin function in Drosophila olfaction.,assessed,90c7af68a79fb99c029345e5dcd49e313c7ccbf5028dc14afcef4ede4844b15e
+331,15673446,Partial unilateral lesions of the mushroom bodies affect olfactory learning in honeybees Apis mellifera L.,assessed,76222e6a92b5ddf25cc3fa8b6ff2a3fcfffa993beb23ebd6cad31d987afa93db
+332,15673677,Double dissociation of basolateral and central amygdala lesions on the general and outcome-specific forms of pavlovian-instrumental transfer.,assessed,6eeefeeb5301ed16fd6da57058b14f0042746be08421088e8e7b3d031cf61268
+333,15689555,Timed and targeted differential regulation of nitric oxide synthase (NOS) and anti-NOS genes by reward conditioning leading to long-term memory formation.,assessed,c2fe0e217029fa58a44e8eb8d88ff1e72e269f1cb6989b8af7c077a072e7913a
+334,15691831,Two functional but noncomplementing Drosophila tyrosine decarboxylase genes: distinct roles for neural tyramine and octopamine in female fertility.,assessed,6749ce837524a323fa1faee8a7a88d6a1cffdd3cf1e4ecb6968d13aac2cb67ee
+335,15721803,Retrieval improvement is induced by water shortage through angiotensin II.,assessed,38f2a68ca2c34c128ae550c0ce5c80098f8b834cd8b4c854b305c389f50d54af
+336,15770111,Chronic ethanol drinking by alcohol-preferring rats increases the sensitivity of the posterior ventral tegmental area to the reinforcing effects of ethanol.,assessed,055a64fd35567076555cd2ddf6a091c1aa554ed3de39e358980b5dc47471493f
+337,15772337,Lesion to the nigrostriatal dopamine system disrupts stimulus-response habit formation.,assessed,73f2efb2d30adf6a4da3231ef40828e07d6b9d96e5c72e067e0f8a97dda9faf3
+338,15781054,Role of hippocampal NMDA receptors in trace eyeblink conditioning.,assessed,7f8e1b5b04df3c60cf1030b10511512d044ae4b48c42b83a61f06c02d856a056
+339,15823532,NMDA receptors mediate olfactory learning and memory in Drosophila.,assessed,8cb8c291b1b150b284795a823c68059b78cefbb418983c6c880262b16435dfaa
+340,15833811,Time-limited modulation of appetitive Pavlovian memory by D1 and NMDA receptors in the nucleus accumbens.,assessed,f21108aa7af2c4eddfbdc01a8c439e86cb4c044064326c0eb3993846719b71f3
+341,15932618,Mice lacking dopamine D1 receptors express normal lithium chloride-induced conditioned taste aversion for salt but not sucrose.,assessed,6fc1ae94105a4ab244e3a271f0834a688b35014735b27ba9af1a096700cfa6c7
+342,16120777,Lesions of medial prefrontal cortex disrupt the acquisition but not the expression of goal-directed learning.,assessed,27fcff14e9b144a13ee9c6ac4a2abcac7e1d0a8a2cc8f654312660a68fcddee7
+343,1616458,A threshold for the protective effect of over-reinforced passive avoidance against scopolamine-induced amnesia.,assessed,f68d2db385000343778f9f4ea3c1b749599672fef0ebc6426316621ee28280e3
+344,16166393,Activation of MAPK is necessary for long-term memory consolidation following food-reward conditioning.,assessed,33888717c91c6367a74e9413d6f6364da54c569a38b7fed032d492b03d479db1
+345,16170228,Generalization to atypical antipsychotic drugs depends on training dose in rats trained to discriminate 1.25 mg/kg clozapine versus 5.0 mg/kg clozapine versus vehicle in a three-choice drug discrimination task.,assessed,dcf83d4794cd3ef2ba78e8612b54abe806e606a07e977a471c38e0045fb0a7d9
+346,16175578,Complex-environment rearing prevents prenatal hypoxia-induced deficits in hippocampal cellular mechanisms necessary for memory consolidation in the adult Wistar rat.,assessed,be44a2983862fdd8e01ee7e05913d5f00bf2e49f2977d64b450ecf582603bda5
+347,16216087,Enhanced odor discrimination and impaired olfactory memory by spatially controlled switch of AMPA receptors.,assessed,7cf355e1f86db01f7173a6810aff05d61adfcd314ead3346e217ad500a1c063e
+348,16258064,Protein synthesis required for long-term memory is induced by PKC activation on days before associative learning.,assessed,95de73f7f25fc0d69a09d6f35cbd70e63bfd02f43977bad0153ecb4a574772cd
+349,16271623,"Anticonvulsant treatment of sarin-induced seizures with nasal midazolam: an electrographic, behavioral, and histological study in freely moving rats.",assessed,fa7324e20007f07f0a04917a40745e241fa98633a38c21fcd98e823bb6ecec3d
+350,16307603,Double dissociation of the effects of selective nucleus accumbens core and shell lesions on impulsive-choice behaviour and salience learning in rats.,assessed,2322d7853c5f2abc67cef43a87b0bfc29a16372259c131f51aa3c7adf7eb797f
+351,16466937,Rapid induction of specific associative behavioral memory by stimulation of the nucleus basalis in the rat.,assessed,68f85e9b268fcb69d2edf5da10248d735e066beb31d90871f88c9d2e050ad9f2
+352,16472311,Gaze following: why (not) learn it?,assessed,5d4cf0f654db43892289daec96d6127c1d0b85025d0e2ec77584d50109598793
+353,16472878,Zaprinast consolidates long-term memory when administered to neonate chicks trained using a weakly reinforced single trial passive avoidance task.,assessed,6f714fd19100cb28837c07997990504946446678dca5380da02e40726d669e9a
+354,16750916,The level of cholinergic nucleus basalis activation controls the specificity of auditory associative memory.,assessed,412b54272b48d125e2cdaadcd9c600814302a0c7927d7a202301d2aafa4292ce
+355,16774840,Cholinergic modulation of trace conditioning trained in serial compound: A developmental analysis.,assessed,984a07c71af795d7ccaf68515bb99dc853bcf5a30c527de22125d16609e1269a
+356,16869233,Dopamine D2 receptors mediate reversal learning in male C57BL/6J mice.,assessed,0d8f021d689bb28a149bd8db56eb814d01d3df1db07998188038009994b21f8b
+357,16903862,A context-specific single contingent-reinforcing stimulus boosts intermediate-term memory into long-term memory.,assessed,71d006bcc35e63557d744fa4decdaf012272f84ba0bd93c1b117e157732a68bc
+358,16941454,FoxG1 haploinsufficiency results in impaired neurogenesis in the postnatal hippocampus and contextual memory deficits.,assessed,fc19cd84482b50234aaa4111b26fcf8e44d8fcdb45eb7f6ba3f901af2ab13bc7
+359,17161381,X-monosomy effects on visuospatial attention in mice: a candidate gene and implications for Turner syndrome and attention deficit hyperactivity disorder.,assessed,2eba8f44d3c9323d22e03766b7d01c49d6704f655db59b7d3f2f3bee9fff7238
+360,17201522,The development of infant discrimination of affect in multimodal and unimodal stimulation: The role of intersensory redundancy.,assessed,5f8da550d5c274b9fb827583deb15047a0dd12acaebc6b779304dadca35164a5
+361,17234599,Long-term sensitization training produces spike narrowing in Aplysia sensory neurons.,assessed,65625e75311d0290fb3f8cb7ce590fa4808c2c5369a6064c7d36728d56eb0cd1
+362,17251413,Caenorhabditis elegans integrates the signals of butanone and food to enhance chemotaxis to butanone.,assessed,d365b38a858ed9f5099f0b36af66ce96068b911361840f5c0cad07160f92f3af
+363,17322558,Bidirectional modulation of goal-directed actions by prefrontal cortical dopamine.,assessed,6c748545da0a8fc93cc56eb4fc87c7a085109579423f8249adca5f24ee1f96d1
+364,17371921,One-trial conditioned taste aversion in Lymnaea: good and poor performers in long-term memory acquisition.,assessed,aedd5e96460509623f65762ec542f247c0838449ff2f126263b78f7cd2f6a55a
+365,17376854,Temporal complexity and heterogeneity of single-neuron activity in premotor and motor cortex.,assessed,5fe0c2fe77cd7176ab36fe61dc800c30cb8d26d65cb7355d3dbf83afb1df2a8b
+366,17562530,Presynaptic plasticity and associative learning are impaired in a Drosophila presenilin null mutant.,assessed,5bae79456260582a867a752f06683364b4bb5568058b898170b8d7940e6fefc9
+367,17592139,Inhibition of p21-activated kinase rescues symptoms of fragile X syndrome in mice.,assessed,9b9168a97e7fe8a8845fc93e7234e48b7a7c073291dd4f52e7c8115e34ff8c99
+368,17650620,[Cellular mechanisms of behavioural plasticity in simple nervous systems].,assessed,74a51b39a2d0e325120d33c6797d22e3b3945705d116a1e03ce7d889de241431
+369,17690248,The AKAP Yu is required for olfactory long-term memory formation in Drosophila.,assessed,fa9a92eb949d4109f74e469dd05c622d0a8c07bb3f3953ce39a5a9c7a6793d65
+370,17981870,Olfactory memory formation and the influence of reward pathway during appetitive learning by honey bees.,assessed,70254c7105253c100d7731af7775b71b94b28ef7d3953474b9da687c5cc66d46
+371,18024992,Involvement of the mGluR1 receptor in hippocampal synaptic plasticity and associative learning in behaving mice.,assessed,49a8db9fd47042b383049f1063bf5e1e340b66257662d404c9ca7dbe960bb756
+372,18035502,Prostaglandins are necessary and sufficient to induce contextual fear learning impairments after interleukin-1 beta injections into the dorsal hippocampus.,assessed,e3a238d25f32b45ae9bf7a1056f1f09c734860ba14a8499f89c8d138dbe08ec6
+373,18036578,Expression of MAP/ERK kinase cascade corresponds to the ability to develop food aversion in terrestrial snail at different stages of ontogenesis.,assessed,4fb9dbb02a9e70f5b835fa976d06e4150c77f3b5ffbf73942fedccda18d0f05f
+374,18063442,Inhibition of astrocytic energy metabolism by D-lactate exposure impairs memory.,assessed,ec641139b429c57262199c3950ce0a8dd8eebfa001208840dd3d3cce07420fb4
+375,18230676,Constitutive activation of the G-protein subunit Galphas within forebrain neurons causes PKA-dependent alterations in fear conditioning and cortical Arc mRNA expression.,assessed,27736283839b60976fb53dac7a3c505766f413b2f052ed7e008030366c91a4af
+376,18300719,Selective impairment of cognitive performance in the young monkey following recovery from iron deficiency.,assessed,5eb0ade87e557fec18da2f6a252ce0b926ce18032181b7894408d53e54e601a3
+377,18301779,Generalization mediates sensitivity to complex odor features in the honeybee.,assessed,c470e50467761a0a2c0663ded251eb04c1249d6c8bcd3704d76eef0ba9b03787
+378,18385379,Serotonin is necessary for place memory in Drosophila.,assessed,0f3c31a349d743171dc1a67a56781495dc67168328dd9dde74cda9cb65a1aa0d
+379,18509115,Training with inedible food in Aplysia causes expression of C/EBP in the buccal but not cerebral ganglion.,assessed,1dd415d0c492803febb589ae874c7f7b0e1b59ad980560a0167ef11854009c5f
+380,1851018,Odor cue mediation of alcohol aversion learning in rats lacking gustatory neocortex.,assessed,f3d2c440ae4277e5d9117fabdd2dad2360bf1e0fbe35bfadb74506b0ab1d4e67
+381,18524489,Effects of suprachiasmatic nucleus lesions on habituation of the head-shake response.,assessed,c6914d51eab973c93ba2927d8dc3d2a56274493753298392c97a10c0fb3beb16
+382,18583134,Memory in Caenorhabditis elegans is mediated by NMDA-type ionotropic glutamate receptors.,assessed,66345d678d918695cbc3399ce3c875d49ee51383dabc556d4eb63ea1348e0848
+383,18625563,"Speculations on the emergence of self-awareness in big-brained organisms: the roles of associative memory and learning, existential and religious questions, and the emergence of tautologies.",assessed,b00427cc016a69cca1ead71defcb5ef94d44979e9692b6b5a8c87df7e5575bc3
+384,18632189,Memory loss caused by beta-amyloid protein is rescued by a beta(3)-adrenoceptor agonist.,assessed,f489fbf469c73aae6ec42d2f0980916edc29938109b593206fa07068090cfad0
+385,18702721,Dorsolateral prefrontal lesions do not impair tests of scene learning and decision-making that require frontal-temporal interaction.,assessed,86b981e9e9b122fef4d589f04d0ad12d06d90e30efc6b89e43cd9e557643a3c1
+386,18716197,Dissociable roles for cortical and subcortical structures in memory retrieval and acquisition.,assessed,41d16dec8130ca3a01eec597e60590cbf93956d969a0f6a2c22555e47b97386f
+387,18723539,"Comparing memory-forming capabilities between laboratory-reared and wild Lymnaea: learning in the wild, a heritable component of snail memory.",assessed,aea8fdf664ec0c8cbe649f3e5f294de942c9a91656583dfa76d4e94cb1c0c778
+388,18786364,Molecular mechanisms underlying a cellular analog of operant reward learning.,assessed,47c1ef1ea0a44f9b2e717f6c04e09f2035a507ce6a30cfc207086d0a3cec8af4
+389,18823167,Neural dynamics underlying impaired autonomic and conditioned responses following amygdala and orbitofrontal lesions.,assessed,0bc939022ca05ee4e23634690989977f40ce7ac08cd9e46d06b1bef6353c7ab6
+390,19037257,A synaptic DEG/ENaC ion channel mediates learning in C. elegans by facilitating dopamine signalling.,assessed,b0b70c1997125abf0daddcae557b80eb89041ec3ef5b5955df2285cd2ca95d68
+391,19075226,Protein kinase A inhibits a consolidated form of memory in Drosophila.,assessed,67af4ed84a736c98523f7c224c2c8cc9c51519553a64bdb86dd614b7abc861c7
+392,19144841,ben Functions with scamp during synaptic transmission and long-term memory formation in Drosophila.,assessed,7ed3873812af30e2f40c255bbeae4892a997b9ef72d51d262345cc835207acf3
+393,19168141,Behavioral memory induced by stimulation of the nucleus basalis: effects of contingency reversal.,assessed,8fce8edb30a016faf0572046dec82a737dff9b52a37a2e1553c89b4aae720206
+394,1922778,Dissociable effects on spatial maze and passive avoidance acquisition and retention following AMPA- and ibotenic acid-induced excitotoxic lesions of the basal forebrain in rats: differential dependence on cholinergic neuronal loss.,assessed,7937460c44428bd5323d5577cff98fa79a8901761d2bce51d0af3cfb4ebb845e
+395,19242551,Green tea polyphenols rescue of brain defects induced by overexpression of DYRK1A.,assessed,6337d31bafe0b8584ea0ec45c6239875b3978c885d8fa7f36ddd32d39a354923
+396,19248837,Intrahippocampal administration of an NMDA-receptor antagonist impairs spatial discrimination reversal learning in weanling rats.,assessed,a6206e231421f5b556753c80f96b0fab85584547e740db7b7f3770f43180f062
+397,19287492,A conserved function of C. elegans CASY-1 calsyntenin in associative learning.,assessed,a6fb4733123df452c6e132f812aa9e846144735b7111a94bc2b69d6fa94b304e
+398,19322551,Olfactory learning and memory in the bumblebee Bombus occidentalis.,assessed,a0e3416843eaa08dcf1614fac6a20b8ea4addcc78febf13fbe9f2f9ebf3477f4
+399,19387491,Auto-phosphorylation of a voltage-gated K+ channel controls non-associative learning.,assessed,958d3345222708a2c2db20f0177a5d79c66c0c3b0e248b1cf46cf6f8cd89191e
+400,19393032,Rescue of Abeta(1-42)-induced memory impairment in day-old chick by facilitation of astrocytic oxidative metabolism: implications for Alzheimer's disease.,assessed,b6e07f0c836dde8c3243422643a9cf7369c3cccd6e349819a166fd9bcc599c31
+401,19413433,Goal directedness and decision making in infants.,assessed,3127098096cacdebdc8c7219d056720c844dabb14071682fb77c6decc70a16ab
+402,19458230,A role for medial prefrontal dopaminergic innervation in instrumental conditioning.,assessed,09f86fc1522bf3274ee311832a9a6f0ac2960ab381d7b388134295cfbff0322c
+403,19531205,Early calcium increase triggers the formation of olfactory long-term memory in honeybees.,assessed,b87dbb4dfbc921349b83b02ece3136825a39f1e88f500d54a72794209f3f6883
+404,19543525,Shared visual attention and memory systems in the Drosophila brain.,assessed,43891a752af5f28336c99cb88bf696b5a2b39c89a92bdf2d4046ea23f85bed31
+405,19553467,Evidence of action sequence chunking in goal-directed instrumental conditioning and its dependence on the dorsomedial prefrontal cortex.,assessed,2009ed709c97d066a7d7584cb525ce3dd7aaafe8cce3208a4f92a76413048f29
+406,19591953,A one-trial inhibitory avoidance task to zebrafish: rapid acquisition of an NMDA-dependent long-term memory.,assessed,36c4c310647d94e523414b819d539d4145a5ddf6bfd7525ec7461306cc26c030
+407,19643197,Inactivation of the basolateral amygdala impairs the retrieval of recent and remote taste-potentiated odor aversion memory.,assessed,1228e7913b0c1845151a85e9f762efefe394a5d7b209216371cd13047ab05314
+408,19686470,Effects of thyroid hormone replacement on associative learning and hippocampal synaptic plasticity in adult hypothyroid rats.,assessed,6dd44725b777694bbea400940fd8feb2d50877ba8ec5846a07a95fd39735b77d
+409,19689979,Cognitive aid for neonatal resuscitation: a prospective single-blinded randomized controlled trial.,assessed,d2a16574375b980f6b2e8d8e1c3fff1b6e9fc3180c894b284fecfdfe5b3db58a
+410,19692594,Associative conditioning tunes transient dynamics of early olfactory processing.,assessed,b3539452e5615a1cc1dde02d7f14b4cd013f4ace091a2b33cfdaabf5aa6f8ce2
+411,19764930,"Ethanol is self-administered into the nucleus accumbens shell, but not the core: evidence of genetic sensitivity.",assessed,9e068751d8f8e509560a1842d9cb51e29e57f59dacb742ec9a422ad69843b7f0
+412,19794492,Robust discrimination between self and non-self neurites requires thousands of Dscam1 isoforms.,assessed,13729ed62315df018f3103faedece1687b1b915ab2dffda49230e6d8c8675a5e
+413,19863271,Suppressor of Hairless is required for long-term memory formation in Drosophila.,assessed,a7987b4f520240f232284b23b3f201fabc294bb16c774f12401482e7e8744d18
+414,19928381,Sleep deprivation specifically impairs short-term olfactory memory in Drosophila.,assessed,eff76d70be4c94ffd3589c3fca1975a5690eda57e125275bd42db73932f51737
+415,19931404,Impaired active avoidance learning in infant rats appears to be related to insufficient metabolic recruitment of the lateral septum.,assessed,ca793e728138fae15c7e59d53f509f17144e994a9012ea404503193956a0e44b
+416,20002519,AAV-mediated chronic over-expression of SNAP-25 in adult rat dorsal hippocampus impairs memory-associated synaptic plasticity.,assessed,73bf9e63957d9e20581171be030ccd2995cfd68f4636be65ea6d22ac130e9c89
+417,2002299,Substitutability between conditioned and primary reinforcers in discrimination acquisition.,assessed,80e07bc203a5fd3e48d013b973a27c1c207aa3cfba602e48357da868c5004565
+418,20053887,Delayed intrinsic activation of an NMDA-independent CaM-kinase II in a critical time window is necessary for late consolidation of an associative memory.,assessed,1c01ab4042644bdc6e6a5945cb0299b07bcc77449d98c31b8554f739a6b5f055
+419,20130171,Dopamine and memory: modulation of the persistence of memory for novel hippocampal NMDA receptor-dependent paired associates.,assessed,08b7b79522bbd040e5b807d3cbb2dac9dec63fb8729d6115fc49d99dec9a23bd
+420,20169196,Anticipatory modulation of digit placement for grasp control is affected by Parkinson's disease.,assessed,7d592817a3d8d3420286487e9095a57fa62259de58eda0c5f076b25bab4a0f5c
+421,20181589,Astrocyte-mediated hepatocyte growth factor/scatter factor supplementation restores GABAergic interneurons and corrects reversal learning deficits in mice.,assessed,8e0ed1bc96d2c65fa572d258df4a2be6913b699fb3f86787d6ddf3653510f248
+422,20189166,Orexin signaling via the orexin 1 receptor mediates operant responding for food reinforcement.,assessed,1963cd330d7d1580db14db0750f5813055449f9cab5c501f26d58645ae3bffbb
+423,20224292,Parallel processing of olfactory memories in Drosophila.,assessed,371cec537d5c338fecaab113c4f2f77f3b975030576eef5c771e2b346ae5a301
+424,20434473,A behavioral analysis of force-controlled operant tasks in American lobster.,assessed,3eb41a8ecc3a455d2c42254fc80f24f1d572c8668399be1f882cd9c62a51a0e0
+425,20498842,The Drosophila gene RanBPM functions in the mushroom body to regulate larval behavior.,assessed,52ed6d7986c1f586016ba915dcd9a5c0b55310cd13558701086c3a72ea6e7069
+426,2059191,Identification of a reinforcement pathway necessary for operant conditioning of head waving in Aplysia californica.,assessed,392e747dd100d4e550383a8e8dfac2cbdf0462b6113f93467e9b2070ae6314a8
+427,20601026,Molecular mechanisms in hippocampus and basolateral amygdala but not in parietal or cingulate cortex are involved in extinction of one-trial avoidance learning.,assessed,9b2e6450f761b23abbccbb450743b41e266c27815417613c4ed99703c1a2623d
+428,20620875,Distinct roles of synaptic transmission in direct and indirect striatal pathways to reward and aversive behavior.,assessed,43f3c0c15e5dc07a36a40622f7d3b3eb9cee9d4c0034627f4f3ea1a48396f92a
+429,20824726,Functional convergence of developmentally and adult-generated granule cells in dentate gyrus circuits supporting hippocampus-dependent memory.,assessed,b5b78edf2b7d89bf8adfa195a2478963c37b4da99591e32aca7efae358456984
+430,20856811,Long-term memory for pavlovian fear conditioning requires dopamine in the nucleus accumbens and basolateral amygdala.,assessed,2f5995e393fc7acae797e2bbcee242e567af994e952f2d8b6dcef196e9480f25
+431,20943917,A homolog of the vertebrate pituitary adenylate cyclase-activating polypeptide is both necessary and instructive for the rapid formation of associative memory in an invertebrate.,assessed,fb0fdb19e3dec4d72fde580851c1b49a6431ac4f7b62d03a8870a88c5d898d25
+432,20962230,Drosophila PQBP1 regulates learning acquisition at projection neurons in aversive olfactory conditioning.,assessed,7305accb5ee9449eb12bb35cf645510c710c8b79df09c3bf867b8423f433dab9
+433,21106826,Selective ablations reveal that orbital and lateral prefrontal cortex play different roles in estimating predicted reward value.,assessed,777b9319f6a248ccbfa5e4214672f75ddfbd73f78ef256d43c9ff2f7d28f001a
+434,21167211,Discrimination of brief speech sounds is impaired in rats with auditory cortex lesions.,assessed,ab4594008d517dd2283b5a00c300b2d6620c3c5271ffd5be9afd0f6719346e82
+435,21169419,PKA and PKC are required for long-term but not short-term in vivo operant memory in Aplysia.,assessed,d7684a6f7fe6cd54e89797f6561f879e41c54ed57e004e9f23f7ea88287dea4f
+436,21209188,"Deletion of the mouse homolog of KCNAB2, a gene linked to monosomy 1p36, results in associative memory impairments and amygdala hyperexcitability.",assessed,478c2cb27e3674f87c9fe55123f97acbf043e40c6d7506e78513e8bf937e9af4
+437,21215304,"Models of trace decay, eligibility for reinforcement, and delay of reinforcement gradients, from exponential to hyperboloid.",assessed,f1797e79f286b3a2edf8c08386fbab2f5a36313c31ea5114c75e9ccac6122cd4
+438,21240336,Irreversible amnesia in rats and edible snails under conditions of associative memory reconsolidation disturbance caused by NMDA-glutamate receptor antagonist.,assessed,4176b72ef3e921516b95f2fa34be40500be6eba4185a74d9cc35908992aaf92b
+439,21298037,Fatty-acid binding proteins modulate sleep and enhance long-term memory consolidation in Drosophila.,assessed,966247a16c99077883577319cbb42f3b874563a9d5ba83a42f5967a3b1dc5727
+440,21525279,Impairment of select forms of spatial memory and neurotrophin-dependent synaptic plasticity by deletion of glial aquaporin-4.,assessed,9166f2ad10ad93b9471df0f28b12b36656fa2f27f031ca4839787ffdd99070fb
+441,21532590,Learning-related feedforward inhibitory connectivity growth required for memory precision.,assessed,04192be1dc0938af27123b269494a76823bd5e1db45c9df833eb0719909fb4e3
+442,21562275,Impairment of fear memory consolidation in maternally stressed male mouse offspring: evidence for nongenomic glucocorticoid action on the amygdala.,assessed,66304b762f2a563bb2030a5eedc1c3519933ebc5f2aeb3401fd03c5143343684
+443,21641937,Dissociations within short-term memory in GluA1 AMPA receptor subunit knockout mice.,assessed,258b6e7f9ba93a96f3c9ddfa6ceb45de5c147f850589daf80ead6b5dff07a69e
+444,21654803,Visual place learning in Drosophila melanogaster.,assessed,073d4bc3aefa31f8dde49519ab3f8c64b5e9db5cd3b5df6aacd7af42bcc15e18
+445,21731724,Friends and foes from an ant brain's point of view--neuronal correlates of colony odors in a social insect.,assessed,b17df3482b07da5769a9b09049da680ea69006d96ab6f5408046312f570849d1
+446,21749913,Serotonin receptor activity is necessary for olfactory learning and memory in Drosophila melanogaster.,assessed,2d0c697b3d43b6c225d347137b6907d701095a2e618a2528e34ca29b30e5bb02
+447,21795535,Optogenetic interrogation of dopaminergic modulation of the multiple phases of reward-seeking behavior.,assessed,c854dcf9a76ebdb3944ae281bf5d33560d57413d976082f22adb038580e46fa6
+448,21795607,Plasticity of local GABAergic interneurons drives olfactory habituation.,assessed,bd33ca50f39581946fe324b770875629c8114ede5fb85d59b4fce5e289fd6f71
+449,21813695,The contribution of NMDA receptor signaling in the corticobasal ganglia reward network to appetitive Pavlovian learning.,assessed,33cd93324ff1c5d889f0e78100fd38a6a9bff22d82ea3c7a073d2ddd37feae9c
+450,21849539,The general and outcome-specific forms of Pavlovian-instrumental transfer are differentially mediated by the nucleus accumbens core and shell.,assessed,8ac6683b2274d895cbb7ca81ceacb483ef2116085ba39225f680a56c0e0223a0
+451,21925321,Driving opposing behaviors with ensembles of piriform neurons.,assessed,acf38b805b890c6f84ac80e7caa3a35b3c7c00c2627d1354846c20d4d37d06c2
+452,22090478,Disrupting effect of drug-induced reward on spatial but not cue-guided learning: implication of the striatal protein kinase A/cAMP response element-binding protein pathway.,assessed,1bd29aec00b34e04ba927329c7ad7cb0404e3152a94bd7a64dcf7225aafc8a67
+453,22146779,Differences in neuronal activity explain differences in memory forming abilities of different populations of Lymnaea stagnalis.,assessed,1d37f45b6651993684f0636414ea50d30c13d2e803cd495fde67b3480b66867c
+454,22174738,Adeno-associated virus-mediated rescue of the cognitive defects in a mouse model for Angelman syndrome.,assessed,fa42b9bbef24970458435c6b02480b3b9e336215c4d15277fa27d775325c0942
+455,22183974,Evaluation of a novel translational task for assessing emotional biases in different species.,assessed,070a3e8e5cbab66f4386b67ff0964e470fbced6eec757bc9ffb510bc7d2145b6
+456,22190729,G(o) activation is required for both appetitive and aversive memory acquisition in Drosophila.,assessed,f2533291822b606117bd80222972d056c08b1233a5956902fbab2dc191bd0bd3
+457,22252133,Raising cytosolic Cl- in cerebellar granule cells affects their excitability and vestibulo-ocular learning.,assessed,747b3fae5d5e6708c259246cde94cb32d26e7df9a0597da64c91fe89acbc67fb
+458,22306199,Auditory discrimination training rescues developmentally degraded directional selectivity and restores mature expression of GABA(A) and AMPA receptor subunits in rat auditory cortex.,assessed,2b32462dc31940cde3587f97d3ac5674225d216592a6ace1edcaa0bd52cc4106
+459,22307086,A role for α-adducin (ADD-1) in nematode and human memory.,assessed,2b9072bae9947b691e8a75978778bbfc305a1c452be5c3753db5edde4109f36b
+460,22334122,"Genetic strain differences in learned fear inhibition associated with variation in neuroendocrine, autonomic, and amygdala dendritic phenotypes.",assessed,548fa5ad2170ff7d8ee7d97dcfa02e08f70cfcc43a4cd3519347aafdcd4e8933
+461,22342328,"Mutations in the Drosophila insulin receptor substrate, CHICO, impair olfactory associative learning.",assessed,9d3e557c2648d7d2e23a053f218dd1df3f21a64dae4eae3a7e5ba8ad91acfeae
+462,22347173,Juvenile neurogenesis makes essential contributions to adult brain structure and plays a sex-dependent role in fear memories.,assessed,b130f84f46336a049773091f79c0112358f21fd686e882ff6a78740a97d4e6b7
+463,22453140,Sensitivity to cognitive effort mediates psychostimulant effects on a novel rodent cost/benefit decision-making task.,assessed,4c2e9f013f5db8bcdd036e3653dc79f83e38e31deca91a81bc0b03066c5ce34c
+464,22494813,Preserved stimulus-reward and reversal learning after selective neonatal orbital frontal areas 11/13 or amygdala lesions in monkeys.,assessed,fa24ac4b2d760b446d8a716215256945931b4794096daaf1b97e4e7acaaeda27
+465,22506004,Optogenetic mimicry of the transient activation of dopamine neurons by natural reward is sufficient for operant reinforcement.,assessed,6ea779bbe9608090f98ab2935c419ef45436e55482c984bf5fbe2f0d89dc6756
+466,22627970,The role of octopamine and tyramine in Drosophila larval locomotion.,assessed,8998600b65c0f6ccd9cdf2c0e97c216018055c39e6ea82e4735408eeb2935428
+467,22726838,Odor representations in olfactory cortex: distributed rate coding and decorrelated population activity.,assessed,a08bcf4dbcf46bf8730eb8b5641b7b93544b6e85b188a44328b29be18bbbf00f
+468,22745502,Two forms of learning following training to a single odorant in Caenorhabditis elegans AWC neurons.,assessed,b75e8223b45ac33dc22943d6c764b24e20197c627635feccd84d3d92a0eb29e5
+469,22789403,"Role of mu, delta and kappa opioid receptors in ethanol-reinforced operant responding in infant rats.",assessed,ee29522f406fa4f6b70333711858c8a9981394e239324083f4a9617cd7bd48e4
+470,22815538,The visual orientation memory of Drosophila requires Foraging (PKG) upstream of Ignorant (RSK2) in ring neurons of the central complex.,assessed,0184166d1532782fb9e350694f8b51a944192611972b6ccbc38f87a1ba60eec5
+471,22844141,Increasing accurate preference assessment implementation through pyramidal training.,assessed,806d756096098709d493dd5154ce48e0c3e2d6549ed43780b6d3c75b83495f2e
+472,22898271,Failure of delayed nonsynaptic neuronal plasticity underlies age-associated long-term associative memory impairment.,assessed,e30084130113497afedceefad9170d9a9226c889e0f5bdd45380a9e6d60546b9
+473,22898768,A high-fat-diet-induced cognitive deficit in rats that is not prevented by improving insulin sensitivity with metformin.,assessed,8d4b7fbba0f2a940bac0ea474a0ef13732f73f76c3c86ac68d3b75ea8bc797a0
+474,22960052,Revisiting olfactory classical conditioning of the proboscis extension response in honey bees: a step toward standardized procedures.,assessed,78a074c912c1389c88b39396b3a2bb38c88d11076f2f6eda2ebefe884548a435
+475,22989308,An automated device for appetitive conditioning in zebrafish (Danio rerio).,assessed,50a2af1242b6ee498783121cab3fa39658c5cfb6bdd0d90af31f72512c477751
+476,23063437,A permissive role of mushroom body α/β core neurons in long-term memory consolidation in Drosophila.,assessed,3bb259db475b32b9fab991bbbc2126c140cb1f4b559911edd9ed2eee4f40d163
+477,23071065,Localization of molecular correlates of memory consolidation to buccal ganglia mechanoafferent neurons after learning that food is inedible in Aplysia.,assessed,e2f86474f854e921457624fc3c14ddc7238693784ce8d5aa121dc184a19324cc
+478,23178699,Why trace and delay conditioning are sometimes (but not always) hippocampal dependent: a computational model.,assessed,61bfd638d9181c23f373422f5697737b414fb008b758d3a682393258e58a142e
+479,23287821,A molecular readout of long-term olfactory adaptation in C. elegans.,assessed,0044ed4dcbcb05a9330774e0b5e0ffc68558fdfba6f3dad2143d5784184b6f0f
+480,23292506,Serial discrimination reversal learning in pigeons as a function of signal properties during the delay of reinforcement.,assessed,cd28fdc4197f1e49628bf0862fb0fe876ced61d1d3bf1ca75745fd29457e25a3
+481,23303047,Impact of serotonin (5-HT)2C receptors on executive control processes.,assessed,5771893c3ca9156b10112a6c4b6fd5253d6f6db21da95962dfc248ffb27dd2ab
+482,23349289,"To favor survival under food shortage, the brain disables costly memory.",assessed,9b244c10652a7466de08ec740756e6d170c95572e7f212588bebc755a6c1b5e9
+483,23365252,"Dopaminergic neurons encode a distributed, asymmetric representation of temperature in Drosophila.",assessed,f3af0cf06c74aa16bf3e360b98500b315ca6d5799273f2beecdfa26a0884ea54
+484,23441202,"Evidence that primary visual cortex is required for image, orientation, and motion discrimination by rats.",assessed,38b9351fd0fbf290bbc231cfad7efe3c717f195181394c8148ac7d62f0ded8ea
+485,23474134,Developmental hypothyroidism disrupts visual signal detection performance in rats.,assessed,a81cce814ae7a5619ce2111f5e49ccbe5ab949acccd1f936b6639e2c8117e3e9
+486,2349359,"Free-choice responding for ethanol versus water in alcohol preferring (P) and unselected Wistar rats is differentially modified by naloxone, bromocriptine, and methysergide.",assessed,e38d72c31ba28b9639caaf335675a75c573c5a6e5c19980368897782e505d2b6
+487,23502536,Local potentiation of excitatory synapses by serotonin and its alteration in rodent models of depression.,assessed,301c55f21d75f34c3a63cf0b7cd139a69bb2ead7ea7903fc349247c2ee367c64
+488,23525042,The neuron-specific chromatin regulatory subunit BAF53b is necessary for synaptic plasticity and memory.,assessed,c23c4d033485ccc1c7a03322979c490ae735cd5815fc30aec300e80bdf074a29
+489,23545166,PKC activation during training restores mushroom spine synapses and memory in the aged rat.,assessed,b864103f3492a3fee4b1586f192466283f04d864536d1ec51fbac41e775f667c
+490,23574919,Design and validation of a real-time spiking-neural-network decoder for brain-machine interfaces.,assessed,1c874a45b441b4e5130866b2de265f0d5ab1e03b7bc662447eb174b1177f75ea
+491,23727820,Neural coding during active somatosensation revealed using illusory touch.,assessed,bfcb94917b3769e82a537586a188356f00cefcf23650677f47a175f22ce8fa21
+492,23874687,Pioglitazone improves reversal learning and exerts mixed cerebrovascular effects in a mouse model of Alzheimer's disease with combined amyloid-β and cerebrovascular pathology.,assessed,9e59954d03f7e2dd05e2f5a0142221512dc327350c150b04e2e0a1529561eb88
+493,23891993,Elevated Arc/Arg 3.1 protein expression in the basolateral amygdala following auditory trace-cued fear conditioning.,assessed,f13e5e6be4265173f1e81ded93bb8db6a04e77e1a7a3f04bee8083986bd91fdc
+494,23934654,Role of bed nucleus of the stria terminalis and amygdala AMPA receptors in the development and expression of context conditioning and sensitization of startle by prior shock.,assessed,a8557cfd4feaaeebfe93119b79c30f1060d6fc46b873b8f5d19c7c72f155db56
+495,23937971,Exogenous prenatal corticosterone exposure mimics the effects of prenatal stress on adult brain stress response systems and fear extinction behavior.,assessed,445793940314217d7b9be23e63713b424a701b4455a9f3cc89bfe5fe7814fb13
+496,23941131,The goal circuit model: a hierarchical multi-route model of the acquisition and control of routine sequential action in humans.,assessed,fe2ddf88eb532cc687a00ab53e90500421f17f2cf83d36271ac70a7f42950e45
+497,23951186,Long term effects of aversive reinforcement on colour discrimination learning in free-flying bumblebees.,assessed,b8e9b7abbca3126710fae21592b4d3e891cb920dc6428da310e3571aee12cbef
+498,23958446,Differential effects of modafinil on memory in naïve and memory-impaired rats.,assessed,843a8837ab9efe20fc1c1b98c6cb7a585c516cb670a4c31f77caad35c64ad13f
+499,23986710,Trace conditioning in insects-keep the trace!,assessed,71500a1c2132aa87113636802c59ce7009dfaa7febc4300369da58c8df9433d4
+500,24013820,Brain-wide 3D imaging of neuronal activity in Caenorhabditis elegans with sculpted light.,assessed,86c15071dbebbaa6628525d8d2038601ff1930356f69c94b06866e63ce078f55
+501,24019029,Tolerance to cocaine's effects following chronic administration of a dose without detected effects on response rate or pause.,assessed,303a24ed6ecc83d445d7f59a185d5a92ac33b6eeb09cbbcff83a7df7421c30cd
+502,24068809,Size does not always matter: Ts65Dn Down syndrome mice show cerebellum-dependent motor learning deficits that cannot be rescued by postnatal SAG treatment.,assessed,04050f43f3a617e1a53c9eb52dceef29c6b61b95f1c1fe0d23d417517dddb7f5
+503,24133261,Synapsin function in GABA-ergic interneurons is required for short-term olfactory habituation.,assessed,70e96087da8ccefa96e5cf0b5b49a94db202882f1d97295f41281d518eabaa3d
+504,24196946,Stimulation of 5-HT2C receptors improves cognitive deficits induced by human tryptophan hydroxylase 2 loss of function mutation.,assessed,16106b74f21567ea9764ae98a2a255a0b357d25550c12640ccdc3d43d341aa39
+505,24231200,Amnesia for early life stress does not preclude the adult development of posttraumatic stress disorder symptoms in rats.,assessed,c94c46c379373d14bb67329cb5ac829cec3981d86f2279b5c97f351208a8ecdc
+506,24326400,Forebrain-specific CRF overproduction during development is sufficient to induce enduring anxiety and startle abnormalities in adult mice.,assessed,5ffe368e1f3f2be937f11a97cb6557a37dfd6df472b4aab89319fec083e60058
+507,24336286,Parvalbumin-expressing basket-cell network plasticity induced by experience regulates adult learning.,assessed,a1c2d08c499a3bab64c403b680359c11faf0d2a94bacc019b518810efa9b8608
+508,24453326,δ-opioid and dopaminergic processes in accumbens shell modulate the cholinergic control of predictive learning and choice.,assessed,47765a05db6c2d5dd6717b6d9f341c69cf1329729d4c28cdf2a88a5a8346970c
+509,24466338,"Unilateral auditory cortex lesions impair or improve discrimination learning of amplitude modulated sounds, depending on lesion side.",assessed,0b33ea39abc94fe64fb875991d72436a4d0a7433d1146c7db8aaad959742bc77
+510,24478653,The neuronal and molecular basis of quinine-dependent bitter taste signaling in Drosophila larvae.,assessed,9e9efd6b213b024dd105055e9589fca9810998a583a4a38a3e6bc971b6547e32
+511,24567865,Effects of Selective Neonatal Amygdala Damage on Concurrent Discrimination Learning and Reinforcer Devaluation in Monkeys.,assessed,b74fb207333581853066a19c4fd48d8f23ec39464bdbb5b05622b93d82044797
+512,24624054,Neonatal lesions of orbital frontal areas 11/13 in monkeys alter goal-directed behavior but spare fear conditioning and safety signal learning.,assessed,6204d2a50516d949aa392414423be24d443f0463d9e761211198f09132feb1cc
+513,24695722,Operant conditioning of synaptic and spiking activity patterns in single hippocampal neurons.,assessed,905ceecc83cd4be419ad05946801f0eb1022767bd1a6195856dc821da74fc60c
+514,24713151,Fingolimod increases brain-derived neurotrophic factor levels and ameliorates amyloid β-induced memory impairment.,assessed,6671b098eb85f62b6528c6ba03084a6248db1f730f9f72d229d543d238c74149
+515,24732777,"Trib3 is developmentally and nutritionally regulated in the brain but is dispensable for spatial memory, fear conditioning and sensing of amino acid-imbalanced diet.",assessed,2908345bb0af09b7d32c4ae9e36e60acad0fdd333ecc4ed569864e9fff9eceba
+516,24819203,Single amino acids in sucrose rewards modulate feeding and associative learning in the honeybee.,assessed,f2fdbaefbf5d4154eb46850dfba2db3c5b35df8dbbe833425c95f0785978b14e
+517,24903827,Dissociable roles for hippocampal and amygdalar volume in human fear conditioning.,assessed,a1ea75502bae416f7813083f5baf51af31505742a70411d57681b4dcbe763281
+518,24960222,Vitamins C and E reverse melamine-induced deficits in spatial cognition and hippocampal synaptic plasticity in rats.,assessed,669b117ad10c6ee187966310a11bbb3f47596f4647e120b185c31d945b2f2640
+519,25057193,"Orbitofrontal cortex volume in area 11/13 predicts reward devaluation, but not reversal learning performance, in young and aged monkeys.",assessed,8e5c7ec143a60f1b19705dc6a2b0ed068cb3060bd7587e904d0a3f427579e280
+520,25120464,Operant conditioning: a minimal components requirement in artificial spiking neurons designed for bio-inspired robot's controller.,assessed,034b13737cdd0696bbdb720b949a7318aa8006b805d1c275129aa72dc4e160b9
+521,25148706,Selective impairments of motor sequence learning in multiple sclerosis patients with minimal disability.,assessed,cc02e9a861445fb52c4d150a4b28a9c1e06ac573474e7967178eba86011e752e
+522,25188425,"Overexpression of Dyrk1A is implicated in several cognitive, electrophysiological and neuromorphological alterations found in a mouse model of Down syndrome.",assessed,884f819a046651aee6c0ed438efb5a6937f8b8df04b8fe85489df681aaaa6756
+523,25257105,Histamine acting on the basolateral amygdala reverts the impairment of aversive memory of rats submitted to neonatal maternal deprivation.,assessed,ecfcb0d94bf1e82e71450989426e0c94c25f696d8840f6397077fc95fd05c869
+524,25267824,Habits as action sequences: hierarchical action control and changes in outcome value.,assessed,8429937136f58e76680d95b12686f340014c39dfb53bf5f3159fcb7d08250715
+525,25274809,Doxorubicin attenuates serotonin-induced long-term synaptic facilitation by phosphorylation of p38 mitogen-activated protein kinase.,assessed,eaa9885e61705888036ab2fd21356a6c278b1fecad179d10d0c408954b8b0429
+526,25290264,αCaMKII controls the establishment of cocaine's reinforcing effects in mice and humans.,assessed,70e07892abd020005601c26c101b993b937a44123c4a6e3faaa45695d15a6124
+527,25310184,Dual reward prediction components yield Pavlovian sign- and goal-tracking.,assessed,d3e37f9bfb0c94f6c642b46375331b4f20fd5b978626ffdd540b8777e6477fa2
+528,25326235,Epigenetic control of learning and memory in Drosophila by Tip60 HAT action.,assessed,d0dcdc63ce49d580c68f8aeed0e381d9f27f754af8c1003e7918a44e09b1bb0f
+529,25425323,Evidence accumulation in obsessive-compulsive disorder: the role of uncertainty and monetary reward on perceptual decision-making thresholds.,assessed,454aad09b5743b80920e88740c6d7cf52b06e42d579f8fba3f0af9b019cbf435
+530,25476564,"Modulation of the effects of the cannabinoid agonist, ACPA, on spatial and non-spatial novelty detection in mice by dopamine D1 receptor drugs infused into the basolateral amygdala.",assessed,841d0ca63b2cb88fa138bb00be3f2a16ad59e842131d8d4b967abe548f1c7344
+531,25478561,Secretory Carrier Membrane Protein (SCAMP) deficiency influences behavior of adult flies.,assessed,1db66a7205f8f4e4f9ec381ef496955d7f2d39858539a6aa473e3c6a3fdd7a14
+532,25516365,Step by step: a microgenetic study of the development of strategy choice in infancy.,assessed,76bc32c861ce0378958a3a79adb124f9d0f3117c21d565a6f9290708c455ffb2
+533,25754827,A genome-wide screen identifies PAPP-AA-mediated IGFR signaling as a novel regulator of habituation learning.,assessed,d361d91e609627ff891f940ce97c633e0ac3e7d21e7e599bed0a4433286b33ee
+534,25767887,A neural mechanism for background information-gated learning based on axonal-dendritic overlaps.,assessed,50e5efa3db88ca3b82a46e4b108be568ac8d912f598f5aa3f6f0af307a2b1fe7
+535,25825430,Abbreviated Pathway for Biosynthesis of 2-Thiouridine in Bacillus subtilis.,assessed,f46ae88b76bb182f31a691bb9ae9c046b87b541555b72abcd92d4ec8c7f04580
+536,25870540,Aged neuronal nitric oxide knockout mice show preserved olfactory learning in both social recognition and odor-conditioning tasks.,assessed,4040337ef3b6610eadddb0fb94cdfa00d9d1ecf98e858f48831237034608174d
+537,25954996,Memory storage fidelity in the hippocampal circuit: the role of subregions and input statistics.,assessed,e0170faba2f24b8811c0daccf717b4481fc101313a07ef4d95f2c5d7cfc7e605
+538,25973929,Optogenetic stimulation of mPFC pyramidal neurons as a conditioned stimulus supports associative learning in rats.,assessed,cd1cc7e67a5ec5182248952830459c8473e89e194b6ec55f689742894e0f6e1a
+539,26095367,Synaptic Orb2A Bridges Memory Acquisition and Late Memory Consolidation in Drosophila.,assessed,ac46f614b1b6d1eb68b5b330e922d583a3281e04f6de1247a730087bffcbb9ae
+540,26096050,Adolescent-onset GABAA α1 silencing regulates reward-related decision making.,assessed,61749b6cfc096fdef58bf662368c48c14e8b7b53f29dbca6572f86d71b34b5ef
+541,26179233,Importance of the GluN2B carboxy-terminal domain for enhancement of social memories.,assessed,8cbd0b8f7eac1c55b2ef5101581be9f52da4d1fe3e41be058a4a8a7c7b3cb60f
+542,26447007,The effectiveness of internet-based e-learning on clinician behavior and patient outcomes: a systematic review protocol.,assessed,f306663985ac03ca96ffbe5b5f276637554b2ee17b176d742947907a34ac7216
+543,26455303,Propagation of Homeostatic Sleep Signals by Segregated Synaptic Microcircuits of the Drosophila Mushroom Body.,assessed,078476cfdda8b4c8829289bf7a8ddede562a77a6ba9db088eae6fcc450e728e2
+544,26460021,Neural substrate for higher-order learning in an insect: Mushroom bodies are necessary for configural discriminations.,assessed,f22c5da672dbb6b1451d3f74912b6f3fa527f42ddfbf788fcfc4821f5028d5cf
+545,26612516,G Protein-Gated K+ Channel Ablation in Forebrain Pyramidal Neurons Selectively Impairs Fear Learning.,assessed,23a4d0afd7a251f4df1a510669b0f2539f34afd69918b37ae102e653fbd39a3f
+546,26627643,Ethanol exposure during the third trimester equivalent does not affect GABAA or AMPA receptor-mediated spontaneous synaptic transmission in rat CA3 pyramidal neurons.,assessed,44f83ac605d88e300236f23099c63408c7e2c933002064b0564786ff69472960
+547,26642920,Angiotensin-(1-7)/Mas axis modulates fear memory and extinction in mice.,assessed,2e45532ad830c68f2db9dab4840cf5685d97be572ba03364eda5f691d73f5ff7
+548,26791224,Regulation of Neuronal Oxygen Responses in C. elegans Is Mediated through Interactions between Globin 5 and the H-NOX Domains of Soluble Guanylate Cyclases.,assessed,8ac1a10bd42bf566745a431cce999e9030bc87d7b1b5751d201fbebd22e543b3
+549,26854932,Longitudinal measures of cognition in the Ts65Dn mouse: Refining windows and defining modalities for therapeutic intervention in Down syndrome.,assessed,fd62d07f89c07f089bbb54f60f53ee3c411e3ef54082b2a99c425395f142c095
+550,26945612,Orexin/hypocretin receptor 1 signaling mediates Pavlovian cue-food conditioning and extinction.,assessed,66d26c23ade403b70d11df912f92592a5bffe62c63b7d67fd3fda969f5b4bafe
+551,26952885,Body mass loss correlates with cognitive performance in primates under acute caloric restriction conditions.,assessed,0d45905ff52131bf884ea78bf53be2b6d329fa0f5289d17b0eedea5c677a8458
+552,26973469,Sparing of Descending Axons Rescues Interneuron Plasticity in the Lumbar Cord to Allow Adaptive Learning After Thoracic Spinal Cord Injury.,assessed,e545978d3d1b19891a9c9f83f43485c349ae64aa9d15320ce2f2d2f9408cfecc
+553,26976042,DISC1 causes associative memory and neurodevelopmental defects in fruit flies.,assessed,061cdd73036f410f466c23df214f32443224a83fca830671347110e99a0fbc8a
+554,27160913,Cell-Type-Specific Transcriptome Analysis in the Drosophila Mushroom Body Reveals Memory-Related Changes in Gene Expression.,assessed,b1180f453e0efaafe2e35c479f262b5c9bab966c40975d4763f17cdd3ec38929
+555,27247280,Adaptive neuron-to-EMG decoder training for FES neuroprostheses.,assessed,ed93cb2ef274bbcf88c44f594089fe450de7ada1234bbfd22df8713b0e1f5471
+556,27345167,Hippocampal Attractor Dynamics Predict Memory-Based Decision Making.,assessed,d6112bd2a45b290a0cbb353dd0adb9582af857f5f29c3d1723159953f2ab2339
+557,27405470,Nicotine Significantly Improves Chronic Stress-Induced Impairments of Cognition and Synaptic Plasticity in Mice.,assessed,1f7ee9b740836c9f77f633277aa6bf86b5f57f9495262719ac1735dab01661ab
+558,2742285,"Cocaine effects on the developing central nervous system: behavioral, psychopharmacological, and neurochemical studies.",assessed,678c09a9c46465f844d25af61d1af9f7e0417df7181d84da9fd65f299f3a5a6a
+559,27490481,"Distinct roles of visual, parietal, and frontal motor cortices in memory-guided sensorimotor decisions.",assessed,1a2798d14b7c97175e492f6abe81bf55d05ac5dc97254e2b373bd1073ac26046
+560,2760562,Age-related differences in short-term retention of separable elements of an odor aversion.,assessed,519ea036e8d0fee18b168c862de90298d7d1e8b410c652c760d111cfc0373b5d
+561,27606167,An Analysis of Feedback from a Behavior Analytic Perspective.,assessed,c5e598d736dfb4562b255c9e265b36e0f0711d909ccb0ebedfab152517a8a005
+562,27616985,Activation of NO-cGMP Signaling Rescues Age-Related Memory Impairment in Crickets.,assessed,af49295c2fbe1f84408ffaf000c840d870f1ed1c190b964b7e53e79b43f0a87d
+563,27672163,Mechanisms of Action Point Towards Combined PBDE/NDL-PCB Risk Assessment.,assessed,2993f214aa2e85a09905a61933f1b9f117af8283ef79dc867d2bea979b6c3f2b
+564,27683899,Partial Adaptation of Obtained and Observed Value Signals Preserves Information about Gains and Losses.,assessed,a670f7f76edce62cffff2dba6ce67c52610ca17436d516eb6f91ab033f62070d
+565,27739540,NMDA receptors in mouse anterior piriform cortex initialize early odor preference learning and L-type calcium channels engage for long-term memory.,assessed,ad8a53be772e77b8be22ee87238abd395a25159c42ed1606c9fb5daf3e0e8fb8
+566,27748243,Acute Sleep Deprivation Blocks Short- and Long-Term Operant Memory in Aplysia.,assessed,1c4f6616294e4f18468ca09b26d27c6d4655321c64e6f6f9e072c6cd0854d698
+567,27777416,"AP2γ controls adult hippocampal neurogenesis and modulates cognitive, but not anxiety or depressive-like behavior.",assessed,6f54cba3d1c1e21a987c3f81f66246b50be38e6d8c3502943cce1e20674eff7b
+568,27798176,Behavioral and Neural Signatures of Reduced Updating of Alternative Options in Alcohol-Dependent Patients during Flexible Decision-Making.,assessed,43eb94fe684ecb4977f31133333e39f0d6f240288412ca28a6a360165461bf3f
+569,27896310,Preservation of Essential Odor-Guided Behaviors and Odor-Based Reversal Learning after Targeting Adult Brain Serotonin Synthesis.,assessed,abb1ed4fd48fda343470c2ec9e4a8a2b8315d2330284dd277bca5ca9b78b1318
+570,27924869,ASIC1a regulates insular long-term depression and is required for the extinction of conditioned taste aversion.,assessed,669f36b20416f2c648779fcd18fdb654f8935f93d39e662eaa222947eaf749cd
+571,27940217,"Ants and antlions: The impact of ecology, coevolution and learning on an insect predator-prey relationship.",assessed,0d79cb96d70d01f3de290c4aa92da14ee88dded41f8ec6727e4f116ed528b42f
+572,27980077,Role of proteasome-dependent protein degradation in long-term operant memory in Aplysia.,assessed,ab940af412775982658e540538d5b9724a704f8b01e5fead8991d81ca5245013
+573,28002987,Decision making under uncertainty in a spiking neural network model of the basal ganglia.,assessed,4a4e3e0a97f74d3c5c689c6b863f65fd274412d928ad675b31720a6b55b67d27
+574,28065713,Goldfish hippocampal pallium is essential to associate temporally discontiguous events.,assessed,c7c59e8bec9b9b481e6b4fac30ae588ba683ca036f243acefb4349a81f8279e0
+575,28082245,Corticosterone administration after a single-trial contextual fear conditioning does not influence the strength and specificity of recent and remote memory in rats.,assessed,a0a9f67770e4d14de926835e458d73c99d0fc61daf436558bc95614a501717ea
+576,28119500,Interference of the complex between NCS-1 and Ric8a with phenothiazines regulates synaptic function and is an approach for fragile X syndrome.,assessed,a87585f544296ebcfac06428d3efcd46454c3f1edf0042eb4f1c2c5487baac92
+577,28126819,"Overlapping memory trace indispensable for linking, but not recalling, individual memories.",assessed,71057daf4967be050799982a1049e9e3a1803c6bcfef1ed739ed17d2a0908824
+578,28148725,The Role of Orbitofrontal-Amygdala Interactions in Updating Action-Outcome Valuations in Macaques.,assessed,af4a28cdd20b26a76ef1c381436dffa7ef3d2ba67391a4b5a4ee69491f60951f
+579,28210219,Mice Lacking M1 and M3 Muscarinic Acetylcholine Receptors Have Impaired Odor Discrimination and Learning.,assessed,dbf1262ee694bb2456e07108f49e85822674822054e8251a0863681c53db33a3
+580,28231470,Rapid Integration of Artificial Sensory Feedback during Operant Conditioning of Motor Cortex Neurons.,assessed,95b0d8c6d66d5449c2f76375f0b42047a78e9035e5289369fa24beb49997b859
+581,28240742,DNA methylation mediates neural processing after odor learning in the honeybee.,assessed,16bdda5123da54329f584b2152e4e01f1e4edd8870f3a09bf52330ba5a11253e
+582,28284794,Natural aversive learning in Tetramorium ants reveals ability to form a generalizable memory of predators' pit traps.,assessed,fd8e4038e539bed9656c4da771597955744d15ca89320300d99efef872c5ea30
+583,28298552,Dynamic expression of FKBP5 in the medial prefrontal cortex regulates resiliency to conditioned fear.,assessed,33cd19dab83543c74d32a71417659be2035c85ac7ab0d556c5dee597d0b3847e
+584,28374206,Free-flying honeybees extrapolate relational size rules to sort successively visited artificial flowers in a realistic foraging situation.,assessed,d95857ce9b7f4f710334b347f508f36cbf0bd4687d66b5329298ac9b7f6a02c5
+585,28391014,Neonatal alcohol exposure reduces number of parvalbumin-positive interneurons in the medial prefrontal cortex and impairs passive avoidance acquisition in mice deficits not rescued from exercise.,assessed,92f545d536fd17c5fa07ba7dc8a84bba76929999b7e519d299bd6fa98a7eb4d0
+586,28396142,Atypical binding at dopamine and serotonin transporters contribute to the discriminative stimulus effects of mephedrone.,assessed,910dfe4541ecc7fd2c6711ca82c170a656029adbd108d6cc72eafb795926bd0c
+587,28411272,Disconnection of the Perirhinal and Postrhinal Cortices Impairs Recognition of Objects in Context But Not Contextual Fear Conditioning.,assessed,9e97c555ddac3615fbb5510f60fdee99d1a888145e9bf04d12a4d52133cf18e9
+588,28412411,Mirtazapine and ketanserin alter preference for gambling-like schedules of reinforcement in rats.,assessed,6bea70331a7411b99ce833be4cc560c873a11336a3d798b3aceced41d9274bef
+589,28416631,Mutation of neuron-specific chromatin remodeling subunit BAF53b: rescue of plasticity and memory by manipulating actin remodeling.,assessed,e5211253b9abea64f9b27449a8d45df25aa3235d137325e174b7bd6b3f8dee9a
+590,28473759,Age- and Wavelength-Dependency of Drosophila Larval Phototaxis and Behavioral Responses to Natural Lighting Conditions.,assessed,885a809099f25a2a09f8a86f689d2e278158f6ca4ae5430d0efe6bfc726afd8c
+591,28580417,Impact of Early Consumption of High-Fat Diet on the Mesolimbic Dopaminergic System.,assessed,3b23896605933d875c3259a107b1fd3c9892cb9e5fb486a8c8bb1b4bd55d2927
+592,28580949,Upregulated energy metabolism in the Drosophila mushroom body is the trigger for long-term memory.,assessed,757bd1a1d7d74deb2e7177224f6bb848e646b94925163d80631d89e785855036
+593,28592695,Unraveling the Role of the Hippocampus in Reversal Learning.,assessed,47d8e75bc7d110ae3bbe3e5dd8f6b765939026708a474f49aac26c7d645d0483
+594,28628005,Emergence of visually-evoked reward expectation signals in dopamine neurons via the superior colliculus in V1 lesioned monkeys.,assessed,431ef8090d17889f5681f906b3a97106e2de75cd8d13a7df3d676e760b84a475
+595,28650183,Spatial transposition tasks in Indian sloth bears (Melursus ursinus) and Bornean sun bears (Helarctos malayanus euryspilus).,assessed,d35ea5ab41dbbdb1a7b63cca63ff4d296fa76440141b1a8a3acd257199b634df
+596,28655555,Impaired reversal learning in an animal model of anorexia nervosa.,assessed,c15f83571794193ba82ca9ffb81c7349f3df49e184e1147f9cc4097e949925b7
+597,28729730,A selective inhibitor of histone deacetylase 3 prevents cognitive deficits and suppresses striatal CAG repeat expansions in Huntington's disease mice.,assessed,4d91af6058c2f0517070c528f88f6066e7cc36f438ffbd8ee8da04feb1402bf9
+598,28743727,Basolateral Amygdala to Orbitofrontal Cortex Projections Enable Cue-Triggered Reward Expectations.,assessed,cc6d0d06ed062481dd6e4609b31648d73bd78a9df0256800a175ac30bf1acb1d
+599,28761063,"Elevated levels of the stress hormone, corticosterone, cause 'pessimistic' judgment bias in broiler chickens.",assessed,d0099b31873170a6e4efbcbb785108f9b0728a745f772d66a62f29a44a4bbe6d
+600,28811227,"The chemotherapeutic agent paclitaxel selectively impairs reversal learning while sparing prior learning, new learning and episodic memory.",assessed,b7b83b5127b017f815622771009769d54da30f6d0bd152ea30ea3d0a7c2ff6b8
+601,28821671,Learning and Stress Shape the Reward Response Patterns of Serotonin Neurons.,assessed,2deeab73bd6092deac396c985a42959d78f50b90d3a1dd924ffd84ba17ec20d4
+602,28851648,Food-rewarded conditioning and neurophysiological analysis of cheliped gripping behavior in crayfish.,assessed,51fe96d014213ecbdb3bc772ee6aa56883659938baa7e361c145ecb901acbc7e
+603,28880192,Global Exponential Stability of Impulsive Fuzzy High-Order BAM Neural Networks With Continuously Distributed Delays.,assessed,9ea68b861877d039512d480c29acee5bb5c1ea97230dd0377f9fa03e689dbe36
+604,28902472,The mushroom body D1 dopamine receptor controls innate courtship drive.,assessed,106513cbdab083640a78d7731e67ae9026e3244cf31df138c47cf112ab39d92f
+605,28917001,A neural network model for familiarity and context learning during honeybee foraging flights.,assessed,367c99a22a3af4ed0476b618f4d74629dc0b45bda01f7e695de83b3b16554019
+606,28918947,Hormonal Signaling Cascade during an Early-Adult Critical Period Required for Courtship Memory Retention in Drosophila.,assessed,16915e72025c64f8a1c91139bf1903063bc4bd83c8104a400a3e4ab8e2c0ba32
+607,2901488,"Differences in the stimulus properties of 3,4-methylenedioxyamphetamine and 3,4- methylenedioxymethamphetamine in animals trained to discriminate hallucinogens from saline.",assessed,400da341a004ad0f7c38163f55dfdc76e608debc393e87ddddd5bee11f5f8e23
+608,29084458,The Development and Evaluation of a Life Skills Programme for Young Adult Offenders.,assessed,3913072ba4f45494ca05cf855d54dd6d33156adbf1886bd4c21fabaa0723273f
+609,29128392,Adrenergic manipulation inhibits pavlovian conditioned approach behaviors.,assessed,bc12ee3d3cd14795dacd2b3c36a08bd516bf194072ac14891ef8f0eab1ff2c15
+610,29186135,Regulation of actions and habits by ventral hippocampal trkB and adolescent corticosteroid exposure.,assessed,a6ab89b1c175feee1072b9cb11ccb1548e92a4205641c738282f3c136ce4ccf3
+611,29227961,Global exponential stability and lag synchronization for delayed memristive fuzzy Cohen-Grossberg BAM neural networks with impulses.,assessed,0f541756bc75ffff3ccc091b29045391515d9597f8e46e38a9aa1bdde69d1d2a
+612,29294381,Effects of 5-HT and insulin on learning and memory formation in food-deprived snails.,assessed,3fba1bf880e5302f9ef354c846e3ca6d30b973801f96ddd114dd909281fe0aaf
+613,29370161,CRL4 antagonizes SCFFbxo7-mediated turnover of cereblon and BK channel to regulate learning and memory.,assessed,ffe6a001348f5bdcb016d1da8a888a12ade5c1c80286e731f943e18ca8608667
+614,29408213,Spacing extinction sessions as a behavioral technique for preventing relapse in an animal model of voluntary actions.,assessed,ad231178a7b3c3deaee979b52057134a55dc0ff5291c7faf34f265b0f8e43cf1
+615,29408398,Selection by reinforcement: A critical reappraisal.,assessed,0ff53ab473b174c0f5a49725ada08cc55f6bb43ac9dcf06cca70323cb3e60db3
+616,29673482,Dunce Phosphodiesterase Acts as a Checkpoint for Drosophila Long-Term Memory in a Pair of Serotonergic Neurons.,assessed,3f58a730cd0746b13dde4b61b819d0308386d1de6a6b9ec021c0d2b70d5999f3
+617,29793042,Aminergic neuromodulation of associative visual learning in harnessed honey bees.,assessed,3e92b448bb284df3e59fa723e0a4d1b6f227edd287181f6d64217fa2e0ec026e
+618,29808476,The zinc fingers of the small optic lobes calpain bind polyubiquitin.,assessed,126e399779404aae7bb7db1eb962e0b7652a68a7d9fbe02ef532dabdcafd8406
+619,30034031,Social Order: Using The Sequential Structure of Social Interaction to Discriminate Abnormal Social Behavior in the Rat.,assessed,df93a331c1a5f042fb55f585cf2d3e2638988e7499fcccdb6278919bd81c470c
+620,30038277,Dopamine neurons create Pavlovian conditioned stimuli with circuit-defined motivational properties.,assessed,65eff9624f2bb61c4c8b3f631a022cf09597d8e360f2c788cb1f7f27ec3c91c6
+621,30157450,Early exposure to ethanol is able to affect the memory of adult zebrafish: Possible role of adenosine.,assessed,15fbdc6ca7d13c0c541fb6842ba6b3b3a1d85dc798a1e1afa8f55df16ef133a4
+622,30181136,"Brief, But Not Prolonged, Pauses in the Firing of Midbrain Dopamine Neurons Are Sufficient to Produce a Conditioned Inhibitor.",assessed,4d325a58063556014f3befa1302cd8fc71fb76732cb8e8da553198c9ad551f7d
+623,30201766,Amnesiac Is Required in the Adult Mushroom Body for Memory Formation.,assessed,c3c4f61e24851a66944c05b9fd508d06e2e4c4b820b82192e2f2e6fe413e2178
+624,30248533,Here is a hint! How children integrate reliable recommendations in their memory decisions.,assessed,943908f1d8d7efdb8921ac92a044c65a1021dec7876c6467a4000e3cc8e7a855
+625,30254600,"Grafting Neural Stem and Progenitor Cells Into the Hippocampus of Juvenile, Irradiated Mice Normalizes Behavior Deficits.",assessed,4754f3c14734854d256f2c622310c3a14ea64cb1546c64996bcbbfc10fa96d94
+626,30315158,Cortical population activity within a preserved neural manifold underlies multiple motor behaviors.,pending,2ef1ee92532e98e391ac69ce38284dff6bb601e0d30d6c6827ecb18014b4cbb2
+627,30528940,Role of nitric oxide in the induction of the behavioral and cellular changes produced by a common aversive stimulus in Aplysia.,pending,396635d44a5dab42db25a70423718b5f3437246e51f5b56ec96783628481e245
+628,30621738,Artificial association of memory events by optogenetic stimulation of hippocampal CA3 cell ensembles.,pending,5ce1ad994458536d83ecb31d28d185abc0c171259b10aeb59105322748275cc2
+629,30666786,Prolonged febrile seizures induce inheritable memory deficits in rats through DNA methylation.,pending,3caaf950e7f467c5f960e7ccde3d6c1d3029d61b9772ec9aa095d7497de8980b
+630,30713106,Inverse Control of Turning Behavior by Dopamine D1 Receptor Signaling in Columnar and Ring Neurons of the Central Complex in Drosophila.,pending,1fb2dd10f172d4ad975a8676ec0a043cf9939f0ec2fc753437d7ea9ca2a8cc8c
+631,30869952,Inactivation of the interpositus nucleus during unpaired extinction does not prevent extinction of conditioned eyeblink responses or conditioning-specific reflex modification.,pending,2d5ac7a822922156beb93783a5e81f0d8167c169293138088b6a66d2f3f2ef20
+632,30936270,Evidence for absence of bilateral transfer of olfactory learned information in Apis dorsata and Apis mellifera.,pending,6e42bec21536dc496805897b47ff313d9922888127249e267aa8ac080271c729
+633,30979355,Decoding Movements from Cortical Ensemble Activity Using a Long Short-Term Memory Recurrent Network.,pending,a28214d6dd790bdcf059d97eb49e410600833c163bc31bb4a3cbc23edea84d0c
+634,30982650,Social Contact Acts as Appetitive Reinforcement and Supports Associative Learning in Honeybees.,pending,63897dab6644307943ac154596b145b76e66c2ff605a55d8cb6eb66a2ea2c9d3
+635,31089195,mGluR1 in cerebellar Purkinje cells is essential for the formation but not expression of associative eyeblink memory.,pending,716f681a942b44d47873603eaaeb0c70f5be13b02bb087be57ac75554d779c13
+636,31107241,Mesolimbic dopamine projections mediate cue-motivated reward seeking but not reward retrieval in rats.,pending,ee182df5e79bf3d5e18acba8189f1a382476df878a8d75a753ddc39950500039
+637,31142675,"Sustained correction of associative learning deficits after brief, early treatment in a rat model of Fragile X Syndrome.",pending,b4a7e96989d540bc84373c3105d8e0bdcbfe949178134690541dfc9108bd2aa9
+638,31192795,Reflections From the Rearview Mirror: Internal Medicine Physicians' Reactions to Clinical Feedback After Transitions of Responsibility.,pending,e3850dc9ee154caa815bd92417fc76934cd8ef1746ddd83eaea54198b08a15d8
+639,31218603,Action-Outcome Expectancies Require Orbitofrontal Neurotrophin Systems in Naïve and Cocaine-Exposed Mice.,pending,97c55395a5ee1a38dacdd7f9c9114db6370d28068c0ac2b98ff2dbe4ad88b85a
+640,3147476,Effects of nimodipine on the discriminative stimulus properties of d-amphetamine in rats.,pending,f983add3201d9ab86e64ac3b00f51ced2116d4c955db37f4f6f32e96b681101b
+641,31526526,Glucocorticoid-sensitive ventral hippocampal-orbitofrontal cortical connections support goal-directed action - Curt Richter Award Paper 2019.,pending,be679ddc825e50bee6d1274e6a3471ca3f7e2c2a7103fccad91b8a0b5af162e3
+642,31527057,"Social Isolation in Adolescence Disrupts Cortical Development and Goal-Dependent Decision-Making in Adulthood, Despite Social Reintegration.",pending,7c91e3299d5bfa4205c98a4ff16c0f00882b05756066e77935936fee756181bc
+643,31628460,"Long-term environmental impact on object recognition, spatial memory and reversal learning capabilities in Cacna1c-haploinsufficient rats.",pending,1e901d1dfe26a81e0862f179e05da0f5a87924feccac9d599b08667ce68e12e4
+644,31655990,Changes in Amnesia Parameters over Time after Long-Term Memory Disruption with Protein Kinase Mζ Inhibitor.,pending,eca92f596ce766ad481780c94975cc856db77023bb1c0f948fa881cdd756326a
+645,31659341,A neural mechanism for deprivation state-specific expression of relevant memories in Drosophila.,pending,62c1ad5a133bfeaa1a000f4a1a57c84c74a16f33bb2aa9855b9e900fd8ae9cd8
+646,31709980,One-shot learning and behavioral eligibility traces in sequential decision making.,pending,0724aeb1eb2a8f4aa096bea967fd212ed20bda697b19704cb23bc5079fa106fd
+647,31832720,Assessing physiological dependence and withdrawal potential of mitragynine using schedule-controlled behaviour in rats.,pending,c396979f64d2e94378bcb11aca1890baa1d5443e634b9743c3352a9171e12fbb
+648,31868538,The Evolutionary Origin of Associative Learning.,pending,b22b01d806f7d5bc40e36b11a912dbaf8a269d1abfaa973e459f4579e9f47fe8
+649,31887340,Intraexperimental development of priming and event related potentials effects with abstract geometrical stimuli.,pending,cafb3ed9a814360f07d2c0eeeb98dba1bc2ec0214af5ae2feae2f10562578e52
+650,31944967,Multi-Modal Diagnosis of Infectious Diseases in the Developing World.,pending,a4e3828f8d973bb7fe5584ad2b8a7f9a7e272c1c59bf22cee1d8daa9db4726b0
+651,31981653,Critical role of protein kinase G in the long-term balance between defensive and appetitive behaviors induced by aversive stimuli in Aplysia.,pending,7907cd548733f51756fdb1055290e2080fb2a3f7c5fccbb32a56e88e6262c849
+652,3199183,Context-US learning in Aplysia californica.,pending,ffa2e69e5db1d16990b9d6289e7822d9610dd2f9e4d73a1ef31c1b3c4fd25741
+653,31997683,Sleep restores place learning to the adenylyl cyclase mutant rutabaga.,pending,b40fa68a35a2e86fbbd733f7884c945c10f793de42a2a23307f1be0ea161c59b
+654,3214649,"Pattern recognition and associative memory as dynamical processes in a synergetic system. I. Translational invariance, selective attention, and decomposition of scenes.",pending,79017cbd5536b0549ba539e73dca4cebfb40035f368651e49cf3e6453b5c21e1
+655,32146556,The reuniens and rhomboid nuclei are necessary for contextual fear memory persistence in rats.,pending,f5b24aad17a8f0315753faff35ec197b43f9b0c5a34c0a6134093c40e9bd4b69
+656,3227857,Development of the central nervous system functions in rat pups prenatally exposed to alcohol (study on the behavioural teratology of ethanol in CFY rat pups).,pending,5a765f1b8f1a84a5ca4ea6d50126443f50666a112202e0cf2cc0a5c976b28645
+657,32291265,Induction of LTM following an Insulin Injection.,pending,307165a3aa4c0bb92f8a1e868236754a4a8b374b9718d5eee2e25237157c0745
+658,32370678,Lateralization of short- and long-term visual memories in an insect.,pending,d11cf9050e269f967e865f83320b62c9a5ddb706b638c7046bc46235b441dc12
+659,32387886,Threat rapidly disrupts reward reversal learning.,pending,fb1d62e1d63c85615b6b24cca17c1e5ee986673c6f23543a67715ec66176144b
+660,32389751,"Cebranopadol reduces cocaine self-administration in male rats: Dose, treatment and safety consideration.",pending,522356e9922cccd7d9664b150a8d2698d84db523ec86322b3f6283999c284484
+661,32409523,Spontaneous quantity discrimination of artificial flowers by foraging honeybees.,pending,006d7ab64edee363d98919628bfc4522aef689c411adea9ec95ac23a20fecb26
+662,32459037,Regulation of aberrant proteasome activity re-establishes plasticity and long-term memory in an animal model of Alzheimer's disease.,pending,ef35b2affde568f2fa027eac75e05920556db40e265ca5ddeb74e6896e460371
+663,32485009,Developmental exposure to 17α-hydroxyprogesterone caproate impairs adult delayed reinforcement and reversal learning in male and female rats.,pending,3e3cbc90aee604dfa7481e7085fedc86a0084aaa487b76a286b0ca2fd4b34a2c
+664,3249223,Habituation in Stentor: produced by mechanoreceptor channel modification.,pending,784057bee8081072cd7ea18910b42792e5fbd7ed1d8e98333ccd877a3697eab4
+665,32693190,Neuronal and astroglial monocarboxylate transporters play key but distinct roles in hippocampus-dependent learning and memory formation.,pending,1ad6e567a022703eb9032000703ac2397d6d17a1d5f28a2ab5c4745b1c591a79
+666,32852601,The lateral hypothalamus and orexinergic transmission in the paraventricular thalamus promote the attribution of incentive salience to reward-associated cues.,pending,c2865c9360f9811d97c012561b52de6d691b6a3418c391748c70f565b4db9f69
+667,32892984,Suppression of Corticostriatal Circuit Activity Improves Cognitive Flexibility and Prevents Body Weight Loss in Activity-Based Anorexia in Rats.,pending,d9ff8a613fd354fc1e65bdd8acefe39325f4351eb4f7ee72fa7008db09940803
+668,32945630,Apoaequorin differentially modulates fear memory in adult and aged rats.,pending,d0128f405433574eedb503c7a36879f6a408b1462458df2a14993062433cdf1f
+669,32991925,Knockdown of astrocytic TREM2 in the hippocampus relieves cognitive decline in elderly male mice.,pending,8d0fd99a2bf04309575aefb78e585525cc5c9e70252bfc8c98c490717a927c12
+670,33061890,Rac1 Impairs Forgetting-Induced Cellular Plasticity in Mushroom Body Output Neurons.,pending,cf0d70d62687dc5c941e16c6d5bee2086e32dbebbfbc168d28f6e2709d114de2
+671,33179789,An investigation of resurgence of reinforced behavioral variability in humans.,pending,ec97cb40a12277a934da69f8ddecade5cbc8d6c277d79c481d3948ede561201a
+672,33188744,Dysfunction of Orbitofrontal GABAergic Interneurons Leads to Impaired Reversal Learning in a Mouse Model of Obsessive-Compulsive Disorder.,pending,ff4f0729df9bb1d4c3df802eb7b6bdb6da8c98cbb6903efb8d97b9703cc5fa4f
+673,33215609,Striatal direct and indirect pathway neurons differentially control the encoding and updating of goal-directed learning.,pending,144a5e05ef7ef0375b4f10a432259a3b26bc39c26e1230b37ab6e9b8981bc7f1
+674,33325370,"Isoform-specific roles for AKT in affective behavior, spatial memory, and extinction related to psychiatric disorders.",pending,0dee4a9bacf499e39994999377552290628093c51442c79d69ca7af20bd5a45e
+675,33362528,Applying the Inverse Efficiency Score to Visual-Motor Task for Studying Speed-Accuracy Performance While Aging.,pending,4c29f7200bf0f0504ab3e4eded9b4eaccfaf664d4a60431a1f5cb097a471dbea
+676,33536310,Aversive operant conditioning alters the phototactic orientation of the marbled crayfish.,pending,ed3d111826b7f1d45701ec28569b2d1a8e50f85048bd4cbadbf22b6fcbf281c4
+677,33587713,H∞ State Estimation for BAM Neural Networks With Binary Mode Switching and Distributed Leakage Delays Under Periodic Scheduling Protocol.,pending,c0dd57a0ba1649bf62e5e912a8aac6378fca6dbd8b9f1c7d53538bc8ba95cbfa
+678,33757588,Neuroanatomy and behavior in mice with a haploinsufficiency of AT-rich interactive domain 1B (ARID1B) throughout development.,pending,87e99c7d3c228ea70d8cd2bd790acf9498472ae03610d95c2bdf68bfb759e648
+679,33792820,Conditional Learning Deficits in Children with ADHD can be Reduced Through Reward Optimization and Response-Specific Reinforcement.,pending,39b4e84c5eb24fad4fe888ef6ff1d0247b8445cbf2585430e11fd7bf4e77a496
+680,33845073,Gabapentin attenuates somatic signs of precipitated THC withdrawal in mice.,pending,faaa5285ba3fd8ea4e0bd2be3ca129d7dc7f2f5f1acd93525d6fa6aeda2d0488
+681,33858968,Short-term memory reactivation of a weak CS-US association promotes long-term memory persistence in conditioned odor aversion.,pending,33963ce064d25bc8142b5346198bdf3b300131fe2f13733e47b9c94777bf8e6c
+682,3388032,"Behavioral dissociation of dishabituation, sensitization, and inhibition in Aplysia.",pending,c5ae42fa9fc45ff962d070453b4085768ee67f82ff674e0052719fd0c02125ac
+683,33886537,"A mouse model of Bardet-Biedl Syndrome has impaired fear memory, which is rescued by lithium treatment.",pending,98e813ae64877cee3bea79cf62f83220f5e4cb38823d0a7e2d36bb997c83bf85
+684,33892766,Drosophila Graf regulates mushroom body β-axon extension and olfactory long-term memory.,pending,5386cfefbd2dcd931dca3dc24ddac20ba05e0d3e91c60c28a8141707d9742d2b
+685,33952613,Involvement of Cerebellar Neural Circuits in Active Avoidance Conditioning in Zebrafish.,pending,0bcbe98060b0641ecfd460a39680093533d278f6bea383e8bfd544b58b7cf68d
+686,33972401,Associative Learning Requires Neurofibromin to Modulate GABAergic Inputs to Drosophila Mushroom Bodies.,pending,c8bc6d7b871070808d717d88764c237667c7b3bb5c063878f2a790e1392a35a6
+687,34015490,"The Drosophila ortholog of the schizophrenia-associated CACNA1A and CACNA1B voltage-gated calcium channels regulate memory, sleep and circadian rhythms.",pending,a143e14f8d549b2a35cab266f71fa6d1d5944abd72288990adfe60cfc71eb0bd
+688,34106227,Associative learning in larval and adult Drosophila is impaired by the dopamine-synthesis inhibitor 3-Iodo-L-tyrosine.,pending,2cbb4c2c0f17ca9cb575b461cc1029f0b0ba16706ea544c5383a3f0c4c32a552
+689,34108872,GluN2D NMDA Receptors Gate Fear Extinction Learning and Interneuron Plasticity.,pending,cdd861ad7bfde17fe570c61960ed7253de88ba7cb080433a8241138f0a67ebbd
+690,34142660,A bidirectional corticoamygdala circuit for the encoding and retrieval of detailed reward memories.,pending,47d150342bd3a67132a769860e2af5d185f32acb2a49eafb50102084e04a7664
+691,34149066,"Evaluating Extinction, Renewal, and Resurgence of Operant Behavior in Humans with Amazon Mechanical Turk.",pending,49cfa9ba9c398af1c7a0f02dd91da506de79fdaa8fbed4a22c6e94d4ee0e2241
+692,34220464,Rest Is Required to Learn an Appetitively-Reinforced Operant Task in Drosophila.,pending,62e0a80dd8965f548af05d2b1d46c8848d450c61bccb166ee2173251d79ebd64
+693,34230105,Chronic Augmentation of Endocannabinoid Levels Persistently Increases Dopaminergic Encoding of Reward Cost and Motivation.,pending,a6234e0c390b91a8e50eefd7071f8c4e54173cbb6498ddb02b899320791e2fa1
+694,34344824,Sleep loss drives acetylcholine- and somatostatin interneuron-mediated gating of hippocampal activity to inhibit memory consolidation.,pending,8b489b4b656ef4c7bfd829134d059166a2f72b009eaff7936bc676309b76ab97
+695,34355152,Integration of sensory evidence and reward expectation in mouse perceptual decision-making task with various sensory uncertainties.,pending,7373d03b7e0ac8bd81082ab4f67520aaa1718ddb229383b058071ffce00412f0
+696,34357377,Appetitive olfactory learning suffers in ants when octopamine or dopamine receptors are blocked.,pending,62c50f56389afa39791aae57d5460d1d91d72013d0bd7fe6c2a7477d83a7138b
+697,34387814,Involvement of Midbrain Dopamine Neuron Activity in Negative Reinforcement Learning in Mice.,pending,8088d00dbe284e4b198be50c1badc6cbe2d35702a351f1098d4adc126ba44f2c
+698,34469318,Neuromorphic System Using Memcapacitors and Autonomous Local Learning.,pending,45d7500aa1882fe11ae0a8646aa87170ea0fc016c2a4c8b9b8ede4e7bf1d8120
+699,34482722,Prenatal auditory learning in avian vocal learners and non-learners.,pending,42ffba33dc50ba31a61dddb54a357425da975e04967ae9c69d3cd7bb68a05424
+700,34508883,Delaying feedback compensates for impaired reinforcement learning in developmental dyslexia.,pending,bf2a694fdc6f2061382c14888d27b0a7993013a4599434b5a4eb976b9d4dc90c
+701,34599984,Learning-induced plasticity in the barrel cortex is disrupted by inhibition of layer 4 somatostatin-containing interneurons.,pending,56800e4920c921617e778da7a913e56d13de8517bff177984bf5ac1a55185d7e
+702,34716229,Cortical Control of Virtual Self-Motion Using Task-Specific Subspaces.,pending,097d6052bf1752bcf5a6296b3eb96039194fd8de192e240316eb100dce3c6b4b
+703,34748554,Signaling via the FLP-14/FRPR-19 neuropeptide pathway sustains nociceptive response to repeated noxious stimuli in C. elegans.,pending,891265323c622626092c6beb5877da9ff1a82d72438606d0c5e7cd3f51643ecd
+704,34795394,Rapid adaptation of brain-computer interfaces to new neuronal ensembles or participants via generative modelling.,pending,47dc19887a9a8544097eac39599b207c498271618d08e064d36a4104868a943f
+705,34800548,Intra-dorsal striatal acetylcholine M1 but not dopaminergic D1 or glutamatergic NMDA receptor antagonists inhibit consolidation of duration memory in interval timing.,pending,7754afe65358b25ce141f686e2737f15007d81e4029a4c3d49e6f162056f957a
+706,34860826,Consolidation and maintenance of long-term memory involve dual functions of the developmental regulator Apterous in clock neurons and mushroom bodies in the Drosophila brain.,pending,4eca9daa67d69058c4add492a4986b2e7a3f644d41203c5abafa769dd0711f85
+707,34952697,Astrocytes Render Memory Flexible by Releasing D-Serine and Regulating NMDA Receptor Tone in the Hippocampus.,pending,9195330fa13e0b932154b90356b6390a61c4f16e9c936ca9c1563e2b8a775bb0
+708,35052133,Minimal Developmental Computation: A Causal Network Approach to Understand Morphogenetic Pattern Formation.,pending,7ab573676c97112bd8c4f1f489be356b8241f7b63efdd9c94d206f9dc0605dfe
+709,35169192,The effect of unexpected rewards on decision making in cuttlefish.,pending,39f062872fc18d89dfb3a3d92cd595d3e9e6bddbbd6f9b6c0e2f32044cd05b9f
+710,35474278,Pairing-Dependent Plasticity in a Dissected Fly Brain Is Input-Specific and Requires Synaptic CaMKII Enrichment and Nighttime Sleep.,pending,601c1f6c5777913aeb696b21d21090c91aaba8f3dc167dafb8a56e8eae1d9394
+711,35510942,Neural evidence for age-related deficits in the representation of state spaces.,pending,f463aaf92a110e98b76ed156ee8d0cb63295e9739d9e06ead21c5c61d3488b6c
+712,35525306,Prenatal and postnatal insults differentially contribute to executive function and cognition: Utilizing touchscreen technology for perinatal brain injury research.,pending,3d75b6b34d874c57bd8d531c97fc98b019a9982b8ef9651a57cb1fc130abd808
+713,35625075,Using Classical and Operant Conditioning to Train a Shifting Behavior in Juvenile False Water Cobras (Hydrodynastes gigas).,pending,c50adf2c3af8ba74040a4d9a276315ea1ec599bff266ebcffa53eaa8b32ce2d1
+714,3567566,"Effect of 5,7-dihydroxytryptamine on the food-aversive conditioning in the snail Helix lucorum L.",pending,254b922d155bb7a3eeea2edabf3b99b5f6142e4370d07430dd202efb64b7c85d
+715,35735909,Cognitive experience alters cortical involvement in goal-directed navigation.,pending,fe319ae900ec21ea113e29bab834eaafa311c40b7da7128a829a036206fd18b8
+716,35752165,Dopamine errors drive excitatory and inhibitory components of backward conditioning in an outcome-specific manner.,pending,79800a95f15cfcacd7b1014f944dda299b0534daf8918637f0600f831e816e28
+717,3593526,Eye-closure procedure and the visual deficit after unilateral ablation of the occipital lobe in the rabbit.,pending,a07d8deacc58a577fc21311b576029003ff541e6c6e71066f3f168113d3ad8bf
+718,35960033,Epicatechin Alters the Activity of a Neuron Necessary for Long-Term Memory of Aerial Respiratory Behavior in Lymnaea stagnalis.,pending,d76bb465bedc931c4e51a1b446625f89e535447a11b3f8342070a3d1d0df3d73
+719,35964072,Detection of developmental dysplasia of the hip in X-ray images using deep transfer learning.,pending,594df725a2017235c2f0057ccefd1c5dd39e03f1acf47ecf735b75f0174b5b2d
+720,35977825,Behavioral Forgetting of Olfactory Learning Is Mediated by Interneuron-Regulated Network Plasticity in Caenorhabditis elegans.,pending,b3f7244ba8902cdaab2074382dfc831dcc3e4e6853f405c3496f4caee127649d
+721,36064067,Lizards lack speed-accuracy trade-offs in a quantitative foraging task when unable to sample the reward.,pending,2927f48c376b9a78e046f0a69f8acf039c9222a908b1bec48cf523358ff8d30d
+722,3612022,Cocaine tolerance: acute versus chronic effects as dependent upon fixed-ratio size.,pending,9ebd6a228fe3ab9da47563f28a055e25bf9c6387093f6fb7a5f1629bcb68da87
+723,36151856,Formation characteristics of long-term memory in Bactrocera dorsalis.,pending,0159e71831f0f1a48f1b8dda06ab4757c0e4b6f504b50e8b820aa176e3dcd338
+724,36378468,(-)- Gossypol Inhibition of Musashi-Mediated Forgetting Improves Memory and Age-Dependent Memory Decline in Caenorhabditis elegans.,pending,dc16765a66899486722d1e80adf49ef24690f0b38048f7c690a5b49264f86cc8
+725,36569282,Chronic neuroinflammation impairs waste clearance in the rat brain.,pending,f32a9ed943ea7e51b9a346db0c099a6fa39657e0b114b652c72bf5e491d7db89
+726,36609813,Individual consistency in the learning abilities of honey bees: cognitive specialization within sensory and reinforcement modalities.,pending,24e271c2a9bc78dcebcc4ac3dd12f1449bedacce15ffe9bbee52309ab1e4d1d7
+727,36698786,Grounding Mental Representations in a Virtual Multi-Level Functional Framework.,pending,a98401e1145f9d892eb3b86e13275ec91f39b7d70fe6065d240c684bdbafec4e
+728,3678438,Monocular visual discrimination in the goldfish after unilateral ablation of the optic tectum.,pending,01d192f0a65c5260c760db6fb6969a8bb01faa8bd9d76248f14a58a7a3b89983
+729,36935347,"Selective Neuronal Knockout of STAT3 Function Inhibits Epilepsy Progression, Improves Cognition, and Restores Dysregulated Gene Networks in a Temporal Lobe Epilepsy Model.",pending,17a193d02e1a08fcbbc808bc6e19fda87d94054d73a98ed9ff7191cb4c12b51c
+730,36973234,"Effects of oxytocin ablation on pup rescue, nursing behaviors and response to pup separation in early-to-mid postpartum mice.",pending,25c67463d62858354010d672bc1b5631510315eb46dfeb5e02b64de879b6e701
+731,36976866,Arrestin-dependent nuclear export of phosphodiesterase 4D promotes GPCR-induced nuclear cAMP signaling required for learning and memory.,pending,88e08ad878df1d268a2d32664fa05e3c1d78fdff415882af38261617c3535bfa
+732,37160122,Neural circuit mechanisms linking courtship and reward in Drosophila males.,pending,fc2f87467dd918b94e4373dfd23a6bd8d96f4a388395f805b4e9e419a2f05a8c
+733,3719334,Corticosteroid receptor plasticity and recovery of a deficient hippocampus-associated behavior after unilateral (dorsal) hippocampectomy.,pending,287d86923d2d213c9c3e5a795b9ded9685dbad3a2a53725ba9689b954e9c4536
+734,3732458,Survival of a conditioned inhibitory avoidance response after decerebration.,pending,8af290edb1ff7a0be59d1a39af1479f697783e7eddb5f83107c48d0c0cbf3a41
+735,3734866,Normal olfactory discrimination learning set and facilitation of reversal learning after medial-temporal damage in rats: implications for an account of preserved learning abilities in amnesia.,pending,5fbe04eff030b07545190d7fb27864dfb0578c4af1b639736edb84e8e51f12b2
+736,37483805,A reinforcement learning method for optimal control of oil well production using cropped well group samples.,pending,62c93e171322ef1b3f058f923ccf2a4381d775db67b36eea664568bd9de1f31e
+737,37486945,The ortholog of human ssDNA-binding protein SSBP3 influences neurodevelopment and autism-like behaviors in Drosophila melanogaster.,pending,a7a5601c5261ff76839ded1805b54c82c88c4009dba6f5d269d10813ab1d6a0a
+738,37541448,Immp2l knockdown in male mice increases stimulus-driven instrumental behaviour but does not alter goal-directed learning or neuron density in cortico-striatal circuits in a model of Tourette syndrome and autism spectrum disorder.,pending,441e64d91fd54e98d0ed8640f8e75dd32a77a698575f381ebaad3c52ec12c1e5
+739,37590142,A subset of cholinergic mushroom body neurons blocks long-term memory formation in Drosophila.,pending,7092f876855495e4df5fdfcb0d835674633a1800465b59a54fc0114bdd28bc83
+740,37639608,Differential second messenger signaling via dopamine neurons bidirectionally regulates memory retention.,pending,6f1433694178df79133c9bbc137a159b395b8d30d3fc3c24ff5f8bed8ff4adca
+741,37668912,Genetic Identification of Neural Circuits Essential for Active Avoidance Fear Conditioning in Adult Zebrafish.,pending,f4a231e0007fe4520e1b9605480309cd45d14ee4f0dd72952728980d2879198f
+742,37694137,Mate copying requires the coincidence detector Rutabaga in the mushroom bodies of Drosophila melanogaster.,pending,ff32932b5a1f6fb29883623b1a5b15e1051f7024c732368aaf85c64493b68006
+743,37726451,Perceptual learning deficits mediated by somatostatin releasing inhibitory interneurons of olfactory bulb in an early life stress mouse model.,pending,08f6c507d6ad4e9c986133f6b3ab1a686727bc70b664e32bb0cd0c91a06fbada
+744,3778636,Hippocampus and trace conditioning of the rabbit's classically conditioned nictitating membrane response.,pending,f5fa3ad2dfef18945276a162c50ee95f9919bff4db0ae16f4659c5e1e72db0ca
+745,37808762,Cyclic nucleotide-induced bidirectional long-term synaptic plasticity in Drosophila mushroom body.,pending,6b7fc2cc50c9dc71e312c2f5eaa412ff6844d7e6d9b039a8f3b9f350f128940f
+746,37822967,"PGC-1α regulates critical period onset/closure, mediating cortical plasticity.",pending,b0969bf84afabeb34ca85b1cb04963dcf33a77ce39cba121292056a4dc48f41e
+747,3790240,Subtelencephalic locale of reinforcement and learning: looking for the minimal necessary structures.,pending,ef7ecba1ca986f190e0a5a47de4d5356d23b4b573d8a517068b7d05502dd15d4
+748,37927548,"The storage capacity of a directed graph and nodewise autonomous, ubiquitous learning.",pending,c27150ed5ce39f986f620676c4698ce60c0b17cee2df2ca64ca6021bc10b569b
+749,37961152,Morphine-context associative memory and locomotor sensitization in mice are modulated by sex and context in a dose-dependent manner.,pending,d33d1ccd96c9ef4faa0cbeaa089f6a567cab4ed9a342f758f2c1f60ea89fbc97
+750,38123728,Targeting Nociceptin/Orphanin FQ receptor to rescue cognitive symptoms in a mouse neuroendocrine model of chronic stress.,pending,936b64532854374d0bb54e5e48f2474969676d8453a5006cb10e6cebba617604
+751,38238075,A Necessary Role for PKC-2 and TPA-1 in Olfactory Memory and Synaptic AMPAR Trafficking in Caenorhabditis elegans.,pending,d372a505509a7ec97e47c463d7f7fd6208600edfd3d2dfb2752c25edbf7e93c7
+752,38286800,Dorsal hippocampus to nucleus accumbens projections drive reinforcement via activation of accumbal dynorphin neurons.,pending,2a5d11c32fd3ad6d14be9353facc14874715ab673fef381b55b5f39546c2b7ed
+753,38351746,IR76b-expressing neurons in Drosophila melanogaster are necessary for associative reward learning of an amino acid mixture.,pending,c8ef0434c13ab0ce0d4f2bc504a659d69e8e644f09d58eb5f8c316ec4b6af550
+754,38426064,Explainable artificial intelligence for microbiome data analysis in colorectal cancer biomarker identification.,pending,0d9bf7bb1b9b7c82174e22c64bdafacd8bf90e2f045b73a0114b096b29ddfa42
+755,38488688,Cyclic nucleotide-induced bidirectional long-term synaptic plasticity in Drosophila mushroom body.,pending,32ce8d65885bc1eb3ce74cb42c2b64e984e316cd8d0e44aad58576db7804d730
+756,38590363,Adaptation and learning as strategies to maximize reward in neurofeedback tasks.,pending,565fb8b44ea37c54a204f2af8b4eee67078ca7b38d6b9be949a4fa56d9ea506e
+757,38727282,Choline Metabolites Reverse Differentially the Habituation Deficit and Elevated Memory of Tau Null Drosophila.,pending,b12fdc0e8720e4082e7ffe6cfbefffa05cdd6bec5b4cd452d46d3a91920c6f8d
+758,38866022,"PSMD11 loss-of-function variants correlate with a neurobehavioral phenotype, obesity, and increased interferon response.",pending,0acea8b130fb1f9862f71fa0c16e77a701413f10157712e8a02785a45efcaa4d
+759,38895491,Cognitive behavioral phenotyping of DSCAM heterozygosity as a model for autism spectrum disorder.,pending,5e0e2f22977279520377a4393968b13fc191c29870a296d2cc56fbcd7c16d0a5
+760,38931934,Alimentary Treatment with Trehalose in a Pharmacological Model of Alzheimer's Disease in Mice: Effects of Different Dosages and Treatment Regimens.,pending,e23b738bfae92bdec9f0285d556f25408f62951e770fad3780a20e508857513f
+761,39059117,Flexible information-seeking in chimpanzees.,pending,7f7a285e08ac9a4fb090a6b6d814a92aeacab1f5dbdf4fbd3a12d3e7e8f6b0fb
+762,39074025,Neural Manifold Constraint for Spike Prediction Models Under Behavioral Reinforcement.,pending,e4d8fe1f79d8c7f05ad582c5409d5cbe696ea21ac39ad6f95e04dd013c51fc7b
+763,39103498,Effects of pharmacological and environmental manipulations on choice between fentanyl and shock avoidance/escape in male and female rats under mutually exclusive and non-exclusive choice conditions.,pending,8f2ddcea115504c6273510c574af9bad12ae48713f635297794bd485d3989e8f
+764,39154755,"Late-term moderate prenatal alcohol exposure impairs tactile, but not spatial, discrimination in a T-maze continuous performance task in juvenile rats.",pending,8f42272671408705b79dd25f67204efb17844aa1484162018f6dcd5badeb5164
+765,39268888,Anatomo-functional changes in neural substrates of cognitive memory in developmental amnesia: Insights from automated and manual Magnetic Resonance Imaging examinations.,pending,3f5ad608ee36079f273c19bca52f89ef999c6949a7f42b9ce015ad6092b586d2
+766,39271723,Sex differences in neural representations of social and nonsocial reward in the medial prefrontal cortex.,pending,a22a4268e0abd3c7d58257e0ba321730248d8091dc0673e285bbd7cbd8e87e9f
+767,39423228,Behavioral screening reveals a conserved residue in Y-Box RNA-binding protein required for associative learning and memory in C. elegans.,pending,bedb48bd97097336df7904a502d052d51fefac82568851c2888e713a3fbd868e
+768,39574687,A receptor-inactivation model for single-celled habituation in Stentor coeruleus.,pending,6026446bbb9d3b309963401569cfdb7b1ffe43545571d4365d73a4b41fc00ae8
+769,3960596,The conditional emotional response as a model of Pavlovian conditioning.,pending,a15613fd25c1678858fb2375d969e2601ffcd1aac57015078dbfc7a4537cef80
+770,3964421,"Factors modulating the effects of teleost telencephalon ablation on retention, relearning, and extinction of instrumental avoidance behavior.",pending,bb17babd2a09ec217a0c10a628cea389f1b5075e36e0c3be0427bf65cc7cb930
+771,39659904,Involving youth with intellectual and/or developmental disabilities as collaborators in a comparative effectiveness trial: A community-engaged research approach.,pending,9079909ead532ef38429f290363cd4ec5e53f4f9ce6eb786e78f931620f6e635
+772,39713328,Deconstruction of a memory engram reveals distinct ensembles recruited at learning.,pending,bd4008ef6c66dc9aed088ee55667a49a5ecf8747de3da71436977e415b56638c
+773,39746997,Dynamic representation of appetitive and aversive stimuli in nucleus accumbens shell D1- and D2-medium spiny neurons.,pending,4fa28369fad1798c29a2e2e24edd3da7ef0950dd701c49c4f519488b3e54c21a
+774,39881819,Prophylactic clemastine treatment improves influenza A virus-induced cognitive dysfunction in mice.,pending,51d01fa8778cb769cacd5c14f88f6b7741da3d7e570f82eb791484b78f3812ad
+775,39954322,Aligning large language models with radiologists by reinforcement learning from AI feedback for chest CT reports.,pending,6dbc4c25d29b4cfaf575fc60ef44a68fdf65ada1cea0def315ad9d31374b3528
+776,39975896,Deconstruction of a Memory Engram Reveals Distinct Ensembles Recruited at Learning.,pending,bd4008ef6c66dc9aed088ee55667a49a5ecf8747de3da71436977e415b56638c
+777,40003185,On the Global Practical Exponential Stability of h-Manifolds for Impulsive Reaction-Diffusion Cohen-Grossberg Neural Networks with Time-Varying Delays.,pending,ee6c8191c09f968c955c9fac16cf815b1ae8198f226cd29dd132f15218a32b6f
+778,40060411,Cerebellar output shapes cortical preparatory activity during motor adaptation.,pending,e36c300dbfa9dea4c1987b179d4ad8a3321d8421cd7868bc2635045b3e834e41
+779,40072340,Of rats and robots: A mutual learning paradigm.,pending,32e4f4fd0d4c971ca515836e25d3633a693d2e8ea061f64c3c446e5bb6f77369
+780,40089504,Cerebellar output shapes cortical preparatory activity during motor adaptation.,pending,e36c300dbfa9dea4c1987b179d4ad8a3321d8421cd7868bc2635045b3e834e41
+781,40148755,Machine learning-based risk prediction model for pertussis in children: a multicenter retrospective study.,pending,1725d6110a92fb51b85709461bbfa355ea86f73787aed8e557357354cef52cfa
+782,40199968,"MMAgentRec, a personalized multi-modal recommendation agent with large language model.",pending,a23483facd5f7d056fedd2c12629a201c082ab02a93fe11a247a5fe5e5ee386d
+783,40396925,Do goldfish like to be informed?,pending,4f37b26f364552514b79ef15df0800721403922db44a814cf6c49aba52d3a4f3
+784,4043286,Classical conditioning of the nictitating membrane response of the rabbit. II. Lesions of the cerebellar cortex.,pending,0c8d094287cdf64c8990f1c47801d114a933034f4e843152d7764b1faf028e00
+785,40455805,Early detection of occupational stress: Enhancing workplace safety with machine learning and large language models.,pending,a2eebf4c669af48ce95cfd1365745c57fffa2a1a40079da3af8c1afd16f069e0
+786,40461855,Predicting surgical intervention in paediatric cervical abscesses using machine learning: a comparative analysis.,pending,e674a3d3f23bef7fb67541ae721018d6b2d749ebde5b86437960fae1d2930c75
+787,40562036,A receptor-inactivation model for single-celled habituation in Stentor coeruleus.,pending,dad1b91630c9b224091684cece5c7b14f6753647e953781fc6ff7a99eccce915
+788,40661426,Extracellular vesicles aid in the transfer of long-term associative memory between Caenorhabditis elegans.,pending,b31d2ba5225b01cbdbb72fce507a4c57a6dced59922978fa0bed3775991e1dc8
+789,40671470,Vancomycin Sensitization in Pseudomonas aeruginosa is Contingent on Limited Metabolic Flux.,pending,35430d7aae8add9a73353d43ea9d48d21f4265eee2dda9fae262db6e5ab5f564
+790,40678206,Extracellular vesicles aid in the transfer of long-term associative memory between Caenorhabditis elegans.,pending,b31d2ba5225b01cbdbb72fce507a4c57a6dced59922978fa0bed3775991e1dc8
+791,40705829,Regulation of working memory switches from striatal dopamine D2-receptor to D1-receptor neurons under high cognitive load.,pending,cf615929e633c2dfaeb54948fc5a0923078dbdf24b6696ccef5c640ec36ba315
+792,40764488,Transient reactivation of small ensembles of adult-born neurons during REM sleep supports memory consolidation in mice.,pending,374ddbb66204188854c02aacd5ddc8114bd7639efa916ee7ed9cac1f57461618
+793,40817362,Multi-class brain tumor diagnosis using MRI: A dynamic reinforcement ensemble learning approach.,pending,8c4acac2ed0d55b8adb6b2fdd40784cf322d973751c2735d36df55ef2004d921
+794,40827508,Dopaminergic Modulation of Short-Term Associative Memory in Caenorhabditis elegans.,pending,77d636f7da2bdf371e9c85d19fb1a4b36c7d25625963a5faaaac8e36a5275471
+795,40843110,Generalized stability and associative memory of delayed recurrent neural networks with variable external input.,pending,75fcc419ae29217ae608e6f571835a739dd0031a189ffd4e09c3a98d88fa590f
+796,4091957,The contribution of the rewarded and unrewarded stimulus in two-choice pattern discrimination after a unilateral ablation of the occipital lobe in the rabbit.,pending,41b00a575e1af3cd395b1ec332e3437fd11ad5d2bafe5d4018d07ebf5f148034
+797,4091958,Vision in goldfish following bilateral tectal ablation.,pending,ecd723f53c33c2a806750053011d5a871d57482dc8e442a177ff18478302443e
+798,41006280,Parallel neuronal structural plasticity with memory trace formation in the orbitofrontal cortex.,pending,cf3a89e5a27c393f319aeaf6570662bac6db0620d37bce9c0a8fd1f8dae33b55
+799,41167328,Long-lasting avoidance induced by repeated stimulation of the rostromedial tegmental nucleus.,pending,6f5b523af26b91ddcfb71b432920343c12d7c1076385356fa93be678338f2f8f
+800,41193931,Intranasal Insulin Mitigates Memory Impairment and Neuroinflammation in a Mouse Model of Hippocampal Aging.,pending,6717bb7de79b9c9e86c55b4a9255015d5dc416dfd402b296d5cc1cf98e72c78f
+801,41279519,From perception to valence: a pair of interneurons that assign positive valence to sweet sensation in Drosophila.,pending,86fb2da2663b8d58d3711b2530e3742a199913e0b00d3d2c3b864e9f6668285c
+802,41292808,Learning-dependent cholinergic plasticity reconfigures cortical circuit dynamics.,pending,db2ccb6da8c09d464e4992926df8cdba0f41b9c507420f5d847fbe0db7e3f3a9
+803,41313759,Complementary roles of dorsal and ventral hippocampus in the flexible adaptation of goal-directed behavior.,pending,c11348dd075433d090e03fed3902339470e6e645949e7d37cc764da5020050cc
+804,41356351,Dopamine receptor 1-expressing cells in the ventral hippocampus encode cocaine-context associations.,pending,8df8292b3d5efcce755f7244bbd1ea2bb832a2823b8f5f04066e4e9ac10c9582
+805,41388418,Sleep transcends limited knowledge to support logical reward-related decisions in a novel task in male mice.,pending,be52b577144b84a5b8f3b3af7528480e8c689fd70efb2ab891e010053d470fc6
+806,41397626,"Cognition in captivity: Investigating learning, anxiety, and brain mass differences between captive and wild fathead minnow.",pending,5a312c71cdcdf0be358dd8c06889306bfe58b093cb44f44ce2b469dbb77774d9
+807,41502942,Trainable computation in molecular networks.,pending,ae7132f32b7849ecaea2bb6bae8e1ca544af34a2f6e24fcc8ef6765ae1ff3e91
+808,41512686,"SPARSE data, rich results: Few-shot semi-supervised learning via class-conditioned image translation.",pending,4bdf0cb8a99b60e46236314038d092eb5fdc1a093bec32779c70dee9d25fb477
+809,41529794,Does telencephalic lateralization modulate anxiety? Effects of unilateral ablation assessed in the light-dark and open field tests in Nile tilapia (Oreochromis niloticus).,pending,b4eb3631f211d9a417bb8c9da2f9b107aab1e6cd1d023d69697279fd3135e7bf
+810,41532993,Machine learning models in predicting viability after testicular torsion: a proof of concept study.,pending,9e3c8279dc871c0a9abb358e334084091eeb8ade80bfcf8479caf1f3182eaf92
+811,41542650,Placental Insulin-like Growth Factor 1 Insufficiency Drives Neurodevelopmental Disorder-Relevant Behavioral Changes with Sex-Specific Vulnerabilities.,pending,5ccc3988c5495f34cf20ee407fca29d04ce3bf6e373ea58c7391dd74eda21226
+812,41621067,Neuronal networks in the dorsal hippocampus causally regulate rescue behavior in mice.,pending,bfb70ea95fb3a4fdd93896dc80565bc9021a9e41c0d33a29618ce9414d254d2d
+813,41652218,C57 and DBA mouse strains express distinct cocaine avoidance phenotypes in an operant runway independent of differences in striatal dynorphin-enkephalin balance.,pending,f792c2eeaf01cc63d2c6f94b527d9e9a4f1f44d7b86ea1aac9bae08d29ba78cf
+814,41810928,Early neuropsychological outcomes following pediatric acquired brain injury: a prospective longitudinal pilot study.,pending,fae65f89a44e137967067b344475777875809b8cc9c889b9e576b53756a0d1af
+815,41838351,Locally balanced inhibition allows for robust learning of input-output associations in feedforward networks with Hebbian plasticity.,pending,66d082c135c66a471ef5f48926a65794504079012d77fd9125121fd8d7b1256a
+816,41846966,Granule cells reorient cortical manifolds to separate contexts but preserve their geometry.,pending,bde6e8b30dd80beb4c0eb47d1770c7eacf758c410ea373bf22f50f4c74cb8ee7
+817,41866020,Gene transcription and mRNA translation requirements for long-term excitability changes induced by aversive experience in the feeding neural circuit of Aplysia.,pending,274aeb89f8fbf380df7ce3bcb04b97368689c4413bbd211a702a346816fc130e
+818,41867780,Safety Signals Enable Single-Episode Active Avoidance paradigm and Expose Threat Generalization in Tuberous Sclerosis Complex.,pending,9f6d73bd787b73e7109cb313972a01db6bf25a3f872de7149dc2fb81782c3677
+819,41881421,Temporal dynamics of olfactory training-induced neuroplasticity: an fMRI study using variable-onset hemodynamic response modelling.,pending,ed804167a1e087e7eaaf6a2c7da69b9cae8a74d874974589924b729102bb4179
+820,41898635,Endocannabinoid Enhancement via MAGL Inhibition in CDKL5 Deficiency: Selective Cellular Benefits and Domain-Specific Functional Effects in Adult Cdkl5 KO Mice.,pending,88370ff65d6c25382dc2dadbc764e915fce197d184496ce7263f38e266347f68
+821,41903033,Convolutional neural network for real‑time localization of ganglionated plexi from bipolar intracardiac electrograms.,pending,d1683e8639f02e097ea3f8609ffaf231f8d79cd3508ac9fae21940b3db5080bd
+822,41903287,Machine learning prediction of positive urine cultures in an academic pediatric emergency department (ED).,pending,df97b42d4a458a1d1ee986163dd8765107a9d3ae34c71e9f3b3266e2117a2e51
+823,42037060,The Connection Between Associative Memory and Semantic Similarity: Evidence From Fan Experiments and Distributional Models.,pending,76d6b88f59d5e71c64fe59ae53ef07d1409505901e42bcf826129657c7276ecd
+824,42094489,"Third Trimester-Equivalent Alcohol Exposure Induces Sex-Dependent Alterations in Locomotor Activity, Anxiety-Risky Behaviors, and Enhances Mechanical Allodynia in Adulthood.",pending,e093f4a7fc295490fedc7b5bff092309919fbc944d4aafaef48bf11ff88e2478
+825,42094557,Nighttime sleep promotes mechanosensory habituation in Drosophila.,pending,c2ea4ed9f34efeb180e7bf9bc596f2291a10d4b88e2a77099133c4f69fabfd97
+826,42108518,Noninvasive Risk Stratification Based on Renal Tubular Injury Phenotypes: A Deep Learning Study for Predicting Vesicoureteral Reflux in Children.,pending,c055b7d30c771c31279e334e0e49a8a3483d00a19ce858c43b93af6f634de082
+827,42128662,Distinct Response Selectivity Changes in the Primary Visual and Parietal Cortex during Visual Discrimination Learning.,pending,77116db1018cd872950787e81eda7d9365013de1eba00bad97263d644c63a500
+828,42209264,Cell-Type-Specific Synaptic Scaling Mechanisms Differentially Contribute to Associative Learning.,pending,a97ab8095724c52071dab6a7eee9aad076314e5ee3b9487610f6fb9f62edabbf
+829,42229829,Spaced learning and high unconditioned stimulus saliency are necessary to create a context fear memory independent of the hippocampus.,pending,2e458f80b7b51ead3ffd6a98dff113c937cde5783f56342ce68f5d81f5004887
+830,42243352,Demographic-aware temporal graph attention for fair and accurate cardiac abnormality detection in 12-lead ECG.,pending,780821cebbf3b22a96c1579ed829e6b9efdcc4a4ef94702dcbef858b5053fa31
+831,42244742,Protracted prediction: Neurodevelopment of reward processing in the adolescent cerebellum.,pending,48480c127234ac56b99f51fc2b6225f0d3f8bb458292bd142bf511682289437c
+832,42289668,The development of a consensus-based curriculum for a Bespoke Online Neonatal Education for Transfers (BONNETs) course.,pending,919668301b6bee962c2e1966119531ed59e1e07667eebc19fcc0cd518cb4ffeb
+833,42335749,Exponential synchronization of T-S fuzzy complex-valued BAM neural networks with mixed time-varying delays via event-triggered control engineering and applications.,pending,6895246dc535b79609c5ede545024a804a477ecfceb41daf317e8678c5f34e79
+834,42350521,Federated deep reinforcement learning enabled hierarchical Edge-Fog-Cloud architecture for intelligent task offloading in 6G networks.,pending,d8a3fb1c554a0cb1570be59fd36e3dcd4c066073c1a04e30dbdba806cfb23832
+835,42374171,"Combined maternal separation and limited bedding-nesting increase goal tracking, delay discounting, and impulsive action, and moderate sign-tracking-perseverance associations in male rats.",pending,5647f7b45aeb8c2463b3161c51c6d4f1c22d1389d89d1c21b28e05558af69576
+836,42394754,Two-factor synaptic plasticity enables memory consolidation during neuronal burst firing.,pending,dce158b1fd39d4c42c4cd53136097162437dd2da6473c04584725bc515aa6f20
+837,42424596,RecoverEsupport-A Digital Health Intervention for Recovery After Breast Cancer Surgery: Feasibility and Acceptability Outcomes from a Pilot Randomized Controlled Trial.,pending,72a56a6d5bfec76e20eb436367cfac5ae085b8be1d7954ba8cee338f38352227
+838,42435844,Development and validation of a multimodal deep learning model for the radiographic classification of pediatric femoral neck fractures.,pending,b0a457c4d05678b6523b27b91de02701d5b7b68e6b81893ccf7404ad070a8eb1
+839,42469032,Altered glr-1 Expression after EtOH Withdrawal Is Linked to Associative Behavior Deficits in C. elegans.,pending,1ad57847b8d742267a4a3158719f45b4bdeb6b94439625e5d4782036e995053e
+840,42477657,Beyond visual inspection: can a multimodal machine learning model improve the preoperative differentiation of endometrial polyps from non-polypoid endometrial lesions?,pending,027277dcc3134b80e9f08436374028f1b43a1ef78e05c7f49d9500b81bf6fcbe
+841,42498666,GluN2A Enables Noradrenergic Control of Prefrontal Oscillations and Cognitive Flexibility.,pending,e7a82a5954d3c97c3e2267b840a169b2ad5a2acdb2e6907910599f340598119a
+842,42575705,Brain Architecture of Punishment Learning.,pending,c0a7f13649a28741498572deab563008cc35a73208339e1d45ba725599607bf9
+843,42601147,Gastrodia elata Blume (Tianma) extract mitigates simulated microgravity-induced oxidative stress and enhance learning and memory in Caenorhabditis elegans.,pending,162ae5f65499c5ddbe40dbd109884fdf801f6c7f706ac439ff69e858af5fe231
+844,42603634,Slitrk5 deficiency preserves reversal learning but alters orbitofrontal-striatal signaling and task-related responding in mice.,pending,f976ecc0801f9ebc2f19f6c42defc898d1f56682c8c62c6bc86953c346b04b4f
+845,42614243,Academic transition shock: How first-year public health students navigate unfamiliar learning demands in computer science education.,pending,4588fcac66a87897ee364f8f6077b0785c67bf7b5dd6efa5d364cc9cb5e5598a
+846,42635200,SlotDeconv: spatial transcriptomics deconvolution via diversity-constrained prototype learning and spatial refinement.,pending,993570148ecd8059c0c873f14ae2a5f145a3e3a57606dd3239adc8a3b07e0aca
+847,42637544,Safety Signals Enable Single-Session Active Avoidance Paradigm and Expose Threat Generalization in Tuberous Sclerosis Complex.,pending,fb0fb95784c8e013c8b562db9ebf4e2236e0660ee7b7b3659753140f9a71caff
+848,42650552,Storage-Time-Aware Chemometric Deep Learning Model for Predicting Phenolic Retention and Antioxidant Capacity in Kefir Enriched with Alginate-Encapsulated Grape Seed Extract.,pending,21360d33ca25709545da430a4b43e2983d5c32dd784175cc537cfda136a1923a
+849,42718735,"Understanding vaccination gaps in Peru: a convergent cross-sectional analysis of coverage, parental perceptions, and child mortality data in Sunampe.",pending,106ca1b9babd34e7b73677275b78a020b694939744cb040659a62a7aceca6da6
+850,42720764,Abdominal landmark detection and classification of fetal growth conditions on obstetric ultrasound: a gestational age-conditioned multi-task network.,pending,f3b472f2b45c2a34438b458bac9633ac5d7e6286c50a9a62126abcd688913d3e
+851,42775636,Brief disruption of activity in a subset of dopaminergic neurons during consolidation impairs long-term memory by fragmenting sleep.,pending,32717414e09b7d36e59b2c8e3cc36cf7e409c80982c5361628591ad8610f6348
+852,42790140,Prepubertal ovariectomy alters dorsomedial striatum indirect pathway neuron excitability and explore/exploit balance in female mice.,pending,29834ac741895ef796694a4c47d3d920fbb97fba1db2b06da11ea1508f8f7d1c
+853,42802007,Therapeutic Potential of Pioglitazone in a Propionic Acid-Induced Rat Model of Autism Spectrum Disorder: The Role of the SIRT1/PPAR-γ Axis.,pending,fed25d3a85383f9da3853e30977a29c397d584c163af8b143cbe723b7c873ea9
+854,42829943,Early-Life Manganese Overexposure Activates Microglial Phagocytosis through the YY1/TREM2 Axis Leading to Hippocampal Synaptic Remodeling in Mice.,pending,b2dd9f01efd6c8991807a544483206739c078987ad056e7004b16a1f3aaa94b6
+855,42880037,Complete synchronization and finite-time synchronization of Caputo-Hadamard fractional-order memristive BAM neural networks.,pending,4cf1361af972d2fa3413af3a8e25101357508185b8b2b7654dbfc64fada9fb2d
+856,42999278,Dopamine Release from the Locus Coeruleus Enables Temporal Binding in the Hippocampus.,pending,24a8f0c63801827168c7ab6ae41ea2280d4aabf11cfc5f6029ad3bac4e57fd56
+857,43011291,Case Report: Representational geometry of multi-digit coordination in the macaque grasping network for intracortical BCIs.,pending,57dc59e8b53e02797d93a8ae57f60e656b7c4bc4ed5e6241e06bc731da151fe5
+858,43033264,Effect of uncertainty in probabilistic reinforcement discrimination tasks.,pending,6c921d42dc12237c0993165e1496367b02171c93c025e2698c2225a7aa8b0774
+859,43057231,"Clock misalignment, not structural loss, underlies memory impairment following disruption of the mushroom body.",pending,3a31685008195610cb09d8aae8faaa88c51cf09e62f3a0d2becf0d9d201aa1a1
+860,43079635,Knockdown of SENP7 attenuates cognitive impairment in offspring mice induced by maternal sevoflurane anesthesia partially through cGAS/STING/IRF3-mediated pyroptosis.,pending,4ca33064f1c337d203afb55a61e719a929749174ea2f41a0ce6d88ce705a8eb0
+861,43122226,Functional object use as a developmental bridge to language in autism: a mediation model of joint attention and imitation.,pending,e64ee4bc410bf58a03e7f0e41f0d471432365f5790e0dbd831641375442ce5e9
+862,43134240,Expression of human-specific SRGAP2C increases representational capacity in mice.,pending,b2169da5dd39b7ccfe32fe06f17f65e84e273227154225094c4af9645643e054
+863,43162954,Spectral power-laws emerge naturally from realistic tuning curve heterogeneity.,pending,c6fb13d911ee2c75039605e4c8f5053b9037421bcdef72527afa0a9603fac77b
+864,4627618,A search for the spatial engram within the frontal lobes of monkeys.,pending,604516a932409a74d354910d8574a8f8858c1f6430fab8cc36b783730b5daea7
+865,481598,Behavioural access to short-term memory in bees.,pending,ab9ff1a201114fc456e3eec3806c8b19f0167802dad82b63716b342b7a52fabd
+866,6221040,Enhanced discriminability at the phonetic boundaries for the place feature in macaques.,pending,fa141678bd59235e9f6078f4fbee9aa3de9600787214032b6481ac63b5097075
+867,6508915,Effects of inferior temporal lesions on visual discrimination performance in monkeys with complete and incomplete striate cortex ablations.,pending,a4adf6c0374d0aa955be464a8baca16819824e4f6841a586412187a775f377a1
+868,6531052,"Animal models of infantile amnesia, benign senescent forgetfulness, and senile dementia.",pending,c90871506777d2cbc367ed2c4bb907a5ec5f6ae60ca972eebda3bbb249b997f4
+869,6697177,Effects of lesions of cerebellar nuclei on conditioned behavioral and hippocampal neuronal responses.,pending,2629a133823016d7feb4eee9038bb333c455702a6fdfc68e22bd7051ab34783e
+870,6698311,Role of the caudate nucleus in recovery from neonatal mediofrontal cortex lesions in the rat.,pending,44f6dc1a9f8b7d5d5bf27a3243657a43c78b2d52a5169e6b54622e457c646fac
+871,6726327,A test of Hebb's postulate at identified synapses which mediate classical conditioning in Aplysia.,pending,37680f6ec3bb4bc09003d08832b745c14ec7ce47f9c212a321e739fdacea5ff8
+872,6830652,Effects of unilateral and bilateral lesions of the lateral suprasylvian area on learning and interhemispheric transfer of pattern discrimination in the cat.,pending,ddb245621aa9eccc58a43ece59d2d328116033a530d17520f82b73d12fb07661
+873,6889615,Effect of telencephalon ablation on the reinforcing and eliciting properties of species-specific events in Betta splendens.,pending,38544739fd753ac2d3aa5d8c80deda42b0a702c9b56864ac84228a6cf86651f1
+874,7056900,"Attention and habituation: odor preferences, long-term memory, and multiple sensory cues of novel stimuli.",pending,32aa332fde092e2e92ae3251474d60683f08e8288582532fbb2f0009498c9817
+875,7062100,Effects of visual cortical lesions on receptive-field properties of single units in superior colliculus of the rabbit.,pending,cea8c2cef0514c5ef68b637caf627b4a9e43df9f1d820d985e92083c2b493a9d
+876,7245915,[Effect of destruction of the basolateral portion and medial nuclei of the amygdaloid complex on defensive conditioned reflexes in rats].,pending,40d39c9f2ad0eadcdade6d70abab9321e74c036de8be142b48bbbfbef4b94381
+877,7522770,[The role of the dopamine-reactive systems of the cortex and neostriatum in organizing situational conditioned reflexes].,pending,133a0117d4a98612efae7ecd2f49a7c12dc4e48c88ff176f6f16d77cfd728c0a
+878,7582825,Neuroanatomical and functional specificity of the basolateral amygdaloid nucleus in taste-potentiated odor aversion.,pending,a388b40ad1d1ba06d88c73dbcee4ceb86162ee64cc631dd42647aad9d1e51340
+879,7701054,Defeat engenders pentylenetetrazole-appropriate responding in rats: antagonism by midazolam.,pending,023b7fa2cde46d81149df49bd58757663f9ce6f5784286efdb40c7cd4fde7707
+880,7757267,"Selective lesioning of the basal forebrain cholinergic system by intraventricular 192 IgG-saporin: behavioural, biochemical and stereological studies in the rat.",pending,c2943a1e3e746c5d0be562f0603d1e305bc7a70e799f0a5dd0a09456af74d4c4
+881,7780789,[Hippocampus as interaction sites between cerebral memory systems].,pending,f4695ace4ea074e75499a6aee69ddd8c8e5ea2048112b633c03e6795c3dc1d77
+882,7865158,Ethanol self-infusion into the ventral tegmental area by alcohol-preferring rats.,pending,f1f3cfb3346c9160deb7b5b6468f3fd32560244b5e26cd3a8c9116bfe29614a6
+883,7893396,Serotonin depletion impairs but does not eliminate classical conditioning in the leech Hirudo medicinalis.,pending,36a9a78eebfea448ca70b028a45ffb34b1f861108d3d6082eb5ff84dad851ad4
+884,7965072,The S cell: an interneuron essential for sensitization and full dishabituation of leech shortening.,pending,66bedfacf59bf88f4cc8ff2a4f0c60dcbbdd2a603c40bd1be9ee606117c1759c
+885,8495350,Cerebellar cortical lesions and reacquisition in classical conditioning of the nictitating membrane response in rabbits.,pending,57fada6f8bc52286223c4fdc66347c38969b821a6f60590d5b7a6a5ac6c18e3a
+886,8515847,Effects of fetal hippocampal field grafts on ischaemic-induced deficits in spatial navigation in the water maze.,pending,ac5e68c1ffe2d5dbbccc70983267bcd0c99dc2aa6cea9fd879a2bd525dd06733
+887,8607738,Behavioral management of conversion disorder: retrospective study.,pending,7578085d81aafb801954f8e7e3781b0f0b35b578127de26681a6ee1ba569fd66
+888,8864260,Cognitive gender differences in very young children parallel biologically based cognitive gender differences in monkeys.,pending,5d445d68080658b1bf62ab443a978b87d6f4c2d3b454a7fc04865675cd160a67
+889,8955919,Discrimination of circadian phase in intact and suprachiasmatic nuclei-ablated rats.,pending,31eb09b1daba18ce266ad61417c51fe6288cda8792af91f8193edf0d460e4f47
+890,8972547,Rebound responding following a single dose of drug using an amphetamine-vehicle-haloperidol drug discrimination.,pending,611bd78cfffb65a4e90acf4aa5fe6c3c86db96fb951ca04c2f939b2090c99b4f
+891,8986338,N-methyl-D-aspartate receptors in the basolateral amygdala are required for both acquisition and expression of conditional fear in rats.,pending,9eaf2ec9658745eb9b9b0cf0dbfd3b9ef2bcf62e59d085009ac0e2f7b7425a59
+892,9159764,Reversal of relative thresholds for synaptic facilitation and increased excitability induced by serotonin and tail nerve stimulation in Aplysia sensory neurons.,pending,8e059d62cfda30a81c7d1150e22d62003efedddc090e53067210495562b98184
+893,9291234,Deficits in discriminated learning remain despite clearance of long-term persistent viral infection in mice.,pending,06640564c84c89063b5570e19cb0d0e0203b775bac7337efc79705d89f62e4d6
+894,974792,Effect of prenatal heat stress on brain growth and serial discrimination reversal learning in the guinea pig.,pending,f0a83976ca1e3dca132ebcb7fbc3f9e29a3d426579ac862f4d24a3431ce1c187
+895,9882022,Lateralized fascia dentata lesion and blockade of one hippocampus: effect on spatial memory in rats.,pending,ef029597e458121aa20bd92840d86febbb00c5d20af850cb17faaaf13532342e

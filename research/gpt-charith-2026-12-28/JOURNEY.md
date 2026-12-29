@@ -89,6 +89,20 @@ Start with [the matched RNA and chromatin comparison](validation/VERDICT-2026-12
 | 32 · Separate learning from lasting memory | Two restoration sites supported reward memory in flies. Worm habituation persisted at 12 hours despite impaired 24-hour memory. | [Fly rescue](https://pubmed.ncbi.nlm.nih.gov/17928455/) · [Worm retention](https://pubmed.ncbi.nlm.nih.gov/21688885/) · [Fly sensory data](https://zenodo.org/records/8166598) |
 | 33 · Test flexibility | Larvae can adjust after a reward changes. Whether the same reduced circuit can acquire, retain and reverse an association remains open. | [Reversal study](https://pubmed.ncbi.nlm.nih.gov/31615854/) · [Prediction-error code](https://github.com/nawrotlab/PEcodingDosophilaMB) · [Imaging and code](https://zenodo.org/records/21821328) |
 
+## 29 December · When can a developing circuit learn?
+
+The PubMed and bioRxiv searches ran in parallel. [Checkpoint files and recovery notes](validation/learning/README.md)
+
+| Step | What changed | Follow the evidence |
+|---|---|---|
+| 34 · PubMed R2 | In worms, either of two pathways could support acquisition. Their contributions differed at the 16-hour memory test. | [R2 review](validation/learning/CHARITH-R2-Review.md) · [Chandra](https://pmc.ncbi.nlm.nih.gov/articles/PMC10354834/) |
+| 35 · PubMed Batch 025 | Strong initial avoidance can coexist with impaired reversal. Score acquisition, persistence and switching separately. | [Review](validation/learning/Review.md) · [Palumbo](https://pmc.ncbi.nlm.nih.gov/articles/PMC7479510/) · [Prediction-error model](https://github.com/nawrotlab/PEcodingDosophilaMB) |
+| 36 · bioRxiv Round 26 | Adult spinal circuits supported retained adaptation after disconnection. Their earlier development took place in intact animals. Early cerebellar activity offers a separate lead on how learning circuits develop. | [Review](validation/learning/CHARITH-Review.md) · [Lavaud](https://doi.org/10.1126/science.adf6801) · [Meier preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC13345342/) · [Related insect circuit models](https://github.com/nawrotlab/exploring_SOC_circuits) |
+| 37 · Reconcile the two searches | 21 manuscripts matched assessed PubMed records and two more were probable matches. The fly follow-up separated molecular rescue from recovery of neuron counts. | [Crosswalk](validation/learning/CHARITH-Study-Crosswalk.csv) · [Naganos](https://pmc.ncbi.nlm.nih.gov/articles/PMC4822261/) · [Compensation model](https://github.com/aclinlab/CompensatoryVariability) |
+| 38 · Revisit the earliest evidence | Zebrafish learned threat avoidance by day five in a larger arena. Circuit tests used older larvae. A separate social reward task demonstrated retention through 36 hours. | [Zocchi](https://pubmed.ncbi.nlm.nih.gov/39719697/) · [Data and code](https://data.mendeley.com/datasets/wkxwggvfbx/1) · [Hinz](https://pmc.ncbi.nlm.nih.gov/articles/PMC6618464/) · [Evidence addendum](validation/learning/CHARITH-Learning-Evidence-Addendum.csv) |
+
 ## Where to resume
 
-Start with [the combined learning test](validation/ADAPTIVE-LEARNING.md#next-decision). The interim search retrieved 2,636 unique records and extracted 44 findings from 43 papers. All 14 topics remain open. Keep this search separate from the overlapping Round 30 count.
+[GPT verdict](validation/learning/CHARITH-Learning-Readiness.md) · [Search checkpoints](validation/learning/README.md)
+
+Prioritize zebrafish for developmental timing and flies and worms for testing alternative circuit configurations. Which properties measured before training predict acquisition, delayed retention and reversal in the same task? No universal minimum has been established. All 14 search topics remain open.
