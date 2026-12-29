@@ -114,5 +114,15 @@ def verify():
     require(sum(d > 0 for d in diffs) == 17 and median(diffs) == Decimal("9.6"), "Table S3 comparison")
     print("Verified the Round 30 paired calculation for all 19 Table S3 samples")
 
+    prefix = "validation/reports/CHARITH-Adaptive-Learning-"
+    findings = rows(prefix + "Evidence.csv")
+    topics = keyed(rows(prefix + "Saturation.csv"), "Concept")
+    retrieved = {i for row in rows(prefix + "Search-Log.csv") for i in row["Retrieved PMIDs"].split()}
+    papers = {row["PMID"] for row in findings}
+    require(len(retrieved) == 2636 and papers <= retrieved, "Adaptive learning retrieval")
+    require(len(findings) == 44 and len(papers) == 43, "Adaptive learning extraction")
+    require(len(topics) == 14 and all(t["Status"] == "Open" for t in topics.values()), "Adaptive learning topics")
+    print("Verified 2,636 retrieved PMIDs, 43 papers, 44 findings and 14 open topics")
+
 if __name__ == "__main__":
     verify()

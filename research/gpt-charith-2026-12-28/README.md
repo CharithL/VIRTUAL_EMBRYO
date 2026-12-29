@@ -11,7 +11,11 @@ The strongest local example here connects motor firing to muscle current. The ev
 
 **[Start at the original assignment and follow the research chronologically](history/README.md)**
 
-## Latest review · 29 December 2026 · Round 30
+## Latest review · 29 December 2026 · Adaptive learning
+
+[Revised GPT verdict](validation/ADAPTIVE-LEARNING.md) · [Review](validation/reports/CHARITH-Adaptive-Learning-Review.md) · [Evidence](validation/reports/CHARITH-Adaptive-Learning-Evidence.csv) · [Search log](validation/reports/CHARITH-Adaptive-Learning-Search-Log.csv) · [Saturation](validation/reports/CHARITH-Adaptive-Learning-Saturation.csv)
+
+## Earlier on 29 December · Round 30
 
 **What does a model need to get right between neural wiring and learned behavior?** A comparison of two odors reversed the predicted order of neural recruitment in 17 of 19 imaging samples. This round separates sensory responses, discrimination, reinforcement and recall.
 

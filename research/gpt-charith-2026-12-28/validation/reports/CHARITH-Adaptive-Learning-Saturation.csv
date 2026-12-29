@@ -1,0 +1,15 @@
+﻿Concept,Focus,Hits per query (overlap),Unique IDs returned,Metadata via initial queries,Qualifying comprehensive rounds,Status,Unresolved priority
+T01,minimal circuit learning,452/82/57,584,171,0,Open,Further reductions in Aplysia
+T02,necessary sufficient associative learning circuit,20/58/36,113,109,0,Open,Separate recall from induction
+T03,development learning capacity neural circuit,158/64/72,291,175,0,Open,Stage-matched rescue
+T04,embryonic learning circuit Drosophila,9/8/307,324,77,0,Open,Early experience controls
+T05,cell specific rescue learning memory,302/104/6,404,123,0,Open,Alternative driver specificity
+T06,ablation intact learning,168/187/64,418,176,0,Open,Compensation versus acute sparing
+T07,reversal learning circuit larvae,1/0/3,4,4,0,Open,Reduced circuit reversal
+T08,development emergence behavioral flexibility,565/9/60,633,129,0,Open,Preference and age controls
+T09,compensation learning circuit lesion,18/11/65,94,88,0,Open,Acute versus chronic lesions
+T10,minimal reinforcement circuit dopamine,22/324/5,350,85,0,Open,Natural teaching signal necessity
+T11,evolution associative learning,412/247/8,662,127,0,Open,Independent cnidarian replication
+T12,reconstitution associative learning neurons,8/7/11,26,26,0,Open,Biological validation of motif predictions
+T13,associative learning jellyfish,6/73/0,79,66,0,Open,Replication across species and protocols
+T14,development credit assignment reinforcement learning,2936/10/145,3087,129,0,Open,Delay and contingency degradation controls

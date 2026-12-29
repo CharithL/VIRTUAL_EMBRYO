@@ -1,5 +1,7 @@
 # From model discovery to validation
 
+> [Adaptive learning · Current verdict and four reports](ADAPTIVE-LEARNING.md)
+
 > [Round 30 · Revised verdict, papers, repositories and datasets](ROUND-30.md) · [Seven-paper report](reports/CHARITH-Review-30.md) · [Round 29 findings](ROUND-29.md)
 
 **GPT revised verdict · 28 December 2026** · [Research journey](../JOURNEY.md) · [Five assignments](HANDOFF.md)
