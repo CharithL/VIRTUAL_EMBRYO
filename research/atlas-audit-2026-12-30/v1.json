@@ -1,0 +1,37 @@
+{
+  "cells": 25921,
+  "genes": 8136,
+  "coordinate_and_id_checks": "pass",
+  "counts_match": true,
+  "uns": [
+    "PCs",
+    "__type",
+    "auto_anno_result",
+    "dendrogram_anno_cell_type",
+    "dendrogram_anno_germ_layer",
+    "dendrogram_anno_tissue",
+    "explained_variance_ratio_",
+    "neighbors",
+    "pca_mean",
+    "pca_valid_ind",
+    "pearson_X_neighbors",
+    "rank_genes_groups",
+    "rank_genes_groups_anno_cell_type",
+    "rank_genes_groups_anno_germ_layer",
+    "rank_genes_groups_anno_tissue",
+    "scc",
+    "spatial"
+  ],
+  "obsm": [
+    "align_spatial",
+    "bbox",
+    "contour",
+    "pearson_X_pca",
+    "pearson_X_umap",
+    "spatial",
+    "spliced",
+    "tdr_spatial",
+    "unspliced"
+  ],
+  "sha": "e784135e644c69c2854135bcf3f8afa35445d198466054047e106b3ae6c0c770"
+}

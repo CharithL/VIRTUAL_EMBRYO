@@ -1,0 +1,195 @@
+{
+  "early": {
+    "stage_labels": [
+      "E7-9h"
+    ],
+    "sample_prefixes": [
+      "E8-10_b"
+    ],
+    "slices": 20,
+    "cell_bins": 25921,
+    "cns_bins": 5213,
+    "genes": 8136,
+    "cns_labels": {
+      "neuron 1": 3008,
+      "neuron 2": 2205
+    },
+    "median_unspliced_CNS": 4.0,
+    "scale_unit": "um",
+    "obsm_keys": [
+      "3d_align_spatial",
+      "align_spatial",
+      "bbox",
+      "before_3d_align_spatial",
+      "contour",
+      "pearson_X_pca",
+      "pearson_X_umap",
+      "spatial",
+      "spliced",
+      "tdr_spatial",
+      "unspliced"
+    ],
+    "uns_keys": [
+      "PCs",
+      "__type",
+      "auto_anno_result",
+      "dendrogram_anno_cell_type",
+      "dendrogram_anno_germ_layer",
+      "dendrogram_anno_tissue",
+      "explained_variance_ratio_",
+      "latter_models_align",
+      "neighbors",
+      "pca_mean",
+      "pca_valid_ind",
+      "pearson_X_neighbors",
+      "pp",
+      "rank_genes_groups",
+      "rank_genes_groups_anno_cell_type",
+      "rank_genes_groups_anno_germ_layer",
+      "rank_genes_groups_anno_tissue",
+      "scc",
+      "spatial"
+    ],
+    "layers": [
+      "counts_X",
+      "log1p_X",
+      "pearson_X",
+      "spliced",
+      "unspliced"
+    ],
+    "raw_file_sha256": "5dea583b8acf0cf16357df75a4a8365636ef0705de0178cb4a98795a40db0391"
+  },
+  "later": {
+    "stage_labels": [
+      "E9-10h"
+    ],
+    "sample_prefixes": [
+      "E4-8_g"
+    ],
+    "slices": 16,
+    "cell_bins": 24327,
+    "cns_bins": 5055,
+    "genes": 8484,
+    "cns_labels": {
+      "head sensory complex": 999,
+      "neuron 1": 2414,
+      "neuron 2": 1642
+    },
+    "median_unspliced_CNS": 4.0,
+    "scale_unit": "um",
+    "obsm_keys": [
+      "3d_align_spatial",
+      "align_spatial",
+      "bbox",
+      "before_3d_align_spatial",
+      "contour",
+      "pearson_X_pca",
+      "pearson_X_umap",
+      "spatial",
+      "tdr_spatial"
+    ],
+    "uns_keys": [
+      "PCs",
+      "__type",
+      "auto_anno_result",
+      "dendrogram_anno_cell_type",
+      "dendrogram_anno_germ_layer",
+      "dendrogram_anno_tissue",
+      "dendrogram_scc",
+      "explained_variance_ratio_",
+      "former_models_align",
+      "neighbors",
+      "pca_mean",
+      "pca_valid_ind",
+      "pearson_X_neighbors",
+      "pp",
+      "rank_genes_groups",
+      "rank_genes_groups_anno_cell_type",
+      "rank_genes_groups_anno_germ_layer",
+      "rank_genes_groups_anno_tissue",
+      "scc",
+      "scc_colors",
+      "spatial"
+    ],
+    "layers": [
+      "counts_X",
+      "log1p_X",
+      "pearson_X",
+      "spliced",
+      "unspliced"
+    ],
+    "raw_file_sha256": "581deeba581799b33c123c5890c68b2af1fa66fe2360a63f4ec5bb92859708e3"
+  },
+  "later_subset": {
+    "stage_labels": [
+      "E9-10h"
+    ],
+    "sample_prefixes": [
+      "E4-8_g"
+    ],
+    "slices": 16,
+    "cell_bins": 4097,
+    "cns_bins": 4097,
+    "genes": 8484,
+    "cns_labels": {
+      "head sensory complex": 575,
+      "neuron 1": 2056,
+      "neuron 2": 1466
+    },
+    "median_unspliced_CNS": 4.0,
+    "scale_unit": "um",
+    "obsm_keys": [
+      "3d_align_spatial",
+      "align_spatial",
+      "bbox",
+      "before_3d_align_spatial",
+      "contour",
+      "pearson_X_pca",
+      "pearson_X_umap",
+      "spatial",
+      "tdr_spatial"
+    ],
+    "uns_keys": [
+      "PCs",
+      "__type",
+      "auto_anno_result",
+      "dendrogram_anno_cell_type",
+      "dendrogram_anno_germ_layer",
+      "dendrogram_anno_tissue",
+      "dendrogram_scc",
+      "explained_variance_ratio_",
+      "former_models_align",
+      "neighbors",
+      "pca_mean",
+      "pca_valid_ind",
+      "pearson_X_neighbors",
+      "pp",
+      "rank_genes_groups",
+      "rank_genes_groups_anno_cell_type",
+      "rank_genes_groups_anno_germ_layer",
+      "rank_genes_groups_anno_tissue",
+      "scc",
+      "scc_colors",
+      "spatial"
+    ],
+    "layers": [
+      "counts_X",
+      "log1p_X",
+      "pearson_X",
+      "spliced",
+      "unspliced"
+    ],
+    "raw_file_sha256": "ec3fa642b269bb8583b8c2f35a2713680e3fcffee5518606f572b4dba3250418"
+  },
+  "comparison": {
+    "common_genes": 7890,
+    "common_cell_ids": 0,
+    "same_individual_early_late_pairs_verified": 0,
+    "later_subset_exact_ids_and_positions": 4097,
+    "later_CNS_outside_subset": 958,
+    "later_coordinate_rows_stored_in_early": 2000,
+    "distinct_later_cells_in_early": 1999,
+    "distinct_later_CNS_in_early": 416,
+    "distinct_later_subset_in_early": 336
+  }
+}

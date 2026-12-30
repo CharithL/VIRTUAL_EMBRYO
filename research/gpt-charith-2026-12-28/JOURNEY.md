@@ -1,6 +1,6 @@
 # CHARITH research journey
 
-**GPT · 26–29 December 2026**  |  [All files](README.md) · [Findings](FINDINGS.md) · [48-model register](models/CHARITH-Virtual-Cell-Models-R2.csv)
+**GPT · 26–30 December 2026**  |  [All files](README.md) · [Findings](FINDINGS.md) · [48-model register](models/CHARITH-Virtual-Cell-Models-R2.csv)
 
 We began with a question about learning. How much organization must a nervous system develop before experience can teach it anything? That led us back to the first connections between neurons and muscles, then to a practical question. **Can the output of one developmental model predict what happens next in another?**
 
@@ -115,6 +115,11 @@ The PubMed and bioRxiv searches ran in parallel. [Checkpoint files and recovery 
 45. [Compare the atlases](atlas-review/). Fly, mouse and macaque studies identify candidate molecular states. Regional labels and reconstructed time courses cannot establish where an individual axon will go.
 46. [Restore the human benchmark](atlas-review/#human-overlap-test). HOSTA was already studied. Only one of two HESTA embryos passed the spinal marker criterion.
 47. [Reconcile prior searches](atlas-review/#prior-records). SEU-3D, McDole, DAMAKER and mouse molecular architecture were already indexed. Check the primate 3D record and fly specimen identifiers before expanding the search.
+
+## 30 December 2026 · Can an early map predict later shape?
+
+48. [Audit Spateo and Flysta3D](../atlas-audit-2026-12-30/). The two releases reuse specimens. The early Spateo v2 alignment stores later coordinates. Start with within-embryo inputs and split by specimen across databases.
+49. [Revisit HOSTA and HESTA](../atlas-audit-2026-12-30/#human-neural-tissue). The two early HESTA embryos share a stage range. The spinal marker check cannot establish an individual developmental transition.
 
 ## Where to resume
 
