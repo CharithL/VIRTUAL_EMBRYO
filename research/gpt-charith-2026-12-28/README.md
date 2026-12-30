@@ -71,6 +71,10 @@ The [architecture prior-art assignment](prompts/CHARITH-Architecture-Prior-Art-P
 - [X-Cell](https://doi.org/10.64898/2026.03.18.712807) concerns perturbation response across cellular contexts. Track [Looped X-Cell](https://www.xaira.com/news/looped-virtual-cell) and [AIDO Cell](https://genbio.ai/aido-cell-simulator/) separately. A useful comparison asks which measured quantity is predicted after a specified time interval.
 - The [stVCR paper](https://doi.org/10.1038/s41592-026-03010-3) is linked through the publisher. See M03 in the measurement table for its scope. The separate third-party article PDF is omitted.
 
+## 29 December update
+
+[Journey 43–47](JOURNEY.md) · [Atlas audit, fly evidence and earlier benchmarks](atlas-review/)
+
 ## Verification
 
 From this directory run `python3 tools/verify.py` with Python 3.9 or newer. The check reads archived files without a network connection. It checks hashes, row counts, unique identifiers, round membership, prior-screen alignment and retained model records. It does not establish that every publication is accurate, every release loads, or the literature search is complete.

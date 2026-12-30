@@ -108,6 +108,14 @@ The PubMed and bioRxiv searches ran in parallel. [Checkpoint files and recovery 
 41. [Choose fly regional growth first](validation/fly/CHARITH-FLY-Research-Handoff.md). Start with embryonic lineages and withhold L1 wiring.
 42. [Search past evidence](validation/fly/Corpus-prompt.md) · [Preliminary matches](validation/fly/fly-leads.csv).
 
+## 29 December 2026 · Which observations can be paired?
+
+43. [Reopen the fly screen](atlas-review/CHARITH-FLY-Screening-Report.md). Of 1,001 missing-abstract or borderline records, 829 still lacked a body screen. All four questions remain open.
+44. [Separate contact from activity](atlas-review/CHARITH-FLY-FullText-Report.md). The antennal lobe provides a timed sequence, but the two measurements at 15 hours use different samples.
+45. [Compare the atlases](atlas-review/). Fly, mouse and macaque studies identify candidate molecular states. Regional labels and reconstructed time courses cannot establish where an individual axon will go.
+46. [Restore the human benchmark](atlas-review/#human-overlap-test). HOSTA was already studied. Only one of two HESTA embryos passed the spinal marker criterion.
+47. [Reconcile prior searches](atlas-review/#prior-records). SEU-3D, McDole, DAMAKER and mouse molecular architecture were already indexed. Check the primate 3D record and fly specimen identifiers before expanding the search.
+
 ## Where to resume
 
 [GPT verdict](validation/learning/CHARITH-Learning-Readiness.md) · [Search checkpoints](validation/learning/README.md)
