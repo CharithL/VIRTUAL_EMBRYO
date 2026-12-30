@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.npz
+*.npy
+*.h5ad
+*.zip
+*.h5
+*.zarr/
+.venv/
+private/
+raw/
