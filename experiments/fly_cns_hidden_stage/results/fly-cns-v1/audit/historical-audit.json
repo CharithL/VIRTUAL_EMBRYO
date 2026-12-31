@@ -1,0 +1,546 @@
+{
+ "embryos": [
+  "E3.5-4h_d",
+  "E8-10h_b",
+  "E4-8h_g",
+  "E4-8h_e",
+  "E3.5-4h_g",
+  "E10-12h_f",
+  "E10-12h_e",
+  "E10-12h_d",
+  "E12-14h_a",
+  "E12-14h_b",
+  "E12-14h_c",
+  "E16-18h_b",
+  "E16-18h_a",
+  "E16-18h_e",
+  "E14-16h_d",
+  "E14-16h_c",
+  "E14-16h_f",
+  "E2.5-3h_d",
+  "E2.5-3h_c",
+  "E18-20h_d",
+  "E20-22h_a"
+ ],
+ "A_reproduced": {
+  "rule_1": {
+   "p": 0.16976604679064186,
+   "headroom": 0.0004347834359879066,
+   "lo": -0.06280411262842134,
+   "hi": 0.17714863926498148,
+   "same_um": 27.28422025,
+   "gap_um": 29.2455435,
+   "n_same": 10,
+   "n_gap": 27,
+   "n_embryos": 13,
+   "verdict": "STOP"
+  },
+  "rule_2": {
+   "p": 9.999000099990002e-05,
+   "rho": 0.6364918503955935,
+   "same": 28.657923052374667,
+   "speed": 6.541892644972827,
+   "hours": 4.380677673516561,
+   "hours_lo": 2.7970286613545783,
+   "hours_hi": 8.400806824566045,
+   "head": 0.05392515144291865,
+   "head_lo": 0.015569516316225582,
+   "head_hi": 0.11872901025751809,
+   "verdict": "SIGNAL, BUT STEP TOO SMALL"
+  },
+  "hours_at_30pct": 4.469185153419161,
+  "range_h": [
+   2.85353999966382,
+   8.570537239950394
+  ],
+  "pairs_behind_the_reported_p": 130
+ },
+ "B_association": {
+  "all_16": {
+   "rho": 0.6730641683555196,
+   "p_two_sided": 9.999000099990002e-05,
+   "p_if_pairs_were_independent": 3.743584236629209e-17,
+   "pairs": 120,
+   "embryos": 16,
+   "max_gap_h": 7.6
+  },
+  "without_two_oldest": {
+   "rho": 0.6866489354101499,
+   "p_two_sided": 9.999000099990002e-05,
+   "p_if_pairs_were_independent": 5.755444325227745e-14,
+   "pairs": 91,
+   "embryos": 14,
+   "max_gap_h": 6.029999999999999
+  },
+  "stage17_only": {
+   "rho": 0.4382745716139033,
+   "p_two_sided": 0.004999500049995001,
+   "p_if_pairs_were_independent": 5.988634911200028e-05,
+   "pairs": 78,
+   "embryos": 13,
+   "max_gap_h": 4.789999999999999
+  },
+  "stage17_without_two_oldest": {
+   "rho": 0.22256295605956752,
+   "p_two_sided": 0.20707929207079293,
+   "p_if_pairs_were_independent": 0.10242354603535564,
+   "pairs": 55,
+   "embryos": 11,
+   "max_gap_h": 3.219999999999999
+  },
+  "all_16_collection_window_clock": {
+   "rho": 0.31102665237545707,
+   "p_two_sided": 0.027997200279972004,
+   "p_if_pairs_were_independent": 0.000544938223442597,
+   "pairs": 120,
+   "embryos": 16,
+   "max_gap_h": 18.25
+  }
+ },
+ "C_crossing": {
+  "all_16": {
+   "same_um": 28.657923052374667,
+   "speed_um_per_h": 6.541892644972827,
+   "hours_at_30pct": 4.469185153419161,
+   "resamples": 5000,
+   "bootstrap_2.5_50_97.5_h": [
+    2.8021909239483977,
+    4.57528409186237,
+    8.343039321254066
+   ],
+   "share_of_resamples_that_never_cross": 0.0006,
+   "share_crossing_only_beyond_their_longest_observed_gap": 0.1044,
+   "max_observed_gap_h": 7.6,
+   "leave_one_out_h": {
+    "E10-12h_f": 5.247626993256115,
+    "E10-12h_e": 4.406947827077705,
+    "E10-12h_d": 4.086083286840763,
+    "E12-14h_a": 4.28153202580627,
+    "E12-14h_b": 4.543613294898386,
+    "E12-14h_c": 4.576989823466593,
+    "E16-18h_b": 4.7306158714901905,
+    "E16-18h_a": 4.517602475489699,
+    "E16-18h_e": 4.473074315743562,
+    "E14-16h_d": 4.5288916691063745,
+    "E14-16h_c": 4.72438165869778,
+    "E14-16h_f": 4.778126861451713,
+    "E2.5-3h_d": 4.565051425062964,
+    "E2.5-3h_c": 4.673904470226794,
+    "E18-20h_d": 4.286797196290325,
+    "E20-22h_a": 3.571111005139828
+   }
+  },
+  "without_two_oldest": {
+   "same_um": 26.649845479591686,
+   "speed_um_per_h": 8.615698795967388,
+   "hours_at_30pct": 3.1556674894323526,
+   "resamples": 5000,
+   "bootstrap_2.5_50_97.5_h": [
+    2.4536894477839213,
+    3.2009777797292447,
+    6.583810837043207
+   ],
+   "share_of_resamples_that_never_cross": 0.007,
+   "share_crossing_only_beyond_their_longest_observed_gap": 0.0826,
+   "max_observed_gap_h": 6.029999999999999,
+   "leave_one_out_h": {
+    "E10-12h_f": 3.7178484503733036,
+    "E10-12h_e": 3.133703243437586,
+    "E10-12h_d": 2.896331342116217,
+    "E12-14h_a": 3.063592251967921,
+    "E12-14h_b": 3.216021769488532,
+    "E12-14h_c": 3.260665575375938,
+    "E16-18h_b": 3.315639551663854,
+    "E16-18h_a": 3.117197445938818,
+    "E16-18h_e": 3.075353824400151,
+    "E14-16h_d": 3.1318485349426113,
+    "E14-16h_c": 3.2304438363840524,
+    "E14-16h_f": 3.2490138886404103,
+    "E2.5-3h_d": 2.9805552612572366,
+    "E2.5-3h_c": 3.0794264045647486
+   }
+  },
+  "stage17_only": {
+   "same_um": 27.928897725941187,
+   "speed_um_per_h": 4.798960323019957,
+   "hours_at_30pct": 5.937364130463162,
+   "resamples": 5000,
+   "bootstrap_2.5_50_97.5_h": [
+    3.605920088353247,
+    6.069072455886202,
+    null
+   ],
+   "share_of_resamples_that_never_cross": 0.029,
+   "share_crossing_only_beyond_their_longest_observed_gap": 0.9218,
+   "max_observed_gap_h": 4.789999999999999,
+   "leave_one_out_h": {
+    "E12-14h_a": 5.444401031528325,
+    "E12-14h_b": 5.651313610777369,
+    "E12-14h_c": 6.005861654375729,
+    "E16-18h_b": 6.632441161031293,
+    "E16-18h_a": 5.860107087815443,
+    "E16-18h_e": 6.0813869628426955,
+    "E14-16h_d": 6.281699183955718,
+    "E14-16h_c": 6.508813128511448,
+    "E14-16h_f": 6.488926980326529,
+    "E2.5-3h_d": 5.842068210160678,
+    "E2.5-3h_c": 5.659765307080996,
+    "E18-20h_d": 5.373686295768513,
+    "E20-22h_a": 5.8158902658480605
+   }
+  },
+  "stage17_without_two_oldest": {
+   "same_um": 26.98409510967688,
+   "speed_um_per_h": 5.4075180939236995,
+   "hours_at_30pct": 5.09092765684577,
+   "resamples": 5000,
+   "bootstrap_2.5_50_97.5_h": [
+    2.630372515154336,
+    5.926225759212642,
+    null
+   ],
+   "share_of_resamples_that_never_cross": 0.2442,
+   "share_crossing_only_beyond_their_longest_observed_gap": 0.9426,
+   "max_observed_gap_h": 3.219999999999999,
+   "leave_one_out_h": {
+    "E12-14h_a": 3.733594940264277,
+    "E12-14h_b": 4.958575848691465,
+    "E12-14h_c": 4.7305471568097115,
+    "E16-18h_b": 6.355015151403625,
+    "E16-18h_a": 4.914162095191913,
+    "E16-18h_e": 5.5343926726548185,
+    "E14-16h_d": 5.271911859368925,
+    "E14-16h_c": 5.663366885695221,
+    "E14-16h_f": 5.443644772863483,
+    "E2.5-3h_d": 4.295333896515007,
+    "E2.5-3h_c": null
+   }
+  },
+  "all_16_collection_window_clock": {
+   "same_um": 34.797059565910295,
+   "speed_um_per_h": 0.47636755212827275,
+   "hours_at_30pct": 74.52250122634487,
+   "resamples": 5000,
+   "bootstrap_2.5_50_97.5_h": [
+    8.114068864091744,
+    58.4699792164343,
+    null
+   ],
+   "share_of_resamples_that_never_cross": 0.4004,
+   "share_crossing_only_beyond_their_longest_observed_gap": 0.9518,
+   "max_observed_gap_h": 18.25,
+   "leave_one_out_h": {
+    "E10-12h_f": 39.624110584729436,
+    "E10-12h_e": 53.03555951417887,
+    "E10-12h_d": 141.7139593431188,
+    "E12-14h_a": 47.96184553475043,
+    "E12-14h_b": null,
+    "E12-14h_c": 60.533644042056125,
+    "E16-18h_b": null,
+    "E16-18h_a": 129.72699208894954,
+    "E16-18h_e": null,
+    "E14-16h_d": 159.3345768322049,
+    "E14-16h_c": null,
+    "E14-16h_f": 152.0017632720021,
+    "E2.5-3h_d": 24.699348528776824,
+    "E2.5-3h_c": null,
+    "E18-20h_d": 60.28496854545645,
+    "E20-22h_a": null
+   }
+  }
+ },
+ "C_other_lines_h": {
+  "10%": 2.121659031453728,
+  "20%": 3.28550825513742,
+  "30%": 4.469185153419161,
+  "40%": 5.840903564688747
+ },
+ "C_straight_line_instead_of_curve": {
+  "same_um": 25.08608685853677,
+  "um_per_h": 3.448310947909243,
+  "hours_at_30pct": 3.117810500456355
+ },
+ "C_by_gap": [
+  {
+   "gap_h": [
+    0,
+    0.301
+   ],
+   "pairs": 8,
+   "embryos": 9,
+   "median_um": 26.415221000000003,
+   "reduction_to_closest_bin": 0.0,
+   "bootstrap95": [
+    0.0,
+    0.0
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.0,
+   "valid_resamples": 4870
+  },
+  {
+   "gap_h": [
+    0.301,
+    1
+   ],
+   "pairs": 25,
+   "embryos": 16,
+   "median_um": 26.402478,
+   "reduction_to_closest_bin": -0.00048264409121001606,
+   "bootstrap95": [
+    -0.2400340866586692,
+    0.2028716264706519
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.002053388090349076,
+   "valid_resamples": 4870
+  },
+  {
+   "gap_h": [
+    1,
+    2
+   ],
+   "pairs": 21,
+   "embryos": 14,
+   "median_um": 28.409863,
+   "reduction_to_closest_bin": 0.07020949027455703,
+   "bootstrap95": [
+    -0.20476485169175773,
+    0.26751965173156644
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.016052685737806133,
+   "valid_resamples": 4859
+  },
+  {
+   "gap_h": [
+    2,
+    3
+   ],
+   "pairs": 21,
+   "embryos": 16,
+   "median_um": 32.558367000000004,
+   "reduction_to_closest_bin": 0.1886810232220799,
+   "bootstrap95": [
+    -0.08001275759151195,
+    0.4164450708829212
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.17526196835833163,
+   "valid_resamples": 4867
+  },
+  {
+   "gap_h": [
+    3,
+    4
+   ],
+   "pairs": 23,
+   "embryos": 15,
+   "median_um": 36.40653450000001,
+   "reduction_to_closest_bin": 0.27443736783021744,
+   "bootstrap95": [
+    0.0450483030177613,
+    0.47558154994437274
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.39720681864859314,
+   "valid_resamples": 4869
+  },
+  {
+   "gap_h": [
+    4,
+    5
+   ],
+   "pairs": 11,
+   "embryos": 12,
+   "median_um": 35.5858155,
+   "reduction_to_closest_bin": 0.257703648803552,
+   "bootstrap95": [
+    0.0195881163814553,
+    0.5242294002228389
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.4330708661417323,
+   "valid_resamples": 4826
+  },
+  {
+   "gap_h": [
+    5,
+    6
+   ],
+   "pairs": 4,
+   "embryos": 5,
+   "median_um": 48.2970265,
+   "reduction_to_closest_bin": 0.45306734359722944,
+   "bootstrap95": [
+    0.2637579035052473,
+    0.5727960401614915
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.9663801820020222,
+   "valid_resamples": 3956
+  },
+  {
+   "gap_h": [
+    6,
+    7.7
+   ],
+   "pairs": 7,
+   "embryos": 6,
+   "median_um": 45.748678999999996,
+   "reduction_to_closest_bin": 0.42260144822979473,
+   "bootstrap95": [
+    0.17633995897040267,
+    0.6252581276544811
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.823985408116735,
+   "valid_resamples": 4386
+  }
+ ],
+ "C_by_gap_reported_bins": [
+  {
+   "gap_h": [
+    0,
+    0.301
+   ],
+   "pairs": 8,
+   "embryos": 9,
+   "median_um": 26.415221000000003,
+   "reduction_to_closest_bin": 0.0,
+   "bootstrap95": [
+    0.0,
+    0.0
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.0,
+   "valid_resamples": 4870
+  },
+  {
+   "gap_h": [
+    0.301,
+    1
+   ],
+   "pairs": 25,
+   "embryos": 16,
+   "median_um": 26.402478,
+   "reduction_to_closest_bin": -0.00048264409121001606,
+   "bootstrap95": [
+    -0.2400340866586692,
+    0.2028716264706519
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.002053388090349076,
+   "valid_resamples": 4870
+  },
+  {
+   "gap_h": [
+    1,
+    2
+   ],
+   "pairs": 21,
+   "embryos": 14,
+   "median_um": 28.409863,
+   "reduction_to_closest_bin": 0.07020949027455703,
+   "bootstrap95": [
+    -0.20476485169175773,
+    0.26751965173156644
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.016052685737806133,
+   "valid_resamples": 4859
+  },
+  {
+   "gap_h": [
+    2,
+    4
+   ],
+   "pairs": 44,
+   "embryos": 16,
+   "median_um": 33.886607,
+   "reduction_to_closest_bin": 0.22048197389605861,
+   "bootstrap95": [
+    0.016283062978071694,
+    0.4110633062246909
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.2858903265557609,
+   "valid_resamples": 4869
+  },
+  {
+   "gap_h": [
+    4,
+    8
+   ],
+   "pairs": 22,
+   "embryos": 13,
+   "median_um": 42.370536,
+   "reduction_to_closest_bin": 0.37656627709406365,
+   "bootstrap95": [
+    0.07756624250158684,
+    0.5401276029278659
+   ],
+   "share_of_resamples_at_or_above_30pct": 0.6969322627136092,
+   "valid_resamples": 4857
+  }
+ ],
+ "C_anchor_to_target_gaps": {
+  "count": 27,
+  "min_h": 1.9600000000000009,
+  "max_h": 4.67,
+  "at_least_4.469_h": 1,
+  "at_least_4.5_h": 1,
+  "from_the_13.79_h_origin_h": [
+   1.9600000000000009,
+   3.8200000000000003
+  ]
+ },
+ "D_ceiling": {
+  "formula": "1 - same / sqrt(same^2 + (speed*h)^2)",
+  "h": 1.5,
+  "reported": 0.05392515144291865,
+  "hidden_assumption": "the best forecast is as far from an embryo as a second random embryo of the same age",
+  "typical_shape_in_the_ideal_case": 0.3310240590752518,
+  "same_at_zero_gap": {
+   "reported_formula": 0.0,
+   "typical_shape_in_the_ideal_case": 0.29289321881345254
+  }
+ },
+ "E_46_percent": {
+  "per_embryo_pct": {
+   "E12-14h_a": 47.03427094163817,
+   "E12-14h_b": 35.00207756788327,
+   "E12-14h_c": 52.04812575588753,
+   "E16-18h_b": 55.06064615828239,
+   "E16-18h_a": 31.628392404478745,
+   "E16-18h_e": 39.41241387728568,
+   "E14-16h_d": 43.37772655484016,
+   "E14-16h_c": 45.726387098345,
+   "E14-16h_f": 56.545199404048674
+  },
+  "typical_um": [
+   28.712432,
+   23.249881,
+   24.181713,
+   18.520855,
+   25.021841,
+   23.567086,
+   23.539798,
+   22.135207,
+   19.208299
+  ],
+  "copied_group_um": [
+   54.209453,
+   35.770191,
+   50.42913,
+   41.212998,
+   36.59683,
+   38.897549,
+   41.573389,
+   40.784473,
+   44.202939
+  ],
+  "median_of_nine_ratios_pct": 45.726387098345,
+  "mean_of_nine_ratios_pct": 45.09280441807662,
+  "ratio_of_means_pct": 45.751989814597984,
+  "means_um": [
+   42.630772444444446,
+   23.12634577777778
+  ],
+  "ratio_of_medians_pct": 42.88258767294726,
+  "medians_um": [
+   41.212998,
+   23.539798
+  ],
+  "from_rounded_41_and_24_pct": 41.46341463414634,
+  "note": "Copied group = pooled shape of the three anchors. Typical shape = pooled shape of the other eight hidden embryos, so it uses the outcome."
+ }
+}

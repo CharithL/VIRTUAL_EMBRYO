@@ -1,0 +1,1306 @@
+{
+ "adapter_sha256": "bd31ad255c7bd4a7bb88d7f693a11b5881923d9d4c886ee7e1003bd93962fb8c",
+ "archive_sha256": "5cf1feaaf7109d218fd83cc7ee0eb491af4a065fc6a9b0730735c3d1210c2937",
+ "convention": "x anterior to posterior, y ventral to dorsal, z = x cross y (left/right), micrometres, origin at the centroid of all segmented bins, proper rotation only",
+ "lock": {
+  "code_sha": "92c149118208a913f17cbd8d5bdc1d75a0df5360",
+  "lock_commit": "e0db6152cb94345a93169f2aa1e6ef4eec6edb79",
+  "lock_sha256": "b78f36808ffc2b0aabc5f79efe9afd32b71bc48d4d4b5489ebb7b7860651d3a2"
+ },
+ "output_sha256": {
+  "E12-14h_a": "2c6f92ea903bfcbb8908a06036bb64e731bf700a749247eefc80363d7a7d4b0c",
+  "E12-14h_b": "ea559985796f724ad24472fd146378884875ce4714e72f7f8014eb68e2cba801",
+  "E12-14h_c": "599663e33e15dff0199d092e8e48dafd21ba98a1a84dfbb8a44ce31446342697",
+  "E14-16h_c": "756fce0a2f09f06217cdb0ed77be7777acd08348c05d06b3d75fb1914048078c",
+  "E14-16h_d": "3333861c7ef0ff0d2b56bfd87b68fbec20976c41c67f165262707453c391ff62",
+  "E14-16h_f": "0a5a9d90f63a2b0d71b390a21881c8bca0685030a119b7c9efbe31efaa0758e6",
+  "E16-18h_a": "962889bd407fc18c13161ce56b7eedaff163ca5e6c7fd6121d6aad2ee3da2a43",
+  "E16-18h_b": "77a083cc8dd39d523bd00a184a4155f53063f428a46640db23ec66da3992e122",
+  "E16-18h_e": "519a4d876da5516d71da5cb6053ce632425aa9c5d889151a2c5cfcf6fe5b2e38"
+ },
+ "problems": [],
+ "role": "target",
+ "software": {
+  "h5py": "3.16.0",
+  "numpy": "2.2.6",
+  "python": "3.10.12"
+ },
+ "specimens": {
+  "E12-14h_a": {
+   "bins": 32996,
+   "body_width_um_0_5_to_99_5": [
+    436.883,
+    175.59,
+    140.0
+   ],
+   "cns_bins": 6214,
+   "cns_cell_types": {
+    "brain/ventral nerve cord_inner": 5020,
+    "brain/ventral nerve cord_outer": 974,
+    "glia": 220
+   },
+   "cns_failing_basic_filter": 0,
+   "cns_fraction": 0.18832585767971877,
+   "cns_per_section": {
+    "E12-14h_a_S06": 252,
+    "E12-14h_a_S07": 197,
+    "E12-14h_a_S08": 500,
+    "E12-14h_a_S09": 483,
+    "E12-14h_a_S10": 290,
+    "E12-14h_a_S11": 499,
+    "E12-14h_a_S12": 382,
+    "E12-14h_a_S13": 446,
+    "E12-14h_a_S14": 420,
+    "E12-14h_a_S15": 354,
+    "E12-14h_a_S16": 291,
+    "E12-14h_a_S17": 192,
+    "E12-14h_a_S18": 230,
+    "E12-14h_a_S19": 211,
+    "E12-14h_a_S20": 192,
+    "E12-14h_a_S21": 250,
+    "E12-14h_a_S22": 179,
+    "E12-14h_a_S23": 236,
+    "E12-14h_a_S24": 220,
+    "E12-14h_a_S25": 236,
+    "E12-14h_a_S26": 154
+   },
+   "cns_repeated_coordinates": 0,
+   "cns_width_um_5_to_95": [
+    155.309,
+    128.725,
+    126.0
+   ],
+   "counts": null,
+   "doubts": [],
+   "fields_opened": [
+    "obs/Annotation_1_cell_type",
+    "obs/Annotation_2_tissue",
+    "obs/_index",
+    "obs/align_x",
+    "obs/align_y",
+    "obs/align_z",
+    "obs/pass_basic_filter",
+    "obs/slices",
+    "obsm/align_spatial",
+    "uns/spatial/binsize",
+    "uns/spatial/scale",
+    "uns/spatial/scale_unit"
+   ],
+   "file_age_h": 15.75,
+   "member": "01.Embryo_v2/15.75h_E12-14h_a_all_final.h5ad",
+   "member_sha256": "6e20596d6f1de981733c954436cf3e5a06c1bca5138afc40fae58b5d818a9909",
+   "pose": {
+    "ap_margin_um": 179.22583910760784,
+    "ap_rule": "salivary gland+foregut vs midgut",
+    "centre_native_um": [
+     -12.114195798573078,
+     3.155721492717485,
+     110.62868226451691
+    ],
+    "dv_margin_um": 33.621320627062346,
+    "dv_rule": "fat body vs CNS",
+    "landmarks_native_axes": {
+     "CNS": {
+      "ap": 50.50122901873795,
+      "bins": 6214,
+      "dv": 23.48110296020096
+     },
+     "amnioserosa": {
+      "ap": null,
+      "bins": 0,
+      "dv": null
+     },
+     "fat body": {
+      "ap": -52.46543353693123,
+      "bins": 1742,
+      "dv": -10.140217666861382
+     },
+     "midgut": {
+      "ap": -76.46549389919248,
+      "bins": 2953,
+      "dv": 6.399188436033869
+     },
+     "salivary gland+foregut": {
+      "ap": 102.76034520841537,
+      "bins": 3590,
+      "dv": -4.7513306363165135
+     }
+    },
+    "rotation": [
+     [
+      0.9462439270593297,
+      -0.3234539078498482,
+      -0.0
+     ],
+     [
+      0.3234539078498482,
+      0.9462439270593297,
+      -0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "rna_pose": null,
+   "section_steps_above_one": [],
+   "sections": 21,
+   "tissues": {
+    "CNS": 6214,
+    "Malpighian tubule": 643,
+    "PNS": 546,
+    "epidermis": 5865,
+    "fat body": 1742,
+    "foregut": 3011,
+    "hemolymph": 3229,
+    "hindgut": 1535,
+    "midgut": 2953,
+    "muscle": 3741,
+    "salivary gland": 579,
+    "trachea": 1684,
+    "yolk": 1254
+   }
+  },
+  "E12-14h_b": {
+   "bins": 32343,
+   "body_width_um_0_5_to_99_5": [
+    404.888,
+    187.14,
+    154.0
+   ],
+   "cns_bins": 8387,
+   "cns_cell_types": {
+    "brain/ventral nerve cord_inner": 4223,
+    "brain/ventral nerve cord_outer": 1712,
+    "developing neuron": 402,
+    "glia": 2050
+   },
+   "cns_failing_basic_filter": 0,
+   "cns_fraction": 0.2593142256438797,
+   "cns_per_section": {
+    "E12-14h_b_S05": 97,
+    "E12-14h_b_S06": 282,
+    "E12-14h_b_S07": 100,
+    "E12-14h_b_S08": 241,
+    "E12-14h_b_S09": 201,
+    "E12-14h_b_S11": 309,
+    "E12-14h_b_S12": 391,
+    "E12-14h_b_S13": 209,
+    "E12-14h_b_S14": 217,
+    "E12-14h_b_S15": 307,
+    "E12-14h_b_S16": 242,
+    "E12-14h_b_S17": 261,
+    "E12-14h_b_S18": 409,
+    "E12-14h_b_S19": 463,
+    "E12-14h_b_S20": 521,
+    "E12-14h_b_S21": 713,
+    "E12-14h_b_S22": 593,
+    "E12-14h_b_S24": 809,
+    "E12-14h_b_S25": 601,
+    "E12-14h_b_S26": 715,
+    "E12-14h_b_S27": 706
+   },
+   "cns_repeated_coordinates": 0,
+   "cns_width_um_5_to_95": [
+    234.491,
+    118.94,
+    140.0
+   ],
+   "counts": null,
+   "doubts": [],
+   "fields_opened": [
+    "obs/Annotation_1_cell_type",
+    "obs/Annotation_2_tissue",
+    "obs/_index",
+    "obs/align_x",
+    "obs/align_y",
+    "obs/align_z",
+    "obs/pass_basic_filter",
+    "obs/slices",
+    "obsm/align_spatial",
+    "uns/spatial/binsize",
+    "uns/spatial/scale",
+    "uns/spatial/scale_unit"
+   ],
+   "file_age_h": 15.77,
+   "member": "01.Embryo_v2/15.77h_E12-14h_b_new_final.h5ad",
+   "member_sha256": "8193bf10a0fb68bcef30721ea2a3b77791e613e55572c89c36030974372002c1",
+   "pose": {
+    "ap_margin_um": 177.43502516725266,
+    "ap_rule": "salivary gland+foregut vs midgut",
+    "centre_native_um": [
+     -9.849423135301898,
+     1.6588942947900858,
+     116.45846087252265
+    ],
+    "dv_margin_um": 31.357344270000347,
+    "dv_rule": "amnioserosa vs body centre",
+    "landmarks_native_axes": {
+     "amnioserosa": {
+      "ap": -17.500704071531924,
+      "bins": 103,
+      "dv": -31.357344270000347
+     },
+     "midgut": {
+      "ap": -78.01270172854024,
+      "bins": 2535,
+      "dv": -0.4654193280139519
+     },
+     "salivary gland+foregut": {
+      "ap": 99.42232343871241,
+      "bins": 2868,
+      "dv": -6.645108567239929
+     }
+    },
+    "rotation": [
+     [
+      0.8996156822159576,
+      -0.4366825211880102,
+      -0.0
+     ],
+     [
+      0.4366825211880102,
+      0.8996156822159576,
+      -0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.9999999999999997
+     ]
+    ]
+   },
+   "rna_pose": null,
+   "section_steps_above_one": [
+    2,
+    2
+   ],
+   "sections": 21,
+   "tissues": {
+    "CNS": 8387,
+    "Malpighian tubule": 693,
+    "PNS": 352,
+    "amnioserosa": 103,
+    "epidermis": 5748,
+    "fat body": 1998,
+    "foregut": 2267,
+    "foregut/hindgut": 780,
+    "hemolymph": 1055,
+    "hindgut": 353,
+    "midgut": 2535,
+    "muscle": 3794,
+    "salivary gland": 601,
+    "trachea": 1994,
+    "unknown": 395,
+    "yolk": 1288
+   }
+  },
+  "E12-14h_c": {
+   "bins": 33514,
+   "body_width_um_0_5_to_99_5": [
+    435.463,
+    180.917,
+    189.0
+   ],
+   "cns_bins": 7488,
+   "cns_cell_types": {
+    "brain/ventral nerve cord_inner": 5171,
+    "brain/ventral nerve cord_outer": 1155,
+    "glia": 1162
+   },
+   "cns_failing_basic_filter": 0,
+   "cns_fraction": 0.22342901474010862,
+   "cns_per_section": {
+    "E12-14h_c_S06": 31,
+    "E12-14h_c_S07": 22,
+    "E12-14h_c_S08": 36,
+    "E12-14h_c_S09": 15,
+    "E12-14h_c_S10": 41,
+    "E12-14h_c_S11": 129,
+    "E12-14h_c_S12": 153,
+    "E12-14h_c_S13": 231,
+    "E12-14h_c_S14": 313,
+    "E12-14h_c_S15": 627,
+    "E12-14h_c_S17": 541,
+    "E12-14h_c_S18": 487,
+    "E12-14h_c_S19": 334,
+    "E12-14h_c_S20": 451,
+    "E12-14h_c_S22": 418,
+    "E12-14h_c_S23": 477,
+    "E12-14h_c_S24": 404,
+    "E12-14h_c_S25": 444,
+    "E12-14h_c_S26": 606,
+    "E12-14h_c_S27": 561,
+    "E12-14h_c_S28": 352,
+    "E12-14h_c_S29": 276,
+    "E12-14h_c_S30": 222,
+    "E12-14h_c_S31": 229,
+    "E12-14h_c_S33": 88
+   },
+   "cns_repeated_coordinates": 0,
+   "cns_width_um_5_to_95": [
+    190.806,
+    128.187,
+    126.0
+   ],
+   "counts": null,
+   "doubts": [],
+   "fields_opened": [
+    "obs/Annotation_1_cell_type",
+    "obs/Annotation_2_tissue",
+    "obs/_index",
+    "obs/align_x",
+    "obs/align_y",
+    "obs/align_z",
+    "obs/pass_basic_filter",
+    "obs/slices",
+    "obsm/align_spatial",
+    "uns/spatial/binsize",
+    "uns/spatial/scale",
+    "uns/spatial/scale_unit"
+   ],
+   "file_age_h": 16.32,
+   "member": "01.Embryo_v2/16.32h_E12-14h_c_new_final.h5ad",
+   "member_sha256": "f1c4381fdebfaf5ddbefa3c2a1b532f858137b5f785b45eafad0c3b2cb92a692",
+   "pose": {
+    "ap_margin_um": 158.80845216447452,
+    "ap_rule": "salivary gland+foregut vs midgut",
+    "centre_native_um": [
+     10.025388607985258,
+     4.145321363881634,
+     147.70513815122038
+    ],
+    "dv_margin_um": 37.386038452326545,
+    "dv_rule": "fat body vs CNS",
+    "landmarks_native_axes": {
+     "CNS": {
+      "ap": -29.9372737196277,
+      "bins": 7488,
+      "dv": 18.612538236012618
+     },
+     "amnioserosa": {
+      "ap": null,
+      "bins": 0,
+      "dv": null
+     },
+     "fat body": {
+      "ap": 39.94388622885547,
+      "bins": 1922,
+      "dv": -18.773500216313924
+     },
+     "midgut": {
+      "ap": 68.08506308749975,
+      "bins": 3123,
+      "dv": -0.5345530358026142
+     },
+     "salivary gland+foregut": {
+      "ap": -90.72338907697477,
+      "bins": 3003,
+      "dv": -6.787731123284793
+     }
+    },
+    "rotation": [
+     [
+      -0.851405605721835,
+      -0.5245078593743238,
+      0.0
+     ],
+     [
+      -0.5245078593743238,
+      0.851405605721835,
+      -0.0
+     ],
+     [
+      0.0,
+      -0.0,
+      -1.0
+     ]
+    ]
+   },
+   "rna_pose": null,
+   "section_steps_above_one": [
+    2,
+    2,
+    2
+   ],
+   "sections": 25,
+   "tissues": {
+    "CNS": 7488,
+    "Malpighian tubule": 668,
+    "PNS": 600,
+    "epidermis": 7763,
+    "fat body": 1922,
+    "foregut": 2262,
+    "hemolymph": 1181,
+    "hindgut": 805,
+    "midgut": 3123,
+    "muscle": 3781,
+    "salivary gland": 741,
+    "trachea": 2239,
+    "yolk": 941
+   }
+  },
+  "E14-16h_c": {
+   "bins": 25755,
+   "body_width_um_0_5_to_99_5": [
+    468.59,
+    197.734,
+    168.0
+   ],
+   "cns_bins": 5200,
+   "cns_cell_types": {
+    "brain/ventral nerve cord_inner": 2926,
+    "brain/ventral nerve cord_outer": 1803,
+    "glia": 471
+   },
+   "cns_failing_basic_filter": 0,
+   "cns_fraction": 0.20190254319549603,
+   "cns_per_section": {
+    "E14-16h_c_S07": 254,
+    "E14-16h_c_S08": 411,
+    "E14-16h_c_S09": 302,
+    "E14-16h_c_S10": 243,
+    "E14-16h_c_S11": 417,
+    "E14-16h_c_S12": 182,
+    "E14-16h_c_S13": 330,
+    "E14-16h_c_S14": 324,
+    "E14-16h_c_S15": 480,
+    "E14-16h_c_S16": 407,
+    "E14-16h_c_S17": 192,
+    "E14-16h_c_S19": 115,
+    "E14-16h_c_S20": 120,
+    "E14-16h_c_S21": 111,
+    "E14-16h_c_S22": 121,
+    "E14-16h_c_S23": 104,
+    "E14-16h_c_S24": 115,
+    "E14-16h_c_S26": 130,
+    "E14-16h_c_S27": 148,
+    "E14-16h_c_S28": 157,
+    "E14-16h_c_S29": 162,
+    "E14-16h_c_S30": 236,
+    "E14-16h_c_S31": 139
+   },
+   "cns_repeated_coordinates": 0,
+   "cns_width_um_5_to_95": [
+    212.753,
+    123.165,
+    154.0
+   ],
+   "counts": null,
+   "doubts": [],
+   "fields_opened": [
+    "obs/Annotation_1_cell_type",
+    "obs/Annotation_2_tissue",
+    "obs/_index",
+    "obs/align_x",
+    "obs/align_y",
+    "obs/align_z",
+    "obs/pass_basic_filter",
+    "obs/slices",
+    "obsm/align_spatial",
+    "uns/spatial/binsize",
+    "uns/spatial/scale",
+    "uns/spatial/scale_unit"
+   ],
+   "file_age_h": 17.34,
+   "member": "01.Embryo_v2/17.34h_E14-16h_c_all_final.h5ad",
+   "member_sha256": "d9ec479be55960e9e2a324319052dbf7d43da96c17a75a543bd3e49a8ef51510",
+   "pose": {
+    "ap_margin_um": 162.70306396511364,
+    "ap_rule": "salivary gland+foregut vs midgut",
+    "centre_native_um": [
+     1.5494024176499503,
+     12.972785012092311,
+     140.01739468064454
+    ],
+    "dv_margin_um": 32.23546079652992,
+    "dv_rule": "fat body vs CNS",
+    "landmarks_native_axes": {
+     "CNS": {
+      "ap": 37.865153113714705,
+      "bins": 5200,
+      "dv": 14.321690720396644
+     },
+     "amnioserosa": {
+      "ap": null,
+      "bins": 0,
+      "dv": null
+     },
+     "fat body": {
+      "ap": -32.48890655550258,
+      "bins": 1819,
+      "dv": -17.91377007613328
+     },
+     "midgut": {
+      "ap": -62.44971537573526,
+      "bins": 2691,
+      "dv": -0.6775859471126894
+     },
+     "salivary gland+foregut": {
+      "ap": 100.25334858937838,
+      "bins": 2022,
+      "dv": -2.331782118280342
+     }
+    },
+    "rotation": [
+     [
+      -0.27925978910650023,
+      -0.9602155852662427,
+      -0.0
+     ],
+     [
+      0.9602155852662427,
+      -0.27925978910650023,
+      -0.0
+     ],
+     [
+      0.0,
+      -0.0,
+      1.0
+     ]
+    ]
+   },
+   "rna_pose": null,
+   "section_steps_above_one": [
+    2,
+    2
+   ],
+   "sections": 23,
+   "tissues": {
+    "CNS": 5200,
+    "Malpighian tubule": 434,
+    "epidermis": 7050,
+    "fat body": 1819,
+    "foregut": 1223,
+    "foregut/hemolymph": 468,
+    "hemolymph": 315,
+    "hindgut": 667,
+    "midgut": 2691,
+    "muscle": 2946,
+    "salivary gland": 799,
+    "trachea": 1266,
+    "yolk": 877
+   }
+  },
+  "E14-16h_d": {
+   "bins": 40198,
+   "body_width_um_0_5_to_99_5": [
+    488.331,
+    222.652,
+    217.0
+   ],
+   "cns_bins": 5552,
+   "cns_cell_types": {
+    "brain/ventral nerve cord": 5225,
+    "glia": 327
+   },
+   "cns_failing_basic_filter": 0,
+   "cns_fraction": 0.1381163241952336,
+   "cns_per_section": {
+    "E14-16h_d_S10": 5,
+    "E14-16h_d_S11": 20,
+    "E14-16h_d_S12": 95,
+    "E14-16h_d_S13": 58,
+    "E14-16h_d_S14": 143,
+    "E14-16h_d_S15": 349,
+    "E14-16h_d_S16": 286,
+    "E14-16h_d_S17": 357,
+    "E14-16h_d_S18": 333,
+    "E14-16h_d_S19": 440,
+    "E14-16h_d_S20": 307,
+    "E14-16h_d_S21": 175,
+    "E14-16h_d_S23": 315,
+    "E14-16h_d_S24": 282,
+    "E14-16h_d_S25": 366,
+    "E14-16h_d_S26": 258,
+    "E14-16h_d_S27": 146,
+    "E14-16h_d_S28": 241,
+    "E14-16h_d_S29": 126,
+    "E14-16h_d_S30": 218,
+    "E14-16h_d_S31": 128,
+    "E14-16h_d_S32": 137,
+    "E14-16h_d_S33": 131,
+    "E14-16h_d_S34": 54,
+    "E14-16h_d_S35": 33,
+    "E14-16h_d_S36": 57,
+    "E14-16h_d_S37": 122,
+    "E14-16h_d_S38": 59,
+    "E14-16h_d_S39": 66,
+    "E14-16h_d_S40": 63,
+    "E14-16h_d_S41": 182
+   },
+   "cns_repeated_coordinates": 0,
+   "cns_width_um_5_to_95": [
+    215.454,
+    135.325,
+    175.0
+   ],
+   "counts": null,
+   "doubts": [],
+   "fields_opened": [
+    "obs/Annotation_1_cell_type",
+    "obs/Annotation_2_tissue",
+    "obs/_index",
+    "obs/align_x",
+    "obs/align_y",
+    "obs/align_z",
+    "obs/pass_basic_filter",
+    "obs/slices",
+    "obsm/align_spatial",
+    "uns/spatial/binsize",
+    "uns/spatial/scale",
+    "uns/spatial/scale_unit"
+   ],
+   "file_age_h": 16.88,
+   "member": "01.Embryo_v2/16.88h_E14-16h_d_new_final.h5ad",
+   "member_sha256": "9bd269c2454075fb7e53bd27e17257d156c8c76ac8dc5615e2d574cf1fe92773",
+   "pose": {
+    "ap_margin_um": 171.9316187289346,
+    "ap_rule": "salivary gland+foregut vs midgut",
+    "centre_native_um": [
+     -2.47746569555684,
+     -2.997988426483538,
+     191.13667346634162
+    ],
+    "dv_margin_um": 32.44330593033326,
+    "dv_rule": "fat body vs CNS",
+    "landmarks_native_axes": {
+     "CNS": {
+      "ap": -61.810838785240485,
+      "bins": 5552,
+      "dv": 21.91056988102527
+     },
+     "amnioserosa": {
+      "ap": null,
+      "bins": 0,
+      "dv": null
+     },
+     "fat body": {
+      "ap": 36.12072442538709,
+      "bins": 2159,
+      "dv": -10.53273604930799
+     },
+     "midgut": {
+      "ap": 62.14821681018042,
+      "bins": 4137,
+      "dv": 10.58190394377545
+     },
+     "salivary gland+foregut": {
+      "ap": -109.7834019187542,
+      "bins": 3467,
+      "dv": -2.5824170804856927
+     }
+    },
+    "rotation": [
+     [
+      0.05493789873542087,
+      0.9984897732488484,
+      0.0
+     ],
+     [
+      0.9984897732488484,
+      -0.05493789873542087,
+      -0.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0
+     ]
+    ]
+   },
+   "rna_pose": null,
+   "section_steps_above_one": [
+    2
+   ],
+   "sections": 31,
+   "tissues": {
+    "CNS": 5552,
+    "Malpighian tubule": 784,
+    "epidermis": 11521,
+    "fat body": 2159,
+    "foregut": 2647,
+    "hemolymph": 1674,
+    "hindgut": 772,
+    "midgut": 4137,
+    "muscle": 5792,
+    "salivary gland": 820,
+    "trachea": 2117,
+    "yolk": 2223
+   }
+  },
+  "E14-16h_f": {
+   "bins": 30261,
+   "body_width_um_0_5_to_99_5": [
+    452.242,
+    184.268,
+    189.0
+   ],
+   "cns_bins": 5811,
+   "cns_cell_types": {
+    "brain/ventral nerve cord_inner": 3884,
+    "brain/ventral nerve cord_outer": 939,
+    "glia": 988
+   },
+   "cns_failing_basic_filter": 0,
+   "cns_fraction": 0.19202934470110042,
+   "cns_per_section": {
+    "E14-16h_f_S14": 4,
+    "E14-16h_f_S15": 6,
+    "E14-16h_f_S16": 15,
+    "E14-16h_f_S17": 38,
+    "E14-16h_f_S18": 79,
+    "E14-16h_f_S19": 275,
+    "E14-16h_f_S20": 256,
+    "E14-16h_f_S21": 236,
+    "E14-16h_f_S22": 329,
+    "E14-16h_f_S23": 405,
+    "E14-16h_f_S24": 370,
+    "E14-16h_f_S25": 355,
+    "E14-16h_f_S26": 446,
+    "E14-16h_f_S27": 431,
+    "E14-16h_f_S28": 234,
+    "E14-16h_f_S29": 329,
+    "E14-16h_f_S30": 326,
+    "E14-16h_f_S31": 209,
+    "E14-16h_f_S32": 282,
+    "E14-16h_f_S33": 68,
+    "E14-16h_f_S34": 61,
+    "E14-16h_f_S35": 105,
+    "E14-16h_f_S36": 94,
+    "E14-16h_f_S37": 134,
+    "E14-16h_f_S38": 110,
+    "E14-16h_f_S39": 94,
+    "E14-16h_f_S40": 160,
+    "E14-16h_f_S41": 175,
+    "E14-16h_f_S42": 185
+   },
+   "cns_repeated_coordinates": 0,
+   "cns_width_um_5_to_95": [
+    201.201,
+    119.423,
+    154.0
+   ],
+   "counts": null,
+   "doubts": [],
+   "fields_opened": [
+    "obs/Annotation_1_cell_type",
+    "obs/Annotation_2_tissue",
+    "obs/_index",
+    "obs/align_x",
+    "obs/align_y",
+    "obs/align_z",
+    "obs/pass_basic_filter",
+    "obs/slices",
+    "obsm/align_spatial",
+    "uns/spatial/binsize",
+    "uns/spatial/scale",
+    "uns/spatial/scale_unit"
+   ],
+   "file_age_h": 17.61,
+   "member": "01.Embryo_v2/17.61h_E14-16h_f_all_final.h5ad",
+   "member_sha256": "d7093f6d0769e644098365e1f1c81ad1e86495bc9207af6c3f2e3c18d717d03c",
+   "pose": {
+    "ap_margin_um": 166.35842570336462,
+    "ap_rule": "salivary gland+foregut vs midgut",
+    "centre_native_um": [
+     3.03154474063781,
+     -8.053425889353578,
+     210.32847559565116
+    ],
+    "dv_margin_um": 34.60824730834179,
+    "dv_rule": "fat body vs CNS",
+    "landmarks_native_axes": {
+     "CNS": {
+      "ap": -45.48623659580826,
+      "bins": 5811,
+      "dv": -19.529917526476805
+     },
+     "amnioserosa": {
+      "ap": null,
+      "bins": 0,
+      "dv": null
+     },
+     "fat body": {
+      "ap": 41.36602642424752,
+      "bins": 1844,
+      "dv": 15.078329781864982
+     },
+     "midgut": {
+      "ap": 44.94154658112999,
+      "bins": 3885,
+      "dv": 2.805364417833552
+     },
+     "salivary gland+foregut": {
+      "ap": -121.41687912223463,
+      "bins": 3614,
+      "dv": 5.436882407318724
+     }
+    },
+    "rotation": [
+     [
+      -0.1306878958384944,
+      0.9914235592728804,
+      0.0
+     ],
+     [
+      -0.9914235592728804,
+      -0.1306878958384944,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.9999999999999997
+     ]
+    ]
+   },
+   "rna_pose": null,
+   "section_steps_above_one": [],
+   "sections": 29,
+   "tissues": {
+    "CNS": 5811,
+    "Malpighian tubule": 562,
+    "PNS": 245,
+    "epidermis": 7461,
+    "fat body": 1844,
+    "foregut": 2601,
+    "hemolymph": 570,
+    "hindgut": 825,
+    "midgut": 3885,
+    "muscle": 3341,
+    "salivary gland": 1013,
+    "trachea": 1643,
+    "yolk": 460
+   }
+  },
+  "E16-18h_a": {
+   "bins": 21628,
+   "body_width_um_0_5_to_99_5": [
+    460.111,
+    215.961,
+    140.0
+   ],
+   "cns_bins": 4177,
+   "cns_cell_types": {
+    "brain/ventral nerve cord": 3924,
+    "glia": 253
+   },
+   "cns_failing_basic_filter": 0,
+   "cns_fraction": 0.19312927686332532,
+   "cns_per_section": {
+    "E16-18h_a_S01": 8,
+    "E16-18h_a_S02": 35,
+    "E16-18h_a_S03": 132,
+    "E16-18h_a_S04": 150,
+    "E16-18h_a_S05": 139,
+    "E16-18h_a_S06": 326,
+    "E16-18h_a_S07": 467,
+    "E16-18h_a_S08": 517,
+    "E16-18h_a_S09": 600,
+    "E16-18h_a_S12": 327,
+    "E16-18h_a_S13": 321,
+    "E16-18h_a_S14": 274,
+    "E16-18h_a_S15": 272,
+    "E16-18h_a_S16": 121,
+    "E16-18h_a_S17": 112,
+    "E16-18h_a_S18": 79,
+    "E16-18h_a_S19": 134,
+    "E16-18h_a_S21": 163
+   },
+   "cns_repeated_coordinates": 0,
+   "cns_width_um_5_to_95": [
+    224.459,
+    142.632,
+    105.0
+   ],
+   "counts": null,
+   "doubts": [],
+   "fields_opened": [
+    "obs/Annotation_1_cell_type",
+    "obs/Annotation_2_tissue",
+    "obs/_index",
+    "obs/align_x",
+    "obs/align_y",
+    "obs/align_z",
+    "obs/pass_basic_filter",
+    "obs/slices",
+    "obsm/align_spatial",
+    "uns/spatial/binsize",
+    "uns/spatial/scale",
+    "uns/spatial/scale_unit"
+   ],
+   "file_age_h": 16.57,
+   "member": "01.Embryo_v2/16.57h_E16-18h_a_new_final.h5ad",
+   "member_sha256": "976c90863924988d1b248096ccea1c1a1fc0de846d4317f0c96a9eea564baa2f",
+   "pose": {
+    "ap_margin_um": 165.0026307796569,
+    "ap_rule": "salivary gland+foregut vs midgut",
+    "centre_native_um": [
+     1.619651442150028,
+     7.436784962624133,
+     82.92481967819494
+    ],
+    "dv_margin_um": 61.90466567685495,
+    "dv_rule": "fat body vs CNS",
+    "landmarks_native_axes": {
+     "CNS": {
+      "ap": 14.630424084993924,
+      "bins": 4177,
+      "dv": -33.04270654358535
+     },
+     "amnioserosa": {
+      "ap": null,
+      "bins": 0,
+      "dv": null
+     },
+     "fat body": {
+      "ap": -24.51988645251783,
+      "bins": 1222,
+      "dv": 28.86195913326959
+     },
+     "midgut": {
+      "ap": -87.74768363170621,
+      "bins": 2012,
+      "dv": 8.37002878784774
+     },
+     "salivary gland+foregut": {
+      "ap": 77.25494714795067,
+      "bins": 2915,
+      "dv": 0.07208217902209749
+     }
+    },
+    "rotation": [
+     [
+      0.16189444089283253,
+      -0.9868080816491103,
+      -0.0
+     ],
+     [
+      -0.9868080816491103,
+      -0.16189444089283253,
+      0.0
+     ],
+     [
+      -0.0,
+      0.0,
+      -0.9999999999999999
+     ]
+    ]
+   },
+   "rna_pose": null,
+   "section_steps_above_one": [
+    3,
+    2
+   ],
+   "sections": 18,
+   "tissues": {
+    "CNS": 4177,
+    "Malpighian tubule": 305,
+    "epidermis": 4423,
+    "fat body": 1222,
+    "foregut": 1953,
+    "hemolymph": 744,
+    "hindgut": 199,
+    "midgut": 2012,
+    "muscle": 2372,
+    "salivary gland": 962,
+    "trachea": 945,
+    "unknown": 1429,
+    "yolk": 885
+   }
+  },
+  "E16-18h_b": {
+   "bins": 26020,
+   "body_width_um_0_5_to_99_5": [
+    450.22,
+    194.529,
+    182.0
+   ],
+   "cns_bins": 5609,
+   "cns_cell_types": {
+    "brain/ventral nerve cord": 4707,
+    "glia": 902
+   },
+   "cns_failing_basic_filter": 0,
+   "cns_fraction": 0.21556495003843198,
+   "cns_per_section": {
+    "E16-18h_b_S07": 19,
+    "E16-18h_b_S08": 24,
+    "E16-18h_b_S09": 76,
+    "E16-18h_b_S10": 121,
+    "E16-18h_b_S11": 144,
+    "E16-18h_b_S12": 272,
+    "E16-18h_b_S13": 197,
+    "E16-18h_b_S14": 194,
+    "E16-18h_b_S15": 345,
+    "E16-18h_b_S16": 562,
+    "E16-18h_b_S17": 397,
+    "E16-18h_b_S18": 426,
+    "E16-18h_b_S19": 246,
+    "E16-18h_b_S20": 339,
+    "E16-18h_b_S21": 314,
+    "E16-18h_b_S22": 177,
+    "E16-18h_b_S23": 342,
+    "E16-18h_b_S24": 261,
+    "E16-18h_b_S25": 159,
+    "E16-18h_b_S26": 132,
+    "E16-18h_b_S27": 209,
+    "E16-18h_b_S28": 141,
+    "E16-18h_b_S29": 116,
+    "E16-18h_b_S30": 119,
+    "E16-18h_b_S31": 127,
+    "E16-18h_b_S32": 89,
+    "E16-18h_b_S33": 61
+   },
+   "cns_repeated_coordinates": 0,
+   "cns_width_um_5_to_95": [
+    211.147,
+    138.21,
+    133.0
+   ],
+   "counts": null,
+   "doubts": [],
+   "fields_opened": [
+    "obs/Annotation_1_cell_type",
+    "obs/Annotation_2_tissue",
+    "obs/_index",
+    "obs/align_x",
+    "obs/align_y",
+    "obs/align_z",
+    "obs/pass_basic_filter",
+    "obs/slices",
+    "obsm/align_spatial",
+    "uns/spatial/binsize",
+    "uns/spatial/scale",
+    "uns/spatial/scale_unit"
+   ],
+   "file_age_h": 16.53,
+   "member": "01.Embryo_v2/16.53h_E16-18h_b_new_final.h5ad",
+   "member_sha256": "b06ee275f79f9fea69f60f2ecc04f1ff907037b69d35ed33f5b6ef9a5858b1d5",
+   "pose": {
+    "ap_margin_um": 158.43181006985606,
+    "ap_rule": "salivary gland+foregut vs midgut",
+    "centre_native_um": [
+     13.044514810335334,
+     8.762255539526636,
+     143.19411990776325
+    ],
+    "dv_margin_um": 48.78689068076932,
+    "dv_rule": "fat body vs CNS",
+    "landmarks_native_axes": {
+     "CNS": {
+      "ap": -30.96184731566988,
+      "bins": 5609,
+      "dv": -27.672550395896682
+     },
+     "amnioserosa": {
+      "ap": null,
+      "bins": 0,
+      "dv": null
+     },
+     "fat body": {
+      "ap": 25.13996076494589,
+      "bins": 1693,
+      "dv": 21.114340284872632
+     },
+     "midgut": {
+      "ap": 63.127568373079036,
+      "bins": 2851,
+      "dv": 6.293743015831774
+     },
+     "salivary gland+foregut": {
+      "ap": -95.30424169677701,
+      "bins": 2441,
+      "dv": 12.759743927587223
+     }
+    },
+    "rotation": [
+     [
+      -0.881738602622917,
+      -0.4717383137339871,
+      0.0
+     ],
+     [
+      0.4717383137339871,
+      -0.881738602622917,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   },
+   "rna_pose": null,
+   "section_steps_above_one": [],
+   "sections": 27,
+   "tissues": {
+    "CNS": 5609,
+    "Malpighian tubule": 540,
+    "PNS": 300,
+    "epidermis": 4396,
+    "fat body": 1693,
+    "foregut": 1781,
+    "foregut/hindgut": 523,
+    "hemolymph": 925,
+    "hindgut": 184,
+    "midgut": 2851,
+    "muscle": 3460,
+    "salivary gland": 660,
+    "trachea": 1411,
+    "trachea/epidermis": 852,
+    "yolk": 835
+   }
+  },
+  "E16-18h_e": {
+   "bins": 22947,
+   "body_width_um_0_5_to_99_5": [
+    448.76,
+    205.129,
+    196.0
+   ],
+   "cns_bins": 4577,
+   "cns_cell_types": {
+    "brain/ventral nerve cord_inner": 3044,
+    "brain/ventral nerve cord_outer": 976,
+    "glia": 557
+   },
+   "cns_failing_basic_filter": 0,
+   "cns_fraction": 0.19945962435176712,
+   "cns_per_section": {
+    "E16-18h_e_S14": 8,
+    "E16-18h_e_S15": 24,
+    "E16-18h_e_S16": 60,
+    "E16-18h_e_S17": 66,
+    "E16-18h_e_S18": 184,
+    "E16-18h_e_S19": 367,
+    "E16-18h_e_S20": 256,
+    "E16-18h_e_S21": 287,
+    "E16-18h_e_S23": 563,
+    "E16-18h_e_S24": 456,
+    "E16-18h_e_S25": 325,
+    "E16-18h_e_S26": 349,
+    "E16-18h_e_S27": 68,
+    "E16-18h_e_S28": 150,
+    "E16-18h_e_S29": 212,
+    "E16-18h_e_S30": 177,
+    "E16-18h_e_S31": 102,
+    "E16-18h_e_S32": 89,
+    "E16-18h_e_S33": 43,
+    "E16-18h_e_S34": 105,
+    "E16-18h_e_S35": 114,
+    "E16-18h_e_S36": 142,
+    "E16-18h_e_S39": 64,
+    "E16-18h_e_S41": 143,
+    "E16-18h_e_S42": 223
+   },
+   "cns_repeated_coordinates": 0,
+   "cns_width_um_5_to_95": [
+    237.472,
+    136.099,
+    161.0
+   ],
+   "counts": null,
+   "doubts": [],
+   "fields_opened": [
+    "obs/Annotation_1_cell_type",
+    "obs/Annotation_2_tissue",
+    "obs/_index",
+    "obs/align_x",
+    "obs/align_y",
+    "obs/align_z",
+    "obs/pass_basic_filter",
+    "obs/slices",
+    "obsm/align_spatial",
+    "uns/spatial/binsize",
+    "uns/spatial/scale",
+    "uns/spatial/scale_unit"
+   ],
+   "file_age_h": 16.63,
+   "member": "01.Embryo_v2/16.63h_E16-18h_e_new_final.h5ad",
+   "member_sha256": "de5bdfe97e0a4afe86a09f47c7aea167cfb1d85bf6774b79648fa760836a6ba7",
+   "pose": {
+    "ap_margin_um": 161.35802540515343,
+    "ap_rule": "salivary gland+foregut vs midgut",
+    "centre_native_um": [
+     -4.0692685372678294,
+     2.3532978302778527,
+     199.0148167516451
+    ],
+    "dv_margin_um": 37.47126733400644,
+    "dv_rule": "fat body vs CNS",
+    "landmarks_native_axes": {
+     "CNS": {
+      "ap": 29.456706836813733,
+      "bins": 4577,
+      "dv": -13.369994316115548
+     },
+     "amnioserosa": {
+      "ap": null,
+      "bins": 0,
+      "dv": null
+     },
+     "fat body": {
+      "ap": -16.20517828613975,
+      "bins": 1424,
+      "dv": 24.101273017890893
+     },
+     "midgut": {
+      "ap": -68.21448789597056,
+      "bins": 2640,
+      "dv": 5.571231790008098
+     },
+     "salivary gland+foregut": {
+      "ap": 93.14353750918286,
+      "bins": 2397,
+      "dv": 3.923392206128001
+     }
+    },
+    "rotation": [
+     [
+      0.9724645758282549,
+      0.2330507428848324,
+      -0.0
+     ],
+     [
+      0.2330507428848324,
+      -0.9724645758282549,
+      0.0
+     ],
+     [
+      0.0,
+      -0.0,
+      -0.9999999999999999
+     ]
+    ]
+   },
+   "rna_pose": null,
+   "section_steps_above_one": [
+    2,
+    3,
+    2
+   ],
+   "sections": 25,
+   "tissues": {
+    "CNS": 4577,
+    "Malpighian tubule": 443,
+    "epidermis": 4958,
+    "fat body": 1424,
+    "foregut": 1655,
+    "hemolymph": 1034,
+    "hindgut": 245,
+    "midgut": 2640,
+    "muscle": 2933,
+    "salivary gland": 742,
+    "trachea": 1149,
+    "yolk": 1147
+   }
+  }
+ },
+ "split_sha256": "3eed89515e39dea8de167a652c94cb95003d5893bc28025c0f5c98bd190398ab",
+ "status": "complete"
+}

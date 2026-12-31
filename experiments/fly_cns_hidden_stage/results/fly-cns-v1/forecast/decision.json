@@ -1,0 +1,161 @@
+{
+  "primary": {
+    "against": {
+      "M0": {
+        "a_left_out_target_reverses_it": false,
+        "better_in_every_seed": true,
+        "delta_um": -1.3079492959722054,
+        "interval_spans_zero": true,
+        "losses": 3,
+        "meets_10_pct": false,
+        "meets_6_wins": true,
+        "reduction_pct": 4.565992322486212,
+        "wins": 6
+      },
+      "M0_medoid": {
+        "a_left_out_target_reverses_it": false,
+        "better_in_every_seed": true,
+        "delta_um": -8.91465137129304,
+        "interval_spans_zero": false,
+        "losses": 0,
+        "meets_10_pct": true,
+        "meets_6_wins": true,
+        "reduction_pct": 24.59067813656062,
+        "wins": 9
+      },
+      "M1": {
+        "a_left_out_target_reverses_it": null,
+        "better_in_every_seed": false,
+        "delta_um": 2.8770197939443936,
+        "interval_spans_zero": false,
+        "losses": 8,
+        "meets_10_pct": false,
+        "meets_6_wins": false,
+        "reduction_pct": -11.761907564626984,
+        "wins": 1
+      }
+    },
+    "fragile": true,
+    "prioritize_replication": false
+  },
+  "rule": "Prioritize replication only if M2 has at least 10% lower mean error and at least 6 of 9 wins against each of M1, M0 and M0_medoid. Fragile if any interval spans zero or any left-out target reverses a benefit.",
+  "secondary": {
+    "M3": {
+      "against": {
+        "M2": {
+          "a_left_out_target_reverses_it": false,
+          "better_in_every_seed": true,
+          "delta_um": -0.20239273775331768,
+          "interval_spans_zero": true,
+          "losses": 4,
+          "meets_10_pct": false,
+          "meets_6_wins": false,
+          "reduction_pct": 0.7403482114017867,
+          "wins": 5
+        },
+        "M2_depth": {
+          "a_left_out_target_reverses_it": false,
+          "better_in_every_seed": true,
+          "delta_um": -0.14247746099012482,
+          "interval_spans_zero": false,
+          "losses": 0,
+          "meets_10_pct": false,
+          "meets_6_wins": true,
+          "reduction_pct": 0.5223242100142689,
+          "wins": 9
+        },
+        "M3_shuffle": {
+          "a_left_out_target_reverses_it": false,
+          "better_in_every_seed": true,
+          "delta_um": -0.08598375667216926,
+          "interval_spans_zero": false,
+          "losses": 1,
+          "meets_10_pct": false,
+          "meets_6_wins": true,
+          "reduction_pct": 0.3158717525913679,
+          "wins": 8
+        }
+      },
+      "interesting": true,
+      "status": "scored"
+    },
+    "M4": {
+      "against": {
+        "M3": {
+          "a_left_out_target_reverses_it": false,
+          "better_in_every_seed": true,
+          "delta_um": -0.24486485988697027,
+          "interval_spans_zero": true,
+          "losses": 5,
+          "meets_10_pct": false,
+          "meets_6_wins": false,
+          "reduction_pct": 0.9023911426213282,
+          "wins": 4
+        },
+        "M4_null_neighbors": {
+          "a_left_out_target_reverses_it": true,
+          "better_in_every_seed": false,
+          "delta_um": -0.04870377331633217,
+          "interval_spans_zero": true,
+          "losses": 5,
+          "meets_10_pct": false,
+          "meets_6_wins": false,
+          "reduction_pct": 0.18079312344682075,
+          "wins": 4
+        },
+        "M4_shuffle": {
+          "a_left_out_target_reverses_it": false,
+          "better_in_every_seed": true,
+          "delta_um": -0.42855239047013705,
+          "interval_spans_zero": false,
+          "losses": 3,
+          "meets_10_pct": false,
+          "meets_6_wins": true,
+          "reduction_pct": 1.5687086395754446,
+          "wins": 6
+        }
+      },
+      "interesting": false,
+      "status": "scored"
+    },
+    "M5": {
+      "against": {
+        "M0": {
+          "a_left_out_target_reverses_it": false,
+          "better_in_every_seed": true,
+          "delta_um": -1.3806584618186504,
+          "interval_spans_zero": true,
+          "losses": 3,
+          "meets_10_pct": false,
+          "meets_6_wins": true,
+          "reduction_pct": 4.819816758992735,
+          "wins": 6
+        },
+        "M1": {
+          "a_left_out_target_reverses_it": null,
+          "better_in_every_seed": false,
+          "delta_um": 2.804310628097949,
+          "interval_spans_zero": false,
+          "losses": 8,
+          "meets_10_pct": false,
+          "meets_6_wins": false,
+          "reduction_pct": -11.464656051242518,
+          "wins": 1
+        },
+        "M2": {
+          "a_left_out_target_reverses_it": false,
+          "better_in_every_seed": true,
+          "delta_um": -0.072709165846445,
+          "interval_spans_zero": false,
+          "losses": 1,
+          "meets_10_pct": false,
+          "meets_6_wins": true,
+          "reduction_pct": 0.26596853960511035,
+          "wins": 8
+        }
+      },
+      "interesting": false,
+      "status": "scored"
+    }
+  }
+}
