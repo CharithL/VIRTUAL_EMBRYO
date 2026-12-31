@@ -1,0 +1,8 @@
+# Exact environment of the model, scoring and audit runs. Python 3.12.3, Linux x86_64, bundled OpenBLAS 0.3.30.
+# pip install --require-hashes --only-binary :all: -r requirements-lock.txt
+h5py==3.16.0 \
+    --hash=sha256:dfc21898ff025f1e8e67e194965a95a8d4754f452f83454538f98f8a3fcb207e
+numpy==2.3.5 \
+    --hash=sha256:0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28
+scipy==1.17.0 \
+    --hash=sha256:9eeb9b5f5997f75507814ed9d298ab23f62cf79f5a3ef90031b1ee2506abdb5b

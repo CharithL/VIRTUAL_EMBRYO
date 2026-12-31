@@ -1,0 +1,320 @@
+{
+ "filename": "01.scStereo-seq_matrix_embryos.zip",
+ "bytes": 2953437768,
+ "sha256": "5cf1feaaf7109d218fd83cc7ee0eb491af4a065fc6a9b0730735c3d1210c2937",
+ "source": {
+  "repository": "Mendeley Data",
+  "dataset": "tvvjfr3c6j",
+  "version": 2,
+  "url": "https://data.mendeley.com/datasets/tvvjfr3c6j/2",
+  "file_id": "9207388c-086e-4ec1-b995-b63d9a58dec3",
+  "file_created": "2024-01-12",
+  "licence": "CC BY 4.0",
+  "check": "Size and SHA-256 of the copy equal the values in the publisher's public file record. Version 1 lists the same file."
+ },
+ "obtained": "Downloaded by the user in a browser on 30 December 2026. Read only, never changed.",
+ "paper": "https://pubmed.ncbi.nlm.nih.gov/40578340/",
+ "members": [
+  {
+   "member": "01.Embryo_v2/00.00h_E0-1h_a_new_final.h5ad",
+   "bytes": 6638372,
+   "crc32": "cbceb315",
+   "sha256": "1458afeee5086306a49c0116e826517f6977260430c723fadfcb876a8b429142",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/01.60h_E2-2.5h_b_new_final.h5ad",
+   "bytes": 4710167,
+   "crc32": "95631355",
+   "sha256": "29248636be41744d0ee9bf62f6113f87b4c7c210304698d1187d68a8a0c919a5",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/01.89h_E4-8h_i_new_final.h5ad",
+   "bytes": 18280143,
+   "crc32": "1ee068ba",
+   "sha256": "73b337cc2e53c349690f508412c5020757909f3bc29a6fdb51d3fd3ca0fd083e",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/03.22h_E1-2h_d_all_final.h5ad",
+   "bytes": 13554415,
+   "crc32": "994dfb55",
+   "sha256": "1ac1974ba089dcc52c0c3e5d0dffa7e13396152e2d7a4d3f6ba75dce0a3d35ce",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/03.27h_E2-2.5h_a_new_final.h5ad",
+   "bytes": 8784975,
+   "crc32": "623ea7b7",
+   "sha256": "df446c75987feac7c8e4aaf9e0f6b5786dacb6922728cd5691afe4ca3b6e5efd",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/03.72h_E4-8h_f_new_final.h5ad",
+   "bytes": 22944295,
+   "crc32": "612a2eae",
+   "sha256": "a4b823450bf13342beb04a893760b7f02ea065a0db4e47bf68de368da0837b5b",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/04.56h_E4-8h_h_new_final.h5ad",
+   "bytes": 38615900,
+   "crc32": "5bb66217",
+   "sha256": "3b2bbf264b1e1c373ffab4838116a45b6587ee0e20934d79e6d625a30f18fe0a",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/04.78h_E0-1h_c_new_final.h5ad",
+   "bytes": 23778213,
+   "crc32": "94aee920",
+   "sha256": "b2f971a873894b0fb1514755085eaf493715166fb51bb1843b4bb5cecee55c23",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/06.41h_E8-10h_c_new_final.h5ad",
+   "bytes": 35131763,
+   "crc32": "72d6178c",
+   "sha256": "a3fb902fbcd66298f9c5fdba59683d5c15c4620a8053b93c502b6a961b673b74",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/07.33h_E3.5-4h_d_new_final.h5ad",
+   "bytes": 31233310,
+   "crc32": "a0ec62c2",
+   "sha256": "a582aeb5b653ff9d37ed7b625429e2e495b38098d1cd7c4cf7b906c79e79294a",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/07.62h_E8-10h_b_new_final.h5ad",
+   "bytes": 55111909,
+   "crc32": "9e7bb228",
+   "sha256": "0d14cd45675b5dcc4fc81c2da16421150658cb650ed04745dae02ba8ebbcb60c",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/08.84h_E4-8h_g_new_final.h5ad",
+   "bytes": 55266118,
+   "crc32": "83dfca51",
+   "sha256": "2063fdab7a86c45e5ee1fd334a5f77f3bfd5d6d1591c3e0eb2d894da08ac6402",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/09.08h_E4-8h_e_new_final.h5ad",
+   "bytes": 58842609,
+   "crc32": "850f4834",
+   "sha256": "096fe8942d411fdda0fc73b3311d5fef01db2aa1b69fb5549099e51ac872635e",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/10.26h_E3.5-4h_g_new_final.h5ad",
+   "bytes": 62892260,
+   "crc32": "091bab73",
+   "sha256": "ddd6b1d78033112d8d2879752c3b9a4a45566a48262316ae633df401ad999bf2",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/12.94h_E10-12h_f_new_final.h5ad",
+   "bytes": 72554276,
+   "crc32": "4f0f92d4",
+   "sha256": "fcf5ca0238aef61c82f791166aee0440662f6f1eee6e9385db1f52229f748567",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/13.26h_E10-12h_e_new_final.h5ad",
+   "bytes": 68554383,
+   "crc32": "c5716202",
+   "sha256": "19d753b3e395bcc706e901716947ca8141bc5761d32e6d4e42ae256304bac197",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/13.79h_E10-12h_d_new_final.h5ad",
+   "bytes": 67059272,
+   "crc32": "b89089f7",
+   "sha256": "d8dedb0956302e33c4d69c9cc555c850f48ab1b6e602267c8cf5026753c86562",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/15.75h_E12-14h_a_all_final.h5ad",
+   "bytes": 73308787,
+   "crc32": "4b6cf879",
+   "sha256": "6e20596d6f1de981733c954436cf3e5a06c1bca5138afc40fae58b5d818a9909",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/15.77h_E12-14h_b_new_final.h5ad",
+   "bytes": 69944739,
+   "crc32": "d912611f",
+   "sha256": "8193bf10a0fb68bcef30721ea2a3b77791e613e55572c89c36030974372002c1",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/16.32h_E12-14h_c_new_final.h5ad",
+   "bytes": 74584285,
+   "crc32": "d8c5f848",
+   "sha256": "f1c4381fdebfaf5ddbefa3c2a1b532f858137b5f785b45eafad0c3b2cb92a692",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/16.53h_E16-18h_b_new_final.h5ad",
+   "bytes": 59843751,
+   "crc32": "c22ac072",
+   "sha256": "b06ee275f79f9fea69f60f2ecc04f1ff907037b69d35ed33f5b6ef9a5858b1d5",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/16.57h_E16-18h_a_new_final.h5ad",
+   "bytes": 49553845,
+   "crc32": "f51dbf59",
+   "sha256": "976c90863924988d1b248096ccea1c1a1fc0de846d4317f0c96a9eea564baa2f",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/16.63h_E16-18h_e_new_final.h5ad",
+   "bytes": 53530739,
+   "crc32": "9981d5fc",
+   "sha256": "de5bdfe97e0a4afe86a09f47c7aea167cfb1d85bf6774b79648fa760836a6ba7",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/16.88h_E14-16h_d_new_final.h5ad",
+   "bytes": 91074939,
+   "crc32": "460ce54d",
+   "sha256": "9bd269c2454075fb7e53bd27e17257d156c8c76ac8dc5615e2d574cf1fe92773",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/17.34h_E14-16h_c_all_final.h5ad",
+   "bytes": 58738103,
+   "crc32": "55ad8955",
+   "sha256": "d9ec479be55960e9e2a324319052dbf7d43da96c17a75a543bd3e49a8ef51510",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/17.61h_E14-16h_f_all_final.h5ad",
+   "bytes": 68699227,
+   "crc32": "9dcb116e",
+   "sha256": "d7093f6d0769e644098365e1f1c81ad1e86495bc9207af6c3f2e3c18d717d03c",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/18.39h_E2.5-3h_d_new_final.h5ad",
+   "bytes": 42928369,
+   "crc32": "b7f9d4ac",
+   "sha256": "dd37451d8885515c133b8c65bf009651022cc73a3a3de91c7380c2dea81cf5c5",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/18.97h_E2.5-3h_c_new_final.h5ad",
+   "bytes": 36735427,
+   "crc32": "eb0087be",
+   "sha256": "a02cad8cfabce4411551a64df04e681887695d63766cee112e4f8638915b5a63",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/19.84h_E18-20h_d_new_final.h5ad",
+   "bytes": 51564398,
+   "crc32": "b55dd216",
+   "sha256": "aba61cf2d72ed5e1449dc6ae63dad3c86a7b88d74163941501503d3a99e7ccb5",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/20.54h_E20-22h_a_all_final.h5ad",
+   "bytes": 56134242,
+   "crc32": "a80eb3f6",
+   "sha256": "87acef2b2c3f92d22c58c6cce25b45e4746b22cd10146d54bc98b951694d3a23",
+   "zip_date": "2023-04-04"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E0-1h_e_cellbin_final.h5ad",
+   "bytes": 132646328,
+   "crc32": "cea5875e",
+   "sha256": "b2dd94dd5b04a4d9d3443eb443f7de09827f5c31971ee4a052a73286691a4964",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E1-2h_f_cellbin_final.h5ad",
+   "bytes": 443435140,
+   "crc32": "c136d8ac",
+   "sha256": "cc29ab81b117ce9c146ff7611114ee8c768336ddde6152268bb32479e4a4822d",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E18-20h_b_cellbin_final.h5ad",
+   "bytes": 132965541,
+   "crc32": "0df5de8e",
+   "sha256": "85321ae2573cf31fa1b7da1413eeadd340b8cafc389c7fea1abe93c3a9f1909c",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E18-20h_f_cellbin_final.h5ad",
+   "bytes": 231748897,
+   "crc32": "bbe90eef",
+   "sha256": "1c2775a536dcdb68fbb4244aa5e34e9d2f4e8baa71e390df1a7375c74868a6fb",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E2.5-3h_f_cellbin_final.h5ad",
+   "bytes": 279289035,
+   "crc32": "5a24178b",
+   "sha256": "0c95203f1e8e79fbc1878710dae49b6b96c6938061648ebf98b74cbdfa59ad3f",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E20-22h_c_cellbin_final.h5ad",
+   "bytes": 54887224,
+   "crc32": "d97a266a",
+   "sha256": "3dde967701ab6865553d749b7aa71c82a4c94a6ec25b2a125b3721e107832eed",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E20-22h_e_cellbin_final.h5ad",
+   "bytes": 110079487,
+   "crc32": "94afef1a",
+   "sha256": "9dbf2372c4ce3222cc8211d92fe6ff930f65967f4f7001a4cd6ad96468c6e8f2",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E2-2.5h_e_cellbin_final.h5ad",
+   "bytes": 127495290,
+   "crc32": "fa3d9bd6",
+   "sha256": "a49549d27e18bd9e6513b293105e0d3716fcc717f4b91c6026c677d9811798a0",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E3.5-4h_a_cellbin.h5ad",
+   "bytes": 4989080,
+   "crc32": "3aa4b56b",
+   "sha256": "5fd6ef4d0471543d510723051fa45d841966ba3d49f58a73fdf386a524bad6fe",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E3.5-4h_b_cellbin_final.h5ad",
+   "bytes": 338399642,
+   "crc32": "893b9e62",
+   "sha256": "e8d1642a4b080b00813da5e5374bfd65369a1cc153fffe148a5137eec41c901f",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E3-3.5h_c_cellbin_final.h5ad",
+   "bytes": 283142351,
+   "crc32": "30c62e18",
+   "sha256": "5e8548389c4eaaa11684d561e7563071b8e5a8f348d05eeac90219b9f062b62b",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E3-3.5h_e_cellbin_final.h5ad",
+   "bytes": 18125179,
+   "crc32": "cf9c9d9e",
+   "sha256": "ed91a56d978ce642d9a58552701b6b068b806add98d14c6c409a0764f61d23bf",
+   "zip_date": "2023-08-02"
+  },
+  {
+   "member": "01.Embryo_v2/low-quality/E3-3.5h_f_cellbin.h5ad",
+   "bytes": 5520957,
+   "crc32": "a105df29",
+   "sha256": "3dd22531aad3f1b7b2c51f291c95e4388c920c5a8070546dc45f053f53987237",
+   "zip_date": "2023-08-02"
+  }
+ ]
+}
