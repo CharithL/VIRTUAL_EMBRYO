@@ -18,6 +18,8 @@ PRIVATE is a folder outside the checkout. Exact options are in [ANALYSIS_PLAN.md
 | 19:48–19:55 | cloud | historical_audit.py, audit.py, quality table, crosswalk | done |
 | 19:51–20:28 | cloud | post_hoc.py | done |
 | 19:55–20:13 | cloud | verify.py | 189 scores and 8 forecast types agree |
+| 20:01–20:39 | cloud | null_calibration.py, 12, 12 and 6 repeats | done |
+| 20:32 | cloud | results commit e0ee720, compare local and remote SHA | equal |
 | 20:32 | cloud | make_figures.py (Python 3.13.18, matplotlib 3.11.2, NumPy 2.5.3, SciPy 1.18.1) | 3 figures |
 
 Attempts that were stopped or repeated:
