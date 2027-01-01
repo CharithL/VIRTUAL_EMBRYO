@@ -1,0 +1,105 @@
+{
+    "multiscales": [
+        {
+            "axes": [
+                {
+                    "name": "t",
+                    "type": "time"
+                },
+                {
+                    "name": "c",
+                    "type": "channel"
+                },
+                {
+                    "name": "z",
+                    "type": "space",
+                    "unit": "micrometer"
+                },
+                {
+                    "name": "y",
+                    "type": "space",
+                    "unit": "micrometer"
+                },
+                {
+                    "name": "x",
+                    "type": "space",
+                    "unit": "micrometer"
+                }
+            ],
+            "datasets": [
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                1.0,
+                                1.0,
+                                1.24,
+                                0.439,
+                                0.439
+                            ],
+                            "type": "scale"
+                        }
+                    ],
+                    "path": "0"
+                },
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                1.0,
+                                1.0,
+                                2.48,
+                                0.878,
+                                0.878
+                            ],
+                            "type": "scale"
+                        }
+                    ],
+                    "path": "1"
+                },
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                1.0,
+                                1.0,
+                                4.96,
+                                1.756,
+                                1.756
+                            ],
+                            "type": "scale"
+                        }
+                    ],
+                    "path": "2"
+                }
+            ],
+            "metadata": {
+                "method": "cucim.skimage.transform.downscale_local_mean",
+                "version": "22.12.00"
+            },
+            "type": "local_mean",
+            "version": "0.4"
+        }
+    ],
+    "omero": {
+        "channels": [
+            {
+                "active": true,
+                "coefficient": 1,
+                "color": "FFFFFF",
+                "family": "linear",
+                "inverted": false,
+                "label": "fused",
+                "window": {
+                    "end": 1500,
+                    "max": 65535,
+                    "min": 0,
+                    "start": 0
+                }
+            }
+        ],
+        "id": 1,
+        "name": "/hpc/projects/gpfsMicro/Microscopy1/_pisces/nmp_analysis/20210802_fish_dev_whole/segmentation/stabilized_m2.zarr",
+        "version": "0.4"
+    }
+}

@@ -1,0 +1,59 @@
+﻿Query ID,Search,Distinct URLs
+a0,"""cell positions"" simulation embryo C elegans error Fickentscher MorphoSim 2026",12
+a1,"""cell trajectories"" embryo forecasting prediction live imaging Drosophila displacement error gastrulation",12
+a2,"""cell position prediction"" embryogenesis C elegans neural trajectory model embryo 2026",12
+a3,"""predicting cell trajectories"" zebrafish embryogenesis spatiotemporal forecasting embryo simulation",12
+a4,"""individual cell"" prediction movements live imaging embryonic development cell position simulation ascidian mouse",12
+b0,"""Mechanical cues"" Fickentscher average deviations trajectories site:pmc.ncbi.nlm.nih.gov",11
+b1,"""MorphoSim"" positional accuracy cell centers deviations site:pmc.ncbi.nlm.nih.gov",3
+b2,"""Deep reinforcement learning of cell movement"" distance trajectory similarity experimental paths",12
+b3,"""Learning developmental mode dynamics"" prediction error modes trajectories pdf",10
+b4,"""From simulated fluids to living tissue"" VRMSE Walrus site:arxiv.org",1
+b5,"""Global morphogenetic flow"" accuracy model myosin site:pmc.ncbi.nlm.nih.gov",12
+b6,"""integrated vertex model"" drosophila mesoderm site:pmc.ncbi.nlm.nih.gov",3
+b7,"""Anisotropy links cell shapes"" velocity vertex site:pmc.ncbi.nlm.nih.gov",12
+b8,"""DynamicAtlas"" flow prediction drosophila site:pmc.ncbi.nlm.nih.gov",2
+c0,"""An integrated vertex model"" Drosophila model pdf arxiv",12
+c1,"""Global morphogenetic flow"" 90% eLife PDF relative error",12
+c2,"""Anisotropy links cell shapes"" arxiv pdf",12
+c3,"""DynamicAtlas"" ""flow"" drosophila biorxiv eLife full article",7
+c4,"""An observation data driven simulation"" elegans migration path pdf arxiv",6
+c5,"""cell positions"" ""C. elegans"" simulated measured trajectories predictions model Schnabel adhesion Fickentscher 2016",12
+c6,"""predict"" embryogenesis ""cell movements"" future positions single cells Drosophila zebrafish simulation trajectory 2026 site:biorxiv.org",7
+e0,"""Fickentscher"" ""trajectories"" cell arrangements active motion nematode model 2016 cell distances",12
+e1,"""cell position"" ""simulation"" ""C. elegans"" model migration prediction Cang 128 cells mean error positions worm",8
+e2,"""cell trajectories"" ""simulated"" embryo mitotic model cell division gastrulation Drosophila germband measured vertices simulation displacements",12
+e3,"site:arxiv.org ""cell trajectories"" forecast embryo position future prediction cells morphogenesis displacement",9
+e4,site:pubmed.ncbi.nlm.nih.gov simulation predicts cell positioning early embryo individual cell displacement mechanics cell arrangement embryogenesis,12
+h0,"""Multicell-Fold"" cell displacement prediction Drosophila RMSE arxiv",11
+h1,"Drosophila embryo ""predict cell"" positions ""cell displacements"" prediction vertex graph neural network cell trajectory movements morphogenesis forecasting gastrulation",12
+h2,"site:biorxiv.org ""predict cell"" displacements cell trajectories Drosophila embryo deep learning tissue dynamics geometry",12
+h3,site:arxiv.org Drosophila trajectories cell motion predictions vertex deep learning prediction tissue flow cell rearrangements 2026,10
+h4,site:pubmed.ncbi.nlm.nih.gov Drosophila predicting cell movements morphogenesis vertex individual cell trajectories mechanical model,12
+h5,"""C. elegans"" embryo ""cell positions"" mechanical models comparison simulated actual distance error in silico migration 3D displacement Tian",12
+x00,"site:pubmed.ncbi.nlm.nih.gov ""Drosophila"" forecasting individual cell future positions gastrulation trajectories Multicell-Fold displacement prediction",10
+x01,"site:arxiv.org ""Drosophila"" forecasting individual cell future positions gastrulation trajectories Multicell-Fold displacement prediction",8
+x02,"site:biorxiv.org ""Drosophila"" forecasting individual cell future positions gastrulation trajectories Multicell-Fold displacement prediction",7
+x10,"site:pubmed.ncbi.nlm.nih.gov embryo ""cell movements"" simulation prediction cell positions trajectories in vivo cell migration nematode C elegans physical model",10
+x11,"site:arxiv.org embryo ""cell movements"" simulation prediction cell positions trajectories in vivo cell migration nematode C elegans physical model",7
+x12,"site:biorxiv.org embryo ""cell movements"" simulation prediction cell positions trajectories in vivo cell migration nematode C elegans physical model",10
+y00,"site:pubmed.ncbi.nlm.nih.gov ""Drosophila"" prediction ""cell displacements"" model germband extension tissue velocity prospective machine learning trajectories",1
+y01,"site:arxiv.org ""Drosophila"" prediction ""cell displacements"" model germband extension tissue velocity prospective machine learning trajectories",2
+y02,"site:biorxiv.org ""Drosophila"" prediction ""cell displacements"" model germband extension tissue velocity prospective machine learning trajectories",1
+y10,"site:pubmed.ncbi.nlm.nih.gov embryogenesis ""predicted trajectories"" ""cell positions"" embryos single-cell physical model displacement forecast",0
+y11,"site:arxiv.org embryogenesis ""predicted trajectories"" ""cell positions"" embryos single-cell physical model displacement forecast",0
+y12,"site:biorxiv.org embryogenesis ""predicted trajectories"" ""cell positions"" embryos single-cell physical model displacement forecast",5
+p0,"""MultiCell: geometric learning"" future prediction Drosophila positions vertex AUC nature methods test",12
+p1,"""A Minimal Model for Early C. elegans Embryogenesis"" blastomere positions predictions 2026",11
+p2,"""Drosophila"" tissue ""forecasting"" embryo spatial cell trajectories individual displacement neural network Multicell 2026 arxiv bioRxiv",12
+p3,"C elegans embryogenesis deep learning ""cell migration"" agent-based AI prediction positions trajectory distance AB cell displacement Cang virtual embryo",12
+j0,C elegans laser microsurgery Weiss packing perturbations early embryos mechanical model positions experimental trajectories distance,12
+j1,"Guan C elegans ""positional deviation"" repulsion attraction predicted positions individual cell deviation simulations time mechanical model embryo",11
+q00,"site:pubmed.ncbi.nlm.nih.gov ""cell position"" ""mechanical"" C elegans embryo simulation repulsion attraction model movement 3D trajectories comparison Guan",10
+q01,"site:arxiv.org ""cell position"" ""mechanical"" C elegans embryo simulation repulsion attraction model movement 3D trajectories comparison Guan",4
+q02,"site:biorxiv.org ""cell position"" ""mechanical"" C elegans embryo simulation repulsion attraction model movement 3D trajectories comparison Guan",5
+q10,"site:pubmed.ncbi.nlm.nih.gov ""Drosophila"" single cell ""forecasting"" position trajectory embryo junction prediction germ band flow morphogenesis",10
+q11,"site:arxiv.org ""Drosophila"" single cell ""forecasting"" position trajectory embryo junction prediction germ band flow morphogenesis",4
+q12,"site:biorxiv.org ""Drosophila"" single cell ""forecasting"" position trajectory embryo junction prediction germ band flow morphogenesis",8
+l0,"""cell position-based evaluation"" embryo models error distance analysis cell nuclei",12
+l1,"""positional variation"" ""51-cell"" C elegans mechanical equilibrium simulation trajectory positional predictions Guan",4

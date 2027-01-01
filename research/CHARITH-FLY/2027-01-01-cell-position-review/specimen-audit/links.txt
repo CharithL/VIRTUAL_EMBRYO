@@ -1,0 +1,16 @@
+ZSNS001_tracks.csv missing 0 nonadj 0 dup gap change 0 0 0 children: 2=635041 
+100 22110 7048
+200 22003 6695
+300 23977 8835
+ZSNS003_tracks.csv missing 0 nonadj 0 dup gap change 0 0 0 children: 2=15868 
+100 10425 4884
+200 8572 4128
+300 6979 2884
+ZSNS004_tracks.csv missing 0 nonadj 0 dup gap change 0 0 0 children: 2=30278 
+100 11297 3884
+200 9306 2927
+300 9961 3262
+ZSNS005_tracks.csv missing 0 nonadj 0 dup gap change 0 0 0 children: 2=46026 
+100 9807 3746
+200 10194 3933
+300 11065 4291

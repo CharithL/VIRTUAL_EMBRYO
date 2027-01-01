@@ -1,0 +1,11 @@
+Repository,Potential use • README checked only,Paper ID,Link
+cabrittin/constrained-innervation-abm,Axon neighborhoods and pioneer scaffold,31.1,https://github.com/cabrittin/constrained-innervation-abm
+vkleist/Filo,R7 Markov model and parameter inference,22.0,https://github.com/vkleist/Filo
+schneidmanlab/BrainBuildingPaper,Worm connectome growth across epochs,11.1,https://github.com/schneidmanlab/BrainBuildingPaper
+DevoLearn/DevoGraph,Lineage and connectome analysis. DevoTG linked by article,5.4,https://github.com/DevoLearn/DevoGraph
+NSBLab/CElegansConnectomeGeneExpression,Expression and connectivity statistics,,https://github.com/NSBLab/CElegansConnectomeGeneExpression
+AlGoulas/connectome_ontogenesis,Synthetic spatial and temporal network growth,,https://github.com/AlGoulas/connectome_ontogenesis
+CNS-OIST/NeuroDevSim,Parallel neurite development simulator,,https://github.com/CNS-OIST/NeuroDevSim
+morphonets/cx3d,Three-dimensional neural growth framework,,https://github.com/morphonets/cx3d
+npmitchell/dynamicAtlas,Morphodynamic atlas alignment,,https://github.com/npmitchell/dynamicAtlas
+tuthill-lab/Lesser_Azevedo_2023,Fly motor connectivity analysis inputs,,https://github.com/tuthill-lab/Lesser_Azevedo_2023

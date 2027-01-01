@@ -1,0 +1,29 @@
+﻿Study,System,Endpoint,Evidence and caveat,Link
+Fickentscher et al. 2013,Worm,Individual trajectories,Fig 3c-d. Division time and axis supplied. Simulated deviations within observed variation through 12 cells. 3.5 um is between embryos.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3797578/
+Kuang et al. 2022,Worm,Cell position metric used for calibration,Eq 14. 3D differences inform parameters. No independent forecast RMSE verified.,https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1009755
+MorphoSim,Worm,Morphology and contacts,Early morphology and contact map agreement. Timing benchmarks at 50 cells do not validate trajectories.,https://pmc.ncbi.nlm.nih.gov/articles/PMC9938209/
+Deep reinforcement learning of cell movement,Worm,Single path,Fig 8. Cpaaa anterior migration slower in simulation at minutes 13 to 19. Destination specified.,https://academic.oup.com/bioinformatics/article/34/18/3169/4986416
+Learning developmental mode dynamics,Zebrafish,Collective dynamics,Single-cell trajectories compressed into spatial modes.,https://elifesciences.org/articles/68679.pdf#page=1
+From Simulated Fluids to Living Tissue,Fly,Velocity field,Autoregressive rollout under temperature and mutant changes. VRMSE on tissue fields.,https://arxiv.org/abs/2610.16236
+Global morphogenetic flow,Fly,Flow fit,Approx. 90 percent pertains to flow field fit.,https://elifesciences.org/articles/27454
+Integrated vertex model of mesoderm invagination,Fly,Shape,Furrow morphology and force requirements.,https://arxiv.org/abs/2508.18084
+Anisotropy links cell shapes to tissue flow,Fly,Tissue transition,Shape index and alignment predict tissue state.,https://www.biorxiv.org/content/10.1101/781492v1.full.pdf#page=1
+DynamicAtlas,Fly,Registration,Mesoscale smoothing and flow integration.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12791008/pdf/#page=1
+Multicell-Fold / MultiCell,Fly,Junction loss,Fig 3. Over 70 percent at 5 minutes in preprint. Check class balance before comparing.,https://arxiv.org/abs/2407.07055
+Observation-driven agent-based framework,Worm,Position distribution,Table 7 compares 12 founder division positions. Fig 7 AB32 and AB64 ellipsoids. Uses observed migration statistics.,https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0166551&type=printable#page=12
+Observation data driven simulation and analysis,Worm,Single path,Fig 5 Cpaaa. Related to reinforcement study. Do not count as independent replication.,https://pmc.ncbi.nlm.nih.gov/articles/PMC9097948/pdf/#page=1
+Spatiotemporal mapping of contractile and adhesive forces,Worm,Shape,Fig 5E. Per-embryo inferred tensions and compaction.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12236823/
+Effective mechanical potential,Mouse and worm,Morphology,Infers interactions from movement to reproduce configurations.,https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1011306
+Embryo as an active granular fluid,Fly,Pattern,Constriction chains.,https://arxiv.org/pdf/1601.02692#page=1
+Deconstructing gastrulation at the single cell level,Fly,Aggregate,Germ band length and cell behaviours.,https://www.biorxiv.org/content/10.1101/2021.09.16.460711v1.full.pdf#page=2
+Cell divisions both challenge and refine tissue boundaries,Fly,Boundary,Ectoderm boundary and motility.,https://www.biorxiv.org/content/10.1101/2025.03.31.646372v1.full.pdf#page=8
+Image-based force inference,Worm,Inverse model,Fits geometry and validates force using ablation.,https://www.biorxiv.org/content/10.1101/2023.12.01.569682v4.full.pdf#page=4
+Chemo-mechanical model of endoderm movements,Chick,Other readout,Gradient and elongation.,https://www.biorxiv.org/content/10.1101/2023.05.18.541363v1.full.pdf#page=1
+Structural principles of neuropil assembly,Worm,Imaging,Developmental reconstruction.,https://www.biorxiv.org/content/10.1101/2020.03.15.992222v1.full.pdf#page=10
+Graph-based machine learning reveals rules of spatiotemporal cell interactions,Mammalian epithelium,Events,Fate prediction.,https://www.biorxiv.org/content/10.1101/2021.06.23.449559v1.full.pdf#page=1
+Local negative feedback of Rac activity,Cell motility,Outside target,Motility simulations outside intact embryo.,https://www.biorxiv.org/content/10.1101/2025.05.05.651928v1.full.pdf#page=7
+Delineating mechanisms and design principles,Worm,Review,Citation discovery.,https://pmc.ncbi.nlm.nih.gov/articles/PMC9562942/
+Guan 2020 repulsion-attraction,Worm,Equilibrium reconstruction,"Sec 3.5 and Fig 5. Observed starts, 51-cell normalized mean error 0.60 to 0.53 cell radii under fitting.",https://cqb.pku.edu.cn/tanglab/pdf/133.pdf#page=3
+Axis convergence,Worm,Subcellular,"Fig 3B and E. Male pronucleus, not individual cell.",https://www.sciencedirect.com/science/article/pii/S0960982223014513
+System-level quantification and phenotyping,Worm,Reference trajectories,222 wild-type embryos. Movement reference for benchmarking.,https://www.biorxiv.org/content/10.1101/776062v1.full.pdf#page=14
+Uterine-derived anisotropic compressive force,Mouse,Pattern,Fig 5. Simulated AVE paths and gradients. No verified held-out cell forecast.,https://pmc.ncbi.nlm.nih.gov/articles/PMC13801654/

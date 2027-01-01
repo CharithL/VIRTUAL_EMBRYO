@@ -1,0 +1,905 @@
+{
+ "retry0.json": [
+  [
+   "1",
+   "https://www.nature.com/articles/s41540-023-00265-w",
+   235,
+   "Internal Error ()\n【turn829389748view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41540-023-00265-w\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "2",
+   "https://journal-symfony7.elifesciences.org/articles/76836v3",
+   253,
+   "Internal Error ()\n【turn103660000view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://journal-symfony7.elifesciences.org/articles/76836v3\",\"lineno\":null}); \nURL https://journal-sym",
+   null
+  ],
+  [
+   "7",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289785/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC9289785/)\n【turn116772627view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "9",
+   "https://www.nature.com/articles/s42003-025-09220-3",
+   235,
+   "Internal Error ()\n【turn136555904view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s42003-025-09220-3\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "11",
+   "https://www.sciencedirect.com/science/article/pii/S0012160609009257",
+   269,
+   "Internal Error ()\n【turn899093077view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.sciencedirect.com/science/article/pii/S0012160609009257\",\"lineno\":null}); \nURL https://www",
+   null
+  ],
+  [
+   "14",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1705812/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC1705812/)\n【turn969448578view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ]
+ ],
+ "retry102.json": [
+  [
+   "350",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12610212/",
+   417,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC12610212/)\n【turn955602124view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"r",
+   null
+  ],
+  [
+   "353",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5113041/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC5113041/)\n【turn294571348view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "354",
+   "https://www.nature.com/articles/s41467-020-19863-x",
+   235,
+   "Internal Error ()\n【turn264334366view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41467-020-19863-x\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "356",
+   "https://www.nature.com/articles/s41540-025-00576-0",
+   235,
+   "Internal Error ()\n【turn565329627view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41540-025-00576-0\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "364",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3217623/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC3217623/)\n【turn396751961view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "366",
+   "https://elifesciences.org/articles/61714/figures",
+   570,
+   "Client Challenge (https://elifesciences.org/articles/61714/figures)\n【turn637165979view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://eli",
+   null
+  ]
+ ],
+ "retry108.json": [
+  [
+   "369",
+   "https://www.nature.com/articles/s41598-017-12971-7",
+   235,
+   "Internal Error ()\n【turn808142820view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41598-017-12971-7\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "378",
+   "https://pubmed.ncbi.nlm.nih.gov/25479385/",
+   37792,
+   "Mapping the dynamics of force transduction at cell-cell junctions of epithelial clusters - PubMed (https://pubmed.ncbi.nlm.nih.gov/25479385/)\n【turn673239068view0】 [wordlim: 200] Cr",
+   null
+  ],
+  [
+   "380",
+   "https://pubmed.ncbi.nlm.nih.gov/32569947/?dopt=Abstract",
+   418,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/32569947/?dopt=Abstract)\n【turn987956275view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_i",
+   null
+  ],
+  [
+   "381",
+   "https://pubmed.ncbi.nlm.nih.gov/36913435/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/36913435/)\n【turn543969970view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "385",
+   "https://pubmed.ncbi.nlm.nih.gov/41105496/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/41105496/)\n【turn107474579view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "395",
+   "https://pubmed.ncbi.nlm.nih.gov/30420797/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/30420797/)\n【turn627868884view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ]
+ ],
+ "retry114.json": [
+  [
+   "399",
+   "https://pubmed.ncbi.nlm.nih.gov/19493672/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/19493672/)\n【turn839598499view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "401",
+   "https://pubmed.ncbi.nlm.nih.gov/16212491/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/16212491/)\n【turn243870112view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "408",
+   "https://www.biorxiv.org/content/10.1101/2024.04.19.590281v1.full",
+   263,
+   "Internal Error ()\n【turn481263830view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.1101/2024.04.19.590281v1.full\",\"lineno\":null}); \nURL https://www.bi",
+   null
+  ],
+  [
+   "410",
+   "https://www.biorxiv.org/content/10.1101/2021.05.26.445816v3.full",
+   263,
+   "Internal Error ()\n【turn334667664view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.1101/2021.05.26.445816v3.full\",\"lineno\":null}); \nURL https://www.bi",
+   null
+  ],
+  [
+   "412",
+   "https://www.biorxiv.org/content/10.64898/2026.03.30.715411v1.full",
+   265,
+   "Internal Error ()\n【turn698492102view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.64898/2026.03.30.715411v1.full\",\"lineno\":null}); \nURL https://www.b",
+   null
+  ],
+  [
+   "413",
+   "https://www.sciencedirect.com/science/article/abs/pii/S0022519325000360",
+   17380,
+   "Cell position-based evaluation of mechanical features of cells in multicellular systems - ScienceDirect (https://www.sciencedirect.com/science/article/abs/pii/S0022519325000360)\n【t",
+   null
+  ]
+ ],
+ "retry12.json": [
+  [
+   "26",
+   "https://f1000research.com/articles/9-124",
+   215,
+   "Internal Error ()\n【turn744861860view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://f1000research.com/articles/9-124\",\"lineno\":null}); \nURL https://f1000research.com/articles/9-1",
+   null
+  ],
+  [
+   "27",
+   "https://f1000research.com/articles/9-124/v2",
+   221,
+   "Internal Error ()\n【turn569718132view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://f1000research.com/articles/9-124/v2\",\"lineno\":null}); \nURL https://f1000research.com/articles/",
+   null
+  ],
+  [
+   "28",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786679/",
+   417,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC13786679/)\n【turn736525610view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"r",
+   null
+  ],
+  [
+   "30",
+   "https://f1000research.com/articles/8-1775/v2",
+   223,
+   "Internal Error ()\n【turn684825320view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://f1000research.com/articles/8-1775/v2\",\"lineno\":null}); \nURL https://f1000research.com/articles",
+   null
+  ],
+  [
+   "32",
+   "https://f1000research.com/articles/8-1775/v1",
+   223,
+   "Internal Error ()\n【turn850786859view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://f1000research.com/articles/8-1775/v1\",\"lineno\":null}); \nURL https://f1000research.com/articles",
+   null
+  ],
+  [
+   "35",
+   "https://elifesciences.org/articles/19290",
+   554,
+   "Client Challenge (https://elifesciences.org/articles/19290)\n【turn261200811view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://elifescienc",
+   null
+  ]
+ ],
+ "retry120.json": [
+  [
+   "414",
+   "https://cir.nii.ac.jp/crid/1360306905606864640",
+   417,
+   "cir.nii.ac.jp (https://cir.nii.ac.jp/crid/1360306905606864640)\n【turn434370798view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://cir.nii.",
+   null
+  ],
+  [
+   "415",
+   "https://visualize.jove.com/39978539-cell-position-based-evaluation-of-mechanical-features-of-cells-in-multicellular-systems",
+   576,
+   "visualize.jove.com (https://visualize.jove.com/39978539-cell-position-based-evaluation-of-mechanical-features-of-cells-in-multicellular-systems)\n【turn690349655view0】 [wordlim: 200]",
+   null
+  ],
+  [
+   "418",
+   "https://www.sciencedirect.com/science/article/pii/S002251932030103X",
+   269,
+   "Internal Error ()\n【turn341188323view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.sciencedirect.com/science/article/pii/S002251932030103X\",\"lineno\":null}); \nURL https://www",
+   null
+  ]
+ ],
+ "retry18.json": [
+  [
+   "38",
+   "https://www.nature.com/articles/s41467-021-23518-w",
+   235,
+   "Internal Error ()\n【turn619840743view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41467-021-23518-w\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "43",
+   "https://bpspubs.onlinelibrary.wiley.com/doi/10.1002/1873-3468.70395",
+   269,
+   "Internal Error ()\n【turn939934285view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://bpspubs.onlinelibrary.wiley.com/doi/10.1002/1873-3468.70395\",\"lineno\":null}); \nURL https://bps",
+   null
+  ],
+  [
+   "49",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9097948/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC9097948/)\n【turn784058359view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "56",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6137980/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC6137980/)\n【turn861282807view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "57",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7378809/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC7378809/)\n【turn162483528view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "59",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7992252/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC7992252/)\n【turn198573321view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ]
+ ],
+ "retry24.json": [
+  [
+   "64",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11947470/",
+   67614,
+   "Robust spatiotemporal organization of mitotic events in mechanically perturbed C. elegans embryos - PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC11947470/)\n【turn825871951view0】 [w",
+   null
+  ],
+  [
+   "65",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7486091/",
+   45107,
+   "Propagation and attenuation of mechanical signals in ultrasoft 2D solids - PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC7486091/)\n【turn772510944view0】 [wordlim: 200] Crawled: toda",
+   null
+  ],
+  [
+   "67",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9672098/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC9672098/)\n【turn160628389view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "76",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9387359/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC9387359/)\n【turn111476759view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "77",
+   "https://www.nature.com/articles/s42256-021-00431-x",
+   235,
+   "Internal Error ()\n【turn348614324view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s42256-021-00431-x\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "81",
+   "https://www.catalyzex.com/paper/deep-reinforcement-learning-of-cell-movement",
+   287,
+   "Internal Error ()\n【turn281293037view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.catalyzex.com/paper/deep-reinforcement-learning-of-cell-movement\",\"lineno\":null}); \nURL ht",
+   null
+  ]
+ ],
+ "retry30.json": [
+  [
+   "87",
+   "https://elifesciences.org/articles/68679v1",
+   558,
+   "Client Challenge (https://elifesciences.org/articles/68679v1)\n【turn899130214view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://elifescie",
+   null
+  ],
+  [
+   "90",
+   "https://elifesciences.org/articles/68679",
+   554,
+   "Client Challenge (https://elifesciences.org/articles/68679)\n【turn636445586view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://elifescienc",
+   null
+  ],
+  [
+   "91",
+   "https://elifesciences.org/articles/68679/peer-reviews",
+   580,
+   "Client Challenge (https://elifesciences.org/articles/68679/peer-reviews)\n【turn290580407view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https:",
+   null
+  ],
+  [
+   "93",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5843464/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC5843464/)\n【turn761502632view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "95",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9087021/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC9087021/)\n【turn830357164view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "103",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658770/",
+   417,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC11658770/)\n【turn695993851view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"r",
+   null
+  ]
+ ],
+ "retry36.json": [
+  [
+   "106",
+   "https://pmc.ncbi.nlm.nih.gov/articles/pmid/40087503/",
+   421,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/pmid/40087503/)\n【turn132903830view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({",
+   null
+  ],
+  [
+   "107",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7306759/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC7306759/)\n【turn209104869view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "113",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11008847/",
+   417,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC11008847/)\n【turn505978488view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"r",
+   null
+  ],
+  [
+   "114",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9748360/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC9748360/)\n【turn471423534view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "119",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12791008/",
+   417,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC12791008/)\n【turn151659565view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"r",
+   null
+  ],
+  [
+   "122",
+   "https://www.sciencedirect.com/science/article/pii/S0022519323001789",
+   42709,
+   "An integrated vertex model of the mesoderm invagination during the embryonic development of Drosophila - ScienceDirect (https://www.sciencedirect.com/science/article/pii/S002251932",
+   null
+  ]
+ ],
+ "retry42.json": [
+  [
+   "124",
+   "https://papers.ssrn.com/sol3/Delivery.cfm/164b64d8-91cc-4d39-98a7-11768634c775-MECA.pdf?abstractid=4405522&mirid=1",
+   363,
+   "Internal Error ()\n【turn884141455view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://papers.ssrn.com/sol3/Delivery.cfm/164b64d8-91cc-4d39-98a7-11768634c775-MECA.pdf?abstractid=440",
+   null
+  ],
+  [
+   "129",
+   "https://scirate.com/search?q=au%3AAegerter_C+in%3Aq-bio",
+   245,
+   "Internal Error ()\n【turn959109695view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://scirate.com/search?q=au%3AAegerter_C+in%3Aq-bio\",\"lineno\":null}); \nURL https://scirate.com/sea",
+   null
+  ],
+  [
+   "131",
+   "https://scirate.com/?date=2025-08-28&page=151&range=182",
+   245,
+   "Internal Error ()\n【turn879265673view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://scirate.com/?date=2025-08-28&page=151&range=182\",\"lineno\":null}); \nURL https://scirate.com/?da",
+   null
+  ],
+  [
+   "132",
+   "https://scirate.com/search?q=au%3AJiang_J+in%3Anlin",
+   237,
+   "Internal Error ()\n【turn479635704view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://scirate.com/search?q=au%3AJiang_J+in%3Anlin\",\"lineno\":null}); \nURL https://scirate.com/search?",
+   null
+  ],
+  [
+   "135",
+   "https://escholarship.org/uc/item/6xq1910t",
+   410,
+   "escholarship.org (https://escholarship.org/uc/item/6xq1910t)\n【turn400865396view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://escholarsh",
+   null
+  ],
+  [
+   "137",
+   "https://elifesciences.org/articles/27454v1",
+   558,
+   "Client Challenge (https://elifesciences.org/articles/27454v1)\n【turn370908773view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://elifescie",
+   null
+  ]
+ ],
+ "retry48.json": [
+  [
+   "139",
+   "https://www.neherlab.org/striechan_gmf_2018.html",
+   231,
+   "Internal Error ()\n【turn908283050view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.neherlab.org/striechan_gmf_2018.html\",\"lineno\":null}); \nURL https://www.neherlab.org/strie",
+   null
+  ],
+  [
+   "141",
+   "https://elifesciences.org/articles/27454v1/peer-reviews",
+   584,
+   "Client Challenge (https://elifesciences.org/articles/27454v1/peer-reviews)\n【turn240635253view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"http",
+   null
+  ],
+  [
+   "154",
+   "https://www.nature.com/articles/s41592-025-02897-8",
+   235,
+   "Internal Error ()\n【turn500030656view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41592-025-02897-8\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "158",
+   "https://escholarship.org/uc/item/5dn1q8x5",
+   410,
+   "escholarship.org (https://escholarship.org/uc/item/5dn1q8x5)\n【turn526927428view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://escholarsh",
+   null
+  ],
+  [
+   "168",
+   "https://iopscience.iop.org/article/10.1088/1367-2630/aaea91",
+   253,
+   "Internal Error ()\n【turn678516963view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://iopscience.iop.org/article/10.1088/1367-2630/aaea91\",\"lineno\":null}); \nURL https://iopscience.",
+   null
+  ],
+  [
+   "170",
+   "https://www.biorxiv.org/content/10.64898/2026.04.15.718553v1.full",
+   265,
+   "Internal Error ()\n【turn866230802view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.64898/2026.04.15.718553v1.full\",\"lineno\":null}); \nURL https://www.b",
+   null
+  ]
+ ],
+ "retry54.json": [
+  [
+   "171",
+   "https://www.biorxiv.org/content/10.64898/2026.05.07.722278v1.full",
+   265,
+   "Internal Error ()\n【turn813669441view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.64898/2026.05.07.722278v1.full\",\"lineno\":null}); \nURL https://www.b",
+   null
+  ],
+  [
+   "172",
+   "https://www.biorxiv.org/content/10.64898/2026.06.30.735526v1.full",
+   265,
+   "Internal Error ()\n【turn232343600view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.64898/2026.06.30.735526v1.full\",\"lineno\":null}); \nURL https://www.b",
+   null
+  ],
+  [
+   "179",
+   "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.117.188101",
+   271,
+   "Internal Error ()\n【turn192360620view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.117.188101\",\"lineno\":null}); \nURL https://jo",
+   null
+  ],
+  [
+   "183",
+   "https://doi.org/10.1088/1478-3975%2Fab6356",
+   219,
+   "Internal Error ()\n【turn415030517view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://doi.org/10.1088/1478-3975%2Fab6356\",\"lineno\":null}); \nURL https://doi.org/10.1088/1478-3975%2F",
+   null
+  ],
+  [
+   "188",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3231771/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC3231771/)\n【turn731177653view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "194",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11261991/",
+   417,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC11261991/)\n【turn677440145view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"r",
+   null
+  ]
+ ],
+ "retry6.json": [
+  [
+   "16",
+   "https://www.nature.com/articles/s41467-019-13625-0",
+   235,
+   "Internal Error ()\n【turn120979394view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41467-019-13625-0\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "18",
+   "https://www.researchgate.net/publication/317938865_A_framework_for_quantification_and_physical_modeling_of_cell_mixing_applied_to_oscillator_synchronization_in_vertebrate_somitogenesis",
+   89736,
+   "(PDF) A framework for quantification and physical modeling of cell mixing applied to oscillator synchronization in vertebrate somitogenesis (https://www.researchgate.net/publicatio",
+   null
+  ],
+  [
+   "20",
+   "https://pubmed.ncbi.nlm.nih.gov/22255854/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/22255854/)\n【turn247249165view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "22",
+   "https://meetings-archive.aps.org/mar/2019/c66/6/",
+   231,
+   "Internal Error ()\n【turn308749214view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://meetings-archive.aps.org/mar/2019/c66/6/\",\"lineno\":null}); \nURL https://meetings-archive.aps.o",
+   null
+  ],
+  [
+   "23",
+   "https://www.nature.com/articles/ncomms9677",
+   219,
+   "Internal Error ()\n【turn156002278view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/ncomms9677\",\"lineno\":null}); \nURL https://www.nature.com/articles/ncom",
+   null
+  ],
+  [
+   "25",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13328375/",
+   417,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC13328375/)\n【turn364789692view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"r",
+   null
+  ]
+ ],
+ "retry60.json": [
+  [
+   "195",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3785831/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC3785831/)\n【turn521768119view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "198",
+   "https://www.nature.com/articles/s41467-017-00023-7",
+   235,
+   "Internal Error ()\n【turn460435844view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41467-017-00023-7\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "199",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13060839/",
+   417,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC13060839/)\n【turn280080707view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"r",
+   null
+  ],
+  [
+   "201",
+   "https://www.sciencedirect.com/science/article/abs/pii/S1534580723006949",
+   105697,
+   "A mechanical wave travels along a genetic guide to drive the formation of an epithelial furrow during Drosophila gastrulation - ScienceDirect (https://www.sciencedirect.com/science",
+   null
+  ],
+  [
+   "209",
+   "https://pubmed.ncbi.nlm.nih.gov/24138856/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/24138856/)\n【turn459657647view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "211",
+   "https://pubmed.ncbi.nlm.nih.gov/26279486/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/26279486/)\n【turn473353815view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ]
+ ],
+ "retry66.json": [
+  [
+   "213",
+   "https://pubmed.ncbi.nlm.nih.gov/35891777/",
+   21097,
+   "Computational modeling and analysis of the morphogenetic domain signaling networks regulating C. elegans embryogenesis - PubMed (https://pubmed.ncbi.nlm.nih.gov/35891777/)\n【turn405",
+   null
+  ],
+  [
+   "214",
+   "https://pubmed.ncbi.nlm.nih.gov/21761476/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/21761476/)\n【turn510869210view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "216",
+   "https://pubmed.ncbi.nlm.nih.gov/15196962/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/15196962/)\n【turn652121329view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "217",
+   "https://pubmed.ncbi.nlm.nih.gov/22580473/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/22580473/)\n【turn796332440view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "218",
+   "https://pubmed.ncbi.nlm.nih.gov/11002338/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/11002338/)\n【turn978978761view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "222",
+   "https://rt.http3.lol/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI0MDcuMDcwNTU",
+   287,
+   "Internal Error ()\n【turn935842732view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://rt.http3.lol/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI0MDcuMDcwNTU\",\"lineno\":null}); \nURL ht",
+   null
+  ]
+ ],
+ "retry72.json": [
+  [
+   "230",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826414/",
+   417,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC13826414/)\n【turn721852139view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"r",
+   null
+  ],
+  [
+   "233",
+   "https://elifesciences.org/articles/59187",
+   554,
+   "Client Challenge (https://elifesciences.org/articles/59187)\n【turn771008329view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://elifescienc",
+   null
+  ],
+  [
+   "238",
+   "https://link.springer.com/chapter/10.1007/978-3-031-91721-9_20",
+   123,
+   "tool call error: tool call failed for `codex_apps/search_service.web_run`\n\nCaused by:\n    Mcp error: -32603: Internal error",
+   null
+  ],
+  [
+   "244",
+   "https://www.biorxiv.org/content/10.64898/2026.05.17.725652v1",
+   255,
+   "Internal Error ()\n【turn540075811view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.64898/2026.05.17.725652v1\",\"lineno\":null}); \nURL https://www.biorxi",
+   null
+  ],
+  [
+   "246",
+   "https://www.biorxiv.org/content/10.1101/2025.06.26.661135v1.full",
+   263,
+   "Internal Error ()\n【turn288784002view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.1101/2025.06.26.661135v1.full\",\"lineno\":null}); \nURL https://www.bi",
+   null
+  ],
+  [
+   "248",
+   "https://www.biorxiv.org/content/10.1101/2025.06.26.661135v2.full",
+   263,
+   "Internal Error ()\n【turn639902283view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.1101/2025.06.26.661135v2.full\",\"lineno\":null}); \nURL https://www.bi",
+   null
+  ]
+ ],
+ "retry78.json": [
+  [
+   "252",
+   "https://www.biorxiv.org/content/10.64898/2026.07.31.741265v1.full",
+   265,
+   "Internal Error ()\n【turn518130890view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.64898/2026.07.31.741265v1.full\",\"lineno\":null}); \nURL https://www.b",
+   null
+  ],
+  [
+   "261",
+   "https://pubmed.ncbi.nlm.nih.gov/26497898/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/26497898/)\n【turn247504329view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "265",
+   "https://pubmed.ncbi.nlm.nih.gov/38196754/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/38196754/)\n【turn886188294view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "268",
+   "https://pubmed.ncbi.nlm.nih.gov/35303738/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/35303738/)\n【turn606221067view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "269",
+   "https://pubmed.ncbi.nlm.nih.gov/28988857/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/28988857/)\n【turn574328826view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "273",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7972452/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC7972452/)\n【turn692007473view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ]
+ ],
+ "retry84.json": [
+  [
+   "278",
+   "https://pubmed.ncbi.nlm.nih.gov/15254541/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/15254541/)\n【turn502717307view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "279",
+   "https://pubmed.ncbi.nlm.nih.gov/32838411/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/32838411/)\n【turn150297871view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "281",
+   "https://pubmed.ncbi.nlm.nih.gov/1794308/",
+   388,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/1794308/)\n【turn218745099view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pub",
+   null
+  ],
+  [
+   "282",
+   "https://pubmed.ncbi.nlm.nih.gov/42079164/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/42079164/)\n【turn276590736view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "283",
+   "https://pubmed.ncbi.nlm.nih.gov/1935689/",
+   388,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/1935689/)\n【turn411797787view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pub",
+   null
+  ],
+  [
+   "295",
+   "https://www.biorxiv.org/content/10.1101/2023.03.06.531398v1.full",
+   263,
+   "Internal Error ()\n【turn575465061view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.1101/2023.03.06.531398v1.full\",\"lineno\":null}); \nURL https://www.bi",
+   null
+  ]
+ ],
+ "retry90.json": [
+  [
+   "296",
+   "https://pubmed.ncbi.nlm.nih.gov/12449685/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/12449685/)\n【turn194788260view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "298",
+   "https://pubmed.ncbi.nlm.nih.gov/26200879/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/26200879/)\n【turn865415091view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "304",
+   "https://pubmed.ncbi.nlm.nih.gov/39162010/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/39162010/)\n【turn352935933view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "317",
+   "https://www.biorxiv.org/content/10.64898/2026.04.24.720339v1",
+   255,
+   "Internal Error ()\n【turn268863605view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.64898/2026.04.24.720339v1\",\"lineno\":null}); \nURL https://www.biorxi",
+   null
+  ],
+  [
+   "318",
+   "https://pubmed.ncbi.nlm.nih.gov/27923121/",
+   390,
+   "Checking your browser... (https://pubmed.ncbi.nlm.nih.gov/27923121/)\n【turn119995550view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pu",
+   null
+  ],
+  [
+   "320",
+   "https://www.biorxiv.org/content/10.1101/2025.01.31.635980v1.full",
+   263,
+   "Internal Error ()\n【turn705613343view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.biorxiv.org/content/10.1101/2025.01.31.635980v1.full\",\"lineno\":null}); \nURL https://www.bi",
+   null
+  ]
+ ],
+ "retry96.json": [
+  [
+   "326",
+   "https://www.nature.com/articles/s41592-025-02983-x",
+   235,
+   "Internal Error ()\n【turn894150062view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41592-025-02983-x\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "330",
+   "https://www.nature.com/articles/s41592-025-02989-5",
+   235,
+   "Internal Error ()\n【turn373600388view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.nature.com/articles/s41592-025-02989-5\",\"lineno\":null}); \nURL https://www.nature.com/artic",
+   null
+  ],
+  [
+   "338",
+   "https://elifesciences.org/articles/54930",
+   554,
+   "Client Challenge (https://elifesciences.org/articles/54930)\n【turn875070311view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://elifescienc",
+   null
+  ],
+  [
+   "340",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8794267/",
+   415,
+   "Checking your browser - reCAPTCHA (https://pmc.ncbi.nlm.nih.gov/articles/PMC8794267/)\n【turn398814730view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"re",
+   null
+  ],
+  [
+   "343",
+   "https://www.aimodels.fyi/papers/arxiv/simulated-fluids-living-tissue-zero-shot-foundation",
+   313,
+   "Internal Error ()\n【turn656636819view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.aimodels.fyi/papers/arxiv/simulated-fluids-living-tissue-zero-shot-foundation\",\"lineno\":nu",
+   null
+  ],
+  [
+   "344",
+   "https://arxiv.t3mt.com/html/2610.16236v1",
+   215,
+   "Internal Error ()\n【turn698861648view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://arxiv.t3mt.com/html/2610.16236v1\",\"lineno\":null}); \nURL https://arxiv.t3mt.com/html/2610.16236",
+   null
+  ]
+ ]
+}

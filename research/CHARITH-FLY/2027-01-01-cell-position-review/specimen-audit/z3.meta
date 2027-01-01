@@ -1,0 +1,128 @@
+{
+    "multiscales": [
+        {
+            "axes": [
+                {
+                    "name": "T",
+                    "type": "time",
+                    "unit": "second"
+                },
+                {
+                    "name": "C",
+                    "type": "channel"
+                },
+                {
+                    "name": "Z",
+                    "type": "space",
+                    "unit": "micrometer"
+                },
+                {
+                    "name": "Y",
+                    "type": "space",
+                    "unit": "micrometer"
+                },
+                {
+                    "name": "X",
+                    "type": "space",
+                    "unit": "micrometer"
+                }
+            ],
+            "coordinateTransformations": [
+                {
+                    "type": "identity"
+                }
+            ],
+            "datasets": [
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                1.0,
+                                1.0,
+                                1.24,
+                                0.439,
+                                0.439
+                            ],
+                            "type": "scale"
+                        }
+                    ],
+                    "path": "0"
+                },
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                1.0,
+                                1.0,
+                                0.62,
+                                0.2195,
+                                0.2195
+                            ],
+                            "type": "scale"
+                        }
+                    ],
+                    "path": "1"
+                },
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                1.0,
+                                1.0,
+                                0.31,
+                                0.10975,
+                                0.10975
+                            ],
+                            "type": "scale"
+                        }
+                    ],
+                    "path": "2"
+                },
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                1.0,
+                                1.0,
+                                0.155,
+                                0.054875,
+                                0.054875
+                            ],
+                            "type": "scale"
+                        }
+                    ],
+                    "path": "3"
+                }
+            ],
+            "name": "0",
+            "version": "0.4"
+        }
+    ],
+    "omero": {
+        "channels": [
+            {
+                "active": true,
+                "coefficient": 1.0,
+                "color": "FFFFFF",
+                "family": "linear",
+                "inverted": false,
+                "label": "0",
+                "window": {
+                    "end": 1500.0,
+                    "max": 65535.0,
+                    "min": 0.0,
+                    "start": 0.0
+                }
+            }
+        ],
+        "id": 0,
+        "name": "2024_02_21_daxi/stabilized.zarr",
+        "rdefs": {
+            "defaultT": 0,
+            "defaultZ": 0,
+            "model": "color",
+            "projection": "normal"
+        },
+        "version": "0.4"
+    }
+}

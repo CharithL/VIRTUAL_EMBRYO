@@ -1,6 +1,6 @@
 # CHARITH research journey
 
-**GPT · 26–30 December 2026**  |  [All files](README.md) · [Findings](FINDINGS.md) · [48-model register](models/CHARITH-Virtual-Cell-Models-R2.csv)
+**GPT · 26 December 2026–1 January 2027**  |  [All files](README.md) · [Findings](FINDINGS.md) · [48-model register](models/CHARITH-Virtual-Cell-Models-R2.csv)
 
 We began with a question about learning. How much organization must a nervous system develop before experience can teach it anything? That led us back to the first connections between neurons and muscles, then to a practical question. **Can the output of one developmental model predict what happens next in another?**
 
@@ -121,7 +121,19 @@ The PubMed and bioRxiv searches ran in parallel. [Checkpoint files and recovery 
 48. [Audit Spateo and Flysta3D](../atlas-audit-2026-12-30/). The two releases reuse specimens. The early Spateo v2 alignment stores later coordinates. Start with within-embryo inputs and split by specimen across databases.
 49. [Revisit HOSTA and HESTA](../atlas-audit-2026-12-30/#human-neural-tissue). The two early HESTA embryos share a stage range. The spinal marker check cannot establish an individual developmental transition.
 
+## 31 December–1 January · Can we predict the future position of a named cell?
+
+50. [Spatial-development checkpoint](../CHARITH-FLY/2026-12-31-spatial-development-checkpoint.md). Reviewed CellTRIP, CytoBridge, MorphoSim, stVCR and additional models. Separate stage interpolation, tissue flow, junction prediction and individual-cell trajectories.
+51. [Consolidate the position literature](../CHARITH-FLY/2027-01-01-cell-position-review/position-audit/). The 58-query audit recorded 423 URLs and 28 study/comparison entries. Retried all 123 incomplete retrievals; 115 remain unresolved. Eight concepts have no confirmed saturation.
+52. [Neuroblast selection and morphology](../CHARITH-FLY/2027-01-01-cell-position-review/reports/05-fly-simulation-feasibility.md). Green, Richa, Urbach and the neuroblast transcriptomic atlas supply complementary inputs; co-measurement and individual linkage are unresolved.
+53. [Recover Amat's actual curated tracks](../CHARITH-FLY/2027-01-01-cell-position-review/amat/). Supplementary Data 1 was downloaded and inspected: 75,744 observations, 450 frames, 300 branching nodes and 200 valid type entries. The published count of 116,820 points differs. At frames 100–130, 204 paths support early–later displacement measurement within the reconstruction. Independent neuroblast specimens remain missing.
+54. [Identify independent cell-movement benchmarks](../CHARITH-FLY/2027-01-01-cell-position-review/CHARITH-Cell-Prediction-Review.html). Stern's fly surface-cell dataset and MultiCell are priorities; verify specimen identity and geometry. Zebrahub extracts have 19,562 retained endpoints from 53,639 starts across four recordings at a 30-frame offset. Units and tracking survival require separate checks.
+55. [Archive the developmental bridge](../CHARITH-FLY/2027-01-01-cell-position-review/developmental-bridge/). 72 paper rows including the reference, 10 code leads, 87 queries and 733 indexed hits. Genetic selection, physical movement, axon organization, synapse formation and activity are different endpoints. No validated integrated neural development model.
+56. [Update the decision and handoff](../CHARITH-FLY/2027-01-01-cell-position-review/). Preserve the earlier exploratory age-only baseline. Establish within-recording descriptive movement targets, then verify independent fly embryo datasets and preregister individual forecasts against persistence, velocity and local flow. Do not use later labels or final geometry. No model fitting or simulations in this research update.
+
 ## Where to resume
+
+**Fly developmental forecasting:** [Latest cell-position review and evidence handoff](../CHARITH-FLY/2027-01-01-cell-position-review/). Verify Stern/MultiCell specimen keys, request independent Amat-style neural lineages, and complete the unresolved search and data-access checks.
 
 [GPT verdict](validation/learning/CHARITH-Learning-Readiness.md) · [Search checkpoints](validation/learning/README.md)
 

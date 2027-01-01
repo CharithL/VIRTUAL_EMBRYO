@@ -1,0 +1,734 @@
+Hit ID,Indexed heading or fragment • unfiltered,Link
+0.0,Using expression profiles of Caenorhabditis elegans neurons to identify genes that mediate synaptic connectivity.,https://pubmed.ncbi.nlm.nih.gov/18711638/
+0.1,Neuronal contact predicts connectivity in the C. elegans brain.,https://pubmed.ncbi.nlm.nih.gov/37236179/
+0.2,Computational inference of the molecular logic for synaptic connectivity in C. elegans.,https://pubmed.ncbi.nlm.nih.gov/16873513/
+0.3,Synaptic polarity and sign-balance prediction using gene expression data in the Caenorhabditis elegans chemical synapse neuronal connec,https://pubmed.ncbi.nlm.nih.gov/33347479/
+0.4,On predicting regulatory genes by analysis of functional networks in C. elegans.,https://pubmed.ncbi.nlm.nih.gov/26535058/
+0.5,Uncovering the genetic blueprint of the C. elegans nervous system.,https://pubmed.ncbi.nlm.nih.gov/33318182/
+0.6,High-resolution prediction of mouse brain connectivity using gene expression patterns.,https://pubmed.ncbi.nlm.nih.gov/25109429/
+0.7,Deciphering the genetic code of neuronal type connectivity through bilinear modeling.,https://pubmed.ncbi.nlm.nih.gov/38857169/
+0.8,Molecular topography of an entire nervous system.,https://pubmed.ncbi.nlm.nih.gov/34237253/
+0.9,A neural network model of chemotaxis predicts functions of synaptic connections in the nematode Caenorhabditis elegans.,https://pubmed.ncbi.nlm.nih.gov/15306736/
+1.0,Temporal Cohorts of Lineage-Related Neurons Perform Analogous Functions in Distinct Sensorimotor Circuits.,https://pubmed.ncbi.nlm.nih.gov/28502656/
+1.1,Temporal control of neuronal diversity: common regulatory principles in insects and vertebrates?,https://pubmed.ncbi.nlm.nih.gov/18849528/
+1.2,From temporal patterning to neuronal connectivity in Drosophila type I neuroblast lineages.,https://pubmed.ncbi.nlm.nih.gov/35659165/
+1.3,Lineage and birth date specify motor neuron targeting and dendritic architecture in adult Drosophila.,https://pubmed.ncbi.nlm.nih.gov/19474317/
+1.4,Temporal coordinates: the genes that fix cell fate with birth order.,https://pubmed.ncbi.nlm.nih.gov/11702940/
+1.5,The Hunchback temporal transcription factor determines motor neuron axon and dendrite targeting in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/30890568/
+1.6,Sequential addition of neuronal stem cell temporal cohorts generates a feed-forward circuit in the Drosophila larval nerve cord.,https://pubmed.ncbi.nlm.nih.gov/35723253/
+1.7,Birth order dependent growth cone segregation determines synaptic layer identity in the Drosophila visual system.,https://pubmed.ncbi.nlm.nih.gov/26987017/
+1.8,A complete developmental sequence of a Drosophila neuronal lineage as revealed by twin-spot MARCM.,https://pubmed.ncbi.nlm.nih.gov/20808769/
+1.9,Development of connectivity in a motoneuronal network in Drosophila larvae.,https://pubmed.ncbi.nlm.nih.gov/25702582/
+2.0,Rewiring an olfactory circuit by altering cell-surface combinatorial code.,https://pubmed.ncbi.nlm.nih.gov/41261128/
+2.1,Wiring specificity: axon-dendrite matching refines the olfactory map.,https://pubmed.ncbi.nlm.nih.gov/16713948/
+2.2,Wiring specificity in the olfactory system.,https://pubmed.ncbi.nlm.nih.gov/16439169/
+2.3,Teneurins instruct synaptic partner matching in an olfactory map.,https://pubmed.ncbi.nlm.nih.gov/22425994/
+2.4,Toll receptors instruct axon and dendrite targeting and participate in synaptic partner matching in a Drosophila olfactory circuit.,https://pubmed.ncbi.nlm.nih.gov/25741726/
+2.5,Molecular and cellular mechanisms of teneurin signaling in synaptic partner matching.,https://pubmed.ncbi.nlm.nih.gov/38996528/
+2.6,Differential adhesion determines the organization of synaptic fascicles in the Drosophila visual system.,https://pubmed.ncbi.nlm.nih.gov/24881879/
+2.7,From lineage to wiring specificity. POU domain transcription factors control precise connections of Drosophila olfactory projection neu,https://pubmed.ncbi.nlm.nih.gov/12553905/
+2.8,Molecular identification and characterization of two new Lepidoptera chemoreceptors belonging to the Drosophila melanogaster OR83b fami,https://pubmed.ncbi.nlm.nih.gov/18828844/
+2.9,Diverse functions of N-cadherin in dendritic and axonal terminal arborization of olfactory projection neurons.,https://pubmed.ncbi.nlm.nih.gov/15066265/
+3.0,Organization of motor pools depends on the combined function of N-cadherin and type II cadherins.,https://pubmed.ncbi.nlm.nih.gov/31235635/
+3.1,"Hox repertoires for motor neuron diversity and connectivity gated by a single accessory factor, FoxP1.",https://pubmed.ncbi.nlm.nih.gov/18662545/
+3.2,Transcriptional regulation of mouse hypoglossal motor neuron somatotopic map formation.,https://pubmed.ncbi.nlm.nih.gov/26687503/
+3.3,The role of cerebellar FOXP1 in the development of motor and communicative behaviors in mice.,https://pubmed.ncbi.nlm.nih.gov/39407418/
+3.4,Cortex-restricted deletion of Foxp1 impairs barrel formation and induces aberrant tactile responses in a mouse model of autism.,https://pubmed.ncbi.nlm.nih.gov/37691105/
+3.5,Foxp1-mediated programming of limb-innervating motor neurons from mouse and human embryonic stem cells.,https://pubmed.ncbi.nlm.nih.gov/25868900/
+3.6,Celsr3 Inactivation in the Brainstem Impairs Rubrospinal Tract Development and Mouse Behaviors in Motor Coordination and Mechanic-Induc,https://pubmed.ncbi.nlm.nih.gov/35678978/
+3.7,Classic cadherin expressions balance postnatal neuronal positioning and dendrite dynamics to elaborate the specific cytoarchitecture of,https://pubmed.ncbi.nlm.nih.gov/26450401/
+3.8,Compensation between FOXP transcription factors maintains proper striatal function.,https://pubmed.ncbi.nlm.nih.gov/38761373/
+3.9,Coordinated cadherin functions sculpt respiratory motor circuit connectivity.,https://pubmed.ncbi.nlm.nih.gov/36583530/
+4.1,expression patterns of the individual neurons (,https://www.biorxiv.org/content/10.1101/2020.05.04.076315v1.full.pdf
+4.2,2. A gene-gene interaction matrix \(B \in \mathbb{R}^{g \times g}\) that captures how gene expression patterns linearly predict connect,https://www.biorxiv.org/content/10.1101/2025.03.04.640006v1.full.pdf
+4.3,Currier et al_v12,https://www.biorxiv.org/content/10.1101/2025.03.06.641774v1.full.pdf
+4.4,Predicting modular functions and neural coding of behavior from a synaptic wiring diagram | bioRxiv,https://www.biorxiv.org/content/10.1101/2020.10.28.359620v3
+4.5,Connectome-constrained modeling identifies neurons and synapses that sustain spontaneous activity in Drosophila,https://www.biorxiv.org/content/10.64898/2026.08.21.745055v1.full.pdf
+4.6,Connectome-constrained modeling identifies neurons and synapses that sustain spontaneous activity in Drosophila,https://www.biorxiv.org/content/10.64898/2026.08.21.745055v1.full.pdf
+4.7,# 1 Introduction,https://www.biorxiv.org/content/10.1101/2021.05.15.444029v1.full.pdf
+4.8,Distributed control circuits across a brain-and-cord connectome,https://www.biorxiv.org/content/10.1101/2025.07.31.667571v2
+4.9,Infrequent strong connections constrain connectomic predictions of neuronal function,https://www.biorxiv.org/content/10.1101/2025.03.06.641774v1
+4.10,Cellular source and circuit context organize functional specificity in the Drosophila NPF system,https://www.biorxiv.org/content/10.64898/2026.09.08.750118v1.full
+5.0,Phase transition in the economically modeled growth of a cellular nervous system,https://arxiv.org/abs/1304.7364
+5.1,# Phase transition in the economically modeled growth of a cellular nervous system,https://arxiv.org/pdf/1304.7364
+5.2,The growing topology of the C. elegans connectome,https://arxiv.org/abs/2101.00065
+5.3,**Figure 2. Modeling n,https://arxiv.org/pdf/1304.7364
+5.4,DevoTG: Temporal Graph Neural Networks for Modeling C. elegans Developmental Connectomics,https://arxiv.org/abs/2606.21940
+5.5,Generative models of the human connectome,https://arxiv.org/abs/1506.06795
+5.6,we predicted that economical principles applied dynamically over the course of developmental time (100s of mins after fertilization) co,https://arxiv.org/pdf/1304.7364
+5.7,## Figure 1. Development of the *C. eleg,https://arxiv.org/pdf/1304.7364
+5.8,Soft-wired long-term memory in a natural recurrent neuronal network,https://arxiv.org/pdf/2004.00498
+5.9,### 3.1.1 Neural network of *Caenorhabditis elegans*,https://arxiv.org/pdf/1603.03519
+6.0,Synaptic polarity and sign-balance prediction using gene expression data in the Caenorhabditis elegans chemical synapse neuronal connec,https://arxiv.org/abs/2101.05177
+6.1,Thermodynamic connectivity reveals functional specialization and multiplex organization of extrasynaptic signaling,https://arxiv.org/abs/2604.02057
+6.2,Separating wiring-specific from statistical control of dynamics in a complete connectome,https://arxiv.org/abs/2606.17745
+6.3,Structure alone supports efficient visual computation in the Drosophila visual system,https://arxiv.org/abs/2610.10023
+6.4,#,https://arxiv.org/pdf/cond-mat/0305515
+6.5,# Subgraphs and network motifs in geometric networks,https://arxiv.org/pdf/cond-mat/0409163
+6.6,An AI system to help scientists write expert-level empirical software,https://arxiv.org/pdf/2509.06503
+6.7,EPJ manuscript No.,https://arxiv.org/pdf/2205.15421
+6.8,# B. Reconstruction of gene regulatory networks,https://arxiv.org/pdf/1702.01522
+6.9,Microsoft Word - jablonski_manusc_n7.doc,https://arxiv.org/pdf/q-bio/0607022
+7.0,GitHub - NSBLab/CElegansConnectomeGeneExpression: Gene expression analysis of C. Elegans connectome · GitHub,https://github.com/NSBLab/CElegansConnectomeGeneExpression
+7.1,worm/README.md at master · b-on-g/worm · GitHub,https://github.com/b-on-g/worm/blob/master/README.md
+7.2,worm-whisperer/README.md at main · kairess/worm-whisperer · GitHub,https://github.com/kairess/worm-whisperer/blob/main/README.md
+7.3,GitHub - adrameshiu/c-elegans-wiring: Study the connectome structure in C. Elegans by finding paths between a set of neuron classes pre,https://github.com/adrameshiu/c-elegans-wiring
+7.4,GitHub - openworm/VarshneyEtAl2011: C. elegans connectome analysis · GitHub,https://github.com/openworm/VarshneyEtAl2011
+7.5,GitHub - bank-fenyves/CeConn-SignPrediction · GitHub,https://github.com/bank-fenyves/CeConn-SignPrediction
+7.6,"GitHub - lllove514/connectome-lab: The full 302-neuron C. elegans nervous system in the browser. A live spiking sim you can poke, plus ",https://github.com/lllove514/connectome-lab
+7.7,worm-whisperer/docs/PAPER_DRAFT.md at main · kairess/worm-whisperer · GitHub,https://github.com/kairess/worm-whisperer/blob/main/docs/PAPER_DRAFT.md
+7.8,c-elegans-thermatoaxis-circuit/README.md at main · SusmitAcharya/c-elegans-thermatoaxis-circuit · GitHub,https://github.com/SusmitAcharya/c-elegans-thermatoaxis-circuit/blob/main/README.md
+7.9,C-elegans-Multiplex-Connectome/README.md at main · CoMuNeLab/C-elegans-Multiplex-Connectome · GitHub,https://github.com/CoMuNeLab/C-elegans-Multiplex-Connectome/blob/main/README.md
+8.0,Positional Strategies for Connection Specificity and Synaptic Organization in Spinal Sensory-Motor Circuits.,https://pubmed.ncbi.nlm.nih.gov/31076274/
+8.1,Patterns of spinal sensory-motor connectivity prescribed by a dorsoventral positional template.,https://pubmed.ncbi.nlm.nih.gov/22036571/
+8.2,The Positional Logic of Sensory-Motor Reflex Circuit Assembly.,https://pubmed.ncbi.nlm.nih.gov/32387250/
+8.3,A Cohesive Framework for Motor Stereotypy in Typical and Atypical Development: The Role of Sensorimotor Integration.,https://pubmed.ncbi.nlm.nih.gov/28890690/
+8.4,Flexible strategies for sensory integration during motor planning.,https://pubmed.ncbi.nlm.nih.gov/15793578/
+8.5,Enactive explorations of children's sensory-motor play and therapeutic handling in physical therapy.,https://pubmed.ncbi.nlm.nih.gov/36304785/
+8.6,Stereotypic Movement Disorders.,https://pubmed.ncbi.nlm.nih.gov/29735112/
+8.7,"Sensory modulation of movement, posture and locomotion.",https://pubmed.ncbi.nlm.nih.gov/26563719/
+8.8,Sensory tricks modulate corticocortical and corticomuscular connectivity in cervical dystonia.,https://pubmed.ncbi.nlm.nih.gov/34749232/
+8.9,Stereotypical movements.,https://pubmed.ncbi.nlm.nih.gov/20949251/
+9.0,"How prolonged expression of Hunchback, a temporal transcription factor, re-wires locomotor circuits.",https://pubmed.ncbi.nlm.nih.gov/31502540/
+9.1,Temporal transcription factors determine circuit membership by permanently altering motor neuron-to-muscle synaptic partnerships.,https://pubmed.ncbi.nlm.nih.gov/32391795/
+9.2,"Hunchback functions in the postmitotic larval MDN to restrict axon outgrowth, synapse formation, and backward locomotion.",https://pubmed.ncbi.nlm.nih.gov/41266089/
+9.3,The Hunchback temporal transcription factor determines motor neuron axon and dendrite targeting in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/30890568/
+9.4,Hunchback activates Bicoid in Pair1 neurons to regulate synapse number and locomotor circuit function.,https://pubmed.ncbi.nlm.nih.gov/35512697/
+9.5,hkb is required for DIP-α expression and target recognition in the Drosophila neuromuscular circuit.,https://pubmed.ncbi.nlm.nih.gov/38678127/
+9.6,A temporal mechanism that produces neuronal diversity in the Drosophila visual center.,https://pubmed.ncbi.nlm.nih.gov/23665475/
+9.7,Specification of neuronal subtypes by different levels of Hunchback.,https://pubmed.ncbi.nlm.nih.gov/25344076/
+9.8,"The Hunchback temporal transcription factor determines interneuron molecular identity, morphology, and presynapse targeting in the Dros",https://pubmed.ncbi.nlm.nih.gov/39416181/
+9.9,Temporal patterning of neural progenitors in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/23962839/
+10.0,A developmental framework linking neurogenesis and circuit formation in the Drosophila CNS.,https://pubmed.ncbi.nlm.nih.gov/33973523/
+10.1,"Comparative Connectomics Reveals How Partner Identity, Location, and Activity Specify Synaptic Connectivity in Drosophila.",https://pubmed.ncbi.nlm.nih.gov/33120017/
+10.2,Connectome studies on Drosophila: a short perspective on a tiny brain.,https://pubmed.ncbi.nlm.nih.gov/27328842/
+10.3,A comprehensive mechanosensory connectome reveals a somatotopically organized neural circuit architecture controlling stimulus-aimed gr,https://pubmed.ncbi.nlm.nih.gov/42253234/?dopt=Abstract
+10.4,Building a functional connectome of the Drosophila central complex.,https://pubmed.ncbi.nlm.nih.gov/30124430/
+10.5,A connectome and transcriptome identity shift through a single transcription factor isoform.,https://pubmed.ncbi.nlm.nih.gov/43038989/
+10.6,Neuronal temporal identity in post-embryonic Drosophila brain.,https://pubmed.ncbi.nlm.nih.gov/17825435/
+10.7,A connectome of a learning and memory center in the adult Drosophila brain.,https://pubmed.ncbi.nlm.nih.gov/28718765/
+10.8,The connectome predicts resting-state functional connectivity across the Drosophila brain.,https://pubmed.ncbi.nlm.nih.gov/33770490/
+10.9,Temporal and Notch identity determine neuropil targeting depth and synapse location in the fly visual system.,https://pubmed.ncbi.nlm.nih.gov/39829863/
+11.0,A Genetic Model of the Connectome.,https://pubmed.ncbi.nlm.nih.gov/31806491/
+11.1,Building the connectome of a small brain with a simple stochastic developmental generative model.,https://pubmed.ncbi.nlm.nih.gov/41252150/
+11.2,Convergent developmental principles between Caenorhabditis elegans and human connectomes.,https://pubmed.ncbi.nlm.nih.gov/34657793/
+11.3,The C. elegans connectome at 40: Where now?,https://pubmed.ncbi.nlm.nih.gov/43197831/
+11.4,Neuronal contact predicts connectivity in the C. elegans brain.,https://pubmed.ncbi.nlm.nih.gov/37236179/
+11.5,Post-embryonic remodeling of the C. elegans motor circuit.,https://pubmed.ncbi.nlm.nih.gov/36283410/
+11.6,Developmental time windows for axon growth influence neuronal network topology.,https://pubmed.ncbi.nlm.nih.gov/25633181/
+11.7,Uncovering the genetic blueprint of the C. elegans nervous system.,https://pubmed.ncbi.nlm.nih.gov/33318182/
+11.8,Connectomes across development reveal principles of brain maturation.,https://pubmed.ncbi.nlm.nih.gov/34349261/
+11.9,Statistical analysis of unidirectional and reciprocal chemical connections in the C. elegans connectome.,https://pubmed.ncbi.nlm.nih.gov/33022789/
+12.0,"Mechanisms of retinotopic map development: Ephs, ephrins, and spontaneous correlated retinal activity.",https://pubmed.ncbi.nlm.nih.gov/15581697/
+12.1,Analysis of mouse EphA knockins and knockouts suggests that retinal axons programme target cells to form ordered retinotopic maps.,https://pubmed.ncbi.nlm.nih.gov/16774998/
+12.2,A stochastic model for retinocollicular map development.,https://pubmed.ncbi.nlm.nih.gov/15339341/
+12.3,Genetic dissection of EphA receptor signaling dynamics during retinotopic mapping.,https://pubmed.ncbi.nlm.nih.gov/21753007/
+12.4,"Modeling development in retinal afferents: retinotopy, segregation, and ephrinA/EphA mutants.",https://pubmed.ncbi.nlm.nih.gov/25122119/
+12.5,It's all in the assay: a new model for retinotectal topographic mapping.,https://pubmed.ncbi.nlm.nih.gov/15182709/
+12.6,Retinotectal mapping: new insights from molecular genetics.,https://pubmed.ncbi.nlm.nih.gov/16212507/
+12.7,"Computational modeling of retinotopic map development to define contributions of EphA-ephrinA gradients, axon-axon interactions, and pa",https://pubmed.ncbi.nlm.nih.gov/15007830/
+12.8,A molecular mechanism for the topographic alignment of convergent neural maps.,https://pubmed.ncbi.nlm.nih.gov/28322188/
+12.9,Retinotopic map refinement requires spontaneous retinal waves during a brief critical period of development.,https://pubmed.ncbi.nlm.nih.gov/14687549/
+13.0,Normal patterns of spontaneous activity are required for correct motor axon guidance and the expression of specific guidance molecules.,https://pubmed.ncbi.nlm.nih.gov/15339650/
+13.1,Activity-dependent competition regulates motor neuron axon pathfinding via PlexinA3.,https://pubmed.ncbi.nlm.nih.gov/23302694/
+13.2,Spontaneous rhythmic activity in early chick spinal cord influences distinct motor axon pathfinding decisions.,https://pubmed.ncbi.nlm.nih.gov/17920131/
+13.3,Neuronal activity biases axon selection for myelination in vivo.,https://pubmed.ncbi.nlm.nih.gov/25849987/
+13.4,Neuromuscular synapses can form in vivo by incorporation of initially aneural postsynaptic specializations.,https://pubmed.ncbi.nlm.nih.gov/16162647/
+13.5,The zebrafish unplugged gene controls motor axon pathway selection.,https://pubmed.ncbi.nlm.nih.gov/10769234/
+13.6,Motoneuron activity patterns related to the earliest behavior of the zebrafish embryo.,https://pubmed.ncbi.nlm.nih.gov/10818131/
+13.7,The zebrafish amyloid precursor protein-b is required for motor neuron guidance and synapse formation.,https://pubmed.ncbi.nlm.nih.gov/23850871/
+13.8,Analysis of the activity-deprived zebrafish mutant macho reveals an essential requirement of neuronal activity for the development of a,https://pubmed.ncbi.nlm.nih.gov/11331383/
+13.9,Specification of synaptic connections between sensory and motor neurons in the developing spinal cord.,https://pubmed.ncbi.nlm.nih.gov/2181066/
+14.0,A theoretical model of axon guidance by the Robo code.,https://pubmed.ncbi.nlm.nih.gov/12625331/
+14.1,"Real time large scale in vivo observations reveal intrinsic synchrony, plasticity and growth cone dynamics of midline crossing axons at",https://pubmed.ncbi.nlm.nih.gov/31912693/
+14.2,Calsyntenin 1-mediated trafficking of axon guidance receptors regulates the switch in axonal responsiveness at a choice point.,https://pubmed.ncbi.nlm.nih.gov/26839361/
+14.3,A Spatiotemporal Sequence of Sensitization to Slits and Semaphorins Orchestrates Commissural Axon Navigation.,https://pubmed.ncbi.nlm.nih.gov/31597096/
+14.4,Midline crossing is not required for subsequent pathfinding decisions in commissural neurons.,https://pubmed.ncbi.nlm.nih.gov/22672767/
+14.5,The spinal cord shows the way - How axons navigate intermediate targets.,https://pubmed.ncbi.nlm.nih.gov/27965053/
+14.6,"Planar cell polarity genes Frizzled3a, Vangl2, and Scribble are required for spinal commissural axon guidance.",https://pubmed.ncbi.nlm.nih.gov/27955617/
+14.7,Long-Range Guidance of Spinal Commissural Axons by Netrin1 and Sonic Hedgehog from Midline Floor Plate Cells.,https://pubmed.ncbi.nlm.nih.gov/30661738/
+14.8,Anterior-posterior guidance of commissural axons by Wnt-frizzled signaling.,https://pubmed.ncbi.nlm.nih.gov/14671310/
+14.9,Expression of major guidance receptors is differentially regulated in spinal commissural neurons transfated by mammalian Barh genes.,https://pubmed.ncbi.nlm.nih.gov/20599893/
+15.0,In vivo imaging of synapse formation on a growing dendritic arbor.,https://pubmed.ncbi.nlm.nih.gov/14758365/
+15.1,Evidence from in vivo imaging that synaptogenesis guides the growth and branching of axonal arbors by two distinct mechanisms.,https://pubmed.ncbi.nlm.nih.gov/16571769/
+15.2,GAP43 phosphorylation is critical for growth and branching of retinotectal arbors in zebrafish.,https://pubmed.ncbi.nlm.nih.gov/20669323/
+15.3,Visualizing synapse formation in arborizing optic axons in vivo: dynamics and modulation by BDNF.,https://pubmed.ncbi.nlm.nih.gov/11593233/
+15.4,"Synaptic activity and activity-dependent competition regulates axon arbor maturation, growth arrest, and territory in the retinotectal ",https://pubmed.ncbi.nlm.nih.gov/20702722/
+15.5,"A quantitative analysis of branching, growth cone turning, and directed growth in zebrafish retinotectal axon guidance.",https://pubmed.ncbi.nlm.nih.gov/23124714/
+15.6,Imaging axon pathfinding in zebrafish in vivo.,https://pubmed.ncbi.nlm.nih.gov/22949713/
+15.7,Monitoring tectal neuronal activities and motor behavior in zebrafish larvae.,https://pubmed.ncbi.nlm.nih.gov/24003199/
+15.8,Filopodial dynamics and growth cone stabilization in Drosophila visual circuit development.,https://pubmed.ncbi.nlm.nih.gov/26512889/
+15.9,Circadian regulation of developmental synaptogenesis via the hypocretinergic system,https://pubmed.ncbi.nlm.nih.gov/37268623/?dopt=Abstract
+16.0,Brain wiring determinants uncovered by integrating connectomes and transcriptomes.,https://pubmed.ncbi.nlm.nih.gov/37647901/
+16.1,Biased cell adhesion organizes the Drosophila visual motion integration circuit.,https://pubmed.ncbi.nlm.nih.gov/39549704/
+16.2,Sidekicks: synaptic adhesion molecules that promote lamina-specific connectivity in the retina.,https://pubmed.ncbi.nlm.nih.gov/12230981/
+16.3,FlyPhoneDB: an integrated web-based resource for cell-cell communication prediction in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/35100387/
+16.4,Affinity requirements for control of synaptic targeting and neuronal cell survival by heterophilic IgSF cell adhesion molecules.,https://pubmed.ncbi.nlm.nih.gov/35385751/
+16.5,Dendritic patterning by Dscam and synaptic partner matching in the Drosophila antennal lobe.,https://pubmed.ncbi.nlm.nih.gov/16474389/
+16.6,Selective adhesion preserves eye patterning as axonal retinotopy in the Drosophila brain.,https://pubmed.ncbi.nlm.nih.gov/41638209/
+16.7,Control of Synaptic Specificity by Establishing a Relative Preference for Synaptic Partners.,https://pubmed.ncbi.nlm.nih.gov/31300277/
+16.8,Synaptic Cell Adhesion: A Functional Perspective.,https://pubmed.ncbi.nlm.nih.gov/41569484/
+16.9,Biased cell adhesion organizes a circuit for visual motion integration.,https://pubmed.ncbi.nlm.nih.gov/38168373/
+17.0,Genetic circuit characterization by inferring RNA ... (ID 640006) - BioProject - NCBI,https://www.ncbi.nlm.nih.gov/bioproject/640006
+17.1,"2'-Acetyl[1,1'-biphenyl]-2-carboxylic acid",https://pubchem.ncbi.nlm.nih.gov/compound/640006
+17.2,"Prime factors of 640006 are 2, 97, 3299 | Math Tools",https://math.tools/numbers/prime-factors/640006
+17.3,Mechanism of senescence of immune response: introductory remarks.,https://pubmed.ncbi.nlm.nih.gov/640006/
+17.4,"High divergence of human astrovirus genotypes circulating in pediatric patients hospitalized with acute gastroenteritis in Chiang Mai, ",https://pmc.ncbi.nlm.nih.gov/articles/PMC8636499/pdf/
+17.5,Datasheet Archive: 640006 datasheets,https://www.datasheetarchive.com/?q=640006
+17.6,Association of Agenesis of the Dorsal Pancreas With HNF1B Heterozygote Mutation: A Case Report,https://pmc.ncbi.nlm.nih.gov/articles/PMC8554068/pdf/
+17.7,Association of Agenesis of the Dorsal Pancreas With HNF1B Heterozygote Mutation: A Case Report,https://www.frontiersin.org/articles/10.3389/fendo.2021.640006/pdf
+17.8,NM_001365999.1(SZT2):c.7799C>T (p.Pro2600Leu),https://www.ncbi.nlm.nih.gov/clinvar/variation/640006/
+17.9,#640006 hex color,https://www.colorhexa.com/640006
+18.0,Rewiring manuscript-co-submission,https://www.biorxiv.org/content/10.1101/2025.03.01.640986v1.full.pdf
+18.1,Cellular source and circuit context organize functional specificity in the Drosophila NPF system,https://www.biorxiv.org/content/10.64898/2026.09.08.750118v1.full
+18.2,Neuronal wiring diagram of an adult brain,https://www.biorxiv.org/content/10.1101/2023.06.27.546656v1
+18.3,Neuronal wiring diagram of an adult brain,https://www.biorxiv.org/content/10.1101/2023.06.27.546656v2
+18.4,Connectome-scale self-supervised representation learning reveals neuronal organization beyond canonical labels,https://www.biorxiv.org/content/10.64898/2026.06.30.735468v1
+18.5,Circuit Analysis of the Drosophila Brain using Connectivity-based Neuronal Classification Reveals Organization of Key Communication Pat,https://www.biorxiv.org/content/10.1101/2022.03.11.484039v2
+18.6,51921254,https://www.biorxiv.org/content/10.1101/2023.04.03.534791v1.full.pdf
+18.7,# Repulsive interactions instruct synaptic partner matching in an olfactory circuit,https://www.biorxiv.org/content/10.1101/2025.03.01.640985v1.full.pdf
+18.8,Path knockout: an analysis tool for connectome-driven circuit discovery,https://www.biorxiv.org/content/10.64898/2026.10.31.763128v1
+18.9,biorxiv,https://www.biorxiv.org/content/10.1101/2025.09.04.674108v2.full.pdf
+19.0,Manuscript_revised,https://www.biorxiv.org/content/10.1101/2025.07.16.664682v4.full.pdf
+19.1,Circuit Analysis of the Drosophila Brain using Connectivity-based Neuronal Classification Reveals Organization of Key Communication Pat,https://www.biorxiv.org/content/10.1101/2022.03.11.484039v2
+19.2,Cell-type specific patterned stimulus-independent neuronal activity in the Drosophila visual system during synapse formation,https://www.biorxiv.org/content/10.1101/376871v1.full.pdf
+19.3,The Drosophila connectome reveals Axo-Axonic Synapses on Descending Neurons,https://www.biorxiv.org/content/10.1101/2025.09.04.674108v3.full
+19.4,# Evidence of wiring development processes from the connectome of adult *Drosophila*,https://www.biorxiv.org/content/10.1101/2021.05.15.444029v1.full.pdf
+19.5,Microsoft Word - Yi-wen Apr 5.docx,https://www.biorxiv.org/content/10.1101/2022.04.05.487221v1.full.pdf
+19.6,Wenyue paper 1 biorxiv-wfig.pdf,https://www.biorxiv.org/content/10.1101/2021.10.22.465474v1.full.pdf
+19.7,Cellular source and circuit context organize functional specificity in the Drosophila NPF system,https://www.biorxiv.org/content/10.64898/2026.09.08.750118v1.full
+19.8,Connectomes across development reveal principles of brain maturation in C. elegans | bioRxiv,https://www.biorxiv.org/content/10.1101/2020.04.30.066209v1
+19.9,# Temporal and Notch identity determine neuropil targeting depth and synapse location in the fly visual system,https://www.biorxiv.org/content/10.1101/2025.01.06.631439v2.full.pdf
+20.0,arXiv:nlin/0211001v1  [nlin.PS]  4 Nov 2002,https://arxiv.org/pdf/nlin/0211001
+20.1,Developmental time windows for axon growth influence neuronal network topology,https://arxiv.org/abs/1503.04072
+20.2,Microsoft Word - PREArchives.docx,https://arxiv.org/pdf/1903.01337
+20.3,Microsoft Word - PLOSONEArchives.docx,https://arxiv.org/pdf/1906.05679
+20.4,Neuronal Growth and Formation of Neuron Networks on Directional Surfaces,https://arxiv.org/abs/2205.05014
+20.5,"February 26, 2013 3:56 WSPC/INSTRUCTION FILE strucplast-2-13.02.22",https://arxiv.org/pdf/1302.5917
+20.6,AB-16-1539R2.pdf,https://arxiv.org/pdf/1705.04047
+20.7,The simulation of the activity dependent neural network growth,https://arxiv.org/abs/0903.1012
+20.8,"February 26, 2013　3:56　WSPC/INSTRUCTION FILE　strucplast-2-13.02.22",https://arxiv.org/pdf/1302.5917
+20.9,Microsoft Word - NetSciTutorialPrint.doc,https://arxiv.org/pdf/1105.4705
+21.0,"Chemoaffinity revisited: dscams, protocadherins, and neural circuit assembly.",https://pubmed.ncbi.nlm.nih.gov/21029858/
+21.1,Brain wiring determinants uncovered by integrating connectomes and transcriptomes.,https://pubmed.ncbi.nlm.nih.gov/37647901/
+21.2,Uncovering the electrical synapse proteome in retinal neurons via in vivo proximity labeling.,https://pubmed.ncbi.nlm.nih.gov/42159345/
+21.3,Automated synaptic connectivity inference for volume electron microscopy.,https://pubmed.ncbi.nlm.nih.gov/28250467/
+21.4,Synaptic MEMOIR: mapping individual synapses of neurons with protein barcodes.,https://pubmed.ncbi.nlm.nih.gov/41404612/
+21.5,Using high-throughput barcode sequencing to efficiently map connectomes.,https://pubmed.ncbi.nlm.nih.gov/28449067/
+21.6,Predicting modular functions and neural coding of behavior from a synaptic wiring diagram.,https://pubmed.ncbi.nlm.nih.gov/39578573/
+21.7,A data-driven framework linking the connectome to spatial gene expression gradients inspired by chemoaffinity theory.,https://pubmed.ncbi.nlm.nih.gov/41774789/
+21.8,Functional connectomics reveals general wiring rule in mouse visual cortex.,https://pubmed.ncbi.nlm.nih.gov/40205211/
+21.9,Dense synapse-resolution connectomes: From fruit fly to zebrafish and mouse.,https://pubmed.ncbi.nlm.nih.gov/43197841/
+22.0,Serial Synapse Formation through Filopodial Competition for Synaptic Seeding Factors.,https://pubmed.ncbi.nlm.nih.gov/31353313/
+22.1,Autophagy-dependent filopodial kinetics restrict synaptic partner choice during Drosophila brain wiring.,https://pubmed.ncbi.nlm.nih.gov/32165611/
+22.2,The Developmental Rules of Neural Superposition in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/26119341/
+22.3,Filopodial dynamics and growth cone stabilization in Drosophila visual circuit development.,https://pubmed.ncbi.nlm.nih.gov/26512889/
+22.4,A role for local calcium signaling in rapid synaptic partner selection by dendritic filopodia.,https://pubmed.ncbi.nlm.nih.gov/18667153/
+22.5,Watching a synapse grow: noninvasive confocal imaging of synaptic growth in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/10230792/
+22.6,Target recognition at the tips of postsynaptic filopodia: accumulation and function of Capricious.,https://pubmed.ncbi.nlm.nih.gov/19270171/
+22.7,Live confocal analysis of mutant- and drug-treated Drosophila embryos.,https://pubmed.ncbi.nlm.nih.gov/24052356/
+22.8,In vivo imaging of Drosophila larval neuromuscular junctions to study synapse assembly.,https://pubmed.ncbi.nlm.nih.gov/22474662/
+22.9,Time-lapse Live Imaging and Quantification of Fast Dendritic Branch Dynamics in Developing Drosophila Neurons.,https://pubmed.ncbi.nlm.nih.gov/31609313/
+23.0,Role of sensory experience in functional development of Drosophila motor circuits.,https://pubmed.ncbi.nlm.nih.gov/23620812/
+23.1,Endogenous patterns of activity are required for the maturation of a motor network.,https://pubmed.ncbi.nlm.nih.gov/21775590/
+23.2,An electrically coupled pioneer circuit enables motor development via proprioceptive feedback in Drosophila embryos.,https://pubmed.ncbi.nlm.nih.gov/34666002/
+23.3,Role of neural activity during synaptogenesis in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/8613752/
+23.4,Fragile X Mental Retardation Protein Requirements in Activity-Dependent Critical Period Neural Circuit Refinement.,https://pubmed.ncbi.nlm.nih.gov/28756946/
+23.5,Developmental experience-dependent plasticity in the first synapse of the Drosophila olfactory circuit.,https://pubmed.ncbi.nlm.nih.gov/27683892/
+23.6,Critical periods in Drosophila neural network development: Importance to network tuning and therapeutic potential.,https://pubmed.ncbi.nlm.nih.gov/36531164/
+23.7,Activity-Dependent Remodeling of Drosophila Olfactory Sensory Neuron Brain Innervation during an Early-Life Critical Period.,https://pubmed.ncbi.nlm.nih.gov/30755492/
+23.8,The Study of Sensorimotor Circuit Assembly in Drosophila melanogaster Embryos and Larvae.,https://pubmed.ncbi.nlm.nih.gov/39284631/
+23.9,Anatomical and genotype-specific mechanosensory responses in Drosophila melanogaster larvae.,https://pubmed.ncbi.nlm.nih.gov/24768745/
+24.0,Principles of Functional Circuit Connectivity: Insights From Spontaneous Activity in the Zebrafish Optic Tectum.,https://pubmed.ncbi.nlm.nih.gov/29977193/
+24.1,The Emergence of the Spatial Structure of Tectal Spontaneous Activity Is Independent of Visual Inputs.,https://pubmed.ncbi.nlm.nih.gov/28467907/
+24.2,Mismatch of Synaptic Patterns between Neurons Produced in Regeneration and during Development of the Vertebrate Retina.,https://pubmed.ncbi.nlm.nih.gov/27524481/
+24.3,Presynaptic partner selection during retinal circuit reassembly varies with timing of neuronal regeneration in vivo.,https://pubmed.ncbi.nlm.nih.gov/26838932/
+24.4,Development of the retinotectal projection in zebrafish embryos under TTX-induced neural-impulse blockade.,https://pubmed.ncbi.nlm.nih.gov/2230950/
+24.5,Transsynaptic labeling and transcriptional control of zebrafish neural circuits.,https://pubmed.ncbi.nlm.nih.gov/39702668/
+24.6,In vivo imaging reveals dendritic targeting of laminated afferents by zebrafish retinal ganglion cells.,https://pubmed.ncbi.nlm.nih.gov/17114046/
+24.7,Synaptic plasticity and functionality at the cone terminal of the developing zebrafish retina.,https://pubmed.ncbi.nlm.nih.gov/12884262/
+24.8,Analysis of the activity-deprived zebrafish mutant macho reveals an essential requirement of neuronal activity for the development of a,https://pubmed.ncbi.nlm.nih.gov/11331383/
+24.9,Topographic wiring of the retinotectal connection in zebrafish.,https://pubmed.ncbi.nlm.nih.gov/25492632/
+25.0,"GitHub - schneidmanlab/BrainBuildingPaper: A repository for the software used in the paper ""Building a small brain with a simple stocha",https://github.com/schneidmanlab/BrainBuildingPaper
+25.1,GitHub - LspongebobJH/DevoGraph: Modeling Cell Developmental Process of C. elegans using Graph Neural Network · GitHub,https://github.com/LspongebobJH/DevoGraph
+25.2,GitHub - AlGoulas/connectome_ontogenesis: Generative model of the spatiotemporal development of complex networks · GitHub,https://github.com/AlGoulas/connectome_ontogenesis
+25.3,GitHub - sahilm89/CeDNe: This is a library for multi-omic integration and analysis of whole organism level C elegans data. · GitHub,https://github.com/sahilm89/CeDNe
+25.4,devolearn/paper.md at master · DevoLearn/devolearn · GitHub,https://github.com/DevoLearn/devolearn/blob/master/paper.md
+25.5,"GitHub - YesterdaysLemon/celegans-sim: C. elegans simulated from the connectome down: 302 graded-potential neurons, 95 body-wall muscle",https://github.com/YesterdaysLemon/celegans-sim
+25.6,GitHub - openworm/MetaWorm · GitHub,https://github.com/openworm/MetaWorm
+25.7,GitHub - dichio/EE-graph-dyn · GitHub,https://github.com/dichio/EE-graph-dyn
+25.8,bionet/README.md at master · openworm/bionet · GitHub,https://github.com/openworm/bionet/blob/master/README.md
+25.9,worm/README.md at master · b-on-g/worm · GitHub,https://github.com/b-on-g/worm/blob/master/README.md
+26.0,GitHub - cicisoso/a-frozen-Drosophila-connectome · GitHub,https://github.com/cicisoso/a-frozen-Drosophila-connectome
+26.1,GitHub - eudald-seeslab/connectome · GitHub,https://github.com/eudald-seeslab/connectome
+26.2,GitHub - hsseung/OpticLobe.jl: explore the Drosophila optic lobe · GitHub,https://github.com/hsseung/OpticLobe.jl
+26.3,GitHub - eudald-seeslab/train-your-fly: Training toolkit for biologically constrained Drosophila Melanogaster connectome models. · GitH,https://github.com/eudald-seeslab/train-your-fly
+26.4,flywire_annotations/README.md at main · flyconnectome/flywire_annotations · GitHub,https://github.com/flyconnectome/flywire_annotations/blob/main/README.md?plain=1
+26.5,flybrain/README.md at main · TheMrRaGe/flybrain · GitHub,https://github.com/TheMrRaGe/flybrain/blob/main/README.md
+26.6,GitHub - mkturkcan/Enactome: The Fruit Fly Enactome: A connectome-accurate full-brain emulation of Drosophila melanogaster with full ge,https://github.com/mkturkcan/Enactome
+26.7,"GitHub - dhruvin-sarkar/ConnectomeLens: Predicting sexually dimorphic cell types from male Drosophila connectome wiring, tested against",https://github.com/dhruvin-sarkar/ConnectomeLens
+26.8,GitHub - flyconnectome/flywire_annotations: Annotations for the FlyWire dataset. · GitHub,https://github.com/flyconnectome/flywire_annotations
+26.9,flywire_annotations/README.md at main · flyconnectome/flywire_annotations · GitHub,https://github.com/flyconnectome/flywire_annotations/blob/main/README.md
+27.0,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity.,https://pubmed.ncbi.nlm.nih.gov/40093165/
+27.1,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://pmc.ncbi.nlm.nih.gov/articles/PMC11908227/pdf/
+27.2,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://mannlab.zuckermaninstitute.columbia.edu/sites/mannlab.zuckermaninstitute.columbia.edu/files/content/2025.03.04.640006v1.full_.pdf
+27.3,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://pmc.ncbi.nlm.nih.gov/articles/PMC11908227/pdf/
+27.4,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://pmc.ncbi.nlm.nih.gov/articles/PMC11908227/pdf/
+27.5,New research uses AI to unravel the complex neuronal wiring of the motor system,https://medicalxpress.com/news/2025-03-ai-unravel-complex-neuronal-wiring.pdf
+27.6,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://mannlab.zuckermaninstitute.columbia.edu/sites/mannlab.zuckermaninstitute.columbia.edu/files/content/2025.03.04.640006v1.full_.pdf
+27.7,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://pmc.ncbi.nlm.nih.gov/articles/PMC11908227/pdf/
+28.0,Molecular topography of an entire nervous system,https://www.hobertlab.org/wp-content/uploads/2021/07/Molecular-topography-of-an-entire-nervous-system.pdf
+28.1,ORCID,https://orcid.org/0000-0002-6890-6277
+28.2,Molecular topography of an entire nervous system,https://pmc.ncbi.nlm.nih.gov/articles/PMC8710130/
+28.3,69361195,https://www.biorxiv.org/content/10.1101/2020.12.15.422897v1.full.pdf
+29.0,Coordination between stochastic and deterministic specification in the Drosophila visual system.,https://pubmed.ncbi.nlm.nih.gov/31582524/
+29.1,Control of Synaptic Specificity by Establishing a Relative Preference for Synaptic Partners.,https://pubmed.ncbi.nlm.nih.gov/31300277/
+29.2,Control of Synaptic Connectivity by a Network of Drosophila IgSF Cell Surface Proteins.,https://pubmed.ncbi.nlm.nih.gov/26687361/
+29.3,"Neuron-Subtype-Specific Expression, Interaction Affinities, and Specificity Determinants of DIP/Dpr Cell Recognition Proteins.",https://pubmed.ncbi.nlm.nih.gov/30467080/
+29.4,Dpr-DIP matching expression in Drosophila synaptic pairs.,https://pubmed.ncbi.nlm.nih.gov/27450981/
+29.5,Combinations of DIPs and Dprs control organization of olfactory receptor neuron terminals in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/30102700/
+29.6,Interactions between the Ig-Superfamily Proteins DIP-α and Dpr6/10 Regulate Assembly of Neural Circuits.,https://pubmed.ncbi.nlm.nih.gov/30467079/
+29.7,Axonal self-sorting without target guidance in Drosophila visual map formation.,https://pubmed.ncbi.nlm.nih.gov/38452066/
+29.8,The mechanisms and molecules that connect photoreceptor axons to their targets in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/16337412/
+29.9,Temporal and Notch identity determine neuropil targeting depth and synapse location in the fly visual system.,https://pubmed.ncbi.nlm.nih.gov/39829863/
+30.0,Filopodial dynamics and growth cone stabilization in Drosophila visual circuit development.,https://pubmed.ncbi.nlm.nih.gov/26512889/
+30.1,Serial Synapse Formation through Filopodial Competition for Synaptic Seeding Factors.,https://pubmed.ncbi.nlm.nih.gov/31353313/
+30.2,A stochastic model of neuronal growth cone guidance regulated by multiple sensors.,https://pubmed.ncbi.nlm.nih.gov/20688081/
+30.3,Axonal self-sorting without target guidance in Drosophila visual map formation.,https://pubmed.ncbi.nlm.nih.gov/38452066/
+30.4,Predicting axonal response to molecular gradients with a computational model of filopodial dynamics.,https://pubmed.ncbi.nlm.nih.gov/15476599/
+30.5,Neuronal filopodia: From stochastic dynamics to robustness of brain morphogenesis.,https://pubmed.ncbi.nlm.nih.gov/35397971/
+30.6,Autophagy-dependent filopodial kinetics restrict synaptic partner choice during Drosophila brain wiring.,https://pubmed.ncbi.nlm.nih.gov/32165611/
+30.7,Do filopodia enable the growth cone to find its way?,https://pubmed.ncbi.nlm.nih.gov/12759482/
+30.8,Coordination between stochastic and deterministic specification in the Drosophila visual system.,https://pubmed.ncbi.nlm.nih.gov/31582524/
+30.9,In Vivo Calcium Signaling during Synaptic Refinement at the Drosophila Neuromuscular Junction.,https://pubmed.ncbi.nlm.nih.gov/28476946/
+31.0,Structural and developmental principles of neuropil assembly in C. elegans.,https://pubmed.ncbi.nlm.nih.gov/33627875/
+31.1,Transient morphogenetic constraints organize self-assembling axon neighborhoods for robust yet flexible wiring.,https://pubmed.ncbi.nlm.nih.gov/42818835/
+31.2,Statistical analysis of unidirectional and reciprocal chemical connections in the C. elegans connectome.,https://pubmed.ncbi.nlm.nih.gov/33022789/
+31.3,Factors that determine connectivity in the nervous system of Caenorhabditis elegans.,https://pubmed.ncbi.nlm.nih.gov/6586380/
+31.4,Neural development features: spatio-temporal development of the Caenorhabditis elegans neuronal network.,https://pubmed.ncbi.nlm.nih.gov/21253561/
+31.5,Serotonergic neurosecretory synapse targeting is controlled by netrin-releasing guidepost neurons in Caenorhabditis elegans.,https://pubmed.ncbi.nlm.nih.gov/23345213/
+31.6,"Synaptic specificity is generated by the synaptic guidepost protein SYG-2 and its receptor, SYG-1.",https://pubmed.ncbi.nlm.nih.gov/15035988/
+31.7,Glia initiate brain assembly through noncanonical Chimaerin-Furin axon guidance in C. elegans.,https://pubmed.ncbi.nlm.nih.gov/28846083/
+31.8,The fax-1 nuclear hormone receptor regulates axon pathfinding and neurotransmitter expression.,https://pubmed.ncbi.nlm.nih.gov/10648229/
+31.9,Extracellular cues and pioneers act together to guide axons in the ventral cord of C. elegans.,https://pubmed.ncbi.nlm.nih.gov/13129845/
+32.0,A Genetic Model of the Connectome.,https://pubmed.ncbi.nlm.nih.gov/31806491/
+32.1,Deciphering the genetic code of neuronal type connectivity through bilinear modeling.,https://pubmed.ncbi.nlm.nih.gov/38857169/
+32.2,High-resolution prediction of mouse brain connectivity using gene expression patterns.,https://pubmed.ncbi.nlm.nih.gov/25109429/
+32.3,Using expression profiles of Caenorhabditis elegans neurons to identify genes that mediate synaptic connectivity.,https://pubmed.ncbi.nlm.nih.gov/18711638/
+32.4,Computational inference of the molecular logic for synaptic connectivity in C. elegans.,https://pubmed.ncbi.nlm.nih.gov/16873513/
+32.5,Synaptic polarity and sign-balance prediction using gene expression data in the Caenorhabditis elegans chemical synapse neuronal connec,https://pubmed.ncbi.nlm.nih.gov/33347479/
+32.6,Uncovering the genetic blueprint of the C. elegans nervous system.,https://pubmed.ncbi.nlm.nih.gov/33318182/
+32.7,The connectome of a decision-making neural network.,https://pubmed.ncbi.nlm.nih.gov/22837521/
+32.8,Connectome-seq: high-throughput mapping of neuronal connectivity at single-synapse resolution via barcode sequencing.,https://pubmed.ncbi.nlm.nih.gov/41820665/
+32.9,Predicting gene function by conserved co-expression.,https://pubmed.ncbi.nlm.nih.gov/12711213/
+33.0,Pnn-y10000.eps,https://arxiv.org/pdf/1003.5397
+33.1,"February 26, 2013   3:56   WSPC/INSTRUCTION FILE   strucplast-2-13.02.22",https://arxiv.org/pdf/1302.5917
+33.2,Axonal projections needed to mediate topologica,https://arxiv.org/pdf/1304.7364
+33.3,arxiv_ms_FAQversion_final,https://arxiv.org/pdf/1410.8826
+33.4,Microsoft Word - PREArchives.docx,https://arxiv.org/pdf/1903.01337
+33.5,Microsoft Word - PLOSONEArchives.docx,https://arxiv.org/pdf/1906.05679
+33.6,# Phase transition in the economically modeled growth of a cellular nervous system,https://arxiv.org/pdf/1304.7364
+33.7,# Finding the center reliably: robust patterns of developmental gene expression,https://arxiv.org/pdf/q-bio/0511011
+34.0,"298–312. Parameters. In line with our loss function analysis, we found that the same assumption can affect synapses differently, both f",https://www.biorxiv.org/content/10.1101/2024.12.14.628490v2.full.pdf
+34.1,"Beaten path (Beats) and Sidestep (Sides) families play a role in synaptic targeting in the visual system (Carrier et al., 2024; Yoo et ",https://www.biorxiv.org/content/10.1101/2025.03.04.640006v1.full.pdf
+34.2,398 et al. had similar results for macroscale network models by constraining their generation with simple features observed in MRI data,https://www.biorxiv.org/content/10.1101/2024.12.14.628490v2.full.pdf
+34.3,# Figures and Figure Legends,https://www.biorxiv.org/content/10.1101/2024.12.14.628490v2.full.pdf
+34.4,studies are needed to validate these findings and further unravel the roles of these genes in neural circuit formation and function in ,https://www.biorxiv.org/content/10.1101/2023.08.01.551532v3.full.pdf
+34.5,EXC and INH synapses on EXC dendrites (Fig. 8c),https://www.biorxiv.org/content/10.1101/2024.12.14.628490v2.full.pdf
+34.6,Connectome analysis reveals brainwide visual processing in Drosophila,https://www.biorxiv.org/content/10.64898/2026.02.02.700492v1.full
+35.0,GitHub - m00zu/Synapse: Visual node-graph workflow editor for scientific data analysis · GitHub,https://github.com/m00zu/Synapse
+35.1,GitHub - harnett/FilopodiaStructuralSubstrateSilentSynapses · GitHub,https://github.com/harnett/FilopodiaStructuralSubstrateSilentSynapses
+35.2,GitHub - eddin022/filoVision: filoVision: a platform that uses deep learning and tip markers to automate filopodia quantitation · GitHu,https://github.com/eddin022/filoVision
+35.3,SCIAN_LEO_CPM/docs/biological_model.md at main · fsantibanezleal/SCIAN_LEO_CPM · GitHub,https://github.com/fsantibanezleal/SCIAN_LEO_CPM/blob/main/docs/biological_model.md
+35.4,GitHub - davherari-amu/FilopodiaToPores: Geometric surface PDE model for the interaction between filopodia and the basement membrane. ·,https://github.com/davherari-amu/FilopodiaToPores
+35.5,list-of-update-sites/sites.yml at main · imagej/list-of-update-sites · GitHub,https://github.com/imagej/list-of-update-sites/blob/main/sites.yml
+35.6,Filopodyan/README.md at master · gurdon-institute/Filopodyan · GitHub,https://github.com/gurdon-institute/Filopodyan/blob/master/README.md
+35.7,GitHub - fsantibanezleal/SCIAN_LEO_CPM: Cellular Potts Model simulator for zebrafish embryonic cell migration. · GitHub,https://github.com/fsantibanezleal/SCIAN_LEO_CPM
+35.8,GitHub - CellMigrationLab/FiloMAP: ImageJ and R scripts used to map the localisation of proteins whithin filopodia and generate filopod,https://github.com/CellMigrationLab/FiloMAP
+35.9,"GitHub - DanuserLab/u-shape3D: Detect morphological motifs, such as blebs, filopodia, and lamellipodia, from 3D images of surfaces, par",https://github.com/DanuserLab/u-shape3D
+36.0,retinotopic-mapping/README.md at master · ionefine/retinotopic-mapping · GitHub,https://github.com/ionefine/retinotopic-mapping/blob/master/README.md
+36.1,GitHub - elifesciences-publications/3-step-Map-Aligment-Model-2020 · GitHub,https://github.com/elifesciences-publications/3-step-Map-Aligment-Model-2020
+36.2,GitHub - zhuangjun1981/retinotopic_mapping: visual display and analysis python code for retinotopic mapping of rodent visual cortex · G,https://github.com/zhuangjun1981/retinotopic_mapping
+36.3,GitHub - LaetitiaG/wavesmodel: Characterizing local traveling waves in MEG-EEG data using an encoding model · GitHub,https://github.com/LaetitiaG/wavesmodel
+36.4,GitHub - yaebk/flyosu: fly brain = osu!mania · GitHub,https://github.com/yaebk/flyosu
+36.5,93498,https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/93498/v1/93498-v1.pdf
+36.6,"GitHub - comp-neural-circuits/pre-training-ANNs-with-retinal-waves: Code for the paper ""Pre-training ANNs With Retinal Waves"" · GitHub",https://github.com/comp-neural-circuits/pre-training-ANNs-with-retinal-waves
+36.7,"GitHub - yiqiao-yin/retina-analysis-reference: Biologists who study vision are fascinated by the retina, the rear surface of the eye wh",https://github.com/yiqiao-yin/retina-analysis-reference
+37.0,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://pmc.ncbi.nlm.nih.gov/articles/PMC11908227/
+37.1,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://pmc.ncbi.nlm.nih.gov/articles/PMC11908227/pdf/
+37.2,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity.,https://pubmed.ncbi.nlm.nih.gov/40093165/
+37.3,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://pmc.ncbi.nlm.nih.gov/articles/PMC11908227/pdf/
+37.4,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://mannlab.zuckermaninstitute.columbia.edu/sites/mannlab.zuckermaninstitute.columbia.edu/files/content/2025.03.04.640006v1.full_.pdf
+37.5,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity,https://pmc.ncbi.nlm.nih.gov/articles/PMC11908227/pdf/
+38.0,Transient morphogenetic constraints organize self-assembling axon neighborhoods for robust yet flexible wiring,https://zenodo.org/records/18704853
+38.1,Transient morphogenetic constraints organize self-assembling axon neighborhoods for robust yet flexible wiring | Sciety,https://sciety.org/articles/activity/10.64898/2026.09.09.750528
+38.2,Transient morphogenetic constraints organize self-assembling axon neighborhoods for robust yet flexible wiring.,https://pubmed.ncbi.nlm.nih.gov/42818835/
+38.3,Transient morphogenetic constraints organize self-assembling axon neighborhoods for robust yet flexible wiring,https://pmc.ncbi.nlm.nih.gov/articles/PMC13622697/
+38.4,|,https://www.janelia.org/publication/transient-morphogenetic-constraints-organize-self-assembling-axon-neighborhoods-for
+38.5,Publications |,https://www.janelia.org/lab/jan-funke-lab/publications?f%5B0%5D=field_non_janelia_publication%3A0&f%5B1%5D=field_date%3A2026-09-12&items_per_page=10&redirect=1&sort_by=field_date
+38.6,Publications | Janelia Research Campus,https://www.janelia.org/lab/jan-funke-lab/publications?f%5B0%5D=field_non_janelia_publication%3A0&f%5B1%5D=field_date%3A2026-09&f%5B2%5D=field_date%3A2026-09-12&f%5B3%5D=field_lab_reference%3A68304&items_per_page=10&redirect=1&sort_by=field_date
+38.7,| Page 3 | Janelia Research Campus,https://www.janelia.org/pubs?items_per_page=10&page=2&redirect=1&sort_by=field_date
+38.8,"bioRxiv preprint doi: https://doi.org/10.64898/2026.09.09.750528; this version posted September 12, 2026. The copyright holder for this",https://pmc.ncbi.nlm.nih.gov/articles/PMC13622697/pdf/
+38.9,Publications |,https://www.janelia.org/lab/liu-lab/publications?items_per_page=10&page=4&redirect=1&sort_by=field_date
+39.1,Serial Synapse Formation through Filopodia,https://www.flygen.org/pdfs/devcell.2019.serialsynapseformation-ext.pdf
+39.2,Serial Synapse Formation through Filopodial Competition for Synaptic Seeding Factors,https://www.sciencedirect.com/science/article/pii/S1534580719305672
+39.3,Serial Synapse Formation through Filopodial Competition for Synaptic Seeding Factors.,https://pubmed.ncbi.nlm.nih.gov/31353313/
+39.4,Serial Synapse Formation through Filopodia,https://www.flygen.org/pdfs/devcell.2019.serialsynapseformation-ext.pdf
+39.5,Serial Synapse Formation through Filopodia,https://www.flygen.org/pdfs/devcell.2019.serialsynapseformation-ext.pdf
+39.6,Serial Synapse Formation through Filopodia,https://www.flygen.org/pdfs/devcell.2019.serialsynapseformation-ext.pdf
+39.7,38938800,https://www.biorxiv.org/content/10.1101/506378v1.full.pdf
+39.8,Serial Synapse Formation through Filopodia,https://www.flygen.org/pdfs/devcell.2019.serialsynapseformation-ext.pdf
+39.9,Serial Synapse Formation through Filopodia,https://www.flygen.org/pdfs/devcell.2019.serialsynapseformation-ext.pdf
+39.10,"FlyBase Reference Report: Özel et al., 2019, Dev. Cell 50(4): 447--461.e8",https://flybase.org/reports/FBrf0243277
+40.0,Axonal self-sorting without target guidance in Drosophila visual map formation.,https://pubmed.ncbi.nlm.nih.gov/38452066/
+40.1,Dns - Open Access .click,https://openaccess.click/q-dns/p-2/
+40.2,Axonal self-sorting without target guidance in Drosophila visual map formation,https://flygen.org/pdfs/science.adk3043.pdf
+40.3,Axonal self-sorting without target guidance in Drosophila visual map formation,https://flygen.org/pdfs/science.adk3043.pdf
+40.4,Stable excitatory-inhibitory synapse balance despite dynamic turnover,https://www.researchgate.net/publication/410885955_Stable_excitatory-inhibitory_synapse_balance_despite_dynamic_turnover
+40.5,What is biological information?,https://www.college-de-france.fr/sites/default/files/media/document/2024-11/Lecuit-2024-2025-Cours-2-Biological-codes.pdf
+40.6,Axonal self-sorting without target guidance in Drosophila visual map formation,https://flygen.org/pdfs/science.adk3043.pdf
+40.7,New research paper on self-organization of brain wiring in Science (Mar. 2024). - Hiesinger Lab,https://lab.flygen.org/?p=373
+40.8,"New Paper on Self-Organization in Brain Wiring (Hiesinger and von Kleist Labs, Project Z1) in Science - RobustCircuit",https://robustcircuit.flygen.org/?p=418
+40.9,eLife Research article,https://cdn.elifesciences.org/articles/96041/elife-96041-v1.pdf
+41.0,38938800,https://www.biorxiv.org/content/10.1101/506378v1.full.pdf
+41.1,38938800,https://www.biorxiv.org/content/10.1101/506378v1.full.pdf
+41.2,38938800,https://www.biorxiv.org/content/10.1101/506378v1.full.pdf
+41.3,untitled,https://www.biorxiv.org/content/10.1101/762179v1.full.pdf
+41.4,untitled,https://www.biorxiv.org/content/10.1101/762179v1.full.pdf
+41.5,untitled,https://www.biorxiv.org/content/10.1101/762179v1.full.pdf
+41.6,Drosophila Short stop as a paradigm for the role and regulation of spectraplakins,https://www.biorxiv.org/content/10.1101/122010v1.full
+42.0,DevoTG: Temporal Graph Neural Networks for Modeling C. elegans Developmental Connectomics,https://arxiv.org/abs/2606.21940
+42.1,The growing topology of the C. elegans connectome,https://arxiv.org/abs/2101.00065
+42.2,Phase transition in the economically modeled growth of a cellular nervous system,https://arxiv.org/abs/1304.7364
+42.3,# Phase transition in the economically modeled growth of a cellular nervous system,https://arxiv.org/pdf/1304.7364
+42.4,Developmental time windows for axon growth influence neuronal network topology,https://arxiv.org/abs/1503.04072
+42.5,we predicted that economical principles applied dynamically over the course of developmental time (100s of mins after fertilization) co,https://arxiv.org/pdf/1304.7364
+42.6,**Figure 3. Local,https://arxiv.org/pdf/1304.7364
+42.7,# 6 Validation Using Published Data,https://arxiv.org/pdf/1506.02286
+42.8,"The *C. elegans* is an important model organism due to the fact that (i) it possesses only a small number of sensory neurons, often lin",https://arxiv.org/pdf/1310.6689
+42.9,# Low-dimensional functionality of complex network dynamics: Neuro-sensory integration in the Caenorhabditis elegans connectome,https://arxiv.org/pdf/1310.6689
+43.0,Traveling-wave pattern generator controls movement and organization of sensory feedback in a spinal cord model.,https://pubmed.ncbi.nlm.nih.gov/12545279/
+43.1,Spontaneous muscle twitches during sleep guide spinal self-organization.,https://pubmed.ncbi.nlm.nih.gov/12840761/
+43.2,Self-configuring feedback loops for sensorimotor control.,https://pubmed.ncbi.nlm.nih.gov/36373657/
+43.3,Self-organization of reflexive behavior from spontaneous motor activity.,https://pubmed.ncbi.nlm.nih.gov/23053431/
+43.4,Implications of a neural network model of early sensori-motor development for the field of developmental neurology.,https://pubmed.ncbi.nlm.nih.gov/10367985/
+43.5,Reinforcement learning of two-joint virtual arm reaching in a computer model of sensorimotor cortex.,https://pubmed.ncbi.nlm.nih.gov/24047323/
+43.6,Self-organizing effects of spontaneous neural activity on the development of spinal locomotor circuits in vertebrates.,https://pubmed.ncbi.nlm.nih.gov/9352632/
+43.7,Early motor development from partially ordered neural-body dynamics: experiments with a cortico-spinal-musculo-skeletal model.,https://pubmed.ncbi.nlm.nih.gov/17123097/
+43.8,"Motor circuits in action: specification, connectivity, and function.",https://pubmed.ncbi.nlm.nih.gov/22726829/
+43.9,Population behavior and self-organization in the genesis of spontaneous rhythmic activity by developing spinal networks.,https://pubmed.ncbi.nlm.nih.gov/15001101/
+44.0,Sensory feedback synchronizes motor and sensory neuronal networks in the neonatal rat spinal cord.,https://pubmed.ncbi.nlm.nih.gov/27713428/
+44.1,Sensory regulation of spontaneous limb movements in the midstage embryonic chick.,https://pubmed.ncbi.nlm.nih.gov/25808105/
+44.2,Early postnatal development of GABAergic presynaptic inhibition of Ia proprioceptive afferent connections in mouse spinal cord.,https://pubmed.ncbi.nlm.nih.gov/23343895/
+44.3,Activity-driven proprioceptive synaptic refinement in the developing spinal cord by complement signalling mechanisms.,https://pubmed.ncbi.nlm.nih.gov/43161582/
+44.4,"Acetylcholine controls GABA-, glutamate-, and glycine-dependent giant depolarizing potentials that govern spontaneous motoneuron activi",https://pubmed.ncbi.nlm.nih.gov/24790209/
+44.5,Early motor activity drives spindle bursts in the developing somatosensory cortex.,https://pubmed.ncbi.nlm.nih.gov/15592414/
+44.6,Locomotor-like activity generated by the neonatal mouse spinal cord.,https://pubmed.ncbi.nlm.nih.gov/12589913/
+44.7,Mechanisms of spontaneous activity in developing spinal networks.,https://pubmed.ncbi.nlm.nih.gov/9777737/
+44.8,Movements of mouse fetuses in early stages of neural development studied in vitro.,https://pubmed.ncbi.nlm.nih.gov/8945745/
+44.9,Early movement restriction deteriorates motor function and soleus muscle physiology.,https://pubmed.ncbi.nlm.nih.gov/34624327/
+45.0,Behavioral resilience via dynamic circuit firing homeostasis.,https://pubmed.ncbi.nlm.nih.gov/40299703/
+45.1,Circadian control in the timing of critical periods during Drosophila larval neuronal development.,https://pubmed.ncbi.nlm.nih.gov/40132587/
+45.2,Heterogeneous responses to embryonic critical period perturbations within the Drosophila larval locomotor circuit.,https://pubmed.ncbi.nlm.nih.gov/42931811/
+45.3,Structural and Functional Synaptic Plasticity Induced by Convergent Synapse Loss in the Drosophila Neuromuscular Circuit.,https://pubmed.ncbi.nlm.nih.gov/33402422/
+45.4,A discrete neuronal population coordinates brain-wide developmental activity.,https://pubmed.ncbi.nlm.nih.gov/35140397/
+45.5,Activity-Dependent Global Downscaling of Evoked Neurotransmitter Release across Glutamatergic Inputs in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/32928887/
+45.6,Development of connectivity in a motoneuronal network in Drosophila larvae.,https://pubmed.ncbi.nlm.nih.gov/25702582/
+45.7,Anatomical and genotype-specific mechanosensory responses in Drosophila melanogaster larvae.,https://pubmed.ncbi.nlm.nih.gov/24768745/
+45.8,Critical periods in Drosophila neural network development: Importance to network tuning and therapeutic potential.,https://pubmed.ncbi.nlm.nih.gov/36531164/
+45.9,Input-Specific Plasticity and Homeostasis at the Drosophila Larval Neuromuscular Junction.,https://pubmed.ncbi.nlm.nih.gov/28285823/
+46.0,Generation of Functional Human 3D Cortico-Motor Assembloids.,https://pubmed.ncbi.nlm.nih.gov/33333020/
+46.1,Human assembloid model of the ascending neural sensory pathway.,https://pubmed.ncbi.nlm.nih.gov/38559133/
+46.2,Autism-associated SCN2A deficiency disrupts cortico-striatal circuitry in human brain assembloids.,https://pubmed.ncbi.nlm.nih.gov/42815470/
+46.3,A human corticospinal organoid-slice connectoid model informs enhancer strategies for post-injury axon regrowth.,https://pubmed.ncbi.nlm.nih.gov/42201810/
+46.4,Modeling long-range human nigrostriatal connectivity in vitro reveals striatal target-dependent maturation of dopamine neurons.,https://pubmed.ncbi.nlm.nih.gov/42957910/
+46.5,Human assembloid model of the ascending neural sensory pathway.,https://pubmed.ncbi.nlm.nih.gov/40205039/
+46.6,Syntaphilin loss enhances mitochondrial axonal transport and neuromuscular junction formation in a human stem cell derived neuromuscula,https://pubmed.ncbi.nlm.nih.gov/41193975/
+46.7,"Development of a Human iPSC-Derived ""Corticospinal Tract-on-a-Chip"" for Neurodegenerative Disease Research.",https://pubmed.ncbi.nlm.nih.gov/41040384/
+46.8,Thalamus-cortex interactions drive cell type-specific cortical development in human pluripotent stem cell-derived assembloids.,https://pubmed.ncbi.nlm.nih.gov/41248276/
+46.9,From Organoids to Assembloids: Experimental Approaches to Study Human Neuropsychiatric Disorders.,https://pubmed.ncbi.nlm.nih.gov/40249959/
+47.0,GitHub - YijieYin/connectome_data_prep · GitHub,https://github.com/YijieYin/connectome_data_prep
+47.1,connectome_data_prep/README.md at main · YijieYin/connectome_data_prep · GitHub,https://github.com/YijieYin/connectome_data_prep/blob/main/README.md
+47.2,flybrain-visual-demos/README.md at main · smfworks/flybrain-visual-demos · GitHub,https://github.com/smfworks/flybrain-visual-demos/blob/main/README.md
+47.3,connectorch/docs/datasets.md at main · us/connectorch · GitHub,https://github.com/us/connectorch/blob/main/docs/datasets.md
+47.4,flybrain-lab/docs/UPSTREAM-README.md at main · thorbus/flybrain-lab · GitHub,https://github.com/thorbus/flybrain-lab/blob/main/docs/UPSTREAM-README.md
+47.5,"GitHub - kornel77777/fly-brain-sim: Whole-brain connectome of Drosophila (FlyWire FAFB v783): data, visualization and simulation · GitH",https://github.com/kornel77777/fly-brain-sim
+47.6,fly-brain/README.md at main · eonsystemspbc/fly-brain · GitHub,https://github.com/eonsystemspbc/fly-brain/blob/main/README.md
+47.7,connectorch/README.md at main · us/connectorch · GitHub,https://github.com/us/connectorch/blob/main/README.md
+47.8,"GitHub - theflyRH/thefly-brain: Whole-brain Drosophila connectome simulation (FlyWire v783, 138 639 neurons) that decides on-chain buyb",https://github.com/theflyRH/thefly-brain
+47.9,malecns/docs/RESEARCH.md at main · hotocoo/malecns · GitHub,https://github.com/hotocoo/malecns/blob/main/docs/RESEARCH.md
+48.0,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity.,https://pubmed.ncbi.nlm.nih.gov/40093165/
+49.0,A comprehensive mechanosensory connectome reveals a somatotopically organized neural circuit architecture controlling stimulus-aimed gr,https://pubmed.ncbi.nlm.nih.gov/42253234/?dopt=Abstract
+49.1,Transient morphogenetic constraints organize self-assembling axon neighborhoods for robust yet flexible wiring.,https://pubmed.ncbi.nlm.nih.gov/42818835/
+49.2,Competitive and non-competitive rules govern activity-dependent axon arbor development in vivo.,https://pubmed.ncbi.nlm.nih.gov/41693293/
+49.3,Hebbian instruction of axonal connectivity by endogenous correlated spontaneous activity.,https://pubmed.ncbi.nlm.nih.gov/39146415/
+49.4,Single-cell RNA sequencing of motoneurons identifies regulators of synaptic wiring in Drosophila embryos.,https://pubmed.ncbi.nlm.nih.gov/35225419/
+49.5,A neural progenitor mitotic wave is required for asynchronous axon outgrowth and morphology.,https://pubmed.ncbi.nlm.nih.gov/35254258/
+49.6,Predicting modular functions and neural coding of behavior from a synaptic wiring diagram.,https://pubmed.ncbi.nlm.nih.gov/39578573/
+49.7,Emergence of adaptive computation by single neurons in the developing cortex.,https://pubmed.ncbi.nlm.nih.gov/23884925/
+49.8,Long-Range Optogenetic Control of Axon Guidance Overcomes Developmental Boundaries and Defects.,https://pubmed.ncbi.nlm.nih.gov/32516597/
+49.9,An electrically coupled pioneer circuit enables motor development via proprioceptive feedback in Drosophila embryos.,https://pubmed.ncbi.nlm.nih.gov/34666002/
+50.0,Predicting modular functions and neural coding of behavior from a synaptic wiring diagram | bioRxiv,https://www.biorxiv.org/content/10.1101/2020.10.28.359620v3
+50.1,"Self-organized emergence of modularity, hierarchy, and mirror reversals from competitive synaptic growth in a developmental model of th",https://www.biorxiv.org/content/10.1101/2024.01.07.574543v1.full
+50.2,Connectomes across development reveal principles of brain maturation,https://www.biorxiv.org/content/10.1101/2020.04.30.066209v3.full
+50.3,Connectomes across development reveal principles of brain maturation in C. elegans | bioRxiv,https://www.biorxiv.org/content/10.1101/2020.04.30.066209v1
+50.4,Connectome analysis of a cerebellum-like circuit for sensory prediction,https://www.biorxiv.org/content/10.1101/2025.07.03.662989v1
+50.5,"largest proprioceptive organ in the fly leg (Figure 1B, left; Kuan et al. 2020). The FeCO is functionally analogous to vertebrate muscl",https://www.biorxiv.org/content/10.1101/2023.10.20.563322v1.full.pdf
+50.6,Distributed control circuits across a brain-and-cord connectome,https://www.biorxiv.org/content/10.1101/2025.07.31.667571v3
+50.7,"<visual_element id=""e1"">",https://www.biorxiv.org/content/10.1101/2020.04.30.066209v2.full.pdf
+50.8,"nervous system (Cook et al., 2019), the *Drosophila* larval CNS (Ohyama et al., 2015; Winding et al., 2023), the adult *Drosophila* bra",https://www.biorxiv.org/content/10.1101/2025.03.04.640006v1.full.pdf
+50.9,Distributed control circuits across a brain-and-cord connectome,https://www.biorxiv.org/content/10.1101/2025.07.31.667571v2
+51.1,**Figure 3. Local and,https://arxiv.org/pdf/1304.7364
+51.2,# Low-dimensional functionality of complex network dynamics: Neuro-sensory integration in the Caenorhabditis elegans connectome,https://arxiv.org/pdf/1310.6689
+51.3,Axonal projections needed to mediate topologica,https://arxiv.org/pdf/1304.7364
+51.4,ConFiG: Contextual Fibre Growth to generate realistic axonal packing for diffusion MRI simulation,https://arxiv.org/pdf/2003.10197
+51.5,ConFiG: Contextual Fibre Growth to generate realistic axonal packing for diffusion MRI simulation,https://arxiv.org/pdf/2003.10197
+51.6,# Phase transition in the economically modeled growth of a cellular nervous system,https://arxiv.org/pdf/1304.7364
+51.7,## Rewiring,https://arxiv.org/pdf/2205.06520
+52.0,GitHub - dhakalnirajan/axonweave: A trainable sparse biological neural substrate built around the MaleCNS v1.0 connectome. · GitHub,https://github.com/dhakalnirajan/axonweave
+52.1,fruit-fly-lab/README.md at main · blevlabs/fruit-fly-lab · GitHub,https://github.com/blevlabs/fruit-fly-lab/blob/main/README.md
+52.2,"GitHub - blevlabs/fruit-fly-lab: Connectome-constrained fruit-fly research simulator, scientific references, reproducible data and expl",https://github.com/blevlabs/fruit-fly-lab
+52.3,Worm2Dtest/HISTORY.md at main · openworm/Worm2Dtest · GitHub,https://github.com/openworm/Worm2Dtest/blob/main/HISTORY.md
+52.4,GitHub - maazmasood/larval-connectome-router: A fruit fly larva's connectome driving a browser — and the controls that test whether the,https://github.com/maazmasood/larval-connectome-router
+52.5,NeuroFly/README.en.md at main · seven-monarchs/NeuroFly · GitHub,https://github.com/seven-monarchs/NeuroFly/blob/main/README.en.md
+52.6,GitHub - DrugowitschLab/ConnectomeInfluenceCalculator: Influence score calculation using a linear dynamical model for neural signal pro,https://github.com/DrugowitschLab/ConnectomeInfluenceCalculator
+52.7,SCI-CONNECTOMICS-029: Benchmark connectome-constrained dynamics under neural perturbations and behavior · Issue #9522 · Luminous-Dynami,https://github.com/Luminous-Dynamics/symthaea/issues/9522
+52.8,"BibTeX: Morphomics via Next-generation Bioimaging (Aug 2022, updated) · GitHub",https://gist.github.com/kumeS/4f9bb949907fc549b43022329809ab04
+52.9,GitHub - Paradoxsmile/flybrain: Can a neuron's identity be read from its wiring alone? GNNs on the full FlyWire Drosophila connectome p,https://github.com/Paradoxsmile/flybrain
+53.0,Axonal self-sorting without target guidance in Drosophila visual map formation.,https://pubmed.ncbi.nlm.nih.gov/38452066/
+53.1,Developmental Coordination during Olfactory Circuit Remodeling in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/30146303/
+53.2,The Developmental Rules of Neural Superposition in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/26119341/
+53.3,Selective adhesion preserves eye patterning as axonal retinotopy in the Drosophila brain.,https://pubmed.ncbi.nlm.nih.gov/41638209/
+53.4,"Comparative Connectomics Reveals How Partner Identity, Location, and Activity Specify Synaptic Connectivity in Drosophila.",https://pubmed.ncbi.nlm.nih.gov/33120017/
+53.5,Axon-axon interactions determine modality-specific wiring and subcellular synaptic specificity in a somatosensory circuit.,https://pubmed.ncbi.nlm.nih.gov/36920224/
+53.6,Mutual inhibition among postmitotic neurons regulates robustness of brain wiring in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/23471010/
+53.7,Regulation of subcellular dendritic synapse specificity by axon guidance cues.,https://pubmed.ncbi.nlm.nih.gov/31012844/
+53.8,Presynaptic contact and activity opposingly regulate postsynaptic dendrite outgrowth.,https://pubmed.ncbi.nlm.nih.gov/36448675/
+53.9,How Notch establishes longitudinal axon connections between successive segments of the Drosophila CNS.,https://pubmed.ncbi.nlm.nih.gov/21447553/
+54.0,A leaky integrate-and-fire computational model based on the connectome of the entire adult Drosophila brain reveals insights into senso,https://www.biorxiv.org/content/10.1101/2023.05.02.539144v1
+54.1,Mapping neurons and brain regions underlying sensorimotor decisions and sequences in Drosophila,https://www.biorxiv.org/content/10.1101/215236v2.full.pdf
+54.2,# Introduction,https://www.biorxiv.org/content/10.1101/2023.09.18.556649v2.full.pdf
+54.3,"NeuroMechFly v2, simulating embodied sensorimotor control in adult Drosophila",https://www.biorxiv.org/content/10.1101/2023.09.18.556649v4
+54.4,Dopamine D1 receptor signalling differentially regulates action sequences and turning behaviour in freely moving Drosophila,https://www.biorxiv.org/content/10.1101/385674v1.full.pdf
+54.5,# Neural drift during rest drives walking direction and memory consolidation in Drosophila,https://www.biorxiv.org/content/10.1101/2025.03.20.644317v2.full.pdf
+54.6,"classes. If a given target neuron is on any directed path of length two as the source or sink of that path, then these quantities can b",https://www.biorxiv.org/content/10.1101/2025.03.19.644231v1.full.pdf
+54.7,"NeuroMechFly 2.0, a framework for simulating embodied sensorimotor control in adult Drosophila",https://www.biorxiv.org/content/10.1101/2023.09.18.556649v3
+54.8,Connectome-constrained modeling identifies neurons and synapses that sustain spontaneous activity in Drosophila,https://www.biorxiv.org/content/10.64898/2026.08.21.745055v1.full
+54.9,Quantitative neuroanatomy for connectomics in Drosophila,https://www.biorxiv.org/content/10.1101/026617v2.full.pdf
+55.0,Generative models of the human connectome,https://arxiv.org/abs/1506.06795
+55.1,2　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 Eli Shlizerman et al.,https://arxiv.org/pdf/1311.7450
+55.2,Why Decussate? Topological Constraints on 3D Wiring,https://arxiv.org/pdf/2405.07837
+55.3,"The *C. elegans* is an important model organism due to the fact that (i) it possesses only a small number of sensory neurons, often lin",https://arxiv.org/pdf/1310.6689
+55.4,Fine-Pruning: A Biologically Inspired Algorithm for Personalization of Machine Learning Models,https://arxiv.org/pdf/2602.18507
+55.5,Why Decussate? Topological Constraints on 3D Wiring,https://arxiv.org/pdf/2405.07837
+55.6,Closed-loop Robots Driven by Short-Term Synaptic Plasticity: Emergent Explorative vs. Limit-Cycle Locomotion,https://arxiv.org/pdf/1608.02838
+55.7,EPJ manuscript No.,https://arxiv.org/pdf/2205.15421
+56.0,flybrain/README.md at main · jppaquet/flybrain · GitHub,https://github.com/jppaquet/flybrain/blob/main/README.md
+56.1,GitHub - shute2004/virtual-fly: Research simulator coupling the adult male Drosophila MaleCNS connectome to FlyBody/MuJoCo with local n,https://github.com/shute2004/virtual-fly
+56.2,GitHub - IONOFIELD/FLYCNS: Utilizing the Janelia work,"https://www.janelia.org/project-team/flyem/male-cns-connectome),%20benchmarked%20spiking%20simulation%20of%20the%20Drosophila%20male%20central%20nervous%20system%20to%20further%20my%20understanding%20and%20perhaps%20stumble%20upon%20something%20useful%20for%20someone%20else.%20·%20GitHub%20(https://github.com/IONOFIELD/FLYCNS"
+56.3,GitHub - yusufcalisir/fly-connectome-3d: Interactive 3D Drosophila connectome simulation and neuromechanical observation cockpit driven,https://github.com/yusufcalisir/fly-connectome-3d
+56.4,GitHub - ChenYvhang/cyber-larva: Interactive Drosophila larva connectome simulation with MuJoCo neuromechanics and a deformable Three.j,https://github.com/ChenYvhang/cyber-larva
+56.5,GitHub - psmorph/male-cns-fly-brain: A computational simulation of the Drosophila (fruit fly) brain using the MaleCNS v1.0 connectome a,https://github.com/psmorph/male-cns-fly-brain
+56.6,flylab/README.md at main · MichaelMobius/flylab · GitHub,https://github.com/MichaelMobius/flylab/blob/main/README.md
+56.7,GitHub - pusulamkendim/flywire-neuro · GitHub,https://github.com/pusulamkendim/flywire-neuro
+56.8,GitHub - rustlab1/fly-connectome-cell-replacement · GitHub,https://github.com/rustlab1/fly-connectome-cell-replacement
+56.9,flybrain/README.md at main · TheMrRaGe/flybrain · GitHub,https://github.com/TheMrRaGe/flybrain/blob/main/README.md
+57.0,Decoding neuronal wiring by joint inference of cell identity and synaptic connectivity.,https://pubmed.ncbi.nlm.nih.gov/40093165/
+57.1,Single-cell RNA sequencing of motoneurons identifies regulators of synaptic wiring in Drosophila embryos.,https://pubmed.ncbi.nlm.nih.gov/35225419/
+57.2,Specification of individual adult motor neuron morphologies by combinatorial transcription factor codes.,https://pubmed.ncbi.nlm.nih.gov/25959734/
+57.3,Brain wiring determinants uncovered by integrating connectomes and transcriptomes.,https://pubmed.ncbi.nlm.nih.gov/37647901/
+57.4,Transcription factor Acj6 controls dendrite targeting via a combinatorial cell-surface code.,https://pubmed.ncbi.nlm.nih.gov/35613619/
+57.5,Single-Cell Transcriptomes Reveal Diverse Regulatory Strategies for Olfactory Receptor Expression and Axon Targeting.,https://pubmed.ncbi.nlm.nih.gov/32059767/
+57.6,Transcription factor networks in Drosophila melanogaster.,https://pubmed.ncbi.nlm.nih.gov/25242320/
+57.7,Post-transcriptional regulation of transcription factor codes in immature neurons drives neuronal diversity.,https://pubmed.ncbi.nlm.nih.gov/35767953/
+57.8,Connectomic reconstruction of a female Drosophila ventral nerve cord.,https://pubmed.ncbi.nlm.nih.gov/38926570/
+57.9,Transcriptomes of lineage-specific Drosophila neuroblasts profiled by genetic targeting and robotic sorting.,https://pubmed.ncbi.nlm.nih.gov/26700685/
+58.0,biorxiv,https://www.biorxiv.org/content/10.1101/2025.09.04.674108v2.full.pdf
+58.1,The Drosophila connectome reveals Axo-Axonic Synapses on Descending Neurons,https://www.biorxiv.org/content/10.1101/2025.09.04.674108v3.full
+58.2,Neuronal wiring diagram of an adult brain,https://www.biorxiv.org/content/10.1101/2023.06.27.546656v1
+58.3,Neuronal wiring diagram of an adult brain,https://www.biorxiv.org/content/10.1101/2023.06.27.546656v2
+58.4,Neuronal wiring diagram of an adult brain | bioRxiv,https://www.biorxiv.org/content/10.1101/2023.06.27.546656v2.full
+58.5,"In this study, we generated “heterochronic” mismatches between a U motor neuron’s embryonic temporal identity and its birth time by pre",https://www.biorxiv.org/content/10.1101/2020.03.25.007252v1.full.pdf
+58.6,Transsynaptic interactions between IgSF proteins DIP-α and Dpr10 are required for motor neuron targeting specificity in Drosophila,https://www.biorxiv.org/content/10.1101/424416v1.full.pdf
+58.7,# Peripheral anatomy and central connectivity of proprioceptive sensory neurons in the *Drosophila* wing,https://www.biorxiv.org/content/10.1101/2025.05.29.656810v2.full.pdf
+58.8,Central versus peripheral neural control of a coordinated walking pattern in Drosophila,https://www.biorxiv.org/content/10.64898/2026.04.29.721658v2.full
+58.9,biorxiv,https://www.biorxiv.org/content/10.1101/2025.09.04.674108v2.full.pdf
+60.0,GitHub - eudald-seeslab/connectome · GitHub,https://github.com/eudald-seeslab/connectome
+60.1,Drosophila_brain_model/Readme.md at main · philshiu/Drosophila_brain_model · GitHub,https://github.com/philshiu/Drosophila_brain_model/blob/main/Readme.md
+60.2,GitHub - hsseung/OpticLobe.jl: explore the Drosophila optic lobe · GitHub,https://github.com/hsseung/OpticLobe.jl
+60.3,GitHub - psmorph/male-cns-fly-brain: A computational simulation of the Drosophila (fruit fly) brain using the MaleCNS v1.0 connectome a,https://github.com/psmorph/male-cns-fly-brain
+60.4,GitHub - ChenYvhang/cyber-larva: Interactive Drosophila larva connectome simulation with MuJoCo neuromechanics and a deformable Three.j,https://github.com/ChenYvhang/cyber-larva
+60.5,GitHub - neuroflyapp/neurofly: In-silico experiments on measured nervous systems. Our first model is the fruit fly Drosophila melanogas,https://github.com/neuroflyapp/neurofly
+60.6,GitHub - philshiu/Drosophila_brain_model: A leaky integrate-and-fire computational model of the Drosophila brain · GitHub,https://github.com/philshiu/Drosophila_brain_model
+60.7,fly-brain/README.md at main · eonsystemspbc/fly-brain · GitHub,https://github.com/eonsystemspbc/fly-brain/blob/main/README.md
+60.8,flybrain/README.md at main · TheMrRaGe/flybrain · GitHub,https://github.com/TheMrRaGe/flybrain/blob/main/README.md
+60.9,fly-brain_sim/README.md at main · nalin-dhiman/fly-brain_sim · GitHub,https://github.com/nalin-dhiman/fly-brain_sim/blob/main/README.md
+61.0,The mechanisms and molecules that connect photoreceptor axons to their targets in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/16337412/
+61.1,"Comparative Connectomics Reveals How Partner Identity, Location, and Activity Specify Synaptic Connectivity in Drosophila.",https://pubmed.ncbi.nlm.nih.gov/33120017/
+61.2,Many paths to synaptic specificity.,https://pubmed.ncbi.nlm.nih.gov/19575668/
+61.3,Connectome studies on Drosophila: a short perspective on a tiny brain.,https://pubmed.ncbi.nlm.nih.gov/27328842/
+61.4,Molecular and cellular mechanisms of lamina-specific axon targeting.,https://pubmed.ncbi.nlm.nih.gov/20300211/
+61.5,Regulation of motor circuit assembly by spatial and temporal mechanisms.,https://pubmed.ncbi.nlm.nih.gov/22417941/
+61.6,Disconnected: a locus required for neuronal pathway formation in the visual system of Drosophila.,https://pubmed.ncbi.nlm.nih.gov/3113740/
+61.7,Developmentally programmed remodeling of the Drosophila olfactory circuit.,https://pubmed.ncbi.nlm.nih.gov/15659487/
+61.8,Brain connectivity inversely scales with developmental temperature in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/34936868/
+61.9,Brain wiring determinants uncovered by integrating connectomes and transcriptomes.,https://pubmed.ncbi.nlm.nih.gov/37647901/
+62.0,Connectomes across development reveal principles of brain maturation in C. elegans | bioRxiv,https://www.biorxiv.org/content/10.1101/2020.04.30.066209v1
+62.1,Central versus peripheral neural control of a coordinated walking pattern in Drosophila,https://www.biorxiv.org/content/10.64898/2026.04.29.721658v2.full
+62.2,Connectomes across development reveal principles of brain maturation,https://www.biorxiv.org/content/10.1101/2020.04.30.066209v3.full
+62.3,Neuronal wiring diagram of an adult brain | bioRxiv,https://www.biorxiv.org/content/10.1101/2023.06.27.546656v2.full
+62.4,The proposed mechanisms of structure emergence via competitive growth rules that implement local greedy wiring minimization result in s,https://www.biorxiv.org/content/10.1101/2024.01.07.574543v1.full.pdf
+62.5,# Evidence of wiring development processes from the connectome of adult *Drosophila*,https://www.biorxiv.org/content/10.1101/2021.05.15.444029v1.full.pdf
+62.6,Circuit Analysis of the Drosophila Brain using Connectivity-based Neuronal Classification Reveals Organization of Key Communication Pat,https://www.biorxiv.org/content/10.1101/2022.03.11.484039v2
+62.7,The organization of visual pathways in the Drosophila brain,https://www.biorxiv.org/content/10.64898/2025.12.22.696097v1.full
+62.8,Thalamocortical constraints on areal connectivity in the developing human brain,https://www.biorxiv.org/content/10.64898/2026.03.24.714079v1.full
+62.9,"Deep conservation of head direction circuits in bees, ants and flies",https://www.biorxiv.org/content/10.64898/2026.07.26.740564v1.full
+63.0,# An Effective Membrane Model of the Immunological Synapse,https://arxiv.org/pdf/cond-mat/0304202
+63.1,Microsoft Word - PageonArxiv.docx,https://arxiv.org/pdf/1310.2415
+63.2,Retina organoids: Window into the biophysics ofneuronal systems,https://arxiv.org/pdf/2201.07091
+63.3,## A. Summary of the results,https://arxiv.org/pdf/0902.2560
+63.4,# Steric interactions between mobile ligands facilitate complete wrapping in passive endocytosis,https://arxiv.org/pdf/1708.03733
+63.5,Retina organoids: Window into the biophysics ofneuronal systems,https://arxiv.org/pdf/2201.07091
+63.6,"Sequence learning, prediction, and replay in networks of spiking neurons",https://arxiv.org/pdf/2111.03456
+64.0,"BibTeX: Morphomics via Next-generation Bioimaging (Aug 2022, updated) · GitHub",https://gist.github.com/kumeS/4f9bb949907fc549b43022329809ab04
+64.1,"GitHub - dmarzzz/awesome-open-neuro-data: A curated list of open, freely available brain and nervous-system datasets. · GitHub",https://github.com/dmarzzz/awesome-open-neuro-data
+64.2,GitHub - devoworm/embryogenetic-connectome · GitHub,https://github.com/devoworm/embryogenetic-connectome
+64.3,GitHub - devoworm/Weekly-Meeting-Archive · GitHub,https://github.com/devoworm/Weekly-Meeting-Archive
+64.4,fruitfly-brain-mod/docs/BIOLOGY.md at main · AshtonLong/fruitfly-brain-mod · GitHub,https://github.com/AshtonLong/fruitfly-brain-mod/blob/main/docs/BIOLOGY.md
+64.5,snake-robot · GitHub Topics · GitHub,https://github.com/topics/snake-robot
+64.6,neubias-dump.ttl · GitHub,https://gist.github.com/albangaignard/f3ab0f38682df268b8a4ab2d8f91823e
+65.0,Connectomes as Structural Priors for Embodied Control: Lessons from Digital Drosophila,https://www.mdpi.com/2313-7673/11/11/835
+65.1,Raising the Connectome: The Emergence of Neuronal Activity and Behavior in Caenorhabditis elegans,https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.524791/full
+65.2,Raising the Connectome: The Emergence of Neuronal Activity and Behavior in Caenorhabditis elegans,https://pmc.ncbi.nlm.nih.gov/articles/PMC7522492/
+65.3,publications | Drugowitsch Lab,https://www.drugowitschlab.org/publications/
+65.4,"What can artificial intelligence learn from biological nervous systems to achieve greater efficiency, adaptability and robustness?",https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1964185/full
+65.5,Kai9987kai/Sonapse-LAB · Hugging Face,https://huggingface.co/Kai9987kai/Sonapse-LAB
+65.6,Frontiers | Five Breakthroughs: A First Approximation of Brain Evolution From Early Bilaterians to Humans,https://www.frontiersin.org/journals/neuroanatomy/articles/10.3389/fnana.2021.693346/full
+65.7,"Abstracts From the 58th Annual Meeting of the International Society for Developmental Psychobiology (ISDP), November 12–14, 2025, Catam",https://ila.onlinelibrary.wiley.com/doi/10.1002/dev.70105
+65.8,Braitenberg Vehicles as Developmental Neurosimulation,https://www.researchgate.net/publication/339726958_Braitenberg_Vehicles_as_Developmental_Neurosimulation
+66.0,Mitochondrial ROS and HIF-1α signaling mediate synaptic plasticity in the critical period,https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3003338
+66.1,Mitochondrial ROS and HIF-1α signaling mediate synaptic plasticity in the critical period,https://pmc.ncbi.nlm.nih.gov/articles/PMC12367176/
+66.2,Drosophila behavioral paradigms,https://www.sdbonline.org/sites/FLY/aimain/6locomotive_behavior.htm
+66.3,Inhibitory circuits generate rhythms for leg movements during Drosophila grooming - PMC,https://pmc.ncbi.nlm.nih.gov/articles/PMC11185647.2/
+66.4,Abstracts of the 2018 Meeting of ArgentineSociety for Research in Neurosciences,https://pmc.ncbi.nlm.nih.gov/articles/PMC6501469/
+66.5,Neurons,https://www.sdbonline.org/sites/FLY/aimorph/interneurons.htm
+66.6,Remodelling of spared proprioceptive circuit involving a small number of neurons supports functional recovery,https://www.nature.com/articles/ncomms7079
+66.7,Bilateral interactions of optic-flow sensitive neurons coordinate course control in flies,https://pmc.ncbi.nlm.nih.gov/articles/PMC11470938/
+66.8,What's hot today: Current papers in developmental biology and gene function,https://www.sdbonline.org/sites/FLY/aimain/model-organisms-december2024.htm
+66.9,Characterizing stage-dependent neuromotor patterns in Drosophila melanogaster larvae through a graph construction approach,https://pmc.ncbi.nlm.nih.gov/articles/PMC11965661/
+67.0,Implications of a neural network model of early sensori-motor development for the field of developmental neurology.,https://pubmed.ncbi.nlm.nih.gov/10367985/
+67.1,Self-organizing effects of spontaneous neural activity on the development of spinal locomotor circuits in vertebrates.,https://pubmed.ncbi.nlm.nih.gov/9352632/
+67.2,Early motor activity drives spindle bursts in the developing somatosensory cortex.,https://pubmed.ncbi.nlm.nih.gov/15592414/
+67.3,A model for self-organization of sensorimotor function: spinal interneuronal integration.,https://pubmed.ncbi.nlm.nih.gov/35475709/
+67.4,Population behavior and self-organization in the genesis of spontaneous rhythmic activity by developing spinal networks.,https://pubmed.ncbi.nlm.nih.gov/15001101/
+67.5,Modular organisation and spinal somatosensory imprinting.,https://pubmed.ncbi.nlm.nih.gov/12589908/
+67.6,Action-based sensory encoding in spinal sensorimotor circuits.,https://pubmed.ncbi.nlm.nih.gov/17920132/
+67.7,Early motor development from partially ordered neural-body dynamics: experiments with a cortico-spinal-musculo-skeletal model.,https://pubmed.ncbi.nlm.nih.gov/17123097/
+67.8,Normal patterns of spontaneous activity are required for correct motor axon guidance and the expression of specific guidance molecules.,https://pubmed.ncbi.nlm.nih.gov/15339650/
+67.9,Spontaneous Neuronal Activity in Developing Neocortical Networks: From Single Cells to Large-Scale Interactions.,https://pubmed.ncbi.nlm.nih.gov/27252626/
+68.0,Thalamocortical constraints on areal connectivity in the developing human brain,https://www.biorxiv.org/content/10.64898/2026.03.24.714079v1.full
+68.1,Developmental axon diameter growth of central nervous system axons does not depend on ensheathment or myelination by oligodendrocytes,https://www.biorxiv.org/content/10.1101/2025.01.10.632348v1.full
+68.2,The Drosophila connectome reveals Axo-Axonic Synapses on Descending Neurons,https://www.biorxiv.org/content/10.1101/2025.09.04.674108v3.full
+68.3,Dossier inscription 2022 2023,https://www.biorxiv.org/content/10.1101/2022.08.26.505432v1.full.pdf
+68.4,A generative model of the connectome with dynamic axon growth,https://www.biorxiv.org/content/10.1101/2024.02.23.581824v1
+68.5,Development of prefrontal corticostriatal connectivity in mice,https://www.biorxiv.org/content/10.1101/2023.03.14.532475v1.full
+68.6,Calcium dynamics tune timing of developmental transitions to generate evolutionarily divergent axon tract lengths,https://www.biorxiv.org/content/10.1101/2024.12.28.630576v3.full
+68.7,"Self-organized emergence of modularity, hierarchy, and mirror reversals from competitive synaptic growth in a developmental model of th",https://www.biorxiv.org/content/10.1101/2024.01.07.574543v1.full
+68.8,CRISPR/Cas9-based knockout screening revealed GSK3β as a regulator of axon initial segment structural plasticity,https://www.biorxiv.org/content/10.64898/2026.05.21.726787v3.full
+68.9,Microsoft Word - Dutta_ms_v17.docx,https://www.biorxiv.org/content/10.1101/2022.04.06.486606v1.full.pdf
+69.0,Neuronal Alignment On Asymmetric Textured Surfaces,https://arxiv.org/abs/1306.1207
+69.1,Neuronal Growth and Formation of Neuron Networks on Directional Surfaces,https://arxiv.org/abs/2205.05014
+69.2,A simple rule for axon outgrowth and synaptic competition generates realistic connection lengths and filling fractions,https://arxiv.org/abs/0906.0685
+69.3,Microsoft Word - PLOSONEArchives.docx,https://arxiv.org/pdf/1906.05679
+69.4,Journal of Computational Neuroscience,https://arxiv.org/pdf/1602.00444
+69.5,Microsoft Word - PREArchives.docx,https://arxiv.org/pdf/1903.01337
+69.6,The simulation of the activity dependent neural network growth,https://arxiv.org/abs/0903.1012
+69.7,arXiv:cond-mat/0109256v2  [cond-mat.stat-mech]  25 Sep 2003,https://arxiv.org/pdf/cond-mat/0109256
+69.8,Microsoft Word - PREArchives.docx,https://arxiv.org/pdf/1903.01337
+69.9,"PHYSICAL REVIEW E 93, 032410 (2016)",https://arxiv.org/pdf/1512.01005
+70.0,"BibTeX: Morphomics via Next-generation Bioimaging (Aug 2022, updated) · GitHub",https://gist.github.com/kumeS/4f9bb949907fc549b43022329809ab04
+70.1,GitHub - AckerDWM/Inhibitory-synaptogenesis-mean-field-EEG: Analysis of the effects of cell-type-specific inhibitory synapse formation ,https://github.com/AckerDWM/Inhibitory-synaptogenesis-mean-field-EEG
+70.2,89903,https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/89903/v3/89903-v3.pdf
+70.3,GitHub - devoworm/Weekly-Meeting-Archive · GitHub,https://github.com/devoworm/Weekly-Meeting-Archive
+70.4,tha/SOURCES.md at main · AdamWarren3/tha · GitHub,https://github.com/AdamWarren3/tha/blob/main/SOURCES.md
+70.5,"GitHub - codingsushi79/neurogrow: Procedurally generated, self-growing 3D neural networks in TypeScript, with a chess engine and live 3",https://github.com/codingsushi79/neurogrow
+70.6,89926,https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/89926/v2/89926-v2.pdf
+70.7,60887556,https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/89287/v1/89287-v1.pdf
+70.8,apcs/wellcome/Wellcome-APCs.tsv at master · cameronneylon/apcs · GitHub,https://github.com/cameronneylon/apcs/blob/master/wellcome/Wellcome-APCs.tsv
+70.9,Structural plasticity · Issue #166 · brian-team/brian2,https://github.com/brian-team/brian2/issues/166
+71.0,Functional Local Proprioceptive Feedback Circuits Initiate and Maintain Locomotor Recovery after Spinal Cord Injury.,https://pubmed.ncbi.nlm.nih.gov/30943416/
+71.1,Crustacean motor pattern generator networks.,https://pubmed.ncbi.nlm.nih.gov/15004425/
+71.2,Age-related changes and lack of effect of midlife resistance wheel exercise on afferent connectivity of lumbar alpha motor neurons in a,https://pubmed.ncbi.nlm.nih.gov/41241889/
+72.0,Connectome simulations identify a central pattern generator circuit for fly walking,https://www.biorxiv.org/content/10.1101/2025.09.12.675944v1.full
+72.1,feco_connectivity_wfigures_20240422_SA_forsubmission,https://www.biorxiv.org/content/10.1101/2024.04.23.590808v2.full.pdf
+72.2,"Modular integration of neural connectomics, dynamics and biomechanics for identification of behavioral sensorimotor pathways in Caenorh",https://www.biorxiv.org/content/10.1101/724328v3.full
+72.3,# Connectome simulations identify a central pattern generator circuit for fly walking,https://www.biorxiv.org/content/10.1101/2025.09.12.675944v2.full.pdf
+72.4,Tools for connectomic reconstruction and analysis of a female Drosophila ventral nerve cord,https://www.biorxiv.org/content/10.1101/2022.12.15.520299v2.full
+72.5,**Inhibition gates calcium dynamics of central proprioceptive pathways**,https://www.biorxiv.org/content/10.1101/2021.05.04.442472v1.full.pdf
+74.0,thicc-descriptive science and philosophy and ai ethics and human feeliings and realism · GitHub,https://gist.github.com/SaulDoesCode/6d67c890a4120cdddba4557804bf9107?permalink_comment_id=5781018
+74.1,thicc-descriptive science and philosophy and ai ethics and human feeliings and realism · GitHub,https://gist.github.com/SaulDoesCode/6d67c890a4120cdddba4557804bf9107
+74.2,vocab.txt · GitHub,https://gist.github.com/jackcook/7914e508efb5a1cf077736b6aea1d237
+75.0,Brain connectivity inversely scales with developmental temperature in Drosophila.,https://pubmed.ncbi.nlm.nih.gov/34936868/
+75.1,Synapse formation in developing neural circuits.,https://pubmed.ncbi.nlm.nih.gov/19427516/
+75.2,How does calcium interact with the cytoskeleton to regulate growth cone motility during axon pathfinding?,https://pubmed.ncbi.nlm.nih.gov/28765051/
+75.3,Drosophila Rac1 controls motor axon guidance.,https://pubmed.ncbi.nlm.nih.gov/9425140/
+75.4,R7 photoreceptor axon targeting depends on the relative levels of lost and found expression in R7 and its synaptic partners.,https://pubmed.ncbi.nlm.nih.gov/34003117/
+75.5,A conserved juxtacrine signal regulates synaptic partner recognition in Caenorhabditis elegans.,https://pubmed.ncbi.nlm.nih.gov/21663630/
+75.6,Disconnected: a locus required for neuronal pathway formation in the visual system of Drosophila.,https://pubmed.ncbi.nlm.nih.gov/3113740/
+75.7,Interactions between innexins UNC-7 and UNC-9 mediate electrical synapse specificity in the Caenorhabditis elegans locomotory nervous s,https://pubmed.ncbi.nlm.nih.gov/19432959/
+75.8,Neuronal substrates alter the migratory responses of nonmyelinating Schwann cells to controlled brain-derived neurotrophic factor gradi,https://pubmed.ncbi.nlm.nih.gov/32080982/
+76.0,An essential final step of establishing wiring specificity is to select synaptic partners among many non-partner cells. Studies of the ,https://www.biorxiv.org/content/10.1101/2024.02.23.581689v1.full.pdf
+76.1,Dossier inscription 2022 2023,https://www.biorxiv.org/content/10.1101/2022.08.26.505432v1.full.pdf
+76.2,# Dimensionality reduction simplifies synaptic partner matching in an olfactory circuit,https://www.biorxiv.org/content/10.1101/2024.08.27.609939v1.full.pdf
+76.3,"the development of projection neuron collaterals and synapses to INC/nMLF neurons appeared qualitatively normal in *phox2a* mutants, su",https://www.biorxiv.org/content/10.1101/2024.01.25.577261v1.full.pdf
+76.4,Microsoft Word - kiral-et-al.docx,https://www.biorxiv.org/content/10.1101/2021.05.12.443860v1.full.pdf
+76.5,# Introduction,https://www.biorxiv.org/content/10.64898/2026.05.29.728185v1.full.pdf
+76.6,"Self-organized emergence of modularity, hierarchy, and mirror reversals from competitive synaptic growth in a developmental model of th",https://www.biorxiv.org/content/10.1101/2024.01.07.574543v1.full
+76.7,Connectome-scale self-supervised representation learning reveals neuronal organization beyond canonical labels,https://www.biorxiv.org/content/10.64898/2026.06.30.735468v1
+77.0,"window \([t_s,t_s+(K\bar{\nu})^{-1}]\) across which the spike of \(n_s\) has jumped,",https://arxiv.org/pdf/1703.05205
+77.1,Microsoft Word - Mueller and Tyler Arx.docx,https://arxiv.org/pdf/1309.6277
+77.2,"correlates, the answer is shown in Fig. 7: localizing partially-correlated regular inputs to distinct, non-branched branches and moving",https://arxiv.org/pdf/2201.00921
+78.0,92757,https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/92757/v1/92757-v1.pdf
+78.1,90296,https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/90296/v1/90296-v1.pdf
+78.2,neuroglancer/python/examples/synaptic_partners.py at master · google/neuroglancer · GitHub,https://github.com/google/neuroglancer/blob/master/python/examples/synaptic_partners.py
+78.3,synful/README.md at master · funkelab/synful · GitHub,https://github.com/funkelab/synful/blob/master/README.md
+78.4,GitHub - funkelab/synful_fafb · GitHub,https://github.com/funkelab/synful_fafb
+78.5,93498,https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/93498/v1/93498-v1.pdf
+78.6,BiaPy/biapy/config/config.py at master · BiaPyX/BiaPy · GitHub,https://github.com/BiaPyX/BiaPy/blob/master/biapy/config/config.py
+78.7,neuprintr/R/connectivity.R at master · natverse/neuprintr · GitHub,https://github.com/natverse/neuprintr/blob/master/R/connectivity.R
+79.0,Activity Regulates the Incidence of Heteronymous Sensory-Motor Connections.,https://pubmed.ncbi.nlm.nih.gov/26094608/
+79.1,Activity-driven proprioceptive synaptic refinement in the developing spinal cord by complement signalling mechanisms.,https://pubmed.ncbi.nlm.nih.gov/43161582/
+79.2,"Normal Development and Pathology of Motoneurons: Anatomy, Electrophysiological Properties, Firing Patterns and Circuit Connectivity.",https://pubmed.ncbi.nlm.nih.gov/36066821/
+80.0,Presynaptic contact and activity opposingly regulate postsynaptic dendrite outgrowth.,https://pubmed.ncbi.nlm.nih.gov/36448675/
+81.0,Astrocytes close a motor circuit critical period.,https://pubmed.ncbi.nlm.nih.gov/33828296/
+81.1,GABA Homeostasis Function of Drosophila Astrocytes Drives Perception-Habituation Equilibrium and Seizure-Paralysis Balance.,https://pubmed.ncbi.nlm.nih.gov/43122427/
+81.2,Neuroligin-2-Dependent Adhesion Defines a Molecular Checkpoint for Inhibitory Synaptic Plasticity,https://pubmed.ncbi.nlm.nih.gov/41802868/?fc=None&ff=20260310032224&v=2.19.0.post6+133c1fe
+81.3,Neuroligin-2 is ubiquitinated by Nedd4l to control developmental astrocyte morphogenesis,https://pubmed.ncbi.nlm.nih.gov/41446259/?fc=None&ff=20251226042001&v=2.18.0.post22+67771e2
+81.4,Neuron-Astrocyte Interactions: A Human Perspective.,https://pubmed.ncbi.nlm.nih.gov/39190072/
+82.0,Embryonic assembly of a central pattern generator without sensory input.,https://pubmed.ncbi.nlm.nih.gov/11894094/
+82.1,Central pattern generating networks in insect locomotion.,https://pubmed.ncbi.nlm.nih.gov/32128970/
+83.0,Patterns of spinal sensory-motor connectivity prescribed by a dorsoventral positional template.,https://pubmed.ncbi.nlm.nih.gov/22036571/
+83.1,Distribution of the motoneuronal pools controlling the hindlimb muscles in the lumbar spinal cord of the Acomys cahirinus.,https://pubmed.ncbi.nlm.nih.gov/40471342/
+83.2,Activity-driven proprioceptive synaptic refinement in the developing spinal cord by complement signalling mechanisms.,https://pubmed.ncbi.nlm.nih.gov/43161582/
+83.3,Establishing the Molecular and Functional Diversity of Spinal Motoneurons.,https://pubmed.ncbi.nlm.nih.gov/36066819/
+83.4,Serotonergic Facilitation of Forelimb Functional Recovery in Rats with Cervical Spinal Cord Injury.,https://pubmed.ncbi.nlm.nih.gov/33420588/
+84.0,Molecular and Cellular Mechanisms of Teneurin Signaling in Synaptic Partner Matching,https://searchbiorxiv.org/record/biorxiv%3A10.1101%2F2024.02.23.581689/molecular-and-cellular-mechanisms-of-teneurin-signaling-in-synaptic-partner-matching
+84.1,Molecular and cellular mechanisms of teneurin signaling in synaptic partner matching. | Janelia Research Campus,https://www.janelia.org/node/69534
+84.2,Molecular and Cellular Mechanisms of Teneurin Signaling in Synaptic Partner Matching,https://www.researchgate.net/publication/378537983_Molecular_and_Cellular_Mechanisms_of_Teneurin_Signaling_in_Synaptic_Partner_Matching
+84.3,bioRxiv Channel The Howard Hughes Medical Institute (HHMI),https://connect.biorxiv.org/relate/content/227/channel/215
+84.4,EphB1 Is Sufficient to Redirect the Trajectory of Lateral LMC Axons   | Download Scientific Diagram,https://www.researchgate.net/figure/EphB1-Is-Sufficient-to-Redirect-the-Trajectory-of-Lateral-LMC-Axons_fig4_23706592
+84.5,Hypothesis,https://hypothes.is/search?q=tag%3ARRID%3AAddgene_36432
+84.6,Hypothesis,https://api.hypothes.is/search?q=tag%3ARRID%3AAddgene_36432
+84.7,SciScore: The best methods review tool for scientific research,https://sciscore.com/tables/10.1101/2024.02.23.581689
+85.0,Dimensionality reduction simplifies synaptic partner matching in an olfactory circuit.,https://pubmed.ncbi.nlm.nih.gov/39253519/
+85.1,Dimensionality reduction simplifies synaptic partner matching in an olfactory circuit.,https://pubmed.ncbi.nlm.nih.gov/40310920/
+85.2,Similarity Matching Networks: Hebbian Learning and Convergence Over Multiple Timescales.,https://pubmed.ncbi.nlm.nih.gov/41945850/
+85.3,Bridging neuronal correlations and dimensionality reduction.,https://pubmed.ncbi.nlm.nih.gov/34293295/
+85.4,An Olfactory Sensor Array for Predicting Chemical Odor Characteristics from Mass Spectra with Deep Learning.,https://pubmed.ncbi.nlm.nih.gov/31309470/
+85.5,Machine learning for smell: ordinal odor strength prediction of molecular perfumery components.,https://pubmed.ncbi.nlm.nih.gov/42158754/
+85.6,A spiking neuron as information bottleneck.,https://pubmed.ncbi.nlm.nih.gov/20337537/
+85.7,Hippocampal Neurogenesis Reduces the Dimensionality of Sparsely Coded Representations to Enhance Memory Encoding.,https://pubmed.ncbi.nlm.nih.gov/30666194/
+85.8,Flexible Multi-View Dimensionality Co-Reduction.,https://pubmed.ncbi.nlm.nih.gov/27849533/
+85.9,Feature selection and dimensionality reduction in multi-omics.,https://pubmed.ncbi.nlm.nih.gov/42893622/
+86.0,Axonal self-sorting without target guidance in Drosophila visual map formation.,https://pubmed.ncbi.nlm.nih.gov/38452066/
+86.1,Adherens junctions balance stability and motility: from cell morphogenesis to neural tissue patterning.,https://pubmed.ncbi.nlm.nih.gov/41955739/

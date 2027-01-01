@@ -1,0 +1,424 @@
+﻿ID,URL,Queries,Response characters,Reference heading keyword,Position phrase hits
+1,https://www.nature.com/articles/s41540-023-00265-w,a0,205,False,0
+2,https://journal-symfony7.elifesciences.org/articles/76836v3,a0,214,False,0
+3,https://events.ibecbarcelona.eu/embl-ibec-conference/wp-content/uploads/sites/27/2024/04/Posters-with-abstracts-1.pdf,a0 c5 h5 p1,225342,True,0
+4,https://www.tu-braunschweig.de/en/ifg/arbeitsgruppen/entwicklungsgenetik/lineage-analysis/,a0,9211,False,0
+5,https://pmc.ncbi.nlm.nih.gov/articles/PMC9938209/,a0 b1,109702,True,0
+6,https://epub.uni-bayreuth.de/id/eprint/3833/1/Dissertation_Rolf_Fickentscher.pdf,a0,212344,False,0
+7,https://pmc.ncbi.nlm.nih.gov/articles/PMC9289785/,a0,386,False,0
+8,https://www.scribd.com/document/812233278/2206-04903,a0,97500,True,0
+9,https://www.nature.com/articles/s42003-025-09220-3,a0,205,False,0
+10,https://pmc.ncbi.nlm.nih.gov/articles/PMC9562942/,a0 b0 c5 e0 h5 p1 j0 l1,205951,True,1
+11,https://www.sciencedirect.com/science/article/pii/S0012160609009257,a0 c5 h5,222,False,0
+12,https://academic.oup.com/bioinformatics/article/34/18/3169/4986416,a0 b2 p3,71460,True,0
+13,https://pmc.ncbi.nlm.nih.gov/articles/PMC4197613/,a1,43257,True,0
+14,https://pmc.ncbi.nlm.nih.gov/articles/PMC1705812/,a1,386,False,0
+15,https://dbis.ipd.kit.edu/download/fp0858-cazzolatoA.pdf,a1,59703,True,5
+16,https://www.nature.com/articles/s41467-019-13625-0,a1,205,False,0
+17,https://oar.princeton.edu/bitstream/88435/pr1z892f09/1/quantitative_4d_epithelial_drosophila_gastrulation.pdf,a1,76597,True,1
+18,https://www.researchgate.net/publication/317938865_A_framework_for_quantification_and_physical_modeling_of_cell_mixing_applied_to_oscillator_synchronization_in_vertebrate_somitogenesis,a1,339,False,0
+19,https://www-2.dc.uba.ar/grupinv/imagenes/Camilo_Melani.pdf,a1,245621,True,0
+20,https://pubmed.ncbi.nlm.nih.gov/22255854/,a1 x00,388,False,0
+21,https://pmc.ncbi.nlm.nih.gov/articles/PMC10413672/,a1,67560,True,0
+22,https://meetings-archive.aps.org/mar/2019/c66/6/,a1,203,False,0
+23,https://www.nature.com/articles/ncomms9677,a1 e2,197,False,0
+24,https://pmc.ncbi.nlm.nih.gov/articles/PMC6917746/,a1,98817,True,0
+25,https://pmc.ncbi.nlm.nih.gov/articles/PMC13328375/,a2,391,False,0
+26,https://f1000research.com/articles/9-124,a2,195,False,0
+27,https://f1000research.com/articles/9-124/v2,a2,198,False,0
+28,https://pmc.ncbi.nlm.nih.gov/articles/PMC13786679/,a2,387,False,0
+29,https://scienmag.com/spic-maps-single-cell-gene-profiles-back-into-tissue-space/,a2,16149,True,5
+30,https://f1000research.com/articles/8-1775/v2,a2,199,False,0
+31,https://pmc.ncbi.nlm.nih.gov/articles/PMC7194340/,a2,29232,True,7
+32,https://f1000research.com/articles/8-1775/v1,a2,199,False,0
+33,https://pmc.ncbi.nlm.nih.gov/articles/PMC7194340.1/,a2,23947,True,6
+34,https://link.springer.com/article/10.1038/s44320-026-00211-y,a2,87129,True,31
+35,https://elifesciences.org/articles/19290,a2,539,False,0
+36,https://www.researchgate.net/publication/400221569_AI-enabled_live-dead_cell_viability_classification_and_motion_forecasting,a2 h1,111470,True,24
+37,https://www.scilit.com/scholars/019f275471a17309856b1fbbac518260,a3,39040,False,0
+38,https://www.nature.com/articles/s41467-021-23518-w,a3,205,False,0
+39,https://www.dpg-verhandlungen.de/year/2020/conference/dresden/static/bp.pdf,a3,290986,False,1
+40,https://pmc.ncbi.nlm.nih.gov/articles/PMC10328540/,a3,89179,True,0
+41,https://pmc.ncbi.nlm.nih.gov/articles/PMC12261462/,a3,75343,True,2
+42,https://oup.silverchair-cdn.com/article-minimal/8199396,a3,74495,True,3
+43,https://bpspubs.onlinelibrary.wiley.com/doi/10.1002/1873-3468.70395,a3,222,False,0
+44,https://www.academia.edu/116557607/Efficient_and_Reliable_Estimation_of_Cell_Positions,a3,50489,True,4
+45,https://www.mdpi.com/2073-4409/15/24/2261,a3,112830,True,0
+46,https://pmc.ncbi.nlm.nih.gov/articles/PMC13703800/,a3,125457,True,0
+47,https://pmc.ncbi.nlm.nih.gov/articles/PMC10475079/,a3,121236,True,0
+48,https://journals.sagepub.com/doi/10.1177/00220345241265048,a3,66195,True,0
+49,https://pmc.ncbi.nlm.nih.gov/articles/PMC9097948/,a4 c4 h5 p3,386,False,0
+50,https://www.sciencedirect.com/science/article/pii/S0092867420303482,a4,139207,True,0
+51,https://pmc.ncbi.nlm.nih.gov/articles/PMC12637583/,a4,130908,True,0
+52,https://pmc.ncbi.nlm.nih.gov/articles/PMC9097948/pdf/,a4 c4,44671,True,0
+53,https://pmc.ncbi.nlm.nih.gov/articles/PMC1934933/,a4,92942,True,0
+54,https://scirp.org/journal/paperinformation?paperid=86905,a4 c4,27280,True,0
+55,https://jamming.research.yale.edu/files/papers/mmc7.pdf,a4,128754,True,0
+56,https://pmc.ncbi.nlm.nih.gov/articles/PMC6137980/,a4 b2 c5 p3,386,False,0
+57,https://pmc.ncbi.nlm.nih.gov/articles/PMC7378809/,a4,397,False,0
+58,https://www.cell.com/article/S1534580719303867/pdf,a4,105189,True,0
+59,https://pmc.ncbi.nlm.nih.gov/articles/PMC7992252/,a4,386,False,0
+60,https://www.scirp.org/journal/paperinformation?paperid=86905,a4,27314,True,0
+61,https://pmc.ncbi.nlm.nih.gov/articles/PMC3797578/,b0 c5 h5 p1 j0,43221,True,4
+62,https://pmc.ncbi.nlm.nih.gov/articles/PMC8091894/pdf/,b0,182655,True,0
+63,https://pmc.ncbi.nlm.nih.gov/articles/PMC4416758/,b0,80373,True,0
+64,https://pmc.ncbi.nlm.nih.gov/articles/PMC11947470/,b0,387,False,0
+65,https://pmc.ncbi.nlm.nih.gov/articles/PMC7486091/,b0,391,False,0
+66,https://pmc.ncbi.nlm.nih.gov/articles/PMC7864451/pdf/,b0,89731,True,0
+67,https://pmc.ncbi.nlm.nih.gov/articles/PMC9672098/,b0 b5,390,False,0
+68,https://pmc.ncbi.nlm.nih.gov/articles/PMC13586637/,b0,242841,True,0
+69,https://pmc.ncbi.nlm.nih.gov/articles/PMC13250593/,b0,60010,True,0
+70,https://pmc.ncbi.nlm.nih.gov/articles/PMC9938209/pdf/,b0 b1,91703,True,0
+71,https://pmc.ncbi.nlm.nih.gov/articles/PMC10209142/,b1,90409,True,0
+72,https://arxiv.org/abs/1801.04600,b2 x11 p3,54481,False,0
+73,https://deepai.org/publication/deep-reinforcement-learning-of-cell-movement-in-the-early-stage-of-c-elegans-embryogenesis,b2,5706,False,0
+74,https://lacuna.tiptreesystems.com/work/deep-reinforcement-learning-of-cell-movement,b2 p3,7656,False,0
+75,https://github.com/zwang84/drl4cellmovement,b2,7307,False,0
+76,https://pmc.ncbi.nlm.nih.gov/articles/PMC9387359/,b2,386,False,0
+77,https://www.nature.com/articles/s42256-021-00431-x,b2,205,False,0
+78,https://www.researchgate.net/publication/386697556_Deep_Reinforcement_Learning_of_Cell_Movement_in_the_Early_Stage_of_C_elegans_Embryogenesis,b2,47908,True,0
+79,https://varxiv.x10.rocks/abs/1801.04600,b2,4942,False,0
+80,https://pith.science/paper/1801.04600,b2,14706,True,0
+81,https://www.catalyzex.com/paper/deep-reinforcement-learning-of-cell-movement,b2,232,False,0
+82,https://elifesciences.org/articles/68679.pdf,b3,140389,True,0
+83,https://math.mit.edu/~dunkel/Papers/2021RoEtAl_eLife.pdf,b3,184144,True,0
+84,https://arxiv.org/abs/2103.08130,b3 e3,2102,False,0
+85,https://pmc.ncbi.nlm.nih.gov/articles/PMC8871385/pdf/,b3,182921,True,0
+86,https://arxiv.org/pdf/2103.08130,b3 e3 x11,199953,True,0
+87,https://elifesciences.org/articles/68679v1,b3,541,False,0
+88,https://pmc.ncbi.nlm.nih.gov/articles/PMC8871385/,b3,206886,True,0
+89,https://pubmed.ncbi.nlm.nih.gov/34964437/,b3,5628,True,0
+90,https://elifesciences.org/articles/68679,b3,538,False,0
+91,https://elifesciences.org/articles/68679/peer-reviews,b3,547,False,0
+92,https://arxiv.org/abs/2610.16236,b4,64706,True,0
+93,https://pmc.ncbi.nlm.nih.gov/articles/PMC5843464/,b5 c1,386,False,0
+94,https://pmc.ncbi.nlm.nih.gov/articles/PMC5843464/pdf/,b5 c1,104185,True,0
+95,https://pmc.ncbi.nlm.nih.gov/articles/PMC9087021/,b5,392,False,0
+96,https://pmc.ncbi.nlm.nih.gov/articles/PMC10622894/pdf/,b5,103955,True,0
+97,https://pmc.ncbi.nlm.nih.gov/articles/PMC10055070/pdf/,b5,102926,True,0
+98,https://pmc.ncbi.nlm.nih.gov/articles/PMC11643224/pdf/,b5,196476,True,0
+99,https://pmc.ncbi.nlm.nih.gov/articles/PMC8060277/pdf/,b5,98108,True,0
+100,https://pmc.ncbi.nlm.nih.gov/articles/PMC11459161/pdf/,b5,99883,True,0
+101,https://pmc.ncbi.nlm.nih.gov/articles/PMC11658770/pdf/,b5,232611,True,0
+102,https://pmc.ncbi.nlm.nih.gov/articles/PMC12538966/pdf/,b5,97886,True,0
+103,https://pmc.ncbi.nlm.nih.gov/articles/PMC11658770/,b5,391,False,0
+104,https://pmc.ncbi.nlm.nih.gov/articles/PMC13675182/,b6,127270,True,0
+105,https://pmc.ncbi.nlm.nih.gov/articles/PMC13675182/pdf/,b6,110060,True,0
+106,https://pmc.ncbi.nlm.nih.gov/articles/pmid/40087503/,b6,395,False,0
+107,https://pmc.ncbi.nlm.nih.gov/articles/PMC7306759/,b7 c2,386,False,0
+108,https://pmc.ncbi.nlm.nih.gov/articles/PMC10775355/pdf/,b7,94915,True,0
+109,https://pmc.ncbi.nlm.nih.gov/articles/PMC12305435/,b7,136561,True,0
+110,https://pmc.ncbi.nlm.nih.gov/articles/PMC11008847/pdf/,b7,137043,True,0
+111,https://pmc.ncbi.nlm.nih.gov/articles/PMC11706704/,b7,75990,True,0
+112,https://pmc.ncbi.nlm.nih.gov/articles/PMC12094738/pdf/,b7,159547,True,0
+113,https://pmc.ncbi.nlm.nih.gov/articles/PMC11008847/,b7,387,False,0
+114,https://pmc.ncbi.nlm.nih.gov/articles/PMC9748360/,b7,391,False,0
+115,https://pmc.ncbi.nlm.nih.gov/articles/PMC11346420/pdf/,b7,54829,True,0
+116,https://pmc.ncbi.nlm.nih.gov/articles/PMC9934364/pdf/,b7,101391,True,0
+117,https://pmc.ncbi.nlm.nih.gov/articles/PMC10626209/pdf/,b7,122473,True,0
+118,https://pmc.ncbi.nlm.nih.gov/articles/PMC13213797/pdf/,b7,133360,True,0
+119,https://pmc.ncbi.nlm.nih.gov/articles/PMC12791008/,b8 c3,387,False,0
+120,https://pmc.ncbi.nlm.nih.gov/articles/PMC12791008/pdf/,b8 c3,186111,True,1
+121,https://arxiv.org/abs/2508.18084,c0 h3,39354,False,0
+122,https://www.sciencedirect.com/science/article/pii/S0022519323001789,c0,222,False,0
+123,https://pubmed.ncbi.nlm.nih.gov/37481232/,c0 h4,2181,False,0
+124,https://papers.ssrn.com/sol3/Delivery.cfm/164b64d8-91cc-4d39-98a7-11768634c775-MECA.pdf?abstractid=4405522&mirid=1,c0,269,False,0
+125,https://arxivlens.com/paperview/details/an-integrated-vertex-model-of-the-mesoderm-invagination-during-the-embryonic-development-of-drosophila-5853-b34d128f,c0,5210,False,0
+126,https://www.physik.uzh.ch/dam/jcr%3Adc060fb9-97ba-46ef-9b53-aea6753ea4dd/BioMedicalphysics.pdf,c0,9536,False,0
+127,https://openalex.org/W4384938315,c0,3932,False,0
+128,https://www.sdbonline.org/sites/fly/aimorph/gastrulation.htm,c0,206539,True,0
+129,https://scirate.com/search?q=au%3AAegerter_C+in%3Aq-bio,c0,210,False,0
+130,https://www.alphaxiv.org/en/abs/2508.18084,c0,4426,False,0
+131,https://scirate.com/?date=2025-08-28&page=151&range=182,c0,210,False,0
+132,https://scirate.com/search?q=au%3AJiang_J+in%3Anlin,c0,206,False,0
+133,https://elifesciences.org/articles/27454,c1,93003,True,0
+134,https://escholarship.org/content/qt7fg143vk/qt7fg143vk_noSplash_ee7c99948324d67492915920a08886c2.pdf,c1,243908,True,0
+135,https://escholarship.org/uc/item/6xq1910t,c1,394,False,0
+136,https://collaborate.princeton.edu/en/publications/global-morphogenetic-flow-is-accurately-predicted-by-the-spatial-/,c1,10178,False,0
+137,https://elifesciences.org/articles/27454v1,c1,541,False,0
+138,https://agris.fao.org/search/en/providers/122436/records/675ab3180ce2cede71cddc82,c1,4811,False,0
+139,https://www.neherlab.org/striechan_gmf_2018.html,c1,203,False,0
+140,https://flybase.org/reports/FBrf0238339.html,c1,13197,False,0
+141,https://elifesciences.org/articles/27454v1/peer-reviews,c1,556,False,0
+142,https://escholarship.org/content/qt36f9f64p/qt36f9f64p.pdf,c1,211183,True,0
+143,https://arxiv.org/abs/2005.07283,c2 h3 x01,2028,False,0
+144,https://www.biorxiv.org/content/10.1101/781492v1.full.pdf,c2,76009,True,0
+145,https://www.condmatjclub.org/uploads/2021/03/JCCM_March_2021_01.pdf,c2,11619,True,0
+146,https://pubmed.ncbi.nlm.nih.gov/32467168/,c2,8516,True,0
+147,https://www.merkellab.net/publications/,c2,10802,False,0
+148,https://pith.science/paper/2005.07283,c2,12676,True,0
+149,https://www.condmatjclub.org/determining-dynamics-from-statics-in-living-tissue/,c2,3235,False,0
+150,https://openalex.org/W3030851154,c2,5961,False,0
+151,https://www.me.columbia.edu/news/kasza-tissues-flow-embryo,c2,9626,False,0
+152,https://phys.org/news/2020-05-view-tissues-embryo.pdf,c2,6947,False,0
+153,https://flybase.org/reports/FBrf0245979.html,c2,14327,False,0
+154,https://www.nature.com/articles/s41592-025-02897-8,c3,205,False,0
+155,https://pubmed.ncbi.nlm.nih.gov/41444411/,c3,6484,True,0
+156,https://www.nature.com/articles/s41592-025-02897-8.pdf,c3,135168,True,1
+157,https://streichanlab.physics.ucsb.edu/protocols,c3,1554,False,0
+158,https://escholarship.org/uc/item/5dn1q8x5,c3,394,False,0
+159,https://www.scirp.org/pdf/JBiSE_2018082715383814.pdf,c4,40682,True,0
+160,https://content.scirp.org/pdf/jbise_2018082715383814.pdf,c4,43629,True,0
+161,https://pdfs.semanticscholar.org/7269/ef1143917c93448fe2c7c063fb629996799f.pdf,c4,40618,True,0
+162,https://pubmed.ncbi.nlm.nih.gov/19527702/,c5 e4 h5,2696,False,0
+163,https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Biophys_J_Jul15.pdf,c5,99565,True,0
+164,https://spj.science.org/doi/10.1016/j.csbj.2022.08.024,c5 e0 h5 j0 l1,135492,True,1
+165,https://www.researchgate.net/publication/228934805_Simulation_of_genetic_networks_in_multicellular_context,c5,43231,True,1
+166,https://pmc.ncbi.nlm.nih.gov/articles/PMC4621618/,c5,77569,True,0
+167,https://cs.gmu.edu/~sean/papers/pce-alife.pdf,c5 e1,47611,True,0
+168,https://iopscience.iop.org/article/10.1088/1367-2630/aaea91,c5,214,False,0
+169,https://www.biorxiv.org/content/10.1101/2023.06.02.543474v1.full.pdf,c6,165459,True,0
+170,https://www.biorxiv.org/content/10.64898/2026.04.15.718553v1.full,c6 e2 x02 x12 q02,220,False,0
+171,https://www.biorxiv.org/content/10.64898/2026.05.07.722278v1.full,c6 x12,220,False,0
+172,https://www.biorxiv.org/content/10.64898/2026.06.30.735526v1.full,c6 x02,220,False,0
+173,https://www.biorxiv.org/content/10.1101/2025.11.12.688039v1.full.pdf,c6,167753,True,0
+174,https://www.biorxiv.org/content/10.1101/2020.09.10.292359v1.full.pdf,c6,88468,True,0
+175,https://www.biorxiv.org/content/10.1101/2024.06.24.600402v1.full.pdf,c6,200222,False,0
+176,https://www.dpg-verhandlungen.de/year/2016/conference/regensburg/part/bp/session/29/contribution/7,e0,2592,False,0
+177,https://pubmed.ncbi.nlm.nih.gov/27835015/,e0,1836,False,0
+178,https://www.dpg-physik.de/vereinigungen/fachlich/skm/fvbp/pdf/ganzesprogrammbp2016.pdf,e0,281151,True,1
+179,https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.117.188101,e0,223,False,0
+180,https://www.dpg-verhandlungen.de/year/2014/conference/dresden/static/bp.pdf,e0,227478,True,0
+181,https://epub.uni-bayreuth.de/id/eprint/3833/,e0,7211,False,0
+182,https://www.dpg-physik.de/vereinigungen/fachlich/skm/fvbp/pdf/ganzesprogrammbp2014.pdf,e0,281049,True,0
+183,https://doi.org/10.1088/1478-3975%2Fab6356,e0 e1,197,False,0
+184,https://fulir.irb.hr/6382/1/2399-PosMonzelC_Dynamic_BiphyJ110_2016_S1.pdf,e0,10970,False,0
+185,https://www.dpg-verhandlungen.de/year/2014/conference/dresden/part/bp/session/8/contribution/2?layout=mobile,e0,2306,False,0
+186,https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0166551&type=printable,e1 p3,57231,True,0
+187,https://pmc.ncbi.nlm.nih.gov/articles/PMC5113041/pdf/,e1,59647,True,0
+188,https://pmc.ncbi.nlm.nih.gov/articles/PMC3231771/,e1,386,False,0
+189,https://iopscience.iop.org/article/10.1088/1478-3975/ab6356/pdf,e1,59002,True,0
+190,https://cqb.pku.edu.cn/tanglab/pdf/133.pdf,e1 h5 l1,48116,True,18
+191,https://www.researchgate.net/publication/13441177_The_PerfectC_ELEGANSProject_An_Initial_Report,e1,76786,True,0
+192,https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/dvdy.20507,e2,81053,True,0
+193,https://www.nature.com/articles/ncomms7635.pdf,e2,68838,True,0
+194,https://pmc.ncbi.nlm.nih.gov/articles/PMC11261991/,e2 h0 p0,387,False,0
+195,https://pmc.ncbi.nlm.nih.gov/articles/PMC3785831/,e2,390,False,0
+196,https://www.math.sk/mikula/17251187.pdf,e2,26663,True,0
+197,https://oup.silverchair-cdn.com/article-minimal/5199077,e2,187845,True,0
+198,https://www.nature.com/articles/s41467-017-00023-7,e2,205,False,0
+199,https://pmc.ncbi.nlm.nih.gov/articles/PMC13060839/,e2,392,False,0
+200,https://www.biorxiv.org/content/10.1101/2023.05.24.541949v2.full.pdf,e2,146668,True,0
+201,https://www.sciencedirect.com/science/article/abs/pii/S1534580723006949,e2,227,False,0
+202,https://arxiv.org/pdf/0806.4518,e3,68736,True,0
+203,https://arxiv.org/pdf/2005.13656,e3,108886,True,8
+204,https://arxiv.org/pdf/1505.07323,e3,75054,True,2
+205,https://arxiv.org/pdf/2203.13099,e3 x11,143463,True,0
+206,https://arxiv.org/pdf/2503.11347,e3,199838,True,1
+207,https://arxiv.org/pdf/1911.04782,e3,42304,True,0
+208,https://arxiv.org/pdf/1310.4129,e3,36029,False,0
+209,https://pubmed.ncbi.nlm.nih.gov/24138856/,e4,277,False,0
+210,https://pubmed.ncbi.nlm.nih.gov/14571391/,e4,2459,False,0
+211,https://pubmed.ncbi.nlm.nih.gov/26279486/,e4,374,False,0
+212,https://pubmed.ncbi.nlm.nih.gov/40188659/,e4,2586,False,0
+213,https://pubmed.ncbi.nlm.nih.gov/35891777/,e4,375,False,0
+214,https://pubmed.ncbi.nlm.nih.gov/21761476/,e4,277,False,0
+215,https://pubmed.ncbi.nlm.nih.gov/18403824/,e4,10333,True,0
+216,https://pubmed.ncbi.nlm.nih.gov/15196962/,e4,262,False,0
+217,https://pubmed.ncbi.nlm.nih.gov/22580473/,e4,196,False,0
+218,https://pubmed.ncbi.nlm.nih.gov/11002338/,e4,262,False,0
+219,https://pubmed.ncbi.nlm.nih.gov/26349030/,e4,7472,True,0
+220,https://www.researchgate.net/publication/382111560_Multicell-Fold_geometric_learning_in_folding_multicellular_life,h0 p0,100008,True,0
+221,https://pubmed.ncbi.nlm.nih.gov/39040638/,h0,13332,True,0
+222,https://rt.http3.lol/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI0MDcuMDcwNTU,h0,231,False,0
+223,https://huggingface.co/papers/2407.07055,h0,5261,False,0
+224,https://www.linkedin.com/posts/markus-j-buehler-2245682_aixbiology-activity-7408029652067250176-gOGC,h0 p0 p2,7693,False,0
+225,https://www.genengnews.com/topics/artificial-intelligence/deep-learning-method-predicts-individual-cell-behaviour-and-interactions-during-early-drosophila-development/,h0 p0,11855,False,0
+226,https://pmc.ncbi.nlm.nih.gov/articles/PMC11261991/pdf/,h0,103950,True,0
+227,https://phys.org/news/2025-12-deep-fruit-flies-cell.html,h0,15868,False,0
+228,https://news.mit.edu/2025/deep-learning-model-predicts-how-fruit-flies-form-1215,h0,14926,False,0
+229,https://huggingface.co/papers?q=cellular+perturbation+atlases,h0,7637,False,0
+230,https://pmc.ncbi.nlm.nih.gov/articles/PMC13826414/,h1,387,False,0
+231,https://pmc.ncbi.nlm.nih.gov/articles/PMC13777409/,h1,171425,True,0
+232,https://pmc.ncbi.nlm.nih.gov/articles/PMC8009680/,h1,175900,True,4
+233,https://elifesciences.org/articles/59187,h1,534,False,0
+234,https://www.sjb2009.ethz.ch/files/SJB2009_program.pdf,h1,237178,True,0
+235,https://www.researchgate.net/figure/Analysis-of-a-fully-tracked-organoid-A-Single-microscopy-image-slices-of-an-intestinal_fig5_346363061,h1,28004,False,0
+236,https://studylib.net/doc/28491504/developmental-biology-12th-edition,h1,240917,True,0
+237,https://huggingface.co/papers?q=Cell-Cell+Attention+Fusion,h1,11713,False,0
+238,https://link.springer.com/chapter/10.1007/978-3-031-91721-9_20,h1,217,False,0
+239,https://www.researchgate.net/publication/350494591_3DeeCellTracker_a_deep_learning-based_pipeline_for_segmenting_and_tracking_cells_in_3D_time_lapse_images,h1,184751,True,2
+240,https://pmc.ncbi.nlm.nih.gov/articles/PMC3393090/,h1,66299,True,0
+241,https://www.biorxiv.org/content/10.64898/2026.03.06.710169v2.full.pdf,h2,133376,True,0
+242,https://www.biorxiv.org/content/10.1101/2025.03.17.643609v1.full.pdf,h2,103272,True,30
+243,https://www.biorxiv.org/content/10.1101/2023.03.07.531437v1.full.pdf,h2,201304,True,0
+244,https://www.biorxiv.org/content/10.64898/2026.05.17.725652v1,h2,215,False,0
+245,https://www.biorxiv.org/content/10.1101/2021.06.23.449559v1.full.pdf,h2,133976,True,0
+246,https://www.biorxiv.org/content/10.1101/2025.06.26.661135v1.full,h2,219,False,0
+247,https://www.biorxiv.org/content/10.1101/2021.07.31.454574v1.full.pdf,h2,135186,True,0
+248,https://www.biorxiv.org/content/10.1101/2025.06.26.661135v2.full,h2,219,False,0
+249,https://www.biorxiv.org/content/10.1101/388033v3.full.pdf,h2,47016,True,0
+250,https://www.biorxiv.org/content/10.1101/2022.11.02.514912v1.full.pdf,h2,114814,True,0
+251,https://www.biorxiv.org/content/10.1101/159202v5.full.pdf,h2,86789,True,0
+252,https://www.biorxiv.org/content/10.64898/2026.07.31.741265v1.full,h2,221,False,0
+253,https://arxiv.org/abs/2503.24261,h3,1832,False,0
+254,https://arxiv.org/abs/2608.02885,h3,1856,False,0
+255,https://arxiv.org/abs/2003.01042,h3,67399,False,0
+256,https://arxiv.org/pdf/2102.06975,h3,85725,True,0
+257,https://arxiv.org/pdf/2508.21078,h3 x01,116340,True,0
+258,https://arxiv.org/pdf/1905.07675,h3,107187,True,0
+259,https://arxiv.org/pdf/1408.3055,h3 y01,73587,True,0
+260,https://arxiv.org/pdf/1805.06500,h3,87293,True,0
+261,https://pubmed.ncbi.nlm.nih.gov/26497898/,h4,375,False,0
+262,https://pubmed.ncbi.nlm.nih.gov/12814571/,h4,10783,True,0
+263,https://pubmed.ncbi.nlm.nih.gov/24066163/,h4,6861,True,0
+264,https://pubmed.ncbi.nlm.nih.gov/20346899/,h4,2593,False,0
+265,https://pubmed.ncbi.nlm.nih.gov/38196754/,h4,277,False,0
+266,https://pubmed.ncbi.nlm.nih.gov/33882465/,h4,3375,False,0
+267,https://pubmed.ncbi.nlm.nih.gov/39395535/,h4,2357,False,0
+268,https://pubmed.ncbi.nlm.nih.gov/35303738/,h4,279,False,0
+269,https://pubmed.ncbi.nlm.nih.gov/28988857/,h4,373,False,0
+270,https://pubmed.ncbi.nlm.nih.gov/27481581/,h4,3247,False,0
+271,https://pubmed.ncbi.nlm.nih.gov/21970322/,h4,2841,False,0
+272,https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1011306,h5,103681,True,0
+273,https://pmc.ncbi.nlm.nih.gov/articles/PMC7972452/,h5 j1,386,False,0
+274,https://www.sciencedirect.com/science/article/pii/S0012160618306870/pdf,h5,120206,True,0
+275,https://www.sciencedirect.com/science/article/pii/S0006349524002431,h5,61811,True,0
+276,https://pubmed.ncbi.nlm.nih.gov/41226380/,x00 q10,7052,True,0
+277,https://pubmed.ncbi.nlm.nih.gov/19056986/,x00,4634,True,0
+278,https://pubmed.ncbi.nlm.nih.gov/15254541/,x00,279,False,0
+279,https://pubmed.ncbi.nlm.nih.gov/32838411/,x00,262,False,0
+280,https://pubmed.ncbi.nlm.nih.gov/8137424/,x00,3130,False,0
+281,https://pubmed.ncbi.nlm.nih.gov/1794308/,x00,387,False,0
+282,https://pubmed.ncbi.nlm.nih.gov/42079164/,x00,369,False,0
+283,https://pubmed.ncbi.nlm.nih.gov/1935689/,x00,374,False,0
+284,https://pubmed.ncbi.nlm.nih.gov/37858470/,x00,11337,True,0
+285,https://arxiv.org/abs/1201.0198,x01,48419,False,3
+286,https://arxiv.org/pdf/1601.02692,x01,73362,True,0
+287,https://arxiv.org/pdf/1710.09110,x01,134514,True,0
+288,https://arxiv.org/pdf/physics/0308030,x01,56762,True,0
+289,https://arxiv.org/abs/1701.07100,x01,66095,False,0
+290,https://arxiv.org/pdf/1705.04660,x01,125264,True,0
+291,https://www.biorxiv.org/content/10.64898/2026.04.15.718553v1.full.pdf,x02,163173,True,0
+292,https://www.biorxiv.org/content/10.1101/2021.09.16.460711v1.full.pdf,x02,68952,False,0
+293,https://www.biorxiv.org/content/10.1101/2022.05.26.493584v1.full.pdf,x02,72331,False,0
+294,https://www.biorxiv.org/content/10.1101/029355v2.full.pdf,x02,97422,True,0
+295,https://www.biorxiv.org/content/10.1101/2023.03.06.531398v1.full,x02 q02,219,False,0
+296,https://pubmed.ncbi.nlm.nih.gov/12449685/,x10,388,False,0
+297,https://pubmed.ncbi.nlm.nih.gov/25875645/,x10,20504,True,0
+298,https://pubmed.ncbi.nlm.nih.gov/26200879/,x10,388,False,0
+299,https://pubmed.ncbi.nlm.nih.gov/29701853/,x10,5810,True,0
+300,https://pubmed.ncbi.nlm.nih.gov/20868502/,x10,4687,True,0
+301,https://pubmed.ncbi.nlm.nih.gov/20462289/,x10,9961,True,0
+302,https://pubmed.ncbi.nlm.nih.gov/23936049/,x10,22994,True,0
+303,https://pubmed.ncbi.nlm.nih.gov/27524104/,x10,2019,False,0
+304,https://pubmed.ncbi.nlm.nih.gov/39162010/,x10,374,False,0
+305,https://pubmed.ncbi.nlm.nih.gov/16477039/,x10,15439,True,0
+306,https://arxiv.org/pdf/cond-mat/0208382,x11,34324,False,0
+307,https://arxiv.org/pdf/q-bio/0612035,x11,25826,True,0
+308,https://arxiv.org/pdf/2509.25554,x11,74729,True,0
+309,https://arxiv.org/pdf/cond-mat/0411647,x11,34117,True,0
+310,https://www.biorxiv.org/content/10.1101/2025.03.31.646372v1.full.pdf,x12,93784,True,0
+311,https://www.biorxiv.org/content/10.1101/2020.03.15.992222v1.full.pdf,x12,128417,True,0
+312,https://www.biorxiv.org/content/10.1101/812198v2.full.pdf,x12,130006,True,0
+313,https://www.biorxiv.org/content/10.1101/2023.12.01.569682v4.full.pdf,x12,112444,True,0
+314,https://www.biorxiv.org/content/10.64898/2026.03.30.715391v1.full.pdf,x12,87374,True,0
+315,https://www.biorxiv.org/content/10.1101/2023.05.18.541363v1.full.pdf,x12,146943,True,1
+316,https://www.biorxiv.org/content/10.1101/2024.12.12.628151v2.full,x12,93155,True,0
+317,https://www.biorxiv.org/content/10.64898/2026.04.24.720339v1,x12,215,False,0
+318,https://pubmed.ncbi.nlm.nih.gov/27923121/,y00,375,False,0
+319,https://arxiv.org/pdf/q-bio/0412014,y01,31552,True,0
+320,https://www.biorxiv.org/content/10.1101/2025.01.31.635980v1.full,y02,219,False,0
+321,https://www.biorxiv.org/content/10.1101/276907v1.full.pdf,y12,207191,True,7
+322,https://www.biorxiv.org/content/10.1101/2025.11.21.689815v1.full.pdf,y12,94400,True,2
+323,https://www.biorxiv.org/content/10.1101/2025.06.27.662030v2.full.pdf,y12,234458,True,13
+324,https://www.biorxiv.org/content/10.1101/2025.05.05.651928v1.full.pdf,y12,108350,True,5
+325,https://www.biorxiv.org/content/10.1101/2024.02.26.582067v1.full.pdf,y12,115782,True,6
+326,https://www.nature.com/articles/s41592-025-02983-x,p0,205,False,0
+327,https://github.com/HaiqianYang-MechE/MultiCell,p0,8942,False,0
+328,https://pubmed.ncbi.nlm.nih.gov/41398502/,p0,8090,True,0
+329,https://news.mit.edu/index.php/2025/deep-learning-model-predicts-how-fruit-flies-form-1215,p0,15145,False,0
+330,https://www.nature.com/articles/s41592-025-02989-5,p0,205,False,0
+331,https://www.researchgate.net/publication/398696221_MultiCell_geometric_learning_in_multicellular_development,p0,46843,True,0
+332,https://www.citeab.com/publication/41067209-41398502-multicell-geometric-learning-in-multicellular-deve,p0,8281,False,0
+333,https://phys.org/news/2025-12-deep-fruit-flies-cell.pdf,p0,10626,False,0
+334,https://events.ibecbarcelona.eu/embl-ibec-conference/wp-content/uploads/sites/27/2024/04/Posters-EMBL-IBEC-2024-good.pdf,p1,18692,False,0
+335,https://pmc.ncbi.nlm.nih.gov/articles/PMC12236823/,p1,142267,True,0
+336,https://events.ibecbarcelona.eu/embl-ibec-conference/wp-content/uploads/sites/27/2024/04/EMBL-IBEC-Abstract-book-2024_.pdf,p1,117179,True,0
+337,https://pmc.ncbi.nlm.nih.gov/articles/pmid/22118283/,p1,56237,True,0
+338,https://elifesciences.org/articles/54930,p1,538,False,0
+339,https://academic.oup.com/genetics/article/230/3/iyaf095/8139126?searchresult=1,p1,115820,True,0
+340,https://pmc.ncbi.nlm.nih.gov/articles/PMC8794267/,p1 p3,390,False,0
+341,https://www.sciencedirect.com/science/article/pii/S0960982223014513,p1 j0,172517,True,2
+342,https://www.insights.onegiantleap.com/predicting-lifes-first-movements-one-cell-ahead/,p2,7970,False,0
+343,https://www.aimodels.fyi/papers/arxiv/simulated-fluids-living-tissue-zero-shot-foundation,p2,244,False,0
+344,https://arxiv.t3mt.com/html/2610.16236v1,p2,195,False,0
+345,https://www.biorxiv.org/content/10.1101/2023.12.22.573058v1.full.pdf,p2 q12,91635,True,0
+346,https://prelights.biologists.com/highlights/learning-a-conserved-mechanism-for-early-neuroectoderm-morphogenesis-2/,p2,32476,False,0
+347,https://www.nature.com/articles/s41540-026-00804-1_reference.pdf,p2,143730,True,0
+348,https://www.researchgate.net/publication/409204643_What_Drives_GNN_Performance_in_Tissue_Dynamics_Insights_from_Vertex-Model_Simulations,p2,19428,False,0
+349,https://www.linkedin.com/top-content/science/computational-biology-resources/multi-modal-framework-for-cell-fate-analysis/,p2,27766,False,0
+350,https://pmc.ncbi.nlm.nih.gov/articles/PMC12610212/,p2,391,False,0
+351,https://mlsanity.com/paper/2610.16236/,p2,3982,True,0
+352,https://githubhelp.com/chengwang96/Awesome-World-Models-for-Healthcare,p2,124476,True,1
+353,https://pmc.ncbi.nlm.nih.gov/articles/PMC5113041/,p3,397,False,0
+354,https://www.nature.com/articles/s41467-020-19863-x,p3,205,False,0
+355,https://pubmed.ncbi.nlm.nih.gov/35030161/,p3,6366,True,0
+356,https://www.nature.com/articles/s41540-025-00576-0,p3,205,False,0
+357,https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1011882,p3,117573,True,0
+358,https://www.researchgate.net/publication/379597833_Robust_spatiotemporal_organization_of_mitotic_events_in_mechanically_perturbed_C_elegans_embryos,j0,98177,True,0
+359,https://pmc.ncbi.nlm.nih.gov/articles/PMC3617498/,j0,83635,True,0
+360,https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/1/121590/files/2023/05/laser_surgery_MCB.pdf,j0,85688,True,0
+361,https://d-nb.info/1357656181/34,j0,68137,True,0
+362,https://publications.mpi-cbg.de/Bringmann_2007_844.pdf,j0,146681,False,0
+363,https://mediatum.ub.tum.de/doc/602923/602923.pdf,j0,190833,True,0
+364,https://pmc.ncbi.nlm.nih.gov/articles/PMC3217623/,j0,392,False,0
+365,https://pmc.ncbi.nlm.nih.gov/articles/PMC5571195/,j0,64059,True,0
+366,https://elifesciences.org/articles/61714/figures,j1,547,False,0
+367,https://elifesciences.org/articles/61714.pdf,j1,133191,True,11
+368,https://www.biorxiv.org/content/10.1101/2021.01.04.425207v1.full.pdf,j1,210145,True,12
+369,https://www.nature.com/articles/s41598-017-12971-7,j1,205,False,0
+370,https://onlinelibrary.wiley.com/doi/abs/10.1002/jez.b.23096,j1,71140,True,0
+371,https://www.scielo.br/j/jbchs/a/BfNb3fKxxPnzWqGSsj5VR4N/?format=pdf&lang=en,j1,90703,True,0
+372,https://orbi.uliege.be/bitstream/2268/231012/1/ULi%C3%A8ge%2C%20PEPs%20-%20Separation%20and%20Purification%202017.pdf,j1,94081,True,3
+373,https://www.yorku.ca/jdc/articles/SmithCraw_JNP_98.pdf,j1,141385,True,2
+374,https://scholarworks.aub.edu.lb/server/api/core/bitstreams/083e15b8-9821-445f-9ac6-724318b20837/content,j1,60154,True,79
+375,https://pmc.ncbi.nlm.nih.gov/articles/PMC7972452/pdf/,j1,168550,True,13
+376,https://pubmed.ncbi.nlm.nih.gov/39978539/,q00 l0,3354,False,0
+377,https://pubmed.ncbi.nlm.nih.gov/31598855/,q00,2875,False,0
+378,https://pubmed.ncbi.nlm.nih.gov/25479385/,q00,277,False,0
+379,https://pubmed.ncbi.nlm.nih.gov/32569947/,q00,19141,True,0
+380,https://pubmed.ncbi.nlm.nih.gov/32569947/?dopt=Abstract,q00,276,False,0
+381,https://pubmed.ncbi.nlm.nih.gov/36913435/,q00,392,False,0
+382,https://pubmed.ncbi.nlm.nih.gov/35786860/,q00,3468,False,0
+383,https://pubmed.ncbi.nlm.nih.gov/37906963/,q00,3018,False,0
+384,https://pubmed.ncbi.nlm.nih.gov/34183779/,q00,23264,True,0
+385,https://pubmed.ncbi.nlm.nih.gov/41105496/,q00,369,False,0
+386,https://arxiv.org/pdf/1702.08091,q01,76989,True,0
+387,https://arxiv.org/pdf/1701.00194,q01,62244,False,0
+388,https://arxiv.org/pdf/cond-mat/0510391,q01,87480,True,0
+389,https://arxiv.org/pdf/cond-mat/0308187,q01,44977,True,0
+390,https://www.biorxiv.org/content/10.1101/2020.12.13.422560v1.full.pdf,q02,135254,True,2
+391,https://www.biorxiv.org/content/10.1101/776062v1.full.pdf,q02,189657,True,5
+392,https://www.biorxiv.org/content/10.1101/2024.11.10.622875v1.full.pdf,q02 l0,109616,True,0
+393,https://pubmed.ncbi.nlm.nih.gov/8855666/,q10,10011,True,0
+394,https://pubmed.ncbi.nlm.nih.gov/32972997/,q10,5768,True,0
+395,https://pubmed.ncbi.nlm.nih.gov/30420797/,q10,375,False,0
+396,https://pubmed.ncbi.nlm.nih.gov/17660445/,q10,9955,True,0
+397,https://pubmed.ncbi.nlm.nih.gov/38134278/,q10,23212,True,0
+398,https://pubmed.ncbi.nlm.nih.gov/8913033/,q10,2484,False,0
+399,https://pubmed.ncbi.nlm.nih.gov/19493672/,q10,388,False,0
+400,https://pubmed.ncbi.nlm.nih.gov/31553718/,q10,22648,True,0
+401,https://pubmed.ncbi.nlm.nih.gov/16212491/,q10,392,False,0
+402,https://arxiv.org/pdf/1805.04667,q11,141869,True,0
+403,https://arxiv.org/pdf/q-bio/0405025,q11,63021,True,0
+404,https://arxiv.org/pdf/2202.04297,q11,86958,True,0
+405,https://arxiv.org/pdf/2509.06735,q11,161317,True,0
+406,https://www.biorxiv.org/content/10.1101/2025.11.11.687836v1.full.pdf,q12,79659,True,0
+407,https://www.biorxiv.org/content/10.64898/2026.03.16.712069v1.full.pdf,q12,74552,True,0
+408,https://www.biorxiv.org/content/10.1101/2024.04.19.590281v1.full,q12,219,False,0
+409,https://www.biorxiv.org/content/10.1101/2023.06.16.545270v1.full.pdf,q12,119711,True,0
+410,https://www.biorxiv.org/content/10.1101/2021.05.26.445816v3.full,q12,219,False,0
+411,https://www.biorxiv.org/content/10.1101/249888v1.full.pdf,q12,107296,True,0
+412,https://www.biorxiv.org/content/10.64898/2026.03.30.715411v1.full,q12,220,False,0
+413,https://www.sciencedirect.com/science/article/abs/pii/S0022519325000360,l0,226,False,0
+414,https://cir.nii.ac.jp/crid/1360306905606864640,l0,391,False,0
+415,https://visualize.jove.com/39978539-cell-position-based-evaluation-of-mechanical-features-of-cells-in-multicellular-systems,l0,473,False,0
+416,https://pmc.ncbi.nlm.nih.gov/articles/PMC13801654/,l0,128231,True,1
+417,https://openalex.org/W4407697830,l0,6194,False,0
+418,https://www.sciencedirect.com/science/article/pii/S002251932030103X,l0,222,False,0
+419,https://eurekamag.com/research/110/671/110671632.php,l0,8380,True,0
+420,https://www.ims.ac.jp/publications/report2024/400.pdf,l0,103832,False,0
+421,https://www.ims.ac.jp/about/publication/ann_rev_2025/ar2025.pdf,l0,239016,True,0
+422,https://uat.greenmedinfo.com/abstracts/cell-position-based-evaluation-of-mechanical-features-of-cells-in-mult-39978539,l0,10772,True,0
+423,https://pmc.ncbi.nlm.nih.gov/articles/PMC9562942/pdf/,l1,131301,True,1

@@ -1,0 +1,88 @@
+ID,Search query,URL blocks,Papers keyed here
+0,site:pubmed.ncbi.nlm.nih.gov predict connectivity gene expression C elegans synaptic specificity model,10,3
+1,site:pubmed.ncbi.nlm.nih.gov Drosophila lineage birth order predict connectivity motor circuit spatial temporal,10,1
+2,site:pubmed.ncbi.nlm.nih.gov cadherin matching wiring Drosophila olfactory partner matching molecular code,10,3
+3,site:pubmed.ncbi.nlm.nih.gov mouse motor neuron position sensory connectivity FoxP1 cadherins,10,0
+4,site:biorxiv.org predict connectome gene expression wiring fly cell surface proteins matching,10,0
+5,site:arxiv.org connectome development generative model c elegans growth neuronal birth synapse,10,3
+6,site:arxiv.org gene expression synaptic connectivity prediction wiring neuronal connectome,10,0
+7,site:github.com gene expression predict connectome wiring C elegans synapses,10,0
+8,site:pubmed.ncbi.nlm.nih.gov positional strategies sensory motor connectivity stereotypic positions Sürmeli,10,2
+9,site:pubmed.ncbi.nlm.nih.gov temporal transcription factor rewires connections Hunchback motor neuron Drosophila synaptic partners,10,3
+10,site:pubmed.ncbi.nlm.nih.gov Drosophila connectome hemilineage temporal identity connectivity synapse proximity Mark,10,1
+11,site:pubmed.ncbi.nlm.nih.gov C elegans brain maturation predict synapses developmental connectomes model synapse formation Witvliet,10,2
+12,site:pubmed.ncbi.nlm.nih.gov retinal waves ephrin model predicts retinotopic map mutant simulation,10,2
+13,site:pubmed.ncbi.nlm.nih.gov activity dependent synaptic specificity zebrafish motor neuron axon guidance spontaneous neurotransmitter chicken Hanson,10,2
+14,site:pubmed.ncbi.nlm.nih.gov computational model axon guidance spinal cord midline crossing growth cone simulation commissural,10,1
+15,site:pubmed.ncbi.nlm.nih.gov zebrafish visual activity synapse stabilization axon branch formation live imaging,10,2
+16,site:pubmed.ncbi.nlm.nih.gov cell adhesion molecules predict connectivity synaptic specificity transcriptome fly optic lobe matching,10,1
+17,"""640006"" connectivity genes biorxiv",10,0
+18,site:biorxiv.org synaptic partner matching Drosophila connectome predictive model adhesion neuronal wiring specificity developmental,10,0
+19,"site:biorxiv.org ""connectome"" ""development"" Drosophila axon synapse lineage temporal birth synaptic specificity",10,1
+20,site:arxiv.org generative axon growth guidance synaptogenesis spatial neural network development wiring morphogenesis,10,0
+21,site:pubmed.ncbi.nlm.nih.gov molecular chemoaffinity prediction wiring connectome adhesion barcode mouse retina zebrafish functional synapses,10,0
+22,site:pubmed.ncbi.nlm.nih.gov Drosophila embryo live imaging filopodia synaptic partner selection computational model synapse formation Langen,10,4
+23,site:pubmed.ncbi.nlm.nih.gov Drosophila proprioceptive experience circuit development motor activity critical period embryonic synapse connectivity,10,3
+24,site:pubmed.ncbi.nlm.nih.gov connectome development zebrafish activity patterned synaptic partner specificity retina tectum synapses deprivation,10,0
+25,site:github.com connectome developmental model C elegans stochastic epochs connectome developmental generative model,10,0
+26,site:github.com Drosophila connectome transcriptome wiring prediction adhesion synaptic specificity,10,0
+27,"""10.1101/2025.03.04.640006"" connectome",8,1
+28,"""10.1101/2020.05.04.076315"" synaptic",4,0
+29,site:pubmed.ncbi.nlm.nih.gov developmental connectomics predictive molecular matching synapse formation DIP Dpr visual Drosophila target selection,10,2
+30,site:pubmed.ncbi.nlm.nih.gov growth cones synapse prediction computational filopodia synapse formation stochastic model Drosophila R7 R8 axon live imaging perturbation,10,3
+31,site:pubmed.ncbi.nlm.nih.gov developmental connectome synaptic specificity axon contact neighbor nerve ring pioneer C elegans temporal assembly adhesion,10,2
+32,site:pubmed.ncbi.nlm.nih.gov connectome gene expression prediction wiring model molecular barcode synapse predictive zebrafish mouse C elegans bilinear model,10,2
+33,"site:arxiv.org developmental connectome ""molecular"" axon guidance gene expression synapse model synaptogenesis generative network",8,0
+34,"site:biorxiv.org ""synaptic specificity"" gene expression ""predict"" connectivity gene pairs connectome bilinear model",7,0
+35,"site:github.com ""filopodia"" synapse R7 model Drosophila synapse formation superposition computational",10,0
+36,site:github.com retinotopic map model comparison EphA retinal waves development,8,0
+37,"""Decoding neuronal wiring"" github wiring inference cell identity synaptic connectivity model",6,0
+38,"""Transient morphogenetic constraints"" github model neuron wiring",10,0
+39,"""Serial Synapse Formation"" github filopodia code computational model R7 source code",10,0
+40,"""Axonal self-sorting"" code github data model superposition",10,0
+41,"site:biorxiv.org ""synapse formation"" developmental model ""filopodia"" drosophila partner kinetic competition R7",7,0
+42,"site:arxiv.org ""C. elegans"" development connectome genetic model inference birth times synapses developmental wiring perturbations embryonic",10,0
+43,site:pubmed.ncbi.nlm.nih.gov computational model sensory feedback movement spontaneous motor network development synaptic connectivity spinal cord self organization twitches robot,10,3
+44,site:pubmed.ncbi.nlm.nih.gov embryonic movement motor development connectivity proprioceptive feedback synaptic refinement mouse spinal sensory deprivation spontaneous twitch model,10,2
+45,site:pubmed.ncbi.nlm.nih.gov fly larva motor circuit developmental connectome activity perturbation synapse number compensatory inhibition A27h embryonic critical period,10,1
+46,site:pubmed.ncbi.nlm.nih.gov human assembloids axon guidance cortico spinal circuit neuromuscular model genetic perturbation functional connectivity,10,2
+47,site:github.com ConnectionMiner neurons Drosophila preMN,10,0
+48,"site:pubmed.ncbi.nlm.nih.gov ""ConnectionMiner"" motor neuron fly transcriptional wiring connectivity",1,0
+49,site:pubmed.ncbi.nlm.nih.gov mechanistic simulation developmental connectome axon synapse sensory feedback movement embryonic lineage predicts wiring perturbations single neurons,10,3
+50,"site:biorxiv.org ""connectome"" embryonic movement feedback developmental simulation axon synapse formation prediction wiring proprioceptive",10,2
+51,"site:arxiv.org ""connectome"" axon growth proprioceptive feedback synapse development movement simulation embryonic lineage",7,0
+52,"site:github.com ""connectome"" proprioceptive feedback axon growth embryonic development wiring synaptogenesis prediction",10,0
+53,"site:pubmed.ncbi.nlm.nih.gov ""axon"" activity dependent simulated developmental wiring cell lineage synapse prediction Drosophila sensorimotor movement feedback connectome",10,1
+54,"site:biorxiv.org Drosophila ""sensorimotor"" synaptic partner choice developmental connectivity lineage spontaneous movement modeling prediction",10,0
+55,site:arxiv.org generative developmental wiring model sensory motor closed loop synaptic pruning axon guidance connectome morphology lineage,8,0
+56,site:github.com simulation developmental connectome mechanochemical axon guidance Drosophila movement pruning sensory motor feedback synaptic plasticity,10,0
+57,site:pubmed.ncbi.nlm.nih.gov Drosophila motor neuron transcription factor single cell transcriptome synaptic partners muscle targeting computational prediction wiring combinatorial cell surface,10,2
+58,"site:biorxiv.org ""motor"" ""wiring"" Drosophila filopodia neuron embryonic connectome prediction synaptic partners gene expression axon",10,0
+59,"site:arxiv.org ""Drosophila"" ""synaptic partners"" developmental axon targeting transcriptome perturbation predictive model neurite growth",0,0
+60,site:github.com Drosophila neuronal wiring filopodia computational model synapse formation growth cone developmental code,10,0
+61,"site:pubmed.ncbi.nlm.nih.gov prediction ""synaptic partners"" mechanistic developmental model movement feedback axon targeting connectome cell identity birth order Drosophila embryos",10,0
+62,"site:biorxiv.org ""connectome"" ""development"" axon growth simulation proprioceptive experience movement feedback developmental synaptic wiring Drosophila embryo de novo prediction",10,0
+63,"site:arxiv.org circuit assembly from gene expression lineage ""synapse formation"" axon targeting movement feedback developmental connectome virtual embryo",7,0
+64,"site:github.com ""developmental connectome"" axon guidance sensorimotor feedback synaptogenesis molecular lineage Drosophila C elegans",7,0
+65,"""embodied"" ""developmental connectome"" synaptogenesis simulated movement activity feedback predicts individual synapses embryonic biological data motor development model",9,0
+66,"""synapse formation"" ""proprioceptive feedback"" axonal growth developmental computational model movement Drosophila experimentally validated connectivity rewiring simulation",10,0
+67,site:pubmed.ncbi.nlm.nih.gov developmental neural simulation synaptic growth motor sensory feedback spontaneous movement self organization spinal developmental wiring anatomical validation individual synapses,10,2
+68,site:biorxiv.org axon synapse growth connectome model developmental sensory feedback virtual embryo movement wiring experimentally validation genetically guided,10,1
+69,site:arxiv.org embodied development synaptic growth mechanosensory feedback neural connectome simulation axon growth embryo motion neuromechanical synaptic connectivity,10,1
+70,"site:github.com ""synaptogenesis"" proprioceptive embryonic motor feedback developing connectome developmental simulation neurite growth C elegans Drosophila",10,0
+71,"site:pubmed.ncbi.nlm.nih.gov ""synaptic connectivity"" ""proprioceptive feedback"" developmental model predicts individual connections movement sensory feedback pruning circuit assembly embryo",3,0
+72,"site:biorxiv.org ""proprioceptive feedback"" ""synaptic connectivity"" embryonic development model predicts individual synapse formation pruning locomotor feedback lineage",6,0
+73,"site:arxiv.org ""proprioceptive feedback"" ""synapse formation"" predicts anatomical connectivity movement development neuronal growth model",0,0
+74,"site:github.com ""proprioceptive feedback"" ""synapse formation"" developmental model axon lineage sensory prediction wiring",3,0
+75,"site:pubmed.ncbi.nlm.nih.gov ""synaptic partners"" ""movement"" reafference motor development model predictions lineage target selection growing axons synapse survival perturbations",9,1
+76,"site:biorxiv.org ""synaptic partners"" movement reafference sensorimotor development model axon targeting motion-dependent synaptic refinement predicted wiring embryos",8,1
+77,"site:arxiv.org ""synaptic partners"" reafference motor development movement sensory experience wiring predictions embryonic neuron growth synapse survival",3,0
+78,"site:github.com ""synaptic partners"" reafference embryo lineage motor development sensorimotor axon growth synaptic refinement",8,0
+79,"site:pubmed.ncbi.nlm.nih.gov ""Activity Regulates the Incidence of Heteronymous""",3,1
+80,"site:pubmed.ncbi.nlm.nih.gov ""Presynaptic contact and activity opposingly""",1,1
+81,"site:pubmed.ncbi.nlm.nih.gov ""astrocytes close a motor circuit""",5,1
+82,"site:pubmed.ncbi.nlm.nih.gov ""Embryonic assembly of a central pattern""",2,1
+83,"site:pubmed.ncbi.nlm.nih.gov ""Patterns of spinal sensory-motor connectivity"" Foxp1 position dorsoventral",5,0
+84,"""2024.02.23.581689"" wiring",8,1
+85,"site:pubmed.ncbi.nlm.nih.gov ""dimensionality reduction"" synaptic partner matching olfactory",10,0
+86,"site:pubmed.ncbi.nlm.nih.gov ""Axonal self-sorting"" filopodial model prediction data mutant simulations",2,0

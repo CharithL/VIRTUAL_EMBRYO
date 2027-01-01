@@ -29,3 +29,7 @@ Date: 2026-12-31. Research frozen at user request; no new experiments or trainin
 
 ## Handoff
 Prioritize neuroblast selection, then measured movements, then molecular-to-mechanical tissue geometry. These are candidate linked modules, not a validated chain. Next decisive action: verify raw data and independent specimen availability before designing tests. Proposed tests must preregister early cutoff, horizon, position-only/stage-only or persistence baselines, physical displacement errors or fate calibration, embryo-level splits, uncertainty and separate perturbation evaluation. No future anatomy or outcome-derived labels as inputs. No model run authorized here. Numerical findings above are preserved from the preceding chat audit and have not been independently rechecked during this push.
+
+## Follow-up · 1 January 2027
+
+[Consolidated cell-position review and article archive](2027-01-01-cell-position-review/README.md) supersedes the earlier access status. The original publisher Amat supplement was recovered: 75,744 rows, 450 frames and 300 branching nodes. Independent neuroblast specimens and the published count discrepancy remain unresolved. See [data source and extraction code](2027-01-01-cell-position-review/amat/) and [updated research journey](../gpt-charith-2026-12-28/JOURNEY.md). The dated findings above are retained as the historical checkpoint.
